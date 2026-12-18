@@ -143,14 +143,11 @@ describeIfTools('scripts/verify-generated-tree.sh', () => {
     });
   });
 
-  it('fails on a file in the shard directory that is not a shard', () => {
+  it('ignores a non-JSON file in the shard directory, like computeStaleShardFiles does', () => {
     const { dir } = repo(12);
     fs.writeFileSync(path.join(dir, SHARDS_DIR, 'README.md'), '');
 
-    expect(runGuard(dir)).toEqual({
-      status: 1,
-      output: expect.stringContaining('do not match the marketplaceIds'),
-    });
+    expect(runGuard(dir).status).toBe(0);
   });
 
   it('fails when a tracked file outside the shard directory is deleted', () => {

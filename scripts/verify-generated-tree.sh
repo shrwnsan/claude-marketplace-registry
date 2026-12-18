@@ -10,7 +10,10 @@ data_dir="public/data"
 shards_dir="$data_dir/plugins"
 index="$data_dir/plugins.json"
 
-shard_ids() { find "$shards_dir" -maxdepth 1 -type f -exec basename {} + | sed 's/\.json$//' | LC_ALL=C sort; }
+# GNU basename treats a second operand as the suffix, so a batched
+# `find -exec basename {} +` fails on the runner. Strip the dir and the
+# extension in sed instead.
+shard_ids() { find "$shards_dir" -maxdepth 1 -type f -name '*.json' | sed 's#^.*/##; s#\.json$##' | LC_ALL=C sort; }
 index_ids() { jq -r '.[] | .marketplaceId | select(length > 0)' "$index" | LC_ALL=C sort -u; }
 
 # 0. Fail closed when the tree is not there to be checked.
