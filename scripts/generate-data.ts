@@ -832,16 +832,9 @@ class DataGenerator {
     // generated. No page fetches them (the site reads marketplaces.json,
     // plugins.json and stats.json directly), and complete.json embedded full
     // manifests — ~2MB at 250 marketplaces, on track to breach the validator's
-    // 10MB per-file gate around ~1,250 entries.
-
-    // Retire legacy payloads: without this they linger in the runner's
-    // working tree from checkout and ride the artifact round-trip forever.
-    for (const dir of [this.outputDir, this.websiteOutputDir]) {
-      for (const legacy of ['complete.json', 'data.min.json']) {
-        const legacyPath = path.join(dir, legacy);
-        if (fs.existsSync(legacyPath)) fs.unlinkSync(legacyPath);
-      }
-    }
+    // 10MB per-file gate around ~1,250 entries. Retired copies are removed in
+    // the commit-changes job, which mirrors the generated trees instead of
+    // overlaying the artifact (see .github/workflows/scan.yml).
 
     console.log(`✅ Data saved to ${this.outputDir}`);
   }
@@ -892,10 +885,12 @@ class DataGenerator {
 
     const groups = groupPluginsByMarketplace(plugins);
 
-    // Stale-shard cleanup: the repo doesn't track public/data/plugins/, so a
-    // marketplace whose plugins all vanished (or whose id changed) would leave
-    // its old shard behind on the deploy runner — consumers fetch shards by
-    // marketplace id and would keep serving plugins that no longer exist.
+    // Stale-shard cleanup: public/data/plugins/ IS git-tracked, but the
+    // artifact hop between generate-data and commit-changes used to drop the
+    // deletions (download-artifact overlays, it never deletes). commit-changes
+    // now clears public/data before the download, so the deletions below reach
+    // the data-update PR — consumers fetch shards by marketplace id and must
+    // not keep being served plugins that no longer exist.
     const stale = computeStaleShardFiles(fs.readdirSync(shardsDir), new Set(groups.keys()));
     for (const file of stale) {
       fs.unlinkSync(path.join(shardsDir, file));
