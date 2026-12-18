@@ -178,6 +178,15 @@ gates the PR on consistency/freshness → auto-merge merges with `DATA_UPDATES_P
 The site fetches `${NEXT_PUBLIC_BASE_PATH}/data/*.json` client-side; if that fetch
 fails, pages fall back to `src/data/mock-data.ts` fixtures.
 
+Deletion propagation: the scan passes generated trees through an artifact, and
+`download-artifact` overlays without deleting, so `commit-changes` clears
+`public/data` before the download and `scripts/verify-generated-tree.sh` guards
+the result (shard set == index ids; deletions only inside `public/data/plugins/`;
+a per-night deletion budget). deploy.yml's opt-in scan commits `data/` only, so it
+can transiently diverge the shard tree until the nightly self-heals. The
+`scan_type=data` workflow_dispatch input is dead: generate-data depends on
+scan-marketplaces, which skips for that input.
+
 ## Development Patterns
 
 ### API Integration Patterns
