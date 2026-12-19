@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Github, ExternalLink, Heart } from 'lucide-react';
 import { useEcosystemStats, shouldShowModsNav } from '@/hooks/useEcosystemStats';
+import DataFreshness from '@/components/layout/DataFreshness';
 
 interface FooterProps {
   className?: string;
@@ -130,10 +131,13 @@ const Footer: React.FC<FooterProps> = ({ className = '' }) => {
           <p className='text-gray-400 text-sm text-center md:text-left'>
             © {currentYear} Claude Marketplace Registry. Released under the MIT License.
           </p>
-          <div className='flex items-center text-sm text-gray-400 whitespace-nowrap'>
-            <span>Made with</span>
-            <Heart className='w-4 h-4 mx-1 text-red-500 animate-pulse' aria-hidden='true' />
-            <span>by the community</span>
+          <div className='flex flex-col items-center gap-2 text-sm text-gray-400 whitespace-nowrap md:items-end'>
+            <DataFreshness />
+            <div className='flex items-center'>
+              <span>Made with</span>
+              <Heart className='w-4 h-4 mx-1 text-red-500 animate-pulse' aria-hidden='true' />
+              <span>by the community</span>
+            </div>
           </div>
         </div>
 
