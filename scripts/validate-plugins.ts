@@ -348,81 +348,17 @@ class PluginValidator {
   private async saveValidationResults(plugins: Plugin[], result: ValidationResult): Promise<void> {
     console.log('💾 Saving validation results...');
 
-    // Save all plugins
-    const allPluginsPath = path.join(this.outputDir, 'all-plugins.json');
-    fs.writeFileSync(allPluginsPath, JSON.stringify(plugins, null, 2));
-
-    // Save valid plugins only
+    // Save valid plugins only — the sole consumer-facing artifact
+    // (data/plugins/valid-plugins.json, read by generate-data and the
+    // security audit). all/invalid/summary/stats variants had no readers
+    // and only rode the nightly `git add data/`.
     const validPlugins = plugins.filter((p) => p.isValid);
     const validPluginsPath = path.join(this.outputDir, 'valid-plugins.json');
     fs.writeFileSync(validPluginsPath, JSON.stringify(validPlugins, null, 2));
 
-    // Save invalid plugins with errors
-    const invalidPlugins = plugins.filter((p) => !p.isValid);
-    const invalidPluginsPath = path.join(this.outputDir, 'invalid-plugins.json');
-    fs.writeFileSync(invalidPluginsPath, JSON.stringify(invalidPlugins, null, 2));
-
-    // Save summary
-    const summaryPath = path.join(this.outputDir, 'validation-summary.json');
-    fs.writeFileSync(summaryPath, JSON.stringify(result, null, 2));
-
-    // Save statistics
-    const stats = {
-      totalPlugins: result.totalPlugins,
-      validPlugins: result.validPlugins,
-      invalidPlugins: result.invalidPlugins,
-      validationRate:
-        result.totalPlugins > 0
-          ? ((result.validPlugins / result.totalPlugins) * 100).toFixed(2)
-          : 0,
-      errors: result.errors,
-      warnings: result.warnings,
-      commonErrors: this.getCommonErrors(invalidPlugins),
-      topAuthors: this.getTopAuthors(validPlugins),
-      pluginTypes: this.getPluginTypes(plugins),
-    };
-
-    const statsPath = path.join(this.outputDir, 'stats.json');
-    fs.writeFileSync(statsPath, JSON.stringify(stats, null, 2));
-
     console.log(`✅ Results saved to ${this.outputDir}`);
   }
 
-  private getCommonErrors(invalidPlugins: Plugin[]): Record<string, number> {
-    const errors: Record<string, number> = {};
-
-    for (const plugin of invalidPlugins) {
-      for (const error of plugin.errors) {
-        errors[error] = (errors[error] || 0) + 1;
-      }
-    }
-
-    return errors;
-  }
-
-  private getTopAuthors(plugins: Plugin[]): Array<{ author: string; count: number }> {
-    const authorCount: Record<string, number> = {};
-
-    for (const plugin of plugins) {
-      authorCount[plugin.author] = (authorCount[plugin.author] || 0) + 1;
-    }
-
-    return Object.entries(authorCount)
-      .map(([author, count]) => ({ author, count }))
-      .sort((a, b) => b.count - a.count)
-      .slice(0, 10);
-  }
-
-  private getPluginTypes(plugins: Plugin[]): Record<string, number> {
-    const types: Record<string, number> = {};
-
-    for (const plugin of plugins) {
-      const type = plugin.metadata.type || 'unknown';
-      types[type] = (types[type] || 0) + 1;
-    }
-
-    return types;
-  }
 }
 
 // CLI execution
