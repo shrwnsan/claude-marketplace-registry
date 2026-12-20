@@ -66,6 +66,16 @@ class GeneratedDataValidator {
   }
 
   /**
+   * Applicable size gate for a file. Only plugins.json carries a per-file
+   * override; PR-B (design-003) may raise it to 20 MiB — until then every
+   * gated file uses the conservative 10 MiB default.
+   */
+  private sizeGateFor(fileName: string): number {
+    const overrides: Record<string, number> = {};
+    return overrides[fileName] ?? 10 * 1024 * 1024; // 10MB default
+  }
+
+  /**
    * Get list of files to validate
    */
   private getFilesToValidate(): string[] {
@@ -132,10 +142,23 @@ class GeneratedDataValidator {
       }
 
       // Check file size
-      const maxSize = 10 * 1024 * 1024; // 10MB
+      const maxSize = this.sizeGateFor(path.basename(filePath));
       if (stats.size > maxSize) {
         errors.push(
           `File size (${this.formatBytes(stats.size)}) exceeds maximum (${this.formatBytes(maxSize)})`
+        );
+      } else if (stats.size > maxSize * 0.8) {
+        // Early warning as an ERROR, not a warning — warnings do not fail CI,
+        // and an unread warning is how the plugin index froze in the first
+        // place (design-003 §5). Fails nightly CI 2-3 weeks before a breach
+        // and names the decision to make.
+        const fileName = path.basename(filePath);
+        errors.push(
+          `File is at ${Math.round((stats.size / maxSize) * 100)}% of its size gate (${this.formatBytes(
+            stats.size
+          )}/${this.formatBytes(maxSize)}) — split or re-gate ${fileName} before the gate is breached (revisit when ${fileName} passes ${this.formatBytes(
+            maxSize * 0.8
+          )} or the catalog passes 10,000 marketplaces; at that point the compact index must be split or moved server-side, not re-gated)`
         );
       }
       if (stats.size === 0) {

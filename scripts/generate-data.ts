@@ -201,6 +201,105 @@ export function groupPluginsByMarketplace(plugins: Plugin[]): Map<string, Plugin
 }
 
 /**
+ * Carry-forward window for plugin records (design-003 §3.2): a marketplace
+ * whose manifest/plugin layer failed tonight is served from the previous
+ * baseline for at most this many nights.
+ */
+export const CARRY_WINDOW_DAYS = 21;
+
+/**
+ * generatedAt of the frozen baseline that predates index-meta.json
+ * (design-003 §3.4). Used exactly once — the first run after unfreeze, when
+ * the sidecar does not exist yet — so that baseline stays carry-eligible
+ * despite its age. The generator maintains the sidecar from then on.
+ */
+const FROZEN_BASELINE_DATE = '2026-10-22T03:00:00Z';
+
+export interface IndexMeta {
+  generatedAt: string;
+  pluginCount: number;
+  marketplaceCount: number;
+  carriedMarketplaceIds: string[];
+}
+
+/**
+ * True when a baseline's generatedAt is recent enough to carry from
+ * (design-003 §3.2 rule 4). An unparseable or missing date never qualifies,
+ * so a corrupt sidecar degrades to fresh-only rather than carrying forever.
+ */
+export function isBaselineWithinWindow(
+  baselineGeneratedAt: string | null | undefined,
+  generatedAt: string,
+  carryWindowDays: number
+): boolean {
+  if (!baselineGeneratedAt) return false;
+  const baselineTime = Date.parse(baselineGeneratedAt);
+  if (!Number.isFinite(baselineTime)) return false;
+  return Date.parse(generatedAt) - baselineTime <= carryWindowDays * 24 * 60 * 60 * 1000;
+}
+
+/**
+ * Merge tonight's fresh extraction with the previous baseline
+ * (design-003 §3.2). Rules, per marketplace id:
+ * 1. fresh records exist → fresh wins wholesale;
+ * 2. fresh empty/absent and id in processedIds → carry previous records;
+ * 3. id not in processedIds → drop;
+ * 4. baseline older than carryWindowDays → no carries;
+ * 5. carriedFrom stamps keep their original date on re-carry.
+ *
+ * Carried records are shallow copies with at most one added metadata key, and
+ * re-carrying an already-carried set is a no-op byte-for-byte — that is what
+ * keeps carried shards identical to the previous night's files.
+ */
+export function carryForwardPlugins(
+  fresh: Plugin[],
+  previous: Plugin[],
+  processedIds: Set<string>,
+  opts: {
+    generatedAt: string;
+    carryWindowDays: number;
+    baselineGeneratedAt?: string | null;
+    /** Migration only (design-003 §3.4): accept the pre-sidecar frozen baseline despite its age. */
+    acceptExpiredBaseline?: boolean;
+  }
+): { merged: Plugin[]; carriedIds: string[] } {
+  const freshGroups = groupPluginsByMarketplace(fresh);
+  const prevGroups = groupPluginsByMarketplace(previous);
+
+  const baselineExpired =
+    !opts.acceptExpiredBaseline &&
+    opts.baselineGeneratedAt !== undefined &&
+    !isBaselineWithinWindow(opts.baselineGeneratedAt, opts.generatedAt, opts.carryWindowDays);
+  if (baselineExpired) {
+    console.warn(
+      `⚠️ Plugin carry-forward baseline is older than ${opts.carryWindowDays} days (from ${opts.baselineGeneratedAt}); carrying nothing`
+    );
+  }
+
+  const merged: Plugin[] = [...fresh];
+  const carriedIds: string[] = [];
+
+  for (const [marketplaceId, records] of prevGroups) {
+    if (freshGroups.get(marketplaceId)?.length) continue; // rule 1: fresh wins
+    if (!processedIds.has(marketplaceId)) continue; // rule 3: retired → drop
+    if (baselineExpired) continue; // rule 4: baseline expired
+    carriedIds.push(marketplaceId);
+    for (const record of records) {
+      if (record.metadata?.carriedFrom) {
+        merged.push(record); // rule 5: keep the original stamp
+      } else {
+        merged.push({
+          ...record,
+          metadata: { ...record.metadata, carriedFrom: opts.generatedAt },
+        });
+      }
+    }
+  }
+
+  return { merged, carriedIds };
+}
+
+/**
  * Shard filenames in public/data/plugins/ that no longer correspond to a
  * current marketplace group (e.g. a marketplace lost all its plugins, or was
  * renamed) and must be deleted.
@@ -322,22 +421,16 @@ class DataGenerator {
   }
 
   private loadPluginData(): Plugin[] {
-    // First, try loading validated plugin data
-    const validatedPath = path.join(this.inputDir, 'plugins', 'valid-plugins.json');
-    if (fs.existsSync(validatedPath)) {
-      const plugins = JSON.parse(fs.readFileSync(validatedPath, 'utf-8'));
-      if (plugins.length > 0) {
-        return plugins;
-      }
-    }
-
-    // Fallback: extract plugins directly from raw marketplace data
-    console.log('ℹ️ No validated plugin data found, extracting from raw marketplace data...');
+    // design-003: always extract from raw.json. The persisted
+    // valid-plugins.json is no longer a load path — it is re-read only inside
+    // extractPluginsFromRawData as the carry-forward baseline (previous
+    // night's output).
     return this.extractPluginsFromRawData();
   }
 
   private extractPluginsFromRawData(): Plugin[] {
     const rawPath = path.join(this.inputDir, 'marketplaces', 'raw.json');
+    const processedPath = path.join(this.inputDir, 'marketplaces', 'processed.json');
     if (!fs.existsSync(rawPath)) {
       console.warn('⚠️ Raw marketplace data not found, no plugins available');
       return [];
@@ -422,21 +515,81 @@ class DataGenerator {
 
     console.log(`📦 Extracted ${plugins.length} plugins from raw marketplace data`);
 
-    // Also persist extracted plugins for next time
+    // Carry-forward merge (design-003 §3): marketplaces whose manifest/plugin
+    // layer failed tonight keep the previous night's records until the window
+    // expires, so a bad scan night no longer wipes the index.
+    const generatedAt = new Date().toISOString();
+    const previousPath = path.join(this.inputDir, 'plugins', 'valid-plugins.json');
+    const metaPath = path.join(this.inputDir, 'plugins', 'index-meta.json');
+    let previous: Plugin[] = [];
+    let baselineGeneratedAt: string | null = null;
+    let acceptExpiredBaseline = false;
+    try {
+      const parsed = JSON.parse(fs.readFileSync(previousPath, 'utf-8'));
+      if (Array.isArray(parsed)) previous = parsed;
+    } catch {
+      if (fs.existsSync(previousPath)) {
+        console.warn('⚠️ Previous valid-plugins.json is corrupt; carrying nothing forward');
+      }
+    }
+    try {
+      const meta = JSON.parse(fs.readFileSync(metaPath, 'utf-8'));
+      baselineGeneratedAt = meta?.generatedAt ?? null;
+    } catch {
+      if (fs.existsSync(metaPath)) {
+        console.warn('⚠️ index-meta.json is corrupt; treating the baseline as expired');
+        baselineGeneratedAt = null;
+      } else {
+        // First run after unfreeze (design-003 §3.4): the frozen baseline
+        // predates the sidecar. Accept it once, despite its age, using its
+        // last data-commit date; the generator maintains index-meta.json
+        // from now on.
+        baselineGeneratedAt = previous.length > 0 ? FROZEN_BASELINE_DATE : null;
+        acceptExpiredBaseline = previous.length > 0;
+      }
+    }
+
+    const processedIds = new Set<string>();
+    try {
+      const processed = JSON.parse(fs.readFileSync(processedPath, 'utf-8'));
+      if (Array.isArray(processed)) {
+        for (const mp of processed) if (mp?.id) processedIds.add(String(mp.id));
+      }
+    } catch {
+      console.warn('⚠️ processed.json unreadable; no carry-forward this run');
+      previous = [];
+    }
+
+    const { merged, carriedIds } = carryForwardPlugins(plugins, previous, processedIds, {
+      generatedAt,
+      carryWindowDays: CARRY_WINDOW_DAYS,
+      baselineGeneratedAt,
+      acceptExpiredBaseline,
+    });
+    if (carriedIds.length > 0) {
+      console.log(`♻️ Carried ${carriedIds.length} marketplace(s) forward from the previous baseline`);
+    }
+    const mergedValid = merged.filter((p) => p.isValid);
+
+    // Persist the merged set for next night's baseline, plus the sidecar.
+    // Compact stringify (design-003 §5): consumers parse JSON, and the
+    // pretty-printed near-full rewrite was the diff-churn cost the PRD flagged.
     const pluginsDir = path.join(this.inputDir, 'plugins');
     if (!fs.existsSync(pluginsDir)) {
       fs.mkdirSync(pluginsDir, { recursive: true });
     }
-    fs.writeFileSync(
-      path.join(pluginsDir, 'valid-plugins.json'),
-      JSON.stringify(
-        plugins.filter((p) => p.isValid),
-        null,
-        2
-      )
-    );
+    fs.writeFileSync(path.join(pluginsDir, 'valid-plugins.json'), JSON.stringify(mergedValid));
 
-    return plugins;
+    const groups = groupPluginsByMarketplace(mergedValid);
+    const indexMeta: IndexMeta = {
+      generatedAt,
+      pluginCount: mergedValid.length,
+      marketplaceCount: groups.size,
+      carriedMarketplaceIds: carriedIds,
+    };
+    fs.writeFileSync(metaPath, JSON.stringify(indexMeta, null, 2));
+
+    return merged;
   }
 
   private generateStats(marketplaces: Marketplace[], plugins: Plugin[]) {
