@@ -652,11 +652,20 @@ class DataGenerator {
     // Growth rates: compare against the oldest snapshot within the last 30 days.
     // Null when no meaningful baseline exists yet — the UI renders "—".
     const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000);
+    // Freeze-period snapshots carry `plugins: null`, so the baseline must be a
+    // snapshot with a finite numeric plugin count; otherwise growth math is NaN.
     const baseline = history.find(
-      (h) => new Date(h.date) >= thirtyDaysAgo && h.date.split('T')[0] !== today
+      (h) =>
+        new Date(h.date) >= thirtyDaysAgo &&
+        h.date.split('T')[0] !== today &&
+        typeof h.plugins === 'number' &&
+        Number.isFinite(h.plugins)
     );
-    const growthRate = (current: number, previous?: number): number | null =>
-      previous !== undefined && previous > 0
+    const growthRate = (current: number, previous?: number | null): number | null =>
+      previous !== undefined &&
+      previous !== null &&
+      Number.isFinite(previous) &&
+      previous > 0
         ? Number((((current - previous) / previous) * 100).toFixed(1))
         : null;
 
