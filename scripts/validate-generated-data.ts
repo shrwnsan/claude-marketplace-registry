@@ -28,6 +28,29 @@ interface DataValidationReport {
   };
 }
 
+/**
+ * Default size gate for generated data files (design-003 §5).
+ */
+const DEFAULT_SIZE_GATE = 10 * 1024 * 1024; // 10 MiB
+
+/**
+ * Per-file size-gate overrides (design-003 §5). Only the compact plugin index
+ * is raised, to 20 MiB. This is time-boxed debt, not a permanent raise:
+ * revisit when data/generated/plugins.json passes 16 MiB or the catalog
+ * passes 10,000 marketplaces, whichever first (projected ~mid-2027). At that
+ * point the compact index must be split or moved server-side (PRD-006
+ * follow-up), not re-gated.
+ */
+export const SIZE_GATE_OVERRIDES: Record<string, number> = {
+  'plugins.json': 20 * 1024 * 1024, // 20 MiB
+};
+
+/**
+ * Written expiry for the plugins.json gate raise. The 80% early-warning error
+ * names this deadline so the gate cannot be silently re-raised past it.
+ */
+export const SIZE_GATE_EXPIRY = '2027-07-01';
+
 class GeneratedDataValidator {
   private dataDir: string;
   private generatedDir: string;
@@ -67,12 +90,11 @@ class GeneratedDataValidator {
 
   /**
    * Applicable size gate for a file. Only plugins.json carries a per-file
-   * override; PR-B (design-003) may raise it to 20 MiB — until then every
-   * gated file uses the conservative 10 MiB default.
+   * override (design-003 §5); every other gated file uses the conservative
+   * 10 MiB default.
    */
   private sizeGateFor(fileName: string): number {
-    const overrides: Record<string, number> = {};
-    return overrides[fileName] ?? 10 * 1024 * 1024; // 10MB default
+    return SIZE_GATE_OVERRIDES[fileName] ?? DEFAULT_SIZE_GATE;
   }
 
   /**
@@ -156,9 +178,9 @@ class GeneratedDataValidator {
         errors.push(
           `File is at ${Math.round((stats.size / maxSize) * 100)}% of its size gate (${this.formatBytes(
             stats.size
-          )}/${this.formatBytes(maxSize)}) — split or re-gate ${fileName} before the gate is breached (revisit when ${fileName} passes ${this.formatBytes(
+          )}/${this.formatBytes(maxSize)}) — split or re-gate ${fileName} before ${SIZE_GATE_EXPIRY} (revisit when ${fileName} passes ${this.formatBytes(
             maxSize * 0.8
-          )} or the catalog passes 10,000 marketplaces; at that point the compact index must be split or moved server-side, not re-gated)`
+          )} or the catalog passes 10,000 marketplaces, whichever first; at that point the compact index must be split or moved server-side (PRD-006 follow-up), not re-gated)`
         );
       }
       if (stats.size === 0) {
