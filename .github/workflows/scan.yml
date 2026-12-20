@@ -84,8 +84,8 @@ jobs:
           path: data/marketplaces/
           retention-days: 1
 
-  generate-data:
-    name: Generate Data Files
+  generate-and-commit-data:
+    name: Generate and Commit Data
     runs-on: ubuntu-latest
     needs: [scan-marketplaces]
     if: github.event.inputs.scan_type == 'data' || github.event.inputs.scan_type == 'full' || github.event_name == 'schedule'
@@ -153,56 +153,24 @@ jobs:
           NODE_ENV: production
 
       - name: Verify generated tree
-        # Same guard runs in commit-changes after the download; here it catches
-        # a generator that broke its own shard/index contract before the
-        # artifact is built. The deletion budget is safe only because the
-        # one-time stale-shard cleanup rides in the same squash commit that
-        # introduces this step.
+        # Same guard runs again below, immediately before the PR is created.
+        # Here it catches a generator that broke its own shard/index contract
+        # before any commit machinery runs. The deletion budget is safe only
+        # because the one-time stale-shard cleanup rides in the same squash
+        # commit that introduces this step.
         run: bash scripts/verify-generated-tree.sh
 
-      - name: Upload generated data
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
-        with:
-          name: generated-data
-          path: |
-            data/
-            public/data/
-          retention-days: 1
-          if-no-files-found: error
-
-  commit-changes:
-    name: Commit Changes
-    runs-on: ubuntu-latest
-    needs: [scan-marketplaces, generate-data]
-    if: (github.event.inputs.commit_changes == 'true' || github.event_name == 'schedule') && needs.generate-data.result == 'success'
-
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
-        with:
-          fetch-depth: 0
-
-      - name: Clear the generated tree
-        # download-artifact only OVERLAYS files onto the checkout — anything
-        # the generator deleted stays behind from main and the data-update PR
-        # would never record its deletion (the same trap that retired the
-        # legacy payloads in #380 and froze 172 stale plugin shards in #549).
-        # Clearing the tree first turns the download into a mirror.
-        run: rm -rf public/data
-
-      - name: Download generated data
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
-        with:
-          name: generated-data
-          path: ./
-
-      - name: Verify generated tree
-        # Runs after the rm+download mirror, before the PR is created: the
-        # shard set must match the index, deletions must stay inside the
-        # shard directory, and one run may not delete more than the budget.
-        run: bash scripts/verify-generated-tree.sh
+      # The generation and commit steps share one workspace: the tree the
+      # generator produced IS the tree the PR is created from — there is no
+      # artifact round-trip, so nothing can overlay stale files on top of
+      # deletions (the failure class behind #380 and #549). The guard above
+      # runs on exactly the tree that gets committed.
 
       - name: Create data update PR
+        # Skipped entirely when commit is disabled (manual dispatch with
+        # commit_changes=false): the generation steps above still run, the
+        # job still succeeds, and notify records a clean run with no commit.
+        if: github.event.inputs.commit_changes == 'true' || github.event_name == 'schedule'
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1  # v8.1.3
         id: create-pr
         with:
@@ -244,7 +212,7 @@ jobs:
   notify:
     name: Notify Scan Results
     runs-on: ubuntu-latest
-    needs: [scan-marketplaces, generate-data, commit-changes]
+    needs: [scan-marketplaces, generate-and-commit-data]
     if: always()
 
     steps:
@@ -255,19 +223,13 @@ jobs:
           echo "| Step | Status |" >> $GITHUB_STEP_SUMMARY
           echo "|------|--------|" >> $GITHUB_STEP_SUMMARY
           echo "| Marketplace Scan | ${{ needs.scan-marketplaces.result }} |" >> $GITHUB_STEP_SUMMARY
-          echo "| Data Generation | ${{ needs.generate-data.result }} |" >> $GITHUB_STEP_SUMMARY
-          echo "| Commit Changes | ${{ needs.commit-changes.result }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Data Generation & Commit | ${{ needs.generate-and-commit-data.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
 
-          if [[ "${{ needs.scan-marketplaces.result }}" == "success" && "${{ needs.generate-data.result }}" == "success" ]]; then
+          if [[ "${{ needs.scan-marketplaces.result }}" == "success" && "${{ needs.generate-and-commit-data.result }}" == "success" ]]; then
             echo "✅ **Scan completed successfully!**" >> $GITHUB_STEP_SUMMARY
             echo "" >> $GITHUB_STEP_SUMMARY
-
-            if [[ "${{ needs.commit-changes.result }}" == "success" ]]; then
-              echo "📝 **Changes have been committed to the repository.**" >> $GITHUB_STEP_SUMMARY
-            else
-              echo "ℹ️ **No changes were committed (either no changes found or commit failed).**" >> $GITHUB_STEP_SUMMARY
-            fi
+            echo "📝 **Data generated; committed via data-update PR unless commit was skipped for this run.**" >> $GITHUB_STEP_SUMMARY
           else
             echo "❌ **Scan encountered issues.**" >> $GITHUB_STEP_SUMMARY
             echo "" >> $GITHUB_STEP_SUMMARY
@@ -282,8 +244,10 @@ jobs:
         # `failure()`: this job runs `if: always()`, so its own status is not
         # necessarily failure when an upstream job failed. A failure inside
         # this step must not make the run worse — `continue-on-error: true`
-        # keeps it at a warning.
-        if: needs.scan-marketplaces.result != 'success' || needs.generate-data.result != 'success' || (needs.commit-changes.result != 'success' && needs.commit-changes.result != 'skipped')
+        # keeps it at a warning. A skipped generate-and-commit-data (manual
+        # dispatch of scan_type=marketplaces/validation) is a healthy run,
+        # not a failure.
+        if: needs.scan-marketplaces.result != 'success' || (needs.generate-and-commit-data.result != 'success' && needs.generate-and-commit-data.result != 'skipped')
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -293,12 +257,10 @@ jobs:
           run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           date="$(date -u +%Y-%m-%d)"
           scan_result="${{ needs.scan-marketplaces.result }}"
-          gen_result="${{ needs.generate-data.result }}"
-          commit_result="${{ needs.commit-changes.result }}"
+          data_result="${{ needs.generate-and-commit-data.result }}"
           failed_jobs=""
           if [ "$scan_result" != "success" ]; then failed_jobs="${failed_jobs}- Scan for New Marketplaces: \`${scan_result}\`\n"; fi
-          if [ "$gen_result" != "success" ]; then failed_jobs="${failed_jobs}- Generate Data Files: \`${gen_result}\`\n"; fi
-          if [ "$commit_result" != "success" ]; then failed_jobs="${failed_jobs}- Commit Changes: \`${commit_result}\`\n"; fi
+          if [ "$data_result" != "success" ]; then failed_jobs="${failed_jobs}- Generate and Commit Data: \`${data_result}\`\n"; fi
           body=$(printf '**Run:** %s\n**Date (UTC):** %s\n**Failing jobs:**\n%b' "$run_url" "$date" "$failed_jobs")
           number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number' || true)
           if [ -n "$number" ]; then
