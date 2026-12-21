@@ -1,0 +1,338 @@
+[
+  {
+    "id": "1284636671-token-eater",
+    "name": "token-eater",
+    "description": "Spend expiring AI credit on maintenance your repos need: cheap Grok sessions do the work, your session checks every result, and what passes lands as a pull request.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/token-eater",
+      "sha": "6288457e72d916298beec313020ec8605a24e487"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-pro-gate",
+    "name": "pro-gate",
+    "description": "Run a final pull request review using your Gemini Ultra web chat pool, with guided runtime setup and no automatic merge.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/pro-gate",
+      "sha": "0990d44653afd2f5618c6e87d3b473da854980c8"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-skill-tuner",
+    "name": "skill-tuner",
+    "description": "Tell whether a change to an agent-consumed document actually worked. /skill-tuner:tune probes a SKILL.md, AGENTS.md or CLAUDE.md, fixes what three independent skeptics confirm, and proves the description still routes. Paired comparison with a confidence interval, content-hashed provenance with drift detection, and it reads skill-creator benchmark output.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/skill-tuner",
+      "sha": "67cb960c3e5736427223d246c16309c3c59857a5"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-wsl-cdp",
+    "name": "wsl-cdp",
+    "description": "Drive your real, logged-in Windows browser (Chrome, Edge, or Brave) from Claude Code inside WSL2 over the Chrome DevTools Protocol. Read authenticated dashboards, take real screenshots, and run a guided one-time setup; sends native-Windows users to the official extension instead.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/wsl-cdp",
+      "sha": "758b57712a694a06e55bf854275e7569b7faa76b"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-memory-dream",
+    "name": "memory-dream",
+    "description": "The sleep cycle for Claude Code's auto-memory. /memory-dream:dream runs an operator-gated consolidation pass: deterministic triage finds superseded, stale, and oversized notes, a zero-tool subagent drafts the fixes it cannot apply, and you approve each change by hand before anything is written. /memory-dream:eval measures whether recall actually improved. Also a standalone stdlib-only CLI; it never merges, deletes, or compresses a note on its own.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/memory-dream",
+      "sha": "f8b254df9af7ed8421b66a125bae180ea7cab3aa"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-design-rails",
+    "name": "design-rails",
+    "description": "Guardrails that keep AI agents on your design system. Posture-check whether a real, agent-wired, CI-enforced design system exists, derive a Google-spec DESIGN.md from the code you already ship, put open taste decisions on visual pages for the human to pick, and ratchet drift budgets that only move down. Read-only on application source — it authors under design/ and never edits your code.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/design-rails",
+      "sha": "ec0689a20ec1aac2293a624fa0391c91b18ebadc"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-harness-vet",
+    "name": "harness-vet",
+    "description": "Adoption gate for external agent tooling. /harness-vet deep-dives a skill, plugin, MCP server, repo, or paper against YOUR harness: a candidate can be skip globally and adopt in one project, with artifact safety judged once and utility, reachable incumbents and context cost judged per target — claims verified by running them, placement and activation verified on the live host, and an audit dividend that often outvalues the verdict.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/harness-vet",
+      "sha": "2a1da5345ecd797c61c8918a49cf1f17720c971b"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-rent-check",
+    "name": "rent-check",
+    "description": "Every always-loaded line pays rent or gets cut. /rent-check audits CLAUDE.md, AGENTS.md, rules dirs and the always-loaded surface around them: load-class costing, enforcement-backing analysis (which rules are just words), reality drift against the live repo, and evidence-tiered verdicts with folklore labeled as folklore — report-first, verified draft diffs, never auto-applied.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/rent-check",
+      "sha": "f493769446754036bd13dfad0e50e4cf4e73068f"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-papercut",
+    "name": "papercut",
+    "description": "Friction your agents route around silently, captured automatically and mined into ranked, verified fixes. A PostToolUseFailure hook logs every hard tool failure; a stdlib-only CLI ranks by distinct sessions hit, folds duplicates into causal families, and refuses to call a fix verified on silence alone.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/papercut",
+      "sha": "8e1287185252bd2478ad3527d4fc1dc0d774e564"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-product-video",
+    "name": "product-video",
+    "description": "Agent-native product walkthrough videos. Capture a real authenticated browser tour over CDP at a forced 16:9 geometry so a tall operator window cannot letterbox the recording, overlay a real cursor driven by telemetry that carries no URLs, DOM text, or account data, compose in Remotion, and render a digest-bound H.264 you can verify frame by frame.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/product-video",
+      "sha": "7d91d69e8c5e6d8510f07c40dd93983164fba850"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-sign-it",
+    "name": "sign-it",
+    "description": "Agent-native PDF signing: type /sign-it with a document and get <file>-signed.pdf back; Claude never starts it on its own. Finds the signature line in form fields, the text layer (typed or drawn rules, captions under the rule), or scanned pages, stamps your stored signature and today's date, previews the result, and never stamps over an existing signature. Converts Word documents, opens owner-password forms, fails closed when the line is missing or ambiguous, and can add a PAdES seal. Your own signature only, never a counterparty's.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/sign-it",
+      "sha": "7cb5a6f407466fe1e23c0e61c89432d8938df100"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-harness-optimizer",
+    "name": "harness-optimizer",
+    "description": "Investigate recurring Claude Code setup problems across six evidence lanes, select up to three repair families, and independently challenge the diagnosis, changes and outcome. Explicitly invoked, with existing permissions and specialist consent preserved. Attempt limits are not spending caps.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/harness-optimizer",
+      "sha": "5aa8c005ab131b5075f39ab9e50e5b30155d00e8"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-hov",
+    "name": "hov",
+    "description": "Fleet mailbox for coding agents. A per-host SQLite mailbox with FTS5 search, a stdlib-only CLI (send, inbox, thread, search, ls), hooks that deliver mail into Claude Code sessions as hook context text at the next prompt or tool call and wake a session idle at its prompt when direct mail arrives, an outbound ssh link that carries mail between hosts store-and-forward, and an MCP server plus a count-only notifier for agents without a Claude Code hook (Codex, oh-my-pi). Mail changes what a session reads, never what it may do.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/hov",
+      "sha": "c46f212df000ce7a6ad91472bbd9650fe82dcd9c"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284636671-hov-stack",
+    "name": "hov-stack",
+    "description": "The skill pack from the hov-stack Claude Code harness, installable on its own as one plugin.",
+    "version": "0.2.0",
+    "author": "StartupBros-com",
+    "repository": "https://github.com/StartupBros-com/hov-stack",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/StartupBros-com/hov-stack.git",
+      "path": "plugins/hov-stack",
+      "sha": "77261ca0ae672632a96471ccc821ae0b8d4b9be3"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284636671",
+      "marketplaceName": "hov-stack",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

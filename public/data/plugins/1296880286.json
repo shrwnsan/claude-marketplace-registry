@@ -1,0 +1,63 @@
+[
+  {
+    "id": "1296880286-aka",
+    "name": "aka",
+    "description": "AI Traffic Control — inspect and govern AI prompts in Claude Code. Local detection with inline warn/redact/block policies; every event is recorded to a local SQLite store on your machine.",
+    "version": "",
+    "author": "AKA Security",
+    "repository": "https://github.com/akasecurity/ai-tc",
+    "manifestPath": {
+      "source": "npm",
+      "package": "@akasecurity/ai-tc-claude-code"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296880286",
+      "marketplaceName": "ai-tc",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296880286-aka-codex",
+    "name": "aka-codex",
+    "description": "AI Traffic Control — inspect and govern AI prompts in Codex CLI. Local detection with inline warn/redact/block policies; every event is recorded to a local SQLite store on your machine.",
+    "version": "",
+    "author": "AKA Security",
+    "repository": "https://github.com/akasecurity/ai-tc",
+    "manifestPath": {
+      "source": "npm",
+      "package": "@akasecurity/ai-tc-codex"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296880286",
+      "marketplaceName": "ai-tc",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296880286-write-detection-rule",
+    "name": "write-detection-rule",
+    "description": "This skill teaches Claude Code how to write detection rules for the AI Traffic Control rule engine. Read this before creating or modifying anything in `rules/`. The full rule schema is `Rule` in `pack",
+    "version": "1.0.0",
+    "author": "AKA Security",
+    "repository": "https://github.com/akasecurity/ai-tc",
+    "manifestPath": "skills/write-detection-rule",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296880286",
+      "marketplaceName": "ai-tc",
+      "hasSkillMd": true
+    }
+  }
+]

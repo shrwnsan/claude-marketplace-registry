@@ -1,0 +1,3821 @@
+[
+  {
+    "id": "1103837856-dex-adr-writer",
+    "name": "dex-adr-writer",
+    "description": "Автор ADR: пишет Architecture Decision Records в формате MADR - драйверы решения, альтернативы, trade-off.",
+    "version": "3.8.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-adr-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-api-designer",
+    "name": "dex-api-designer",
+    "description": "Проектировщик API: REST, GraphQL, gRPC, OpenAPI, AsyncAPI, контракты, версионирование, формат ошибки.",
+    "version": "3.7.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-api-designer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-architect",
+    "name": "dex-architect",
+    "description": "System design узел зоны дизайна (дизайн-решение): reference architecture match, альтернативы, решение с CAP/PACELC, deep dive. Требования/capacity/implementation-план ведёт вызывающая команда /design. Стек-нейтральный.",
+    "version": "4.11.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-architect",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-architect-dotnet",
+    "name": "dex-architect-dotnet",
+    "description": "Узел зоны дизайна (дизайн-решение) для .NET: reference architecture match, альтернативы с ASP.NET Core / EF Core / MassTransit / Polly / Serilog, решение с CAP/PACELC, deep dive, fact-check библиотек. Требования/capacity/implementation-план ведёт вызывающая команда /design.",
+    "version": "3.9.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-architect-dotnet",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-auto",
+    "name": "dex-auto",
+    "description": "Автономные треки под открытую цель - feature и bugfix (до локальных коммитов) и ревью чужого MR/PR либо своей ветки до MR (read-only, треды в MR по санкции), фиксация истины - дельта корпуса проекта на ветке цели со сверкой против кода, вход проекта - корпус, уровень 0 и порядок работы в CLAUDE.md: ledger вне рабочего дерева, Workflow-скрипт на трек с потолками петель и схемами выхода узлов, сдача исхода скриптом finish.sh, сторожа SessionStart (возобновление по открытой цели) и Stop (терминал цели). Команды /onboard (вход проекта в агентскую работу), /goal (подготовка цели из тикета, спеки или симптома; для feature - проба черновика на домыслы) и /auto (прогон трека, возобновление с верификации).",
+    "version": "9.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/auto/dex-auto",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-aws-s3-cli",
+    "name": "dex-aws-s3-cli",
+    "description": "CLI AWS S3: список бакетов и объектов, сведения о бакете, метаданные объекта, presigned-ссылки через aws s3.",
+    "version": "1.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-aws-s3-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-backlog-manager",
+    "name": "dex-backlog-manager",
+    "description": "Менеджер бэклога: ведение бэклога на уровне эпиков, приоритизация, груминг и refinement.",
+    "version": "1.4.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-backlog-manager",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bdd-author",
+    "name": "dex-bdd-author",
+    "description": "Составитель исполняемых примеров - карта примеров до кода, .feature на Gherkin с тегом трассировки на FR, красная карточка уходит наверх, а не закрывается догадкой",
+    "version": "1.0.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-bdd-author",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bug-finder",
+    "name": "dex-bug-finder",
+    "description": "Узел активного поиска багов в фиче или ветке, языко-агностично: модель рисков и чартеры, адверсариальная охота, skill-чеклисты, воспроизведение и квалификация, handoff в расследование. Точка входа - команда /find-bugs, едет в этом же плагине.",
+    "version": "2.7.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/qa/dex-bug-finder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bug-fixer",
+    "name": "dex-bug-fixer",
+    "description": "Пакетная ремедиация найденных тестировщиком багов после мерджа: интейк находок, триаж и приоритет, подтверждение причины по одному, фикс на источнике через follow-up MR, верификация red->green на стенде, регрессия соседей; финиш на локальных коммитах без push.",
+    "version": "1.13.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-bug-fixer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bug-reporter",
+    "name": "dex-bug-reporter",
+    "description": "Автор баг-репортов: шаги воспроизведения, классификация дефекта, severity с основанием.",
+    "version": "1.8.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/qa/dex-bug-reporter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-auto",
+    "name": "dex-bundle-auto",
+    "description": "Бандл агентской разработки на dex-auto: вход проекта (корпус, уровень 0, порядок работы в CLAUDE.md), подготовка цели, автономные треки feature, bugfix и ревью, фиксация истины - вместе со скиллами, которые грузят узлы треков.",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-auto",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-architect",
+    "name": "dex-bundle-architect",
+    "description": "Бандл для архитектора: интерактивный system design, ADR, диаграммы, проектирование API, анализ кодовой базы, безопасность, наблюдаемость.",
+    "version": "1.31.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-architect",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-bug-lifecycle",
+    "name": "dex-bundle-bug-lifecycle",
+    "description": "Bundle жизненного цикла бага: активный поиск, оформление, расследование корневой причины на общем стенде и фикс на источнике, плюс skills методологии RCA и поиска багов и CLI для чтения стенда и трекера.",
+    "version": "1.34.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-bug-lifecycle",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-cli-tools",
+    "name": "dex-bundle-cli-tools",
+    "description": "Бандл CLI-обёрток: VCS и CI (gh, glab, jenkins, teamcity), трекер (jira), Kubernetes (kubectl), данные и очереди (psql, redis-cli, kaf, rabbitmqadmin), облако (aws s3), браузерные тесты (playwright).",
+    "version": "1.3.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-cli-tools",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-code-review",
+    "name": "dex-bundle-code-review",
+    "description": "Бандл жизненного цикла кода: языко-агностичное ревью MR/PR, повторное ревью после правок, план правок, реализация фичи, подтягивание базовой ветки с разрешением конфликтов, саморевью перед push, приёмка слитой фичи на стенде с ремедиацией, расследование инцидента, плюс скиллы дисциплины ревью.",
+    "version": "1.46.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-code-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-devops",
+    "name": "dex-bundle-devops",
+    "description": "Бандл для DevOps-инженера: Docker, Kubernetes, CI/CD, мониторинг, логирование.",
+    "version": "1.9.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-devops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-dotnet-developer",
+    "name": "dex-bundle-dotnet-developer",
+    "description": "Бандл для .NET-разработчика: написание кода, отладка, тесты, code review, EF Core, производительность, интерактивный дизайн .NET-архитектуры.",
+    "version": "2.43.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-dotnet-developer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-dotnet-fullstack",
+    "name": "dex-bundle-dotnet-fullstack",
+    "description": "Полный бандл для .NET fullstack: разработка, базы данных, брокеры сообщений, контейнеры, CI/CD, мониторинг, интерактивный дизайн архитектуры.",
+    "version": "2.45.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-dotnet-fullstack",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-infrastructure",
+    "name": "dex-bundle-infrastructure",
+    "description": "Полный инфраструктурный бандл: базы данных, брокеры сообщений, контейнеры, CI/CD, мониторинг.",
+    "version": "1.9.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-infrastructure",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-market-editor",
+    "name": "dex-bundle-market-editor",
+    "description": "Бандл работы с нормой каталога: формирование нормативной единицы (форма и бюджет правки), ревью артефакта каталога (skill / агент / команда) по осям фреймворка, сверка фактов о поведении инструментов, рез инструкции под LLM, имена и идентификаторы корпуса документов, извлечение уроков из чужих MR в предложения по артефактам. Ставится тому, кто правит сам каталог, не пользователю его плагинов.",
+    "version": "1.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-market-editor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-ml-engineer",
+    "name": "dex-bundle-ml-engineer",
+    "description": "Бандл для ML-инженера: эксперименты, обучение моделей, отладка, деплой, пайплайны данных.",
+    "version": "1.10.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-ml-engineer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-product-manager",
+    "name": "dex-bundle-product-manager",
+    "description": "Бандл для продакт-менеджера: бизнес-требования, roadmap, бэклог, анализ метрик.",
+    "version": "1.27.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-product-manager",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-qa-engineer",
+    "name": "dex-bundle-qa-engineer",
+    "description": "Бандл для QA-инженера: тест-анализ, автоматизация (включая E2E на Playwright), активный поиск багов, баг-репорты.",
+    "version": "1.25.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-qa-engineer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-runtime-diagnostics",
+    "name": "dex-bundle-runtime-diagnostics",
+    "description": "Bundle для runtime-диагностики .NET-сервисов и native-границы: специалист-диагностик, skills managed/native/perf/tracing/dumps/binary, netcoredbg CLI.",
+    "version": "1.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-runtime-diagnostics",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-system-analyst",
+    "name": "dex-bundle-system-analyst",
+    "description": "Бандл для системного аналитика: требования, user stories, BPMN, спецификации API, документация, оценка реализуемости.",
+    "version": "1.30.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-system-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-bundle-ts-fullstack",
+    "name": "dex-bundle-ts-fullstack",
+    "description": "Бандл для TypeScript fullstack: бэкенд на Node.js/Bun и фронтенд на React, безопасность, E2E на Playwright.",
+    "version": "1.43.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/bundles/dex-bundle-ts-fullstack",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-business-analyst",
+    "name": "dex-business-analyst",
+    "description": "Бизнес-аналитик: формализует идею в BRD - цели сторон с мерой успеха, стейкхолдеры, риски, эпики.",
+    "version": "5.18.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-business-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-cicd-github",
+    "name": "dex-cicd-github",
+    "description": "Специалист по GitHub Actions: workflow, matrix-сборки, деплой, переиспользуемые workflow.",
+    "version": "2.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-cicd-github",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-cicd-gitlab",
+    "name": "dex-cicd-gitlab",
+    "description": "Специалист по GitLab CI/CD: пайплайны и джобы, артефакты, окружения, раннеры, стратегии деплоя.",
+    "version": "2.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-cicd-gitlab",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-cicd-jenkins",
+    "name": "dex-cicd-jenkins",
+    "description": "Специалист по Jenkins: Jenkinsfile, декларативные пайплайны, shared libraries, multibranch.",
+    "version": "2.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-cicd-jenkins",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-cicd-teamcity",
+    "name": "dex-cicd-teamcity",
+    "description": "Специалист по TeamCity: конфигурации сборки, агенты, build chains, артефакты, диагностика.",
+    "version": "2.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-cicd-teamcity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-code-discovery",
+    "name": "dex-code-discovery",
+    "description": "Обзорное ревью существующего кода вширь: инвентаризация проблем по топикам, severity с калибровкой под масштаб, результат в docs/discover/. Точка входа - команда /discover, едет в этом же плагине.",
+    "version": "2.10.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-code-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-codebase-analyzer",
+    "name": "dex-codebase-analyzer",
+    "description": "Анализ репозитория для архитектурных сессий: быстрый обзор стека, упаковка для LLM context, граф зависимостей. Обёртка над scc / repomix / ast-grep с graceful fallback на Read/Glob/Grep.",
+    "version": "1.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-codebase-analyzer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-data-pipeline",
+    "name": "dex-data-pipeline",
+    "description": "Пайплайны данных для ML: загрузка и предобработка, оптимизация DataLoader, схема данных.",
+    "version": "1.7.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/ml/dex-data-pipeline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-debugger",
+    "name": "dex-debugger",
+    "description": "Языко-агностичный узел root-cause debugger: воспроизведение, изоляция, первопричина, фальсификация гипотез. Продуктовый код не правит: воспроизводит красным тестом, отдаёт найденные проблемы списком. Частные skills грузятся условно по стеку. Точка входа - команда /root-cause, едет в этом же плагине.",
+    "version": "4.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-debugger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-design-reviewer",
+    "name": "dex-design-reviewer",
+    "description": "Ревью и согласование чужого дизайн-документа (спека, ADR, диаграммы) до написания кода: полнота NFR, дефекты требований, качество ADR-решений, консистентность и слои, полнота и непротиворечивость набора артефактов работы, фальсификация находок, severity. Не архитектура реализованного кода - её ревьюит /review-arch.",
+    "version": "2.14.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-design-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-diagram-creator",
+    "name": "dex-diagram-creator",
+    "description": "Автор архитектурных диаграмм: C4, sequence, ER, state, flowchart в Mermaid, PlantUML, Structurizr DSL, D2.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/architecture/dex-diagram-creator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-discord-notifier",
+    "name": "dex-discord-notifier",
+    "description": "Discord уведомления о событиях Claude Code: завершение задач (Stop), ожидание ответа (Notification), завершение субагентов (SubagentStop), compact контекста (PostCompact). Включает информацию о TODO, последнем сообщении, используемых инструментах и планах.",
+    "version": "1.2.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-discord-notifier",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-doc-writer",
+    "name": "dex-doc-writer",
+    "description": "Технический писатель: спеки, руководства, README, release notes, описания архитектуры и API.",
+    "version": "1.8.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-doc-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-docker-specialist",
+    "name": "dex-docker-specialist",
+    "description": "Специалист по Docker: контейнеры и образы, docker-compose, multi-stage сборка, health checks, оптимизация.",
+    "version": "1.8.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-docker-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-domain-analyst",
+    "name": "dex-domain-analyst",
+    "description": "Доменный аналитик: ведёт словарь продукта (ubiquitous language) и конституцию проекта - инварианты и сквозные меры с методом проверки.",
+    "version": "1.3.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-domain-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-dotnet-coder",
+    "name": "dex-dotnet-coder",
+    "description": "Кодер .NET: пишет код и реализует фичи по требованиям, следует конвенциям проекта, отдаёт статус build/test.",
+    "version": "4.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-dotnet-coder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-dotnet-performance",
+    "name": "dex-dotnet-performance",
+    "description": "Аналитик производительности .NET: профилирование, N+1, медленные запросы, утечки памяти, метрики и трассировка.",
+    "version": "2.4.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-dotnet-performance",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-dotnet-quality-auditor",
+    "name": "dex-dotnet-quality-auditor",
+    "description": "Аудит гигиены качества .NET-проекта: анализаторы, warning-профиль, NuGet security audit, NSDepCop, CI-gates. Отчёт «есть / нет / настроить».",
+    "version": "2.5.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-dotnet-quality-auditor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-dotnet-runtime-diagnostician",
+    "name": "dex-dotnet-runtime-diagnostician",
+    "description": "Runtime-диагностика .NET и native-симптомов: hang, crash, leak, slowdown, post-mortem через netcoredbg, gdb/lldb, perf, bpftrace, dotnet-dump",
+    "version": "2.6.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-dotnet-runtime-diagnostician",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-dotnet-tester",
+    "name": "dex-dotnet-tester",
+    "description": "Test writer node for .NET: unit tests, xUnit, Moq, Arrange-Act-Assert, test patterns. Вызывается как исполнитель стека командой /test (плагин dex-test), стек определяется по манифесту репозитория.",
+    "version": "4.9.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-dotnet-tester",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-ef-specialist",
+    "name": "dex-ef-specialist",
+    "description": "Специалист по Entity Framework Core: миграции, запросы, DbContext, конфигурация маппинга, оптимизация.",
+    "version": "2.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/dotnet/dex-ef-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-elasticsearch-specialist",
+    "name": "dex-elasticsearch-specialist",
+    "description": "Специалист по Elasticsearch: индексирование, поисковые запросы, агрегации, mapping, здоровье кластера.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-elasticsearch-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-github-cli",
+    "name": "dex-github-cli",
+    "description": "CLI GitHub: прогоны workflow, pull request, логи Actions через gh.",
+    "version": "1.0.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-github-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-github-pr-tracker",
+    "name": "dex-github-pr-tracker",
+    "description": "Мод на function hooks: следит за pull request GitHub проекта, открытого в сессии. Строка над вводом и панель /pr несут состояние PR, merge state status, исход обязательных проверок, вердикт ревью и апрувы, открытые и решённые треды с числом комментариев, коммиты и объём изменений; смена статуса, новый тред, новый комментарий и новые коммиты приходят тостом и строкой в транскрипт. Команды /pr threads и /pr checks отдают открытые треды и упавшие проверки текстом - модель читает их как вход для правок. Наблюдать можно несколько PR сразу: /pr list сводит их в общий список с итогом и порядком по тому, что ждёт вас, а вход в строку открывает детали. /pr repo называет репозиторий руками, когда сессия открыта не в клоне. Охват наблюдения задаётся командой: /pr open берёт все открытые PR репозитория, /pr week - всё, что двигалось за неделю. Кнопка «ревью» отдаёт PR командой ревью в сессию, «поправить» отдаёт открытые треды (все либо один) фоновому агенту-фиксеру с готовым поручением; те же действия доступны командами /pr review и /pr fix.",
+    "version": "1.2.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./mods/dex-github-pr-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-gitlab-cli",
+    "name": "dex-gitlab-cli",
+    "description": "CLI GitLab: пайплайны, merge request, логи джоб через glab.",
+    "version": "1.0.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-gitlab-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-gitlab-mr-tracker",
+    "name": "dex-gitlab-mr-tracker",
+    "description": "Мод на function hooks: следит за merge request GitLab проекта, открытого в сессии. Строка над вводом и панель /mr несут состояние MR, detailed merge status, пайплайн, апрувы, открытые и решённые треды с числом комментариев, коммиты и объём изменений; смена статуса, новый тред, новый комментарий и новые коммиты приходят тостом и строкой в транскрипт. Команда /mr threads отдаёт открытые треды текстом - модель читает их как вход для правок. Наблюдать можно несколько MR сразу: /mr list сводит их в общий список с итогом и порядком по тому, что ждёт вас, а вход в строку открывает детали. /mr repo называет проект руками, когда сессия открыта не в клоне. Охват наблюдения задаётся командой /mr open (все открытые MR проекта) и /mr week (двигавшиеся за неделю) либо настройкой scope. Кнопка и команда /mr review отдают MR на ревью, кнопки и команда /mr fix отдают открытые треды (все или один) фоновому агенту-фиксеру с готовым поручением; пуш в ветку MR по умолчанию закрыт.",
+    "version": "1.2.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./mods/dex-gitlab-mr-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-implement",
+    "name": "dex-implement",
+    "description": "Команда /implement: реализация фичи полным циклом - требования, план правок, код, тесты, саморевью. Стек определяется по манифесту репозитория, написание делегируется кодеру и тестописателю своего стека.",
+    "version": "1.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-implement",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-implementer-reader",
+    "name": "dex-implementer-reader",
+    "description": "Implementer reader: проба готовности набора требований - чтение корпуса глазами автора кода и список решений об исходе, мере и границе, которые пришлось бы принять самому. Чистый контекст, без следа прогона и журнала решений.",
+    "version": "2.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-implementer-reader",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-incident-investigator",
+    "name": "dex-incident-investigator",
+    "description": "Узел расследования инцидента и поиска корневой причины на общем стенде до фикса на источнике: спецификация IS/IS-NOT, параллельный сбор улик, причинно-следственная цепочка, фальсификация причины, фикс под gate. Делегирует сбор со стенда инфра-плагинам. Точка входа - команда /investigate, едет в этом же плагине.",
+    "version": "2.7.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-incident-investigator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-jenkins-cli",
+    "name": "dex-jenkins-cli",
+    "description": "CLI Jenkins: джобы, сборки, вывод консоли через jenkins-cli.jar.",
+    "version": "2.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-jenkins-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-jira-cli",
+    "name": "dex-jira-cli",
+    "description": "CLI Jira: задачи, поиск по JQL, спринт через jira (ankitpokhrel/jira-cli), только чтение.",
+    "version": "1.0.4",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-jira-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-jira-tracker",
+    "name": "dex-jira-tracker",
+    "description": "Мод на function hooks: мониторинг Jira через jira-cli. Строка над вводом и панель /jira несут задачи проекта по группам - в работе, открытые, мои, закрытые за сутки; смена статуса, исполнителя, новая задача и новый комментарий приходят тостом и строкой в транскрипт, а то, что случилось, пока сессия была закрыта, - одной сводкой при старте. Команда /jira comments отдаёт комментарии модели текстом. От задачи работа идёт по кнопкам: постановка (команда каталога /feature либо встроенный шаблон; в Jira пишется только по «оформляй»), взять в работу (назначить, перевести, завести ветку, реализовать командой /implement либо встроенным поручением), сдать (push, PR/MR на GitHub или GitLab, ссылка в задачу), после чего PR/MR ведёт трекер хостинга, если он установлен. /jira tools показывает, какие инструменты каталога подхвачены и чем заменены остальные, /jira install ставит jira-cli.",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./mods/dex-jira-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-kaf-cli",
+    "name": "dex-kaf-cli",
+    "description": "CLI Kafka: топики, consumer group, чтение хвоста сообщений, тестовая публикация через kaf.",
+    "version": "1.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-kaf-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-kafka-specialist",
+    "name": "dex-kafka-specialist",
+    "description": "Специалист по Apache Kafka: топики, consumer group и lag, партиции, разбор сообщений, диагностика.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-kafka-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-knowledge-extractor",
+    "name": "dex-knowledge-extractor",
+    "description": "Авторский плагин: работает в клоне репозитория маркетплейса. Pipeline извлечения уроков из чужих MR/PR в маркетплейс: /mr-collect собирает review-комментарии, /mr-analyze обобщает в предложения для skills/agents, /mr-apply применяет с self-review и валидацией.",
+    "version": "3.9.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-knowledge-extractor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-kubectl-cli",
+    "name": "dex-kubectl-cli",
+    "description": "CLI Kubernetes: поды, логи, деплойменты, события, контексты через kubectl.",
+    "version": "1.1.5",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-kubectl-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-kubernetes-specialist",
+    "name": "dex-kubernetes-specialist",
+    "description": "Специалист по Kubernetes: Deployment, Service, Ingress, поды и HPA, сеть, масштабирование, диагностика.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-kubernetes-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-logging-seq",
+    "name": "dex-logging-seq",
+    "description": "Специалист по Seq и структурному логированию: разбор логов, корреляция, поиск ошибок, алерты.",
+    "version": "2.6.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-logging-seq",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-mcp-inspector",
+    "name": "dex-mcp-inspector",
+    "description": "MCP Inspector - тестирование и отладка MCP серверов через интерактивный веб-UI",
+    "version": "1.0.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-mcp-inspector",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-ml-deployer",
+    "name": "dex-ml-deployer",
+    "description": "Деплой ML-моделей: экспорт в ONNX и TFLite, serving через FastAPI, квантизация, контейнеризация.",
+    "version": "1.5.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/ml/dex-ml-deployer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-ml-experimenter",
+    "name": "dex-ml-experimenter",
+    "description": "ML-экспериментатор: разведочный анализ данных, feature engineering, baseline-модели, качество данных.",
+    "version": "1.6.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/ml/dex-ml-experimenter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-model-debugger",
+    "name": "dex-model-debugger",
+    "description": "Отладчик моделей: loss не падает, переобучение, NaN в градиентах, CUDA OOM, медленное обучение.",
+    "version": "1.6.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/ml/dex-model-debugger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-model-trainer",
+    "name": "dex-model-trainer",
+    "description": "Тренер моделей: пайплайны обучения на PyTorch, TensorFlow, scikit-learn, HuggingFace, метрики и артефакты.",
+    "version": "1.6.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/ml/dex-model-trainer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-mongodb-specialist",
+    "name": "dex-mongodb-specialist",
+    "description": "Специалист по MongoDB: запросы, индексы, aggregation pipeline, replica set, диагностика и оптимизация.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-mongodb-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-monitoring-grafana",
+    "name": "dex-monitoring-grafana",
+    "description": "Специалист по Grafana и Prometheus: дашборды, алерты, метрики, PromQL, диагностика.",
+    "version": "2.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-monitoring-grafana",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-mr-check-reviewer",
+    "name": "dex-mr-check-reviewer",
+    "description": "Узел ре-ревью дельты MR/PR после правок автора: range-diff дельты, статус прежних находок, новые находки только в дельте, обновление существующих тредов и публикация новых, по поручению - разметка новых находок типом. Вызывается на повторных ревизиях командой /mr-review (плагин dex-mr-reviewer), своего командного входа не имеет.",
+    "version": "3.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-mr-check-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-mr-reviewer",
+    "name": "dex-mr-reviewer",
+    "description": "Языко-агностичный узел первичного ревью чужого MR/PR: карта изменений, параллельные фокусы, фальсификация находок, severity/confidence/scope, доставка инлайн-тредами через gh/glab. По поручению входа - разметка находок типом в первой строке треда. Точка входа - команда /mr-review, едет в этом же плагине.",
+    "version": "3.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-mr-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-netcoredbg-cli",
+    "name": "dex-netcoredbg-cli",
+    "description": "Samsung netcoredbg CLI: attach, launch, MI2 batch, dump managed stacks для .NET runtime-диагностики.",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-netcoredbg-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-playwright-cli",
+    "name": "dex-playwright-cli",
+    "description": "CLI Playwright: прогон тестов, HTML-отчёт, запись сценария через codegen, просмотр трейсов, установка браузеров через npx playwright.",
+    "version": "1.0.4",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-playwright-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-pm-metrics-analyst",
+    "name": "dex-pm-metrics-analyst",
+    "description": "Аналитик продуктовых метрик: KPI, критерии успеха, OKR, воронки и когорты, решения на данных.",
+    "version": "1.3.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-pm-metrics-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-postgresql-specialist",
+    "name": "dex-postgresql-specialist",
+    "description": "Специалист по PostgreSQL: разбор запросов и EXPLAIN, индексы, тюнинг, vacuum, репликация, диагностика.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-postgresql-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-process-modeler",
+    "name": "dex-process-modeler",
+    "description": "Моделировщик процессов: BPMN 2.0, диаграммы AS-IS и TO-BE, дорожки, поиск точек автоматизации.",
+    "version": "1.5.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-process-modeler",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-psql-cli",
+    "name": "dex-psql-cli",
+    "description": "CLI PostgreSQL: запросы только на чтение, осмотр схемы, планы EXPLAIN, блокировки через psql.",
+    "version": "1.0.4",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-psql-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-rabbitmq-specialist",
+    "name": "dex-rabbitmq-specialist",
+    "description": "Специалист по RabbitMQ: очереди и exchange, consumers, dead-letter, MassTransit, диагностика.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-rabbitmq-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-rabbitmqadmin-cli",
+    "name": "dex-rabbitmqadmin-cli",
+    "description": "CLI RabbitMQ: обзор кластера, очереди, привязки, тестовая публикация через rabbitmqadmin-ng.",
+    "version": "1.0.4",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-rabbitmqadmin-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-redis-cli",
+    "name": "dex-redis-cli",
+    "description": "CLI Redis: информация о сервере, скан ключей, анализ памяти, сэмплирование в реальном времени через redis-cli.",
+    "version": "1.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-redis-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-redis-specialist",
+    "name": "dex-redis-specialist",
+    "description": "Специалист по Redis: кэширование, pub/sub, структуры данных, TTL, анализ памяти, диагностика.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/infrastructure/dex-redis-specialist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-requirements-analyst",
+    "name": "dex-requirements-analyst",
+    "description": "Аналитик требований: выводит FR из шагов и расширений сценариев, NFR из бизнес-требований и ограничений среды, у каждой единицы метод проверки.",
+    "version": "4.15.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-requirements-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-requirements-reviewer",
+    "name": "dex-requirements-reviewer",
+    "description": "Ревью и согласование чужого готового набора требований (BRD/stories) как документа: дефекты единицы и дефекты набора против источника, фальсификация находок, severity, правки автору без мутации документа.",
+    "version": "2.2.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-requirements-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-review-planner",
+    "name": "dex-review-planner",
+    "description": "Узел планирования правок по комментариям ревью: сбор тредов и коммитов, классификация замечаний, верификация чтением кода, план P0..P3 с blast radius, черновики ответов в треды. Точка входа - команда /review-plan, едет в этом же плагине.",
+    "version": "2.7.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-review-planner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-roadmap-planner",
+    "name": "dex-roadmap-planner",
+    "description": "Планировщик roadmap: стратегия развития продукта, планирование релизов и кварталов, OKR.",
+    "version": "1.3.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-roadmap-planner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-rulebook-miner",
+    "name": "dex-rulebook-miner",
+    "description": "Добыча свода правил проекта из истории ревью: оркестратор ведёт окно и запись, read-only сборщики разбирают источники, каждое правило стоит на дословной цитате и якоре. Норматив жанра, ловушки добычи и оракул приёмки свода едут скиллами этого же плагина. Точка входа - команда /rulebook.",
+    "version": "3.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-rulebook-miner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-security-reviewer",
+    "name": "dex-security-reviewer",
+    "description": "Языко-агностичный агент глубокого анализа безопасности: threat model (акторы/границы доверия/активы), attack paths по OWASP, цепочки эксплойтов, severity по эксплуатируемости цепочки. Частные skills грузятся условно по стеку.",
+    "version": "2.3.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/delivery/dex-security-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-self-reviewer",
+    "name": "dex-self-reviewer",
+    "description": "Pre-push саморевью своей локальной ветки: committed+staged+worktree diff, скан по осям diff'а (security, architecture, language, business, regressions, performance, loose-ends, non-code) с реальным прогоном build/test, фальсификация, чеклист правок до push, по поручению - разметка находок типом.",
+    "version": "3.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-self-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-adr-quality",
+    "name": "dex-skill-adr-quality",
+    "description": "Оракул ADR: норма против состояния кода, проверка пункта нормы, опора нормы, дефолт открытого вопроса, источник требования, правка существующего ADR или новый.",
+    "version": "2.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-adr-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-api-documentation",
+    "name": "dex-skill-api-documentation",
+    "description": "Документация API в Swagger/OpenAPI: примеры в схемах запросов, пересоздание сгенерированного клиента, документ на версию API.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-api-documentation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-api-spec-quality",
+    "name": "dex-skill-api-spec-quality",
+    "description": "Оракул контракта интерфейса (OpenAPI, AsyncAPI, gRPC IDL) - повтор неидемпотентной операции, миграция ломающего изменения, устаревание, пример ошибки и требование у операции",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-api-spec-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-api-testing",
+    "name": "dex-skill-api-testing",
+    "description": "Интеграционные тесты HTTP API: на какой базе их гонять, когда поведение держит настоящая база.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-api-testing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-architecture-definition-42010",
+    "name": "dex-skill-architecture-definition-42010",
+    "description": "Норматив этапа архитектуры (ISO/IEC/IEEE 42010:2022) - concerns сторон и views, двенадцать разделов arc42, граница «решение в SAD против решения в ADR», целевая стадия, вход и выход",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-architecture-definition-42010",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-artifact-naming",
+    "name": "dex-skill-artifact-naming",
+    "description": "Конвенция имени артефакта конвейера требований и границы её применения: занятый корпус диктует раскладку сам, разрешение пути сквозным полем, слаг прогона как ключ. Дерево и имена классов - у норматива раскладки.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-artifact-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-artifact-review",
+    "name": "dex-skill-artifact-review",
+    "description": "Авторский скилл: работает в клоне репозитория маркетплейса, часть адресов вне его не резолвится. Ревью артефакта каталога (skill / агент / команда) по обязательным осям: соответствие фреймворку, fact-check, полезность против целей продукта, лаконичность, сверка с гайдом модели, терминология по словарю домена. Активируется при ревью скилла, ревью агента, ревью команды, приёмке артефакта, оси ревью, стоит ли держать в каталоге, какой цели служит артефакт, сверка с BRD, нарушение инварианта проекта, заявление автора как claim, утверждение о поведении платформы, новый термин в артефакте.",
+    "version": "1.11.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-artifact-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-bdd-gherkin",
+    "name": "dex-skill-bdd-gherkin",
+    "description": "Норматив жанра исполняемых примеров - карта примеров Example Mapping, синтаксис Gherkin, структура файла, стиль шага, тег трассировки на FR, граница «пример против теста»",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-bdd-gherkin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-binary-inspection",
+    "name": "dex-skill-binary-inspection",
+    "description": "Бинарный анализ - binutils (objdump, addr2line, c++filt), дизассемблирование и cross-arch, Rizin JSON, LIEF Python API, ilspycmd для .NET",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-binary-inspection",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-bug-reproduction",
+    "name": "dex-skill-bug-reproduction",
+    "description": "Воспроизведение бага, которое ломает само наблюдение: лог, дебаггер или sleep прячут гонку, и баг перестаёт повторяться.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-bug-reproduction",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-business-analysis-29148",
+    "name": "dex-skill-business-analysis-29148",
+    "description": "Норматив этапа бизнес-анализа (ISO/IEC/IEEE 29148 §6.2): состав Business requirements specification, разделы BRD, атрибуты бизнес-требования, мера успеха MOE, режим сбора interactive/autonomous, поиск конфликта целей, стадии готовности артефакта, вход и выход этапа",
+    "version": "4.6.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-business-analysis-29148",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-change-correlation",
+    "name": "dex-skill-change-correlation",
+    "description": "Корреляция симптома с изменениями: окно вокруг момента начала, код по sha на стенде, отсев кандидатов по таймингу и зоне симптома, подтверждение виновника на пути исполнения, git bisect first-parent.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-change-correlation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-ci-gates",
+    "name": "dex-skill-ci-gates",
+    "description": "Минимум гейтов в CI: обязательность проверок для мержа и установка по лок-файлу - независимо от платформы.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-ci-gates",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-codebase-conventions",
+    "name": "dex-skill-codebase-conventions",
+    "description": "Конвенции проекта: свод правил, создание значений, имена пар типов, throw или Result, async без ввода-вывода.",
+    "version": "1.14.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-codebase-conventions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-completeness-mapping",
+    "name": "dex-skill-completeness-mapping",
+    "description": "Completeness-gate карты потребителей при сквозной правке - найти всех читателей/писателей данных и всех вызывающих/ветки до «сторона готова»",
+    "version": "1.0.7",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-completeness-mapping",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-core-dumps",
+    "name": "dex-skill-core-dumps",
+    "description": "Post-mortem анализ coredump: gcore, coredumpctl, kernel.core_pattern, mismatched libs, контейнеры",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-core-dumps",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-ddd",
+    "name": "dex-skill-ddd",
+    "description": "Domain-Driven Design в доменной модели: переход состояния мимо сущности, границы агрегата и его репозитория, хранимое без читателя, имена контракта и чужого API, границы контекстов.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-ddd",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-decision-log",
+    "name": "dex-skill-decision-log",
+    "description": "decision-log конвейера требований: что в него попадает, как требование ссылается на запись, чем он отличается от меток проверок и служебного состояния прогона, что делать при утрате. Общая механика - node-contract, раздел «Журнал решений»; здесь специфика требований: кто ведёт журнал, связь записи с единицей, открытые пункты, поднятие оснований заново при утрате.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-decision-log",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-defect-classification",
+    "name": "dex-skill-defect-classification",
+    "description": "Разметка находок ревью MR и саморевью типом по схеме классификации дефектов - гейт по поручению, единица - находка, закрытая схема типов на характеристиках качества продукта, независимость типа от критичности, схема проекта по адресу вместо встроенной, выход разметки",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-defect-classification",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-design-quality",
+    "name": "dex-skill-design-quality",
+    "description": "Оракул дизайн-документа: обратимость решения с длинным следом - формат хранения, внешняя зависимость, контракт наружу.",
+    "version": "1.2.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-design-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-doc-standards",
+    "name": "dex-skill-doc-standards",
+    "description": "Документация: требования качества и ограничение цели в документе требований, запись требований полными предложениями.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-doc-standards",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-docs-layout",
+    "name": "dex-skill-docs-layout",
+    "description": "Целевая раскладка корпуса документации проекта - дерево docs/, куда кладётся каждый жанр, минимум обязательного по размеру фичи, схема идентификаторов и блоки номеров за фичей, развёртывание заготовки в пустом проекте",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-docs-layout",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-api-development",
+    "name": "dex-skill-dotnet-api-development",
+    "description": "ASP.NET Core Web API: тонкий контроллер, тип и код ответа action, модель запроса, маршруты и параметры, enum в схеме Swagger.",
+    "version": "2.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-api-development",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-async-patterns",
+    "name": "dex-skill-dotnet-async-patterns",
+    "description": "Чек-лист async/await в .NET-изменении: фальшивый async через Task.Run над синхронным вызовом, у которого есть асинхронный API.",
+    "version": "2.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-async-patterns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-code-quality",
+    "name": "dex-skill-dotnet-code-quality",
+    "description": "Чек-лист гигиены .NET-проекта: AnalysisMode против категорий .editorconfig, транзитивный NuGet-аудит.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-code-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-csproj-hygiene",
+    "name": "dex-skill-dotnet-csproj-hygiene",
+    "description": "Гигиена MSBuild csproj: свойства решения в Directory.Build.props, язык и флаги сборки проекта, граф ProjectReference.",
+    "version": "1.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-csproj-hygiene",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-ef-core",
+    "name": "dex-skill-dotnet-ef-core",
+    "description": "EF Core: чек-лист запросов и трекинга, маппинг DateTime в Npgsql, soft-delete и каскад, миграции на production.",
+    "version": "3.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-ef-core",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-logging",
+    "name": "dex-skill-dotnet-logging",
+    "description": "Чек-лист структурного логирования в .NET: уровень записи для штатной ситуации, отладки и шагов флоу, общий контекст через scope.",
+    "version": "2.5.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-logging",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-resilience",
+    "name": "dex-skill-dotnet-resilience",
+    "description": "Устойчивость вызовов внешней зависимости .NET: где стоит политика, общий timeout, circuit breaker, фильтр сбоев, видимый fallback, конкурентные промахи кэша.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-resilience",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-testing-patterns",
+    "name": "dex-skill-dotnet-testing-patterns",
+    "description": "Unit-тесты .NET: проверка поведения вместо вызовов моков, мок, возвращающий мок.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-testing-patterns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-dotnet-validation",
+    "name": "dex-skill-dotnet-validation",
+    "description": "Чек-лист серверной валидации входных DTO: верхняя граница строк, размер и элементы коллекций, подтипы через SetInheritanceValidator.",
+    "version": "1.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-dotnet-validation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-elasticsearch",
+    "name": "dex-skill-elasticsearch",
+    "description": "Elasticsearch: пересборка большого индекса, анализаторы языка.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-elasticsearch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-epic-planning",
+    "name": "dex-skill-epic-planning",
+    "description": "Планирование эпиков: ограничения цели «не должно ухудшиться», точность оценки, размер эпика.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-epic-planning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-fact-verification",
+    "name": "dex-skill-fact-verification",
+    "description": "Сверка технического факта с источником истины для ревью, диагностики и аудита - чек-лист: имя API, поведение библиотеки по словам автора, версия проекта против latest, условие нормы, отрицательный факт. Источник по порядку: context7, официальная документация, проба на версии проекта или исходник по тегу; несверенное - статусом unverifiable, не фактом.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-fact-verification",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-functional-requirements",
+    "name": "dex-skill-functional-requirements",
+    "description": "Чек-лист правила FR: правило выводится из разобранного сценария, а не напрямую из BR.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-functional-requirements",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-github-actions",
+    "name": "dex-skill-github-actions",
+    "description": "GitHub Actions: срок хранения артефактов прогона.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-github-actions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-gitlab-ci",
+    "name": "dex-skill-gitlab-ci",
+    "description": "GitLab CI/CD: прерываемые джобы при повторных push.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-gitlab-ci",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-idea-forming",
+    "name": "dex-skill-idea-forming",
+    "description": "Этап формирования идеи до конвейера BRD: замыкание сырой мысли в идею с названной проблемой, носителем, базой сравнения, ценностью и самым рискованным допущением; методика подбирается по дефициту идеи - по одной за раз, не каталогом",
+    "version": "1.3.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-idea-forming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-integration-boundary",
+    "name": "dex-skill-integration-boundary",
+    "description": "Где проходит граница доверия к тесту: мок внешней границы против контракта, зелёный unit при непокрытой интеграции, слой сборки между unit и E2E.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-integration-boundary",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-interface-definition-openapi",
+    "name": "dex-skill-interface-definition-openapi",
+    "description": "Норматив этапа определения интерфейсов - состав машиночитаемого контракта (OpenAPI, AsyncAPI, gRPC IDL), дом контракта рядом с кодом, правила совместимости и версионирования, целевая стадия, вход и выход",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-interface-definition-openapi",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-issue-tracking",
+    "name": "dex-skill-issue-tracking",
+    "description": "Синхрон трекера задач (Jira/GitLab/GitHub issues и аналоги) с ходом работы - решётка событий статуса, правило зонтика по агрегату частей, дисциплина комментирования и публикации, вложение файлов. Инструмент-агностичен, поднимается узлом при наличии трекера в проекте",
+    "version": "1.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-issue-tracking",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-jenkins",
+    "name": "dex-skill-jenkins",
+    "description": "Jenkins: стадии со своим agent, parallel, workspace постоянных агентов, credentials и плагины.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-jenkins",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-kafka",
+    "name": "dex-skill-kafka",
+    "description": "Kafka: идемпотентность продьюсера, смещения потребителя при ребалансе, ядовитое сообщение.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-kafka",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-kubernetes",
+    "name": "dex-skill-kubernetes",
+    "description": "Kubernetes: проверки liveness и readiness, limits ресурсов .NET, секреты в манифестах.",
+    "version": "1.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-kubernetes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-legacy-reconstruction",
+    "name": "dex-skill-legacy-reconstruction",
+    "description": "Восстановление оракула из legacy-кода без постановки: реконструкция -> валидация человеком -> тесты",
+    "version": "1.0.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-legacy-reconstruction",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-managed-debug",
+    "name": "dex-skill-managed-debug",
+    "description": "Runtime-отладка .NET: netcoredbg, dotnet-dump/trace/counters, SOS, managed-дампы, анализ кучи GC, async-стек.",
+    "version": "1.2.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-managed-debug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-merge-conflict-resolution",
+    "name": "dex-skill-merge-conflict-resolution",
+    "description": "Протокол подтягивания базовой ветки и разрешения конфликтов merge/rebase без тихой потери стороны: якоря и точка отката, превью без записи, семантические конфликты без маркеров, ours/theirs в rebase, переезды, генерируемое, верификация обеих дельт. Команда /resolve-conflicts.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-merge-conflict-resolution",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-mongodb",
+    "name": "dex-skill-mongodb",
+    "description": "MongoDB: копии изменяемых данных, проекция списков, реакция на изменения, документы старше класса, транзакции на одиночном mongod.",
+    "version": "1.2.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-mongodb",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-native-debug",
+    "name": "dex-skill-native-debug",
+    "description": "Native CLI debug: GDB batch / MI2, LLDB scripting, ptrace, debuginfod, valgrind для memory leak и race detection",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-native-debug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-nfr",
+    "name": "dex-skill-nfr",
+    "description": "Чек-лист меры NFR: число меры из источника или с записью решения, доступность по доле успешных запросов, классификация данных и модель авторизации.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-nfr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-node-contract",
+    "name": "dex-skill-node-contract",
+    "description": "Рантайм-контракт агента-узла - режим interactive/autonomous, реакция на неполный вход (blocking/default-ok), возврат наверх, словарь полей handoff, метка quality-checks и её носитель, транспорт артефакта, выбор канала хостинга (native/CLI), graceful degradation при недоступности skill",
+    "version": "9.4.4",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-node-contract",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-norm-writing",
+    "name": "dex-skill-norm-writing",
+    "description": "Дом правил формирования нормативной единицы - правила, ловушки, фазы, требования: бюджет правки нормы и переписывание единицы вместо приписки рядом, чужая норма адресом дома вместо цитаты, правило признаком вместо перечня случаев, новая норма только на свидетельстве ошибки исполнителя. Пара к дому реза: рамка формирования действует до реза подачи.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-norm-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-observability",
+    "name": "dex-skill-observability",
+    "description": "Наблюдаемость: OpenTelemetry, метрики, распределённая трассировка, health checks.",
+    "version": "1.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-observability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-opportunity-canvas",
+    "name": "dex-skill-opportunity-canvas",
+    "description": "Норматив жанра идеи - one-pager и opportunity canvas, шесть полей из десяти у Паттона, статус идеи, переход «принято -> фича» и метрика как MOE, граница «вне конвейера»",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-opportunity-canvas",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-optimize-for-llm",
+    "name": "dex-skill-optimize-for-llm",
+    "description": "Переписать инструкцию (CLAUDE.md, agent, SKILL.md, команду, prompt) для модели кратко и однозначно: срезать воду и дубли, оставить механизм/условие/исход, сохранить нормативную силу и грабли, выстроить информационную архитектуру и поле срабатывания. Активируется при оптимизируй под LLM, оптимизируй промпт, перепиши под модель, убери воду из инструкции, убери дубли, сократи CLAUDE.md / агента / skill, сделай однозначной, закрой лазейки, напиши description, пересмотри инструкцию, причеши промпт.",
+    "version": "1.16.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-optimize-for-llm",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-perf-profiling",
+    "name": "dex-skill-perf-profiling",
+    "description": "Linux sampling-профилирование: perf record/script, FlameGraph, on-CPU vs off-CPU, JIT-символы Java",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-perf-profiling",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-performance-review",
+    "name": "dex-skill-performance-review",
+    "description": "Ревью производительности в diff: наличие через счёт вместо Any, запись или внешний вызов в цикле вместо пакета, копия буфера вместо среза, синхронный блокирующий вызов в async",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-performance-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-implementation-plan",
+    "name": "dex-skill-implementation-plan",
+    "description": "Форма плана реализации для автора: поля шага (требования, предмет правки, исход, проверка, зависимость) и параллельность шагов по предмету правки.",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-implementation-plan",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-plan-quality",
+    "name": "dex-skill-plan-quality",
+    "description": "Оракул плана реализации: связь шагов с требованиями в обе стороны, первый работающий срез раньше последнего шага.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-plan-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-playwright",
+    "name": "dex-skill-playwright",
+    "description": "E2E на Playwright: локаторы по роли и подписи вместо CSS, вход без формы в каждом тесте, отладка через Inspector, headed в WSL.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-playwright",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-post-merge-remediation",
+    "name": "dex-skill-post-merge-remediation",
+    "description": "Доставка фикса багов после мерджа на общей ветке и стенде: follow-up ветка вместо правки общей ветки, по багу на коммит корневым первым, порядок выката и откат, выкат по команде оператора, верификация red->green на стенде, регрессия соседей.",
+    "version": "2.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-post-merge-remediation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-prioritization",
+    "name": "dex-skill-prioritization",
+    "description": "Приоритизация: оценки RICE (effort, confidence), доля P0, решение по авторитету.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-prioritization",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-product-discovery",
+    "name": "dex-skill-product-discovery",
+    "description": "Product discovery: вопросы и выборка интервью, гипотеза с порогом опровержения, проверка поведением до разработки.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-product-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-project-baseline",
+    "name": "dex-skill-project-baseline",
+    "description": "Гейты качества проекта: проверка наличия при первом погружении в контекст, рекомендация завести до правок, фиксация отказа решением проекта.",
+    "version": "2.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-project-baseline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-project-docs-map",
+    "name": "dex-skill-project-docs-map",
+    "description": "Карта документации проекта - где лежат требования, BRD, ADR, спеки, корпус уровня 0 и счётчики номеров; файл путей .docs_layout (ключи product, domain, root, adr, specs, counter), поиск и запись при его отсутствии, статус при недостижимом корпусе",
+    "version": "2.6.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-project-docs-map",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-computer-vision",
+    "name": "dex-skill-python-computer-vision",
+    "description": "Computer Vision: размер снимков при Resize перед сетью.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-computer-vision",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-ml-optimization",
+    "name": "dex-skill-python-ml-optimization",
+    "description": "Оптимизация ML: целочисленные пространства поиска Optuna.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-ml-optimization",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-nlp-transformers",
+    "name": "dex-skill-python-nlp-transformers",
+    "description": "NLP на трансформерах: пакетная токенизация, прогрев, декодирование при генерации, квантизация для CPU.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-nlp-transformers",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-project-hygiene",
+    "name": "dex-skill-python-project-hygiene",
+    "description": "Гигиена Python-проекта: ignore_missing_imports в mypy, порог покрытия, предупреждения pytest, аудит зависимостей.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-project-hygiene",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-pytorch",
+    "name": "dex-skill-python-pytorch",
+    "description": "PyTorch: чтение значения потери с GPU в цикле обучения.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-pytorch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-python-tensorflow",
+    "name": "dex-skill-python-tensorflow",
+    "description": "TensorFlow/Keras: параллельность map во входном конвейере tf.data.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-python-tensorflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-rabbitmq",
+    "name": "dex-skill-rabbitmq",
+    "description": "RabbitMQ: prefetch прямого консьюмера, публикация события без потери, откат шагов саги.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-rabbitmq",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-react",
+    "name": "dex-skill-react",
+    "description": "React: запрос к серверу на каждое нажатие клавиши, memo-компонент с новой функцией или объектом в props.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-react",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-redis",
+    "name": "dex-skill-redis",
+    "description": "Redis: старт без Redis, промахи горячего ключа, потеря распределённого лока, лимит запросов на границе окон.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-redis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-requirement-quality",
+    "name": "dex-skill-requirement-quality",
+    "description": "Оракул единицы требований: противоречие с другой единицей, критерием готовности, принятым ADR или инвариантом кода; метод проверки, не наблюдающий результат.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-requirement-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-requirement-set-quality",
+    "name": "dex-skill-requirement-set-quality",
+    "description": "Оракул набора требований против источника: рамка набора, мера состава в обе стороны, данные под правило, валидация против целей, готовность набора к разработке. Единицу судит requirement-quality.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-requirement-set-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-review-evidence",
+    "name": "dex-skill-review-evidence",
+    "description": "Процедура ревью: где искать источник намерения и когда ставить intent: n/a, два прохода с разделом «перепроверить» для неуверенных находок.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-review-evidence",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-review-step-by-step",
+    "name": "dex-skill-review-step-by-step",
+    "description": "Разбор замечаний ревью по одному пункту с решением оператора: суть и вердикт до решения, правка, коммит и push только по команде, соседние использования механизма - оператору.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-review-step-by-step",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-review-threads",
+    "name": "dex-skill-review-threads",
+    "description": "Доставка ревью в MR/PR: тред на нарушение у его строки, severity первой строкой, overview без пересказа находок, ответ по прежней находке в её тред, resolve после ответа, только свои треды, запись по разрешению.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-review-threads",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-root-cause-analysis",
+    "name": "dex-skill-root-cause-analysis",
+    "description": "Корневая причина против симптома: цепочка от симптома до места, где плохое значение возникает впервые, с уликой на каждое звено; причина объясняет затронутое и незатронутое; проба red->green до и после фикса.",
+    "version": "2.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-root-cause-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-scalability",
+    "name": "dex-skill-scalability",
+    "description": "Масштабируемость в дизайне: горячая партиция или горячий ключ под нагрузкой с длинным хвостом.",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-scalability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-shared-stand-safety",
+    "name": "dex-skill-shared-stand-safety",
+    "description": "Дисциплина общего стенда при расследовании: read-only по умолчанию, никаких apply/restart/scale без команды, секреты не печатать, не выдумывать улики.",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-shared-stand-safety",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-solid",
+    "name": "dex-skill-solid",
+    "description": "SOLID в изменении класса: тип без потребителей после смены реализации, класс с несколькими причинами изменения, лишняя обёртка, расчёт по чужим данным.",
+    "version": "1.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-solid",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-stack-registry",
+    "name": "dex-skill-stack-registry",
+    "description": "Канонический реестр стеков и правило загрузки skills по стеку×теме для общих агентов",
+    "version": "1.4.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-stack-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-stand-verification",
+    "name": "dex-skill-stand-verification",
+    "description": "Приёмка слитой фичи на развёрнутом стенде против ТЗ: статус пункта по пробе на стенде, а не по коду дельты, временный E2E без опоры на чужие записи, уборка данных пробы на общем стенде.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-stand-verification",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-subagent-dispatch",
+    "name": "dex-skill-subagent-dispatch",
+    "description": "Экспериментальный скилл. Оркестрация исполнителей под цель «качество не ниже одной сессии, как можно дешевле»: сам или цепочка (сам - кусок, к которому бриф уровня цели не короче результата; в цепочке сам - только правка в несколько строк), состав работы - задача и обязательства из инструкций репозитория по её путям, бриф под модель исполнителя, источник и запуск проверки не силами оркестратора, параметры запуска (модель и effort исполнителя, перебивающие переменные среды, имя и команды агентов, признак форка), ожидание в claude -p, суд провала проверки по тексту задачи до подъёма тира и повтор по сигналу провала. Команда /do выполняет задачу по правилам скилла.",
+    "version": "1.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-subagent-dispatch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-syscall-tracing",
+    "name": "dex-skill-syscall-tracing",
+    "description": "Linux syscall и event tracing: strace, bpftrace JSON output, bcc-tools (execsnoop/opensnoop/funclatency/memleak)",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-syscall-tracing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-system-requirements-29148",
+    "name": "dex-skill-system-requirements-29148",
+    "description": "Норматив этапа системных требований (ISO/IEC/IEEE 29148 §6.4) - состав SRS по §9.6, атрибуты FR и NFR, метод верификации и MOP, охват фичи, целевая стадия, вход и выход",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-system-requirements-29148",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-teamcity",
+    "name": "dex-skill-teamcity",
+    "description": "TeamCity: флаги шагов dotnet в цепочке сборок, конфигурация как код.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-teamcity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-test-coverage",
+    "name": "dex-skill-test-coverage",
+    "description": "Контракт покрытия для тест-агентов и агентов, пишущих тесты инлайн - branch coverage по diff-scope, порог >= 75%, деградация метрики и недостижимость явным статусом наверх",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-test-coverage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-testability",
+    "name": "dex-skill-testability",
+    "description": "Тестируемость кода: обращение логики к внешнему миру без шва для подмены в тесте, `Guid.NewGuid()` под сверкой теста.",
+    "version": "1.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-testability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-ts-nodejs-api",
+    "name": "dex-skill-ts-nodejs-api",
+    "description": "API на Node.js: переменные окружения сервиса проверяются при старте.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-ts-nodejs-api",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-ts-vitest-jest",
+    "name": "dex-skill-ts-vitest-jest",
+    "description": "Unit-тесты на Vitest/Jest: фабрика мока и hoisting, мок модуля против spy, проверка вызовов мока вместо результата.",
+    "version": "2.2.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-ts-vitest-jest",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-unit-identity",
+    "name": "dex-skill-unit-identity",
+    "description": "Тождество единицы требований: чем ключ отличается от формулировки, как выдаются номера (старший разряд из номера фичи, младший по корпусу), когда пришедшее - правка принятой единицы, а когда новая, что делать с дублем и снятием.",
+    "version": "3.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-unit-identity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-use-case-quality",
+    "name": "dex-skill-use-case-quality",
+    "description": "Оракул сценария использования: действующее лицо и одно действие в шаге, ветвление и вариации данных, терминал расширения, правила и числа в шаге, трассировка на требование, заголовок-цель.",
+    "version": "2.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-use-case-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-use-cases-cockburn",
+    "name": "dex-skill-use-cases-cockburn",
+    "description": "Норматив жанра use case по Cockburn - уровни цели, основной ход и расширения, минимальные гарантии, правила записи шага, связь с FR своей фичи, вход и выход",
+    "version": "1.0.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-use-cases-cockburn",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-user-stories",
+    "name": "dex-skill-user-stories",
+    "description": "Чек-лист историй и критериев приёмки: ценность для пользователя, покрытие веток сценария, критерии на границе порога, одновременный расход общего ресурса, круговая зависимость историй.",
+    "version": "2.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-user-stories",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-skill-verification-planning-29119",
+    "name": "dex-skill-verification-planning-29119",
+    "description": "Норматив этапа планирования верификации (ISO/IEC/IEEE 29119-3, элемент Verification plan 15289 10.72) - состав плана, тестовые условия из требований, критерии полноты и остановки, целевая стадия, вход и выход",
+    "version": "1.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/skills/dex-skill-verification-planning-29119",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-stand-reviewer",
+    "name": "dex-stand-reviewer",
+    "description": "Узел приёмки слитой фичи на развёрнутом стенде против ТЗ, read-only: привязка образа к merge-коммиту, карта требование -> проба на стенде, параллельные суб-агенты улик, фальсификация находок и утверждений 'выполнено', severity/confidence/scope, отчёт. Точка входа - команда /review-stand, едет в этом же плагине.",
+    "version": "2.6.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/review/dex-stand-reviewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-teamcity-cli",
+    "name": "dex-teamcity-cli",
+    "description": "CLI TeamCity: прогоны, агенты, логи сборки через официальный teamcity от JetBrains.",
+    "version": "2.0.3",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-teamcity-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-telegram-notifier",
+    "name": "dex-telegram-notifier",
+    "description": "Telegram уведомления о событиях Claude Code: завершение задач (Stop), ожидание ответа (Notification), завершение субагентов (SubagentStop). Включает информацию о TODO, последнем сообщении, используемых инструментах и планах.",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/utilities/dex-telegram-notifier",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-test",
+    "name": "dex-test",
+    "description": "Команда /test: добор тестового покрытия по осям матрицы и обратному ребру требование-тест. Стек определяется по манифесту репозитория, написание тестов делегируется тестописателю своего стека.",
+    "version": "1.1.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/qa/dex-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-test-analyst",
+    "name": "dex-test-analyst",
+    "description": "Тест-аналитик: разбор требований, тест-дизайн, тест-кейсы и сценарии, анализ покрытия.",
+    "version": "1.7.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/qa/dex-test-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-test-automator",
+    "name": "dex-test-automator",
+    "description": "Автоматизатор тестов: UI, API, интеграционные и unit-тесты, Selenium и Playwright, фреймворки автоматизации.",
+    "version": "2.4.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/qa/dex-test-automator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-ts-fullstack-coder",
+    "name": "dex-ts-fullstack-coder",
+    "description": "Fullstack-кодер TypeScript: бэкенд на Node.js/Bun и фронтенд на React, типизация, валидация схем.",
+    "version": "3.3.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/fullstack/dex-ts-fullstack-coder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-ts-tester",
+    "name": "dex-ts-tester",
+    "description": "Test writer node for TypeScript/JavaScript: Vitest/Jest, mocks, fake timers, isolation. Вызывается как исполнитель стека командой /test (плагин dex-test), стек определяется по манифесту репозитория.",
+    "version": "3.10.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/fullstack/dex-ts-tester",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-use-case-writer",
+    "name": "dex-use-case-writer",
+    "description": "Составитель сценариев использования по Cockburn - основной ход, расширения с терминалом, минимальные гарантии по каждому провальному исходу; разворачивает FR своей фичи, требований не заводит",
+    "version": "1.1.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-use-case-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-usecase-analyst",
+    "name": "dex-usecase-analyst",
+    "description": "Usecase analyst: разбор BR в сценарии UC - актор и его цель, предусловия, основной ход, расширения с исходом у каждой ветки. Составитель сценариев зоны требований.",
+    "version": "2.7.0",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-usecase-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-user-story-analyst",
+    "name": "dex-user-story-analyst",
+    "description": "Аналитик user stories: нарезка сценариев на истории и написание критериев приёмки в форме Given-When-Then.",
+    "version": "5.3.2",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./plugins/specialists/product/dex-user-story-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1103837856-dex-session-dispatcher",
+    "name": "dex-session-dispatcher",
+    "description": "Мод: одно окно для всех сессий Claude Code на машине. Панель /sessions показывает, какие сессии работают, какие ждут вашего ответа и какие закончили, с расходом токенов и заполнением контекста, планом, вызванными навыками и субагентами. Новую сессию можно запустить в фоне фразой-задачей, отправить любой сессии сообщение, прочитать её вывод, остановить или удалить; опасные кнопки спрашивают второй раз. Строка над вводом сообщает, что сессии ждут вас. Каждое действие есть и командой: /sessions new, say, log, open, stop, remove. Написан для новичка: слова вместо статусов, подсказка к каждому состоянию и три шага на пустом месте.",
+    "version": "2.0.1",
+    "author": "dex-it",
+    "repository": "https://github.com/dex-it/claude-code-marketplace",
+    "manifestPath": "./mods/dex-session-dispatcher",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1103837856",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

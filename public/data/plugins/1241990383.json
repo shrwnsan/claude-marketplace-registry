@@ -1,0 +1,242 @@
+[
+  {
+    "id": "1241990383-claude-code",
+    "name": "claude-code",
+    "description": "Reference implementation of the Ironclad standard — multi-agent dev harness for Claude Code.",
+    "version": "0.10.1",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "./plugins/claude-code",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1241990383-changelog",
+    "name": "changelog",
+    "description": "description: Render release notes / a changelog from the cladding spec. Use when the user asks for release notes, a changelog, 릴리즈 노트, 변경 이력, or \"what changed (since <ref>)\" — run `clad changelog --js",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/changelog",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-check",
+    "name": "check",
+    "description": "description: Run every Iron Law stage and the drift detector suite. Use when the user wants the full project health snapshot, a CI gate, or to verify nothing regressed before committing. Add --strict ",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-checkpoint",
+    "name": "checkpoint",
+    "description": "description: Record a feature checkpoint event pinning the current git HEAD plus a spec digest, so a later rollback can restore the exact pre-change state. Use before a non-trivial feature implementat",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/checkpoint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-clarify",
+    "name": "clarify",
+    "description": "description: Advance Cladding onboarding after the user answers a pending product question. Use the MCP prepare/apply flow, preserve the answer verbatim, and never invent answers. Activate only when t",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/clarify",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-doctor",
+    "name": "doctor",
+    "description": "description: Diagnose Cladding runtime health — Claude Code hook liveness and version, CI package pinning, lifecycle governance, and sentinel-miss frequency by phase × cause × fallback. Use when hooks",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/doctor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-init",
+    "name": "init",
+    "description": "name: init",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/init",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-oracle",
+    "name": "oracle",
+    "description": "description: Author an IMPL-BLIND spec-conformance oracle for an acceptance criterion the policy worklist (`clad oracle --required`) demands — an empty worklist means don't author unless the user expl",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/oracle",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-rollback",
+    "name": "rollback",
+    "description": "description: Record a rollback event and print the maintainer-runnable git command for the most recent checkpoint of a feature. Use when an implementation attempt failed, an autonomous drive loop hit ",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/rollback",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-route",
+    "name": "route",
+    "description": "description: Classify a natural-language prompt to one of cladding's verbs. Use when the user describes work in their own words and you want to see which built-in verb cladding's intent classifier wou",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/route",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-serve",
+    "name": "serve",
+    "description": "description: Boot cladding as an MCP server over stdio. Use only when the user wants to expose cladding's tools, resources, and persona prompts to a separate MCP client. Most users don't run this dire",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/serve",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-status",
+    "name": "status",
+    "description": "description: Render the feature × stage integrity matrix — every feature vs every Iron Law stage with pass/skip/fail markers. Use when the user wants a project-wide status board, a release-readiness v",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-sync",
+    "name": "sync",
+    "description": "description: Validate the active spec.yaml against the Ironclad schema and refresh the inventory. Rarely needed manually — clad_create_feature already auto-syncs the inventory and clad check / clad do",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": "skills/sync",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1241990383-cladding-init",
+    "name": "cladding-init",
+    "description": "name: cladding-init",
+    "version": "1.0.0",
+    "author": "qwerfunch",
+    "repository": "https://github.com/purpleeddy/cladding",
+    "manifestPath": ".claude/skills/cladding-init",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1241990383",
+      "marketplaceName": "cladding",
+      "hasSkillMd": true
+    }
+  }
+]

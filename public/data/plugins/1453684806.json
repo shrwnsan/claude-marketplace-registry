@@ -1,0 +1,154 @@
+[
+  {
+    "id": "1453684806-wjgoarxiv-skills-code",
+    "name": "wjgoarxiv-skills-code",
+    "description": "Claude Code: every family in one install (decks, documents, figures, design, video-covers and sheets, pulled in as dependencies). The Claude app does not follow dependencies; install wjgoarxiv-skills-app there.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/wjgoarxiv-skills-code",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-wjgoarxiv-skills-app",
+    "name": "wjgoarxiv-skills-app",
+    "description": "Claude app: every family in one plugin (decks, documents, figures, design, video-covers and sheets, all skills inside). Install this or the families, not both. In Claude Code use wjgoarxiv-skills-code.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./app/wjgoarxiv-skills-app",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-decks",
+    "name": "decks",
+    "description": "lit-pptx: finished PowerPoint decks from a request, notes or source files, with its own office runtime.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/decks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-documents",
+    "name": "documents",
+    "description": "lit-docx: finished Word documents (.docx) from a request, notes or source files, plus DOCX/PDF to Markdown and in-place edits, with its own office runtime.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/documents",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-figures",
+    "name": "figures",
+    "description": "lit-diagram-drawer, lit-schematic and lit-scientific-visualization: conceptual diagrams, physical schematics and publication plots of measured data, with the scientific-visualization source the plot skill adapts.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/figures",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-design",
+    "name": "design",
+    "description": "frontend-ui-ux and visual-qa: interfaces built from a locked house style and design kit with a responsive interface probe, and verification of a built interface with captured screenshots and evidence. Plus ui-direction (a concept and a locked world before the build) and design-critique (a blind verdict on the result).",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-video-covers",
+    "name": "video-covers",
+    "description": "lit-typographic-motion and readme-studio: finished short films and silent README cover loops, made from a treatment and checked by their own gate, and factual READMEs with inspected covers. For Claude Code also lit-strobe-reel (strobing type reels), agentvfx (music-reactive VFX clips), video-review (checks a video that already exists, and changes nothing) and video, the front door that picks among them.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/video-covers",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-sheets",
+    "name": "sheets",
+    "description": "lit-xlsx: Excel workbooks with live formulas, from models and budgets to KPI dashboards, recalculated in LibreOffice, audited for formula errors and rendered to a PNG per sheet before delivery, with its own Python runtime.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/sheets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

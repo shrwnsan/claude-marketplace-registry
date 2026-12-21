@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1476369015-dotnet-reliability",
+    "name": "dotnet-reliability",
+    "description": "project-context (user-run interview that writes AGENTS.md for a .NET backend project) plus reliability skills: dotnet-message-consumers, dotnet-httpclient-lifetime and dotnet-di-lifetimes (all experimental).",
+    "version": "0.4.0",
+    "author": "deveshk80",
+    "repository": "https://github.com/deveshk80/dotnet-backend-agent-skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/deveshk80/dotnet-backend-agent-skills.git",
+      "ref": "v0.4.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1476369015",
+      "marketplaceName": "dotnet-backend-agent-skills",
+      "skills": [
+        "./skills/project-context",
+        "./skills/dotnet-message-consumers",
+        "./skills/dotnet-httpclient-lifetime",
+        "./skills/dotnet-di-lifetimes"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1476369015-dotnet-di-lifetimes",
+    "name": "dotnet-di-lifetimes",
+    "description": "name: dotnet-di-lifetimes",
+    "version": "1.0.0",
+    "author": "deveshk80",
+    "repository": "https://github.com/deveshk80/dotnet-backend-agent-skills",
+    "manifestPath": "skills/dotnet-di-lifetimes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1476369015",
+      "marketplaceName": "dotnet-backend-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1476369015-dotnet-httpclient-lifetime",
+    "name": "dotnet-httpclient-lifetime",
+    "description": "name: dotnet-httpclient-lifetime",
+    "version": "1.0.0",
+    "author": "deveshk80",
+    "repository": "https://github.com/deveshk80/dotnet-backend-agent-skills",
+    "manifestPath": "skills/dotnet-httpclient-lifetime",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1476369015",
+      "marketplaceName": "dotnet-backend-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1476369015-dotnet-message-consumers",
+    "name": "dotnet-message-consumers",
+    "description": "name: dotnet-message-consumers",
+    "version": "1.0.0",
+    "author": "deveshk80",
+    "repository": "https://github.com/deveshk80/dotnet-backend-agent-skills",
+    "manifestPath": "skills/dotnet-message-consumers",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1476369015",
+      "marketplaceName": "dotnet-backend-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1476369015-project-context",
+    "name": "project-context",
+    "description": "name: project-context",
+    "version": "1.0.0",
+    "author": "deveshk80",
+    "repository": "https://github.com/deveshk80/dotnet-backend-agent-skills",
+    "manifestPath": "skills/project-context",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1476369015",
+      "marketplaceName": "dotnet-backend-agent-skills",
+      "hasSkillMd": true
+    }
+  }
+]

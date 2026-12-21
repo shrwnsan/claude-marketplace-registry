@@ -2,13 +2,13 @@
   {
     "id": "1158692577-task-observer",
     "name": "task-observer",
-    "description": "Observes agent work sessions and turns recurring friction, corrections and judgement calls into proposed skill improvements and new skill candidates, with a human review gate.",
+    "description": "Turns the corrections and repeated workflows of your work sessions into small, reviewed skill updates: every change comes with its evidence and a written reason, and nothing touches a skill until you approve and install it.",
     "version": "",
     "author": "rebelytics",
     "repository": "https://github.com/rebelytics/one-skill-to-rule-them-all",
     "manifestPath": {
-      "source": "github",
-      "repo": "rebelytics/one-skill-to-rule-them-all"
+      "source": "url",
+      "url": "https://github.com/rebelytics/one-skill-to-rule-them-all.git"
     },
     "isValid": true,
     "errors": [],
@@ -22,20 +22,22 @@
     }
   },
   {
-    "id": "1158692577-one-skill-to-rule-them-all",
-    "name": "one-skill-to-rule-them-all",
-    "description": "name: \"task-observer\"",
-    "version": "1.0.0",
+    "id": "1158692577-task-observer-flush",
+    "name": "task-observer-flush",
+    "description": "Turn-end guard for task-observer (experimental): notes a turn that used tools and wrote nothing to the observation log or checkpoints.log, and reminds the next turn to flush.",
+    "version": "",
     "author": "rebelytics",
     "repository": "https://github.com/rebelytics/one-skill-to-rule-them-all",
-    "manifestPath": ".",
+    "manifestPath": "./plugins/task-observer-flush",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1158692577",
       "marketplaceName": "one-skill-to-rule-them-all",
-      "hasSkillMd": true
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
     }
   }
 ]

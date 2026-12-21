@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1190928743-code-gauntlet",
+    "name": "code-gauntlet",
+    "description": "Adversarial code review for Claude Code. Seven specialist agents review each GitHub PR, GitLab MR or local change for bugs, security, tests and cross-file impact, and an eighth reads the changed code their findings missed. Every finding must survive verification, a skeptical validator and a blind challenge before it posts.",
+    "version": "1.0.0",
+    "author": "liatrio-labs",
+    "repository": "https://github.com/liatrio-labs/claude-code-gauntlet",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1190928743",
+      "marketplaceName": "claude-code-gauntlet",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1190928743-next-issue",
+    "name": "next-issue",
+    "description": "name: next-issue",
+    "version": "1.0.0",
+    "author": "liatrio-labs",
+    "repository": "https://github.com/liatrio-labs/claude-code-gauntlet",
+    "manifestPath": ".claude/skills/next-issue",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1190928743",
+      "marketplaceName": "claude-code-gauntlet",
+      "hasSkillMd": true
+    }
+  }
+]

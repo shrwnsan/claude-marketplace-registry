@@ -1,0 +1,205 @@
+[
+  {
+    "id": "1295070151-shunt",
+    "name": "shunt",
+    "description": "A Claude Mod for the gateway itself: a band above the prompt shows the shared account pool's usage and reset times (the session's own rate limits off shunt), and /shunt:usage shows the pool's full breakdown, read from GET /usage. Requires function hooks (early access).",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-codex",
+    "name": "shunt-codex",
+    "description": "Subagents on ChatGPT/Codex GPT-6 models (Sol, Luna) and GPT-5.6 models (Luna, Sol, Terra), routed through shunt at the inference layer.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-codex",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-xai",
+    "name": "shunt-xai",
+    "description": "Subagents on xAI Grok models (grok-4.6, grok-4.5, grok-build-0.1), routed through shunt at the inference layer. EXPERIMENTAL — the xAI provider is not yet verified against the live API.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-xai",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-kimi",
+    "name": "shunt-kimi",
+    "description": "Subagent on Moonshot AI's kimi-k2.7-code, routed through shunt at the inference layer via Moonshot's Anthropic-compatible endpoint.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-kimi",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-deepseek",
+    "name": "shunt-deepseek",
+    "description": "Subagents on DeepSeek models (deepseek-v4-pro, deepseek-v4-flash), routed through shunt at the inference layer via DeepSeek's Anthropic-compatible endpoint.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-deepseek",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-zai",
+    "name": "shunt-zai",
+    "description": "Subagents on Z.ai GLM models (glm-5.2, glm-4.7), routed through shunt at the inference layer via Z.ai's Anthropic-compatible endpoint.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-zai",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-minimax",
+    "name": "shunt-minimax",
+    "description": "Subagent on MiniMax-M3 (1M context), routed through shunt at the inference layer via MiniMax's Anthropic-compatible endpoint.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-minimax",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-shunt-mimo",
+    "name": "shunt-mimo",
+    "description": "Subagent on Xiaomi's mimo-v2.5-pro, routed through shunt at the inference layer via Mimo's Anthropic-compatible endpoint.",
+    "version": "",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": "./plugins/shunt-mimo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1295070151-run-claude-gateway-ref",
+    "name": "run-claude-gateway-ref",
+    "description": "name: run-claude-gateway-ref",
+    "version": "1.0.0",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": ".claude/skills/run-claude-gateway-ref",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1295070151-run-shunt",
+    "name": "run-shunt",
+    "description": "name: run-shunt",
+    "version": "1.0.0",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": ".claude/skills/run-shunt",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1295070151-verify",
+    "name": "verify",
+    "description": "name: verify",
+    "version": "1.0.0",
+    "author": "pleaseai",
+    "repository": "https://github.com/pleaseai/shunt",
+    "manifestPath": ".claude/skills/verify",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1295070151",
+      "marketplaceName": "shunt",
+      "hasSkillMd": true
+    }
+  }
+]

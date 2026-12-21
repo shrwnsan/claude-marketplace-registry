@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1282040472-charm-os",
+    "name": "charm-os",
+    "description": "TurnState Stop hook that writes your prompts into a local SQLite database, plus skills rdr and agent-trace-eval. Python 3, no network.",
+    "version": "0.5.5",
+    "author": "tonydzi",
+    "repository": "https://github.com/tonydzi/charm-os",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1282040472",
+      "marketplaceName": "charm-os",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1282040472-agent-trace-eval",
+    "name": "agent-trace-eval",
+    "description": "name: agent-trace-eval",
+    "version": "1.0.0",
+    "author": "tonydzi",
+    "repository": "https://github.com/tonydzi/charm-os",
+    "manifestPath": "skills/agent-trace-eval",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1282040472",
+      "marketplaceName": "charm-os",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1282040472-rdr",
+    "name": "rdr",
+    "description": "name: rdr",
+    "version": "1.0.0",
+    "author": "tonydzi",
+    "repository": "https://github.com/tonydzi/charm-os",
+    "manifestPath": "skills/rdr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1282040472",
+      "marketplaceName": "charm-os",
+      "hasSkillMd": true
+    }
+  }
+]

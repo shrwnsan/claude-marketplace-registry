@@ -1,0 +1,69 @@
+[
+  {
+    "id": "1217798383-zerodha",
+    "name": "zerodha",
+    "description": "Zerodha Kite trading assistant — portfolio snapshots, live market data, technical analysis, candlestick patterns, order execution, and GTT management via the Kite MCP.",
+    "version": "",
+    "author": "Sarath Chandra Bellam",
+    "repository": "https://github.com/SarathChandraBellam/plugins-marketplace",
+    "manifestPath": "./plugins/zerodha",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1217798383",
+      "marketplaceName": "plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1217798383-productivity",
+    "name": "productivity",
+    "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized.",
+    "version": "",
+    "author": "Sarath Chandra Bellam",
+    "repository": "https://github.com/SarathChandraBellam/plugins-marketplace",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "anthropics/knowledge-work-plugins",
+      "path": "productivity",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1217798383",
+      "marketplaceName": "plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1217798383-data",
+    "name": "data",
+    "description": "Write SQL, explore datasets, and generate insights faster. Build visualizations and dashboards, and turn raw data into clear stories for stakeholders.",
+    "version": "",
+    "author": "Sarath Chandra Bellam",
+    "repository": "https://github.com/SarathChandraBellam/plugins-marketplace",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "anthropics/knowledge-work-plugins",
+      "path": "data",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1217798383",
+      "marketplaceName": "plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

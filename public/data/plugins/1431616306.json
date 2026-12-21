@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1431616306-agent-mesh",
+    "name": "agent-mesh",
+    "description": "agent-mesh's core skills: check-plan, self-review, server-audit, interpret-recording, code-simplification, code-review-and-quality, diagnosing-bugs, verification-before-completion, codebase-design, frontend-ui-engineering, source-driven-development.",
+    "version": "",
+    "author": "Luisotee",
+    "repository": "https://github.com/Luisotee/agent-mesh",
+    "manifestPath": "./daemon/share",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1431616306",
+      "marketplaceName": "agent-mesh",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1431616306-agent-mesh-root",
+    "name": "agent-mesh-root",
+    "description": "agent-mesh's root-only skills: delegate, delegate-review, find-peers, harvest-peers.",
+    "version": "",
+    "author": "Luisotee",
+    "repository": "https://github.com/Luisotee/agent-mesh",
+    "manifestPath": "./daemon/share/plugins/agent-mesh-root",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1431616306",
+      "marketplaceName": "agent-mesh",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1431616306-make-concise",
+    "name": "make-concise",
+    "description": "make-concise: rewrite a repo's rules files concisely without losing a rule.",
+    "version": "",
+    "author": "Luisotee",
+    "repository": "https://github.com/Luisotee/agent-mesh",
+    "manifestPath": "./daemon/share/plugins/make-concise",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1431616306",
+      "marketplaceName": "agent-mesh",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

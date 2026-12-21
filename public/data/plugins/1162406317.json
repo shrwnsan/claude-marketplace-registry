@@ -2,8 +2,8 @@
   {
     "id": "1162406317-kwin-mcp",
     "name": "kwin-mcp",
-    "description": "Bundles the kwin-mcp MCP server (uvx kwin-mcp) plus the kwin-desktop-automation skill that teaches session-mode selection, the observe-act-verify loop, US-QWERTY vs Unicode typing, and platform pitfalls (surface-local coordinates, QMenu invisibility, EIS edge limits, clipboard opt-in).",
-    "version": "0.8.0",
+    "description": "Bundles the kwin-mcp MCP server (uvx kwin-mcp) plus the kwin-desktop-automation skill that teaches session-mode selection, the observe-act-verify loop, element refs, US-QWERTY vs Unicode typing, held input, and platform pitfalls (global logical coordinates, QMenu invisibility, EIS edge limits, clipboard opt-in).",
+    "version": "1.0.0",
     "author": "Byeonghoon Yoo",
     "repository": "https://github.com/isac322/kwin-mcp",
     "manifestPath": "./integrations/claude-code",
@@ -16,23 +16,6 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
-    }
-  },
-  {
-    "id": "1162406317-check-docs-seo",
-    "name": "check-docs-seo",
-    "description": "Check whether documentation needs updating after code changes.",
-    "version": "1.0.0",
-    "author": "Byeonghoon Yoo",
-    "repository": "https://github.com/isac322/kwin-mcp",
-    "manifestPath": ".claude/skills/check-docs-seo",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1162406317",
-      "marketplaceName": "kwin-mcp",
-      "hasSkillMd": true
     }
   },
   {

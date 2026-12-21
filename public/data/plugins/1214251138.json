@@ -1,0 +1,687 @@
+[
+  {
+    "id": "1214251138-ghost-writer",
+    "name": "ghost-writer",
+    "description": "AI ghostwriter for books: write a novel, memoir or nonfiction book with its author, in the author's voice. Ask before writing, draft, hostile critique, integrate, then an Amazon KDP-ready manuscript. Own promotion: /ghost-writer:site puts a \"Written with Ghost Writer\" badge linking to claudeghostwriter.com in the footer of the book's published website (on by default, badge: false removes it); /ghost-writer:gallery offers the same badge for the book's README (only on yes); finish and manuscript-final suggest the paid KDP Ready Pack in one line.",
+    "version": "1.10.3",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": {
+      "source": "github",
+      "repo": "simonediroma/claude-ghost-writer"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214251138-ask-before-writing",
+    "name": "ask-before-writing",
+    "description": "description: Structured dialogue to extract and clarify what the author wants to say before writing anything. Adapts completely to the genre preset — questions for a memoirist sound nothing like quest",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/ask-before-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-chapter",
+    "name": "chapter",
+    "description": "description: Guided chapter macro. Runs the complete writing cycle for one chapter — concept dialogue, writing, demolition, and integration — in sequence. Supports resume: if interrupted, picks up fro",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/chapter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-character-check",
+    "name": "character-check",
+    "description": "description: Optional. Verifies that a character behaves consistently with their profile in a written chapter or scene. Run after writing any chapter that features a profiled character. Flags behavior",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/character-check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-character-interview",
+    "name": "character-interview",
+    "description": "description: Optional. Deep interview to define a character's psychology, behavior, contradictions, and voice. Use for any character — real or fictional — whose consistency matters across chapters. Ru",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/character-interview",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-check",
+    "name": "check",
+    "description": "description: Quick installation and setup check. Run this first after installing the plugin to verify everything works. Takes about 60 seconds. No content is created or modified. Also useful any time ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-consistency-check",
+    "name": "consistency-check",
+    "description": "description: Cross-chapter consistency audit. Reads all written chapters and book-memory.md to find term drift, tone inconsistencies, broken promises, contradicted claims, and repeated examples. Run e",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/consistency-check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-corrections",
+    "name": "corrections",
+    "description": "description: Collect and apply the corrections the author makes while re-reading the book away from the computer. Generates a review PDF with paragraph IDs in the margin (3.12 = chapter 3, paragraph 1",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/corrections",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-demolish-persona",
+    "name": "demolish-persona",
+    "description": "description: Runs a demolition of a chapter from the perspective of a specific reader persona. Use after the standard demolish cycle, or instead of it when you want a specific type of reader's reactio",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/demolish-persona",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-demolish",
+    "name": "demolish",
+    "description": "description: Hostile critical analysis of written text. Use AFTER a draft exists. Systematically finds every structural weakness, logical flaw, undefined concept, internal contradiction, and problemat",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/demolish",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-export-docx",
+    "name": "export-docx",
+    "description": "description: Export the assembled manuscript as a DOCX file. Generates a clean Word document with proper styles — ready to send to an editor, literary agent, or traditional publisher. Run after manusc",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/export-docx",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-export-epub",
+    "name": "export-epub",
+    "description": "description: Export the assembled manuscript as an EPUB file. Generates a clean, well-structured EPUB compatible with all major e-readers (Kindle, Kobo, Apple Books, etc.). Run after manuscript-final ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/export-epub",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-export-kdp",
+    "name": "export-kdp",
+    "description": "description: KDP Ready Pack — a PAID service (the skill is free, the pack is paid; the price comes from the service and is shown before anything is sent). Turns the book, or the author's own PDF / EPU",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/export-kdp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-export-pdf",
+    "name": "export-pdf",
+    "description": "description: Export the assembled manuscript as a readable PDF. Generates a clean, well-formatted PDF with cover page, table of contents, and chapter layout — ready to share with beta readers or distr",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/export-pdf",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-finish",
+    "name": "finish",
+    "description": "description: Guided closing macro. Runs the complete book-closing sequence — introduction, conclusion, arc audit, manuscript assembly. Supports resume: if interrupted, picks up from the last completed",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/finish",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-freeflow",
+    "name": "freeflow",
+    "description": "description: Use when the author is blocked, doesn't know where to start, or has ideas that aren't organized yet. The author speaks or writes freely — stream of consciousness, voice notes transcribed,",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/freeflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-gallery",
+    "name": "gallery",
+    "description": "description: Submit the book to the gallery on claudeghostwriter.com. Drafts the book entry with the author (title, genres, short description, links, cover), validates it against the site's rules, the",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/gallery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-graph",
+    "name": "graph",
+    "description": "description: The book graph — characters, organizations, objects, places, concepts, terms and events (card types depend on the genre preset), linked to each other and to the exact line of the chapter ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/graph",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-help",
+    "name": "help",
+    "description": "description: Quick reference for all available Ghost Writer commands. Shows every skill grouped by workflow phase, with a one-line description and usage example. Run any time you forget what's availab",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/help",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-integrate",
+    "name": "integrate",
+    "description": "description: Translate the author's responses to demolition into precise text modifications. Use AFTER demolish. Nothing is modified without the author's explicit approval. One integration at a time.",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/integrate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-longform-upgrade",
+    "name": "longform-upgrade",
+    "description": "description: Activates long-form mode for books with 10+ chapters. Restructures the project into parts, splits book-memory.md into per-part memory files, adds chapter summaries to existing files, and ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/longform-upgrade",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-manuscript-final",
+    "name": "manuscript-final",
+    "description": "description: Final manuscript audit and preparation. Run after introduction, all chapters, and conclusion are complete and integrated. Performs a full arc check, verifies all promises are kept, checks",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/manuscript-final",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-podcast",
+    "name": "podcast",
+    "description": "description: Turn the book into a narrated podcast — one episode per chapter. Picks and tunes the narrator voice with audio samples, adapts each chapter into a script written for the ear (author appro",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/podcast",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-proofread",
+    "name": "proofread",
+    "description": "description: Grammar and style check for a chapter or section. Finds grammatical errors, style inconsistencies, repeated words, rhythm problems, and forbidden phrases from the author's voice profile. ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/proofread",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-resume",
+    "name": "resume",
+    "description": "description: The one command to remember. Run this whenever you open the project and don't know where to start. Shows what you last did, what's waiting, and exactly what to do next — one clear recomme",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/resume",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-retune",
+    "name": "retune",
+    "description": "description: Use when the author reads a draft and says \"this doesn't sound like me.\" Takes free-form input from the author — how they would say it, a voice note transcribed, a rough rewrite, anything",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/retune",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-review",
+    "name": "review",
+    "description": "description: Full review macro. Runs demolition from all five reader personas in sequence — editor, target-reader, hostile-reader, domain-expert, out-of-target — then integrates all responses. Support",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-revise",
+    "name": "revise",
+    "description": "description: Editorial revision pass. Checks grammar and spelling, punctuation and writing rules from style-rules.md, event timeline, per-character details (age, appearance, names, relationships), and",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/revise",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-rules",
+    "name": "rules",
+    "description": "description: Manage the book's writing rules in style-rules.md — punctuation conventions and custom rules like \"never use a colon to introduce a subordinate clause\" or \"always use double quotes for th",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/rules",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-session-start",
+    "name": "session-start",
+    "description": "description: Run at the start of every writing session. Reads the full project state and acts as an editorial assistant briefing the author: where you left off, what's pending, what to work on today. ",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/session-start",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-setup-author",
+    "name": "setup-author",
+    "description": "description: First onboarding session. Interviews the author about themselves — their background, expertise, worldview, and relationship with the reader. Run this before setup-book and setup-voice. Po",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/setup-author",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-setup-book",
+    "name": "setup-book",
+    "description": "description: Second onboarding session. Brainstorms and defines the book — its central claim, structure, target reader, and purpose. Run after setup-author. Populates the book section of book.config.j",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/setup-book",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-setup-voice",
+    "name": "setup-voice",
+    "description": "description: Third onboarding session. Defines the author's tone of voice through guided interview AND analysis of writing samples they provide. Run after setup-author and setup-book. Populates author",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/setup-voice",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-site",
+    "name": "site",
+    "description": "description: Build the book's website (its footer carries the plugin's own promotion: a \"Written with Ghost Writer\" badge linking to claudeghostwriter.com, on by default, set badge to false in site.ya",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/site",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-start",
+    "name": "start",
+    "description": "description: Guided onboarding macro. Runs the complete setup sequence — author interview, book definition with genre preset, and voice fingerprint. Supports resume: if interrupted mid-onboarding, pic",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/start",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-status",
+    "name": "status",
+    "description": "description: Show the current state of the book project. Chapters completed, in draft, or not yet written. Suggests the next step. Use any time to get an overview of the project.",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-wizard",
+    "name": "wizard",
+    "description": "description: Project setup wizard for authors who don't know where to start. No configuration required. The author describes their idea in any form — a few sentences, a ramble, a vague feeling — and t",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/wizard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-write-closing",
+    "name": "write-closing",
+    "description": "description: Write the book's conclusion. Run after all chapters and the introduction are complete. The conclusion closes the arc opened by the introduction — it does not summarize, it lands. Reads th",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/write-closing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-write-opening",
+    "name": "write-opening",
+    "description": "description: Write the book's introduction or opening chapter. Run AFTER all other chapters are complete — not before. The introduction is written last because it can only make promises the book has a",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/write-opening",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1214251138-write",
+    "name": "write",
+    "description": "description: Generate a section of the book from the outline. Use AFTER ask-before-writing is complete and the author has confirmed the summary. Requires book.config.json and outline.md to exist in th",
+    "version": "1.0.0",
+    "author": "simonediroma",
+    "repository": "https://github.com/simonediroma/claude-ghost-writer",
+    "manifestPath": "skills/write",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214251138",
+      "marketplaceName": "claude-ghost-writer",
+      "hasSkillMd": true
+    }
+  }
+]

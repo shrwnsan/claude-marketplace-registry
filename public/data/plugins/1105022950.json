@@ -2,7 +2,7 @@
   {
     "id": "1105022950-claude-mods",
     "name": "claude-mods",
-    "description": "Expert agents, skills, commands, rules, hooks, and output styles for Claude Code - session continuity and modern CLI tooling",
+    "description": "Skills, rules, hooks, agents and output styles for Claude Code: test-gated landing for parallel agent work, framework knowledge with staleness verifiers, and security checks aimed at the agent itself",
     "version": "",
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
@@ -172,6 +172,23 @@
     }
   },
   {
+    "id": "1105022950-ca-trust-ops",
+    "name": "ca-trust-ops",
+    "description": "name: ca-trust-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/ca-trust-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-ci-cd-ops",
     "name": "ci-cd-ops",
     "description": "name: ci-cd-ops",
@@ -281,23 +298,6 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/color-ops",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1105022950",
-      "marketplaceName": "claude-mods",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1105022950-container-orchestration",
-    "name": "container-orchestration",
-    "description": "name: container-orchestration",
-    "version": "1.0.0",
-    "author": "0xDarkMatter",
-    "repository": "https://github.com/0xDarkMatter/claude-mods",
-    "manifestPath": "skills/container-orchestration",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -750,6 +750,23 @@
     }
   },
   {
+    "id": "1105022950-kubernetes-ops",
+    "name": "kubernetes-ops",
+    "description": "name: kubernetes-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/kubernetes-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-laravel-ops",
     "name": "laravel-ops",
     "description": "name: laravel-ops",
@@ -774,6 +791,23 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/leveldb-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1105022950-linear-ops",
+    "name": "linear-ops",
+    "description": "name: linear-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/linear-ops",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1481,6 +1515,23 @@
     }
   },
   {
+    "id": "1105022950-sandbox-ops",
+    "name": "sandbox-ops",
+    "description": "name: sandbox-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/sandbox-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-scaffold",
     "name": "scaffold",
     "description": "name: scaffold",
@@ -1532,6 +1583,23 @@
     }
   },
   {
+    "id": "1105022950-sentry-ops",
+    "name": "sentry-ops",
+    "description": "name: sentry-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/sentry-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-setperms",
     "name": "setperms",
     "description": "name: setperms",
@@ -1539,6 +1607,23 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/setperms",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1105022950-shadcn-ops",
+    "name": "shadcn-ops",
+    "description": "name: shadcn-ops",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/shadcn-ops",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1753,30 +1838,13 @@
     }
   },
   {
-    "id": "1105022950-testgen",
-    "name": "testgen",
-    "description": "name: testgen",
+    "id": "1105022950-test-engineering",
+    "name": "test-engineering",
+    "description": "name: test-engineering",
     "version": "1.0.0",
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
-    "manifestPath": "skills/testgen",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1105022950",
-      "marketplaceName": "claude-mods",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1105022950-testing-ops",
-    "name": "testing-ops",
-    "description": "name: testing-ops",
-    "version": "1.0.0",
-    "author": "0xDarkMatter",
-    "repository": "https://github.com/0xDarkMatter/claude-mods",
-    "manifestPath": "skills/testing-ops",
+    "manifestPath": "skills/test-engineering",
     "isValid": true,
     "errors": [],
     "warnings": [],

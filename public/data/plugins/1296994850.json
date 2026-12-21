@@ -1,0 +1,855 @@
+[
+  {
+    "id": "1296994850-agent-metrics",
+    "name": "agent-metrics",
+    "description": "Optional: token, cost and latency metrics per project, task and subagent via the standalone agent-meter CLI.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/agent-metrics",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-docs-and-quality",
+    "name": "docs-and-quality",
+    "description": "Documentation standards, test-driven development, and Karpathy guidelines.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/docs-and-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-git-workflow",
+    "name": "git-workflow",
+    "description": "Gitflow workflow branch safety and conventional pull request verification.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/git-workflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-multi-agent-ops",
+    "name": "multi-agent-ops",
+    "description": "Self-correcting loop engineering and automated codebase research.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/multi-agent-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-python-backend",
+    "name": "python-backend",
+    "description": "Production Python backend engineering skills: FastAPI, TDD, migrations, CI/CD, and performance.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/python-backend",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-senior-data-engineer",
+    "name": "senior-data-engineer",
+    "description": "Google Cloud data engineering subagent with BigQuery, Datastream, Dataform, and Pub/Sub MCP access.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/senior-data-engineer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-senior-dev",
+    "name": "senior-dev",
+    "description": "Senior Developer Orchestrator and specialized subagents for SDLC execution using TDD, clean code, and automated verification.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/senior-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-senior-dev-flutter",
+    "name": "senior-dev-flutter",
+    "description": "Senior Flutter orchestrator, architecture decisions, profiling, and release engineering.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/senior-dev-flutter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-shared-context",
+    "name": "shared-context",
+    "description": "Cross-agent working memory: captures and restores architecture decisions across AI sessions.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/shared-context",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-sql-query-optimizer",
+    "name": "sql-query-optimizer",
+    "description": "Diagnoses and rewrites slow BigQuery and relational SQL queries using real execution plans.",
+    "version": "",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "./plugins/claude/sql-query-optimizer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1296994850-adversarial-challenger",
+    "name": "adversarial-challenger",
+    "description": "name: adversarial-challenger",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/adversarial-challenger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-bigquery-query-optimization",
+    "name": "bigquery-query-optimization",
+    "description": "name: bigquery-query-optimization",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/bigquery-query-optimization",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-blackbox-tester",
+    "name": "blackbox-tester",
+    "description": "name: blackbox-tester",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/blackbox-tester",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-build-and-ci-gates",
+    "name": "build-and-ci-gates",
+    "description": "name: build-and-ci-gates",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/build-and-ci-gates",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-cdc-scd-patterns",
+    "name": "cdc-scd-patterns",
+    "description": "name: cdc-scd-patterns",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/cdc-scd-patterns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-code-critic",
+    "name": "code-critic",
+    "description": "name: code-critic",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/code-critic",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-code-implementer",
+    "name": "code-implementer",
+    "description": "name: code-implementer",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/code-implementer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-code-smells-expert",
+    "name": "code-smells-expert",
+    "description": "name: code-smells-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/code-smells-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-commit-expert",
+    "name": "commit-expert",
+    "description": "name: commit-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/commit-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-compliance-verifier",
+    "name": "compliance-verifier",
+    "description": "name: compliance-verifier",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/compliance-verifier",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-context-capture",
+    "name": "context-capture",
+    "description": "name: context-capture",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/context-capture",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-context-restore",
+    "name": "context-restore",
+    "description": "name: context-restore",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/context-restore",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-database-migration-expert",
+    "name": "database-migration-expert",
+    "description": "name: database-migration-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/database-migration-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-design-spec-expert",
+    "name": "design-spec-expert",
+    "description": "name: design-spec-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/design-spec-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-documentation-expert",
+    "name": "documentation-expert",
+    "description": "name: documentation-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/documentation-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-architecture-decisions",
+    "name": "flutter-architecture-decisions",
+    "description": "name: flutter-architecture-decisions",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-architecture-decisions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-performance-profiling",
+    "name": "flutter-performance-profiling",
+    "description": "name: flutter-performance-profiling",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-performance-profiling",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-release-engineering",
+    "name": "flutter-release-engineering",
+    "description": "name: flutter-release-engineering",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-release-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-review-checklist",
+    "name": "flutter-review-checklist",
+    "description": "name: flutter-review-checklist",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-review-checklist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-senior-orchestration",
+    "name": "flutter-senior-orchestration",
+    "description": "name: flutter-senior-orchestration",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-senior-orchestration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-test-strategy",
+    "name": "flutter-test-strategy",
+    "description": "name: flutter-test-strategy",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-test-strategy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-flutter-upgrade-migration",
+    "name": "flutter-upgrade-migration",
+    "description": "name: flutter-upgrade-migration",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/flutter-upgrade-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-gcp-data-engineering",
+    "name": "gcp-data-engineering",
+    "description": "name: gcp-data-engineering",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/gcp-data-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-guidelines-karpathy",
+    "name": "guidelines-karpathy",
+    "description": "name: guidelines-karpathy",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/guidelines-karpathy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-loop-engineering",
+    "name": "loop-engineering",
+    "description": "name: loop-engineering",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/loop-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-performance-scalability",
+    "name": "performance-scalability",
+    "description": "name: performance-scalability",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/performance-scalability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-product-analyst",
+    "name": "product-analyst",
+    "description": "name: product-analyst",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/product-analyst",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-pull-request-expert",
+    "name": "pull-request-expert",
+    "description": "name: pull-request-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/pull-request-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-python-expert",
+    "name": "python-expert",
+    "description": "name: python-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/python-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-qa-tester",
+    "name": "qa-tester",
+    "description": "name: qa-tester",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/qa-tester",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-refactoring-code-expert",
+    "name": "refactoring-code-expert",
+    "description": "name: refactoring-code-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/refactoring-code-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-repo-research",
+    "name": "repo-research",
+    "description": "name: repo-research",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/repo-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-security-audit",
+    "name": "security-audit",
+    "description": "name: security-audit",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/security-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-senior-architect-engineering",
+    "name": "senior-architect-engineering",
+    "description": "name: senior-architect-engineering",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/senior-architect-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-senior-dev-orchestrator",
+    "name": "senior-dev-orchestrator",
+    "description": "name: senior-dev-orchestrator",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/senior-dev-orchestrator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-sql-query-optimization",
+    "name": "sql-query-optimization",
+    "description": "name: sql-query-optimization",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/sql-query-optimization",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-test-driven-development",
+    "name": "test-driven-development",
+    "description": "name: test-driven-development",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/test-driven-development",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-testing-expert",
+    "name": "testing-expert",
+    "description": "name: testing-expert",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/testing-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1296994850-ui-ux-designer",
+    "name": "ui-ux-designer",
+    "description": "name: ui-ux-designer",
+    "version": "1.0.0",
+    "author": "jggomez",
+    "repository": "https://github.com/jggomez/expert-ai-developer-skills",
+    "manifestPath": "skills/ui-ux-designer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1296994850",
+      "marketplaceName": "expert-ai-developer-skills",
+      "hasSkillMd": true
+    }
+  }
+]

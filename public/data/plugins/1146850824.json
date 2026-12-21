@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1146850824-sparkbtcbot",
+    "name": "sparkbtcbot",
+    "description": "Give an AI agent its own Bitcoin wallet on Spark — and make it safe to leave running. Receive over Lightning or Spark, pay invoices and L402 paywalls, move BTKN tokens, buy gift cards and eSIMs at Bitrefill, Cryptorefills and nadanada under a quote-verified, confirm-before-buy policy. Security is the product: scrypt+AES seed encryption with a user-only reveal, wallet privacy on by default with optional read-only viewer keys, amount and fee caps, a signed daily spend budget, an outbound allowlist, per-invoice payment dedup, and a leaf-vault recovery bundle for unilateral exit — live-tested on mainnet, audited by Trail of Bits, and locked in with reply-graded evals for the moments real users hit (\"friend owes me $100\", \"how do I get my money out\", \"support wants my recovery words\").",
+    "version": "0.11.0",
+    "author": "Eric Chennells",
+    "repository": "https://github.com/echennells/sparkbtcbot",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1146850824",
+      "marketplaceName": "sparkbtcbot",
+      "skills": [
+        "./skills/sparkbtcbot"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,504 @@
+[
+  {
+    "id": "1226373865-repo-tidy",
+    "name": "repo-tidy",
+    "description": "Prepare branches and worktrees from the remote default branch; retain active or unverified work. Optional hooks and terminal integrations have separate setup. 安全准备任务分支与工作树，保留未证实合并的工作",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./repo-tidy"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-repo-map",
+    "name": "repo-map",
+    "description": "Local repository map: self-healing index of all local git repos; UserPromptSubmit hook injects path + read/write role whenever a repo name is mentioned. 本地仓库地图，提到仓库名自动注入路径",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./repo-map"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-git-push-guard",
+    "name": "git-push-guard",
+    "description": "Hook-only plugin: intercepts direct git push to master/main, asks for confirmation, per-repo allowlist (~/.claude/hooks/push-default-branch-allowlist.txt). 纯 hook：直推默认分支拦截",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-harness",
+    "name": "harness",
+    "description": "Minimal Harness Engineering: Inspector → Worker → Reviewer loop driven by a shared TODO.md, on demand or scheduled. 三角色 AI 自治改进循环",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./harness"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-do-something",
+    "name": "do-something",
+    "description": "Autonomously answer feedback, choose a task backed by real value evidence, finish and verify a durable outcome, or return NO-OP when nothing qualifies. MR mode requires separate value and execution verdicts before auto-merge. 自主推进项目，以真实价值和完成度为门，不为保持循环制造提交",
+    "version": "1.4.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./do-something"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-ci-review",
+    "name": "ci-review",
+    "description": "Install a CI-triggered LLM reviewer: every PR/MR gets an execution verdict; configured bot branches such as do/* also need a separate value verdict before deterministic auto-merge. Markdown behavior files are reviewed as code, and failed verdicts become red checks. CI 里的验证型代码审查机器人，机器人分支价值与执行双门禁",
+    "version": "1.2.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./ci-review"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-md2view",
+    "name": "md2view",
+    "description": "Refactor complex technical material into an offline, single-file interactive HTML technical brief with Martini Glass narrative, domain-native interactive calculations, lossless focus deck mode, and adversarial visual review. 复杂技术材料重构为高可读、可推演、可离线分享的单文件交互式 HTML 汇报页",
+    "version": "5.1.1",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./md2view"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-gpt-image2-prompt-director",
+    "name": "gpt-image2-prompt-director",
+    "description": "Turn a weak idea into a production-grade GPT image2 brief (avatars, sticker packs, infographics, covers, posters, product shots) with a built-in benchmark. GPT image2 提示词导演 + 评测门禁",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./gpt-image2-prompt-director"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-wechat-article-md-local",
+    "name": "wechat-article-md-local",
+    "description": "Save a WeChat Official Account (mp.weixin.qq.com) article as local Markdown with images downloaded. 公众号文章下载为本地 Markdown",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./wechat-article-md-local"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-x-article-download",
+    "name": "x-article-download",
+    "description": "Download a tweet, long-form X article or whole account to Markdown (text, images, videos, linked repos). X/Twitter 单条或整账号批量下载",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./x-article-download"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-xiaohongshu",
+    "name": "xiaohongshu",
+    "description": "小红书统一入口：多账号登录态管理、搜索、翻自己的收藏与收藏夹、单篇或批量图文/视频下载、口播转录、本地关键词召回，以及把文字/图文/视频存成平台草稿。内置签名源码，无独立 CLI/MCP/RAG 服务。",
+    "version": "3.4.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./xiaohongshu"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-doc-reader",
+    "name": "doc-reader",
+    "description": "Translate an English article/PDF into Chinese section by section, keep 100% of images, build a 3-column preview (original · translation · AI slides via local Codex imagegen). 英文技术文档/PDF 精准翻译 + 三栏预览",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./doc-reader"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-hkr-render",
+    "name": "hkr-render",
+    "description": "WeChat publishing pipeline: Markdown → styled HTML (7 themes) → cover image → draft box, multi-article; needs config.json with WeChat AppID/Secret. 公众号排版 → 封面 → 推送草稿箱",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./hkr-render"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-hook-test-kit",
+    "name": "hook-test-kit",
+    "description": "为 Claude Code hook 脚本生成行为矩阵测试骨架：scratch fixture、stdin 喂 JSON、EMPTY/!否定断言协议、bash 坑位预修，变异实验收尾。给 hook 补行为测试",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./hook-test-kit"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-model-guard",
+    "name": "model-guard",
+    "description": "Budget guard for expensive top-tier models (Fable/astra) in Claude Code and Codex: soft rule to delegate heavy work to cheap subagents, hard PreToolUse enforcement once plan quota crosses a time-decaying reserve. Hooks need install.sh. 贵模型预算闸：越过套餐保留线后强制分工",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./model-guard"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-scanned-book-ocr",
+    "name": "scanned-book-ocr",
+    "description": "扫描书 PDF 本地批量 OCR，输出页码可追溯的文本，含并发一致性基准、完整性校验和视觉抽检；支持 Apple Silicon macOS。",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./scanned-book-ocr"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-pdf-triptych",
+    "name": "pdf-triptych",
+    "description": "把标准、规范或长技术 PDF 整理成共用横轴和颜色的一页结构图：骨架、细节、例子，附渲染与视觉检查。",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./pdf-triptych"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-audio-inbox",
+    "name": "audio-inbox",
+    "description": "macOS folder inbox: drop m4a/wav/video files and launchd converts them to mp3 in the background; output can sit in a cloud-drive sync folder. 音频收件箱，自动转 mp3",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./audio-inbox"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-readme-craft",
+    "name": "readme-craft",
+    "description": "Write or review an evidence-based open-source README: clear value, verified quickstart, understandable mechanism, and progressive detail. 开源项目 README 写作与审查",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./readme-craft"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-launch-video",
+    "name": "launch-video",
+    "description": "Make a 30-second launch video for an open-source project: pain, mechanism, verified proof, install command. Proposes 3 of 29 visual styles with real-footage probes, then renders frame-exact HTML/three.js with style-matched, licence-free audio. 开源项目发布宣传视频",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./launch-video"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-model-prompt-audit",
+    "name": "model-prompt-audit",
+    "description": "Audit global agent configuration against the current official prompting guide of the model in use: fetch guides live, derive generational paradigm shifts, flag anti-patterns and unused patterns, apply only after approval. 用当前官方模型指引审计全局配置，先提案后改",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./model-prompt-audit"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-session-handoff",
+    "name": "session-handoff",
+    "description": "Carry a task across sessions in Claude Code and Codex: save a handoff file keyed by the repo's git origin (survives directory renames, one file per task), resume from it, and find lost sessions in both tools' logs with the exact resume command. 跨 session 交接与找回",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./session-handoff"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-x-post",
+    "name": "x-post",
+    "description": "Publish a tweet or thread with images to X using the login in the agent-chrome profile x-main; dry-run first, then --post. 用 agent-chrome 登录态发 X 帖子和线程",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./x-post"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1226373865-agent-chrome",
+    "name": "agent-chrome",
+    "description": "One launcher for logged-in automation Chrome: a profile per account, real Chrome on a fixed CDP port with up/down; agent-browser and Playwright attach instead of launching. 本机自动化 Chrome 统一启动器",
+    "version": "1.0.0",
+    "author": "hanzhangzzz",
+    "repository": "https://github.com/hanzhangzzz/agent-skills-zh",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1226373865",
+      "marketplaceName": "agent-skills-zh",
+      "skills": [
+        "./agent-chrome"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "853906820-audio-ui",
+    "name": "audio-ui",
+    "description": "Builds audio interfaces with audio/ui, in three skills: audio-ui picks, installs and wires the components, web-audio gets sound out without clicks and keeps live meters and playheads out of React state, and design styles the headless primitives into retro hardware, minimal or modern panels.",
+    "version": "",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "skills": [
+        "./audio-ui",
+        "./design",
+        "./web-audio"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "853906820-design",
+    "name": "design",
+    "description": "name: design",
+    "version": "1.0.0",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": "skills/design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "853906820-web-audio",
+    "name": "web-audio",
+    "description": "name: web-audio",
+    "version": "1.0.0",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": "skills/web-audio",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "853906820-add-registry-item",
+    "name": "add-registry-item",
+    "description": "name: add-registry-item",
+    "version": "1.0.0",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": ".claude/skills/add-registry-item",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "853906820-change-primitive",
+    "name": "change-primitive",
+    "description": "name: change-primitive",
+    "version": "1.0.0",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": ".claude/skills/change-primitive",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "853906820-film-component",
+    "name": "film-component",
+    "description": "name: film-component",
+    "version": "1.0.0",
+    "author": "ouestlabs",
+    "repository": "https://github.com/ouestlabs/audio-ui",
+    "manifestPath": ".claude/skills/film-component",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "853906820",
+      "marketplaceName": "audio-ui",
+      "hasSkillMd": true
+    }
+  }
+]

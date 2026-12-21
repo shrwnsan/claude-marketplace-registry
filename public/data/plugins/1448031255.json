@@ -1,0 +1,78 @@
+[
+  {
+    "id": "1448031255-arkad-tools",
+    "name": "arkad-tools",
+    "description": "Arkad internal tools through the OAuth-protected Arkad MCP Gateway: site checks, CRM lookups and a connection check. One connector, GitHub-org login, works in Claude Code, Cowork chat and scheduled tasks.",
+    "version": "",
+    "author": "arkad-consulting",
+    "repository": "https://github.com/arkad-consulting/arkad-marketplace-template",
+    "manifestPath": "./plugins/arkad-tools",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448031255",
+      "marketplaceName": "arkad-marketplace-template",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1448031255-arkad-documents",
+    "name": "arkad-documents",
+    "description": "Generate branded Arkad documents — starting with an internal memo — as print-ready A4 HTML from the templates shipped inside the plugin. No connector or secret.",
+    "version": "",
+    "author": "arkad-consulting",
+    "repository": "https://github.com/arkad-consulting/arkad-marketplace-template",
+    "manifestPath": "./plugins/arkad-documents",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448031255",
+      "marketplaceName": "arkad-marketplace-template",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1448031255-arkad-content",
+    "name": "arkad-content",
+    "description": "Write and check posts in the Arkad voice: a de-slop pass that removes AI phrasing and a pre-publish review with a small linter. The rules ship inside the plugin; no connector or secret.",
+    "version": "",
+    "author": "arkad-consulting",
+    "repository": "https://github.com/arkad-consulting/arkad-marketplace-template",
+    "manifestPath": "./plugins/arkad-content",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448031255",
+      "marketplaceName": "arkad-marketplace-template",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1448031255-arkad-dev",
+    "name": "arkad-dev",
+    "description": "Scaffold a new Arkad code project with the same governance as this repo — AGENTS.md, specs, ADRs, changelog — and create the GitHub repository. Claude Code only: it needs a local shell and git.",
+    "version": "",
+    "author": "arkad-consulting",
+    "repository": "https://github.com/arkad-consulting/arkad-marketplace-template",
+    "manifestPath": "./plugins/arkad-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448031255",
+      "marketplaceName": "arkad-marketplace-template",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

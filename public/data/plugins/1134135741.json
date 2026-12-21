@@ -2,7 +2,7 @@
   {
     "id": "1134135741-databricks",
     "name": "databricks",
-    "description": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration.",
+    "description": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration. On CLI v1.27.0+, the skills tag CLI requests with loaded skill names in the User-Agent, sent to your Databricks workspace or account and, for some auth types, the token provider. Opt out with DATABRICKS_CLI_DISABLE_TELEMETRY=1. Created jobs, dashboards, and other resources are tagged aidevkit_project.",
     "version": "",
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
@@ -21,23 +21,6 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
-    }
-  },
-  {
-    "id": "1134135741-databricks-agent-bricks",
-    "name": "databricks-agent-bricks",
-    "description": "name: databricks-agent-bricks",
-    "version": "1.0.0",
-    "author": "databricks",
-    "repository": "https://github.com/databricks/databricks-agent-skills",
-    "manifestPath": "skills/databricks-agent-bricks",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1134135741",
-      "marketplaceName": "databricks-agent-skills",
-      "hasSkillMd": true
     }
   },
   {
@@ -245,6 +228,23 @@
     }
   },
   {
+    "id": "1134135741-databricks-genie-agents-geospatial",
+    "name": "databricks-genie-agents-geospatial",
+    "description": "name: databricks-genie-agents-geospatial",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-genie-agents-geospatial",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1134135741-databricks-genie-agents",
     "name": "databricks-genie-agents",
     "description": "name: databricks-genie-agents",
@@ -252,6 +252,23 @@
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
     "manifestPath": "skills/databricks-genie-agents",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1134135741-databricks-genie-migrate",
+    "name": "databricks-genie-migrate",
+    "description": "name: databricks-genie-migrate",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-genie-migrate",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -281,7 +298,7 @@
   {
     "id": "1134135741-databricks-jobs",
     "name": "databricks-jobs",
-    "description": "name: databricks-jobs",
+    "description": "name: \"databricks-jobs\"",
     "version": "1.0.0",
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
@@ -303,6 +320,23 @@
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
     "manifestPath": "skills/databricks-lakebase",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1134135741-databricks-lakeflow-connect-saas",
+    "name": "databricks-lakeflow-connect-saas",
+    "description": "name: databricks-lakeflow-connect-saas",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-lakeflow-connect-saas",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -381,6 +415,23 @@
     }
   },
   {
+    "id": "1134135741-databricks-mlflow-tracing",
+    "name": "databricks-mlflow-tracing",
+    "description": "name: databricks-mlflow-tracing",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-mlflow-tracing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1134135741-databricks-model-serving",
     "name": "databricks-model-serving",
     "description": "name: databricks-model-serving",
@@ -400,7 +451,7 @@
   {
     "id": "1134135741-databricks-pipelines",
     "name": "databricks-pipelines",
-    "description": "name: databricks-pipelines",
+    "description": "name: \"databricks-pipelines\"",
     "version": "1.0.0",
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
@@ -422,6 +473,40 @@
     "author": "databricks",
     "repository": "https://github.com/databricks/databricks-agent-skills",
     "manifestPath": "skills/databricks-python-sdk",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1134135741-databricks-sandbox",
+    "name": "databricks-sandbox",
+    "description": "name: databricks-sandbox",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-sandbox",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1134135741",
+      "marketplaceName": "databricks-agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1134135741-databricks-serverless-migration-api",
+    "name": "databricks-serverless-migration-api",
+    "description": "name: databricks-serverless-migration-api",
+    "version": "1.0.0",
+    "author": "databricks",
+    "repository": "https://github.com/databricks/databricks-agent-skills",
+    "manifestPath": "skills/databricks-serverless-migration-api",
     "isValid": true,
     "errors": [],
     "warnings": [],

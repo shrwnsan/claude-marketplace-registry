@@ -1,21 +1,55 @@
 [
   {
-    "id": "1420138124-cloud-local-bridge",
-    "name": "cloud-local-bridge",
-    "description": "Let Claude Code on the web use your computer: hand browser, OAuth sign-in, desktop-app and local-file steps from a claude.ai/code session to a local Claude Desktop or Remote Control session, and get the result back. Also runs several related tasks in parallel sessions from one orchestrator.",
+    "id": "1420138124-molt",
+    "name": "molt",
+    "description": "Claude Code orchestration skills in a workflow kit that follows how its author works with Claude and where the community is heading. Today: an orchestrator that runs related tasks in parallel sessions, tracks them on a live plan board and keeps a private wiki so it can run for weeks. It also hands browser, desktop-app and local-file steps from a Claude Code on the web session to your computer. Formerly Cloud Local Bridge.",
     "version": "",
     "author": "ShiJianXi",
-    "repository": "https://github.com/ShiJianXi/cloud-local-bridge",
+    "repository": "https://github.com/ShiJianXi/molt",
     "manifestPath": "./",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1420138124",
-      "marketplaceName": "cloud-local-bridge",
+      "marketplaceName": "molt",
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1420138124-artifact-plan",
+    "name": "artifact-plan",
+    "description": "name: artifact-plan",
+    "version": "1.0.0",
+    "author": "ShiJianXi",
+    "repository": "https://github.com/ShiJianXi/molt",
+    "manifestPath": "skills/artifact-plan",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1420138124",
+      "marketplaceName": "molt",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1420138124-cloud-local-bridge",
+    "name": "cloud-local-bridge",
+    "description": "name: cloud-local-bridge",
+    "version": "1.0.0",
+    "author": "ShiJianXi",
+    "repository": "https://github.com/ShiJianXi/molt",
+    "manifestPath": "skills/cloud-local-bridge",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1420138124",
+      "marketplaceName": "molt",
+      "hasSkillMd": true
     }
   },
   {
@@ -24,14 +58,31 @@
     "description": "name: orchestrate",
     "version": "1.0.0",
     "author": "ShiJianXi",
-    "repository": "https://github.com/ShiJianXi/cloud-local-bridge",
+    "repository": "https://github.com/ShiJianXi/molt",
     "manifestPath": "skills/orchestrate",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1420138124",
-      "marketplaceName": "cloud-local-bridge",
+      "marketplaceName": "molt",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1420138124-orchestrator-wiki",
+    "name": "orchestrator-wiki",
+    "description": "name: orchestrator-wiki",
+    "version": "1.0.0",
+    "author": "ShiJianXi",
+    "repository": "https://github.com/ShiJianXi/molt",
+    "manifestPath": "skills/orchestrator-wiki",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1420138124",
+      "marketplaceName": "molt",
       "hasSkillMd": true
     }
   }

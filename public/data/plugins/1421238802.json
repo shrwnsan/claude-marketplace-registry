@@ -1,0 +1,500 @@
+[
+  {
+    "id": "1421238802-gongwen",
+    "name": "gongwen",
+    "description": "公文写作核心技能：总入口、单位画像、法定公文、综合文稿、讲话、党建材料、信息简报、会议纪要、上级文件转化、整改材料、标题、改稿、去 AI 味、去防御性写作、核稿、国标排版、数据与图表。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen",
+        "./skills/gongwen-profile",
+        "./skills/gongwen-draft",
+        "./skills/gongwen-report",
+        "./skills/gongwen-speech",
+        "./skills/gongwen-party",
+        "./skills/gongwen-brief",
+        "./skills/gongwen-minutes",
+        "./skills/gongwen-implement",
+        "./skills/gongwen-rectify",
+        "./skills/gongwen-title",
+        "./skills/gongwen-polish",
+        "./skills/gongwen-humanize",
+        "./skills/gongwen-direct",
+        "./skills/gongwen-review",
+        "./skills/gongwen-format",
+        "./skills/gongwen-data"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-grassroots",
+    "name": "gongwen-grassroots",
+    "description": "行业包·基层（乡镇、街道、社区）：政务信息、迎检汇报、居民通知、工作台账等专用文书。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-grassroots"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-hospital",
+    "name": "gongwen-hospital",
+    "description": "行业包·公立医院：等级评审与绩效考核自评、医疗质量分析、不良事件根因分析、科室述职等专用文书。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-hospital"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-university",
+    "name": "gongwen-university",
+    "description": "行业包·高校：审核评估自评、学科评估材料、项目申报形式审查、学院总结、辅导员工作材料等专用文书。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-university"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-k12",
+    "name": "gongwen-k12",
+    "description": "行业包·中小学：学期计划总结、督导自评、班主任工作、家长会讲话、学生评语等专用文书。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-k12"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-soe",
+    "name": "gongwen-soe",
+    "description": "行业包·国有企业：三重一大议题、董事会议案决议、经营分析、改革台账、ESG 报告等专用文书。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-soe"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-reply",
+    "name": "gongwen-reply",
+    "description": "专项包·机关办理答复：代表建议与政协提案答复、信访受理告知与处理意见、复查复核意见、政府信息公开答复、12345 工单与留言回复。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-reply"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-worksite",
+    "name": "gongwen-worksite",
+    "description": "专项包·国企一线安全：生产安全事故信息快报与续报、隐患排查治理台账与销号报告、安全检查通报，培训和班前会记录只给空白表。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-worksite"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-personnel",
+    "name": "gongwen-personnel",
+    "description": "专项包·组织人事外围：干部现实表现材料、先进事迹材料、年度考核总结与评语、任职前公示、公开招聘公告，考察材料只给结构卡。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-personnel"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-quntuan",
+    "name": "gongwen-quntuan",
+    "description": "专项包·群团（工会、团支部）：职代会筹备与提案答复、集体协商要约书、劳动竞赛方案、困难职工帮扶公示，团支部组织生活会、主题团日和团员教育评议。需先安装 gongwen。",
+    "version": "1.6.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "skills": [
+        "./skills/gongwen-quntuan"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1421238802-gongwen-brief",
+    "name": "gongwen-brief",
+    "description": "name: gongwen-brief",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-brief",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-data",
+    "name": "gongwen-data",
+    "description": "name: gongwen-data",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-data",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-direct",
+    "name": "gongwen-direct",
+    "description": "name: gongwen-direct",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-direct",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-draft",
+    "name": "gongwen-draft",
+    "description": "name: gongwen-draft",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-draft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-format",
+    "name": "gongwen-format",
+    "description": "name: gongwen-format",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-format",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-humanize",
+    "name": "gongwen-humanize",
+    "description": "name: gongwen-humanize",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-humanize",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-implement",
+    "name": "gongwen-implement",
+    "description": "name: gongwen-implement",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-implement",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-minutes",
+    "name": "gongwen-minutes",
+    "description": "name: gongwen-minutes",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-minutes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-party",
+    "name": "gongwen-party",
+    "description": "name: gongwen-party",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-party",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-polish",
+    "name": "gongwen-polish",
+    "description": "name: gongwen-polish",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-polish",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-profile",
+    "name": "gongwen-profile",
+    "description": "name: gongwen-profile",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-profile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-rectify",
+    "name": "gongwen-rectify",
+    "description": "name: gongwen-rectify",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-rectify",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-report",
+    "name": "gongwen-report",
+    "description": "name: gongwen-report",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-report",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-review",
+    "name": "gongwen-review",
+    "description": "name: gongwen-review",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-speech",
+    "name": "gongwen-speech",
+    "description": "name: gongwen-speech",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-speech",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1421238802-gongwen-title",
+    "name": "gongwen-title",
+    "description": "name: gongwen-title",
+    "version": "1.0.0",
+    "author": "duyunzhoudyz",
+    "repository": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+    "manifestPath": "skills/gongwen-title",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1421238802",
+      "marketplaceName": "dyz-gongwen-skills",
+      "hasSkillMd": true
+    }
+  }
+]

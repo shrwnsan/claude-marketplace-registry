@@ -25,13 +25,14 @@
   {
     "id": "1359040207-unknowns",
     "name": "unknowns",
-    "description": "Know your unknowns — an operating loop for the gap between the map (your plan) and the territory (the actual code and domain). Eleven skills: blind-spot investigation, domain primers, interviews, divergent prototypes, brainstorming, reference analysis, tweak-likelihood-ordered planning, deviation notes, buy-in docs and comprehension quizzes — plus two agents and two hooks.",
+    "description": "Know your unknowns — for the gap between your plan and reality, in any domain: what you don't know, what the AI doesn't, and what neither knows yet. One skill, unknowns, runs ten functions: blind-spot passes, field primers, interviews, divergent prototypes, brainstorming, reference read-backs, tweakable plans, a deviation log, buy-in docs and quizzes — plus two Claude Code agents. Call it by the word unknowns.",
     "version": "",
     "author": "ajitta",
     "repository": "https://github.com/ajitta/claude-plugins",
     "manifestPath": {
-      "source": "url",
-      "url": "https://github.com/ajitta/know-your-unknowns.git"
+      "source": "git-subdir",
+      "url": "https://github.com/ajitta/know-your-unknowns.git",
+      "path": "plugins/unknowns"
     },
     "isValid": true,
     "errors": [],
@@ -47,7 +48,7 @@
   {
     "id": "1359040207-dia",
     "name": "dia",
-    "description": "Seven reasoning-and-review skills: intent confirmation, Socratic elenchus and brainstorming, reductio ad absurdum, negative dialectics, single-pass refine and verification-gated iteration.",
+    "description": "Thirteen reasoning-and-review skills plus the dia router: goal confirmation (skopos), Socratic elenchus and inquiry (quaestio), reductio, internal critique, argument warrants, counterexamples, counterplans, a single review pass (emend), verification-gated rounds, adjudicating review reports, rules for text a model follows (regula), and deepening a request as a field's top practitioners would; a skill starts when the message begins with dia or its name.",
     "version": "",
     "author": "ajitta",
     "repository": "https://github.com/ajitta/claude-plugins",
@@ -55,6 +56,52 @@
       "source": "git-subdir",
       "url": "https://github.com/ajitta/dialectic-skills.git",
       "path": "plugins/dia"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1359040207",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1359040207-dia-panel",
+    "name": "dia-panel",
+    "description": "Claude Code only: two workflows. review-panel runs the four dia review lenses on one document in parallel and has dia-adjudicate judge their whole reports twice, in two orders; judge makes the same two judgments on reports written elsewhere. Installs dia with it.",
+    "version": "",
+    "author": "ajitta",
+    "repository": "https://github.com/ajitta/claude-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/ajitta/dialectic-skills.git",
+      "path": "companions/dia-panel"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1359040207",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1359040207-karpathy-regula",
+    "name": "karpathy-regula",
+    "description": "Karpathy's coding guidelines, revised with dia-regula, plus rules on a request's outcome and verified completion.",
+    "version": "",
+    "author": "ajitta",
+    "repository": "https://github.com/ajitta/claude-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/ajitta/karpathy-regula.git",
+      "path": "plugins/karpathy-regula"
     },
     "isValid": true,
     "errors": [],

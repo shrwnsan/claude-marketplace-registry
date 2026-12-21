@@ -3,7 +3,7 @@
     "id": "1153848836-wicked-garden",
     "name": "wicked-garden",
     "description": "Your coding agent already plans and swarms — Wicked Garden is the curated toolkit for what it can't: proof-not-claims gates, code links grep can't see, deterministic refactor, cross-session memory, multi-model second opinions (fallback seats labelled). Don't fight the harness; fill its gaps. The gate needs wicked-vault (a self-contained infra peer, installed directly) and re-derives through garden's built-in engine; estate/bus are opt-in layers (wicked-testing and wicked-brain are retired — QE ships in-catalog as the qe domain, memory lives in wicked-estate).",
-    "version": "12.58.0",
+    "version": "12.75.7",
     "author": "mikeparcewski",
     "repository": "https://github.com/mikeparcewski/wicked-garden",
     "manifestPath": "./",
@@ -87,6 +87,23 @@
     }
   },
   {
+    "id": "1153848836-apps",
+    "name": "apps",
+    "description": "name: wicked-garden-apps",
+    "version": "1.0.0",
+    "author": "mikeparcewski",
+    "repository": "https://github.com/mikeparcewski/wicked-garden",
+    "manifestPath": "skills/apps",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1153848836",
+      "marketplaceName": "wicked-garden",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1153848836-archetype",
     "name": "archetype",
     "description": "name: wicked-garden-archetype",
@@ -104,6 +121,23 @@
     }
   },
   {
+    "id": "1153848836-build-guide",
+    "name": "build-guide",
+    "description": "name: wicked-garden-build-guide",
+    "version": "1.0.0",
+    "author": "mikeparcewski",
+    "repository": "https://github.com/mikeparcewski/wicked-garden",
+    "manifestPath": "skills/build-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1153848836",
+      "marketplaceName": "wicked-garden",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1153848836-classify",
     "name": "classify",
     "description": "name: wicked-garden-classify",
@@ -111,6 +145,23 @@
     "author": "mikeparcewski",
     "repository": "https://github.com/mikeparcewski/wicked-garden",
     "manifestPath": "skills/classify",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1153848836",
+      "marketplaceName": "wicked-garden",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1153848836-codemod-first",
+    "name": "codemod-first",
+    "description": "name: wicked-garden-codemod-first",
+    "version": "1.0.0",
+    "author": "mikeparcewski",
+    "repository": "https://github.com/mikeparcewski/wicked-garden",
+    "manifestPath": "skills/codemod-first",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -196,57 +247,6 @@
     "author": "mikeparcewski",
     "repository": "https://github.com/mikeparcewski/wicked-garden",
     "manifestPath": "skills/demo",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1153848836",
-      "marketplaceName": "wicked-garden",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1153848836-domain-coverage",
-    "name": "domain-coverage",
-    "description": "name: wicked-garden-domain-coverage",
-    "version": "1.0.0",
-    "author": "mikeparcewski",
-    "repository": "https://github.com/mikeparcewski/wicked-garden",
-    "manifestPath": "skills/domain-coverage",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1153848836",
-      "marketplaceName": "wicked-garden",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1153848836-domain-extractor",
-    "name": "domain-extractor",
-    "description": "name: wicked-garden-domain-extractor",
-    "version": "1.0.0",
-    "author": "mikeparcewski",
-    "repository": "https://github.com/mikeparcewski/wicked-garden",
-    "manifestPath": "skills/domain-extractor",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1153848836",
-      "marketplaceName": "wicked-garden",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1153848836-domain-modeler",
-    "name": "domain-modeler",
-    "description": "name: wicked-garden-domain-modeler",
-    "version": "1.0.0",
-    "author": "mikeparcewski",
-    "repository": "https://github.com/mikeparcewski/wicked-garden",
-    "manifestPath": "skills/domain-modeler",
     "isValid": true,
     "errors": [],
     "warnings": [],

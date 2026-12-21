@@ -1,16 +1,41 @@
 [
   {
+    "id": "1367135610-fidelis",
+    "name": "fidelis",
+    "description": "Recall prior decisions from a local Fidelis service with four read-only MCP tools and a memory workflow skill. Requires uvx and a running service. The skill also describes separate HTTP writes.",
+    "version": "0.2.2",
+    "author": "hermes-labs-ai",
+    "repository": "https://github.com/hermes-labs-ai/plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/hermes-labs-ai/fidelis.git",
+      "ref": "v0.2.2",
+      "sha": "fec272d4cd163fc722cb0545d505bd5d7895edf5",
+      "path": "claude-plugin"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367135610",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1367135610-hermes-blind",
     "name": "hermes-blind",
     "description": "Local recovery anchors for Claude Code and Codex sessions, plus evidence-gated evaluation prompts.",
-    "version": "0.3.0",
+    "version": "0.4.1",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "git-subdir",
       "url": "https://github.com/hermes-labs-ai/hermes-blind.git",
-      "ref": "main",
-      "sha": "fe351480cc6dda8933154eaaa2986dd73d390075",
+      "ref": "v0.4.1",
+      "sha": "f5225c9d4645e6d51ae90d54667fcaf04646ada6",
       "path": "claude-plugin"
     },
     "isValid": true,
@@ -28,14 +53,14 @@
     "id": "1367135610-lintlang",
     "name": "lintlang",
     "description": "Runs the released LintLang CLI on demand as a portable audit skill, with a separate automatic post-edit hook for Claude Code.",
-    "version": "0.8.2",
+    "version": "0.10.0",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "git-subdir",
       "url": "https://github.com/hermes-labs-ai/lintlang.git",
-      "ref": "v0.8.2",
-      "sha": "6115fb5b86611b81e18144a9d9ec7111b68978f5",
+      "ref": "v0.10.0",
+      "sha": "cdc8a88c1fb212a5384728ab0a2f5e4ca74107c9",
       "path": "integrations/claude-code"
     },
     "isValid": true,
@@ -53,14 +78,14 @@
     "id": "1367135610-rule-audit",
     "name": "rule-audit",
     "description": "On-demand static analysis of AI system prompts for contradictions, coverage gaps, priority ambiguities, and meta-paradoxes.",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/rule-audit.git",
-      "ref": "main",
-      "sha": "bd5ef9e6ca8666756592a9350f4c4335a1174e67"
+      "ref": "v0.5.0",
+      "sha": "015a25f678ed6daf10de289732a166085e78b29d"
     },
     "isValid": true,
     "errors": [],
@@ -76,7 +101,7 @@
   {
     "id": "1367135610-hermeneutic-gate",
     "name": "hermeneutic-gate",
-    "description": "Legacy advisory Stop-hook bundle for the fixed English gate, with Claude Stop compatibility certified in v0.1.7.",
+    "description": "Legacy advisory Claude Stop hook with historical v0.1.7 evidence. Warning delivery in current Claude Code is unsupported. Use the explicit Hermeneutic CLI.",
     "version": "0.1.7",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
@@ -101,15 +126,15 @@
   {
     "id": "1367135610-little-canary",
     "name": "little-canary",
-    "description": "Screens inbound prompts through a local Little Canary service before the host sends them to the main model.",
-    "version": "0.4.0",
+    "description": "Screens submitted prompts in Claude Code through a separately installed local Little Canary service.",
+    "version": "0.6.0",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "git-subdir",
       "url": "https://github.com/hermes-labs-ai/little-canary.git",
-      "ref": "v0.4.0",
-      "sha": "61855a940a66fb8319742756c3ff72c720a89160",
+      "ref": "v0.6.0",
+      "sha": "27b18d8453f4f169c31c4cee7a4342b2ec506d3a",
       "path": "plugins/claude-code"
     },
     "isValid": true,
@@ -127,14 +152,14 @@
     "id": "1367135610-claude-trash-guard",
     "name": "claude-trash-guard",
     "description": "Blocks permanent-delete shell commands and redirects the agent to a recoverable trash workflow.",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "git-subdir",
       "url": "https://github.com/hermes-labs-ai/agent-trash-guard.git",
-      "ref": "main",
-      "sha": "284b128add086cdfadd0e4a19919da4b75253eb6",
+      "ref": "v0.1.4",
+      "sha": "e0c62aeca4bdf085970b1c1ce720335ecb02ab92",
       "path": "integrations/claude"
     },
     "isValid": true,
@@ -177,14 +202,14 @@
     "id": "1367135610-hermes-jailbench",
     "name": "hermes-jailbench",
     "description": "Jailbreak regression benchmark for LLM endpoints with repeatable known-pattern attacks and deterministic scoring.",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/hermes-jailbench.git",
-      "ref": "main",
-      "sha": "ec933be5e4c9f8c07caa0c9f19b45a925067d655"
+      "ref": "v0.2.2",
+      "sha": "8d48e34275feb4b862498581a9f867bed5e92d0a"
     },
     "isValid": true,
     "errors": [],
@@ -201,14 +226,14 @@
     "id": "1367135610-agent-kickstart",
     "name": "agent-kickstart",
     "description": "Guided, project-local first experience that helps beginners start making something real.",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/agent-kickstart.git",
-      "ref": "main",
-      "sha": "ad44e09f619ae180c87c016ed89fb487285a07db"
+      "ref": "v0.3.1",
+      "sha": "9c68503a311ddd4c57c083178fc824e2d35c15ca"
     },
     "isValid": true,
     "errors": [],
@@ -225,14 +250,14 @@
     "id": "1367135610-intent-verify",
     "name": "intent-verify",
     "description": "Maps markdown acceptance items to explicit implementation evidence for advisory spec-drift checks.",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/intent-verify.git",
-      "ref": "main",
-      "sha": "df29c2e1f2e400fdec0ad515332884a8c821bd15"
+      "ref": "v0.2.1",
+      "sha": "7b7ff7687f0d9b51f17a59ff54c758d0d93e14a5"
     },
     "isValid": true,
     "errors": [],
@@ -249,14 +274,14 @@
     "id": "1367135610-quick-gate-python",
     "name": "quick-gate-python",
     "description": "Runs the deterministic pygate Python quality gate and reads its gate-result/v1 verdict.",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/quick-gate-python.git",
-      "ref": "main",
-      "sha": "2e2be2574a17b23870c9122d18b06e56a6a8434a"
+      "ref": "v0.3.2",
+      "sha": "be8449b8327c33982a86345a0cf68467b6a5f56a"
     },
     "isValid": true,
     "errors": [],
@@ -273,14 +298,14 @@
     "id": "1367135610-quick-gate-js",
     "name": "quick-gate-js",
     "description": "Runs the released quick-gate JavaScript and TypeScript quality gate and reads its gate-result/v1 verdict.",
-    "version": "0.3.0",
+    "version": "0.3.2",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/quick-gate-js.git",
-      "ref": "main",
-      "sha": "9d96cd9eb2506a7c3104d730b99d4f58d635a417"
+      "ref": "v0.3.2",
+      "sha": "40eb7e568d392f4b1e26ac9a26bffe19eb9dd95f"
     },
     "isValid": true,
     "errors": [],
@@ -321,15 +346,40 @@
   {
     "id": "1367135610-supersearch",
     "name": "supersearch",
-    "description": "Collects bounded public search evidence with a source-explicit supersearch.search.v1 receipt; returns evidence, not answers.",
-    "version": "0.11.0",
+    "description": "Search public web, code, community, and research sources. Batch several queries under one deadline and inspect which providers returned each URL.",
+    "version": "0.13.2",
     "author": "hermes-labs-ai",
     "repository": "https://github.com/hermes-labs-ai/plugins",
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/hermes-labs-ai/supersearch.git",
+      "ref": "v0.13.2",
+      "sha": "7a9020f6eba331268cc8d13053b62240bd6a91f3"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367135610",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367135610-evidence-review",
+    "name": "evidence-review",
+    "description": "Check evaluation coverage and pass rate bounds, prepare a brief, and find a Diagnosis or Engineering scope with the read-only Hermes Labs Evidence Review MCP.",
+    "version": "1.2.0",
+    "author": "hermes-labs-ai",
+    "repository": "https://github.com/hermes-labs-ai/plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/hermes-labs-ai/.github.git",
       "ref": "main",
-      "sha": "475645868b6c4e00f82dde04f2b9d6cf125d19b6"
+      "sha": "a0ee6de2f4e8fecee7127b195fe2dbd4541851c3",
+      "path": "plugins/evidence-review"
     },
     "isValid": true,
     "errors": [],

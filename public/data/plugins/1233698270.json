@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1233698270-slm-agent",
+    "name": "slm-agent",
+    "description": "Scans your codebase for AI API calls and generates a migration plan showing exactly where and how to replace expensive LLM calls with task-specific ScaleDown models (toolcall, classify, extract, summarize, compress) — up to 95% cheaper, then optimizes your ScaleDown prompts against your own data. No data from your codebase is ever sent to ScaleDown servers.",
+    "version": "0.2.0",
+    "author": "ScaleDown",
+    "repository": "https://github.com/scaledown-team/SLM_Agent",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/scaledown-team/SLM_Agent.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1233698270",
+      "marketplaceName": "SLM_Agent",
+      "skills": [
+        "./skills/evaluate",
+        "./skills/optimize"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1233698270-evaluate",
+    "name": "evaluate",
+    "description": "name: evaluate",
+    "version": "1.0.0",
+    "author": "ScaleDown",
+    "repository": "https://github.com/scaledown-team/SLM_Agent",
+    "manifestPath": "skills/evaluate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1233698270",
+      "marketplaceName": "SLM_Agent",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1233698270-optimize",
+    "name": "optimize",
+    "description": "name: optimize",
+    "version": "1.0.0",
+    "author": "ScaleDown",
+    "repository": "https://github.com/scaledown-team/SLM_Agent",
+    "manifestPath": "skills/optimize",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1233698270",
+      "marketplaceName": "SLM_Agent",
+      "hasSkillMd": true
+    }
+  }
+]

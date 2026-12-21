@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1388508568-sampo",
+    "name": "sampo",
+    "description": "Plans, sequences, tracks and verifies work from terse prompts: evidence-gated briefs, focus lock, exact resume, a bypass-mode guard, drive mode and memory hygiene.",
+    "version": "1.2.51",
+    "author": "ChaseSunstrom",
+    "repository": "https://github.com/ChaseSunstrom/sampo",
+    "manifestPath": "./plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1388508568",
+      "marketplaceName": "sampo",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1388508568-sampo-ui",
+    "name": "sampo-ui",
+    "description": "Sampo inside Claude Code (mods): one docked panel that fits the screen and never jumps (what needs you, the task with its stage rail and progress, what runs now, live charts of the session, the queue), a band above the prompt when it's closed, toasts and one-press approve/next/drive/inbox actions. Needs a Claude Code build with function-hook plugins.",
+    "version": "0.20.0",
+    "author": "ChaseSunstrom",
+    "repository": "https://github.com/ChaseSunstrom/sampo",
+    "manifestPath": "./mods/sampo-ui",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1388508568",
+      "marketplaceName": "sampo",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1388508568-sampo-design",
+    "name": "sampo-design",
+    "description": "Sampo's design skills on their own (ui-design, directions, design-extract), for an install without the sampo plugin, which already has them: don't enable both. Their commands run fm (Sampo's install script sets it up).",
+    "version": "1.2.51",
+    "author": "ChaseSunstrom",
+    "repository": "https://github.com/ChaseSunstrom/sampo",
+    "manifestPath": "./plugins/foreman-design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1388508568",
+      "marketplaceName": "sampo",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "1478775943-bash-guard",
+    "name": "bash-guard",
+    "description": "PreToolUse hook that blocks destructive shell commands (rm -rf /, force-push to main, curl | sh, disk writes) with per-project extra rules.",
+    "version": "",
+    "author": "Ralpberry-Labs",
+    "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+    "manifestPath": "./plugins/bash-guard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478775943",
+      "marketplaceName": "claude-plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478775943-commit-craft",
+    "name": "commit-craft",
+    "description": "Skills for Conventional Commits messages and pull request descriptions written from the real diff.",
+    "version": "",
+    "author": "Ralpberry-Labs",
+    "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+    "manifestPath": "./plugins/commit-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478775943",
+      "marketplaceName": "claude-plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478775943-work-log",
+    "name": "work-log",
+    "description": "Keeps a private per-project log of what Claude finished each turn, and a /work-log:standup skill that turns it into a standup update.",
+    "version": "",
+    "author": "Ralpberry-Labs",
+    "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+    "manifestPath": "./plugins/work-log",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478775943",
+      "marketplaceName": "claude-plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478775943-test-gate",
+    "name": "test-gate",
+    "description": "Stop hook that runs your tests before Claude ends a turn and sends failures back, plus a read-only test-fixer subagent.",
+    "version": "",
+    "author": "Ralpberry-Labs",
+    "repository": "https://github.com/Ralpberry-Labs/claude-plugins-marketplace",
+    "manifestPath": "./plugins/test-gate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478775943",
+      "marketplaceName": "claude-plugins-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

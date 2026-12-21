@@ -21,7 +21,7 @@
   {
     "id": "1294647625-interview",
     "name": "interview",
-    "description": "Harness-agnostic interview engine (socratic, adversarial, divergent, teachback, rapid presets) for grilling plans, specs, and ideas before they're acted on.",
+    "description": "Harness-agnostic interview engine for grilling plans, specs, and ideas before they're acted on. Run it with a preset (preset: spec-grill, wayfind-probe, capture-intake, ...) or as a bare grill (/grill); socratic, adversarial, rapid, teachback and divergent are the style playbooks a preset selects, not preset names. A preset's pacing (one or frontier) sets one question or one frontier round per turn.",
     "version": "",
     "author": "Truncuso",
     "repository": "https://github.com/Truncuso/cogwright",
@@ -29,8 +29,8 @@
       "source": "git-subdir",
       "url": "https://github.com/Truncuso/elicitforge.git",
       "path": "adapters/claude-code",
-      "ref": "v1.2.0",
-      "sha": "5673955567aec7ed35d9d4faab6dffcaefc5701c"
+      "ref": "v1.3.0",
+      "sha": "10e6fea6334b5b6ebc1bf72865ad145248f45b67"
     },
     "isValid": true,
     "errors": [],

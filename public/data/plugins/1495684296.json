@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1495684296-unisafe-insight",
+    "name": "unisafe-insight",
+    "description": "Read-only data on Envelop unisafe Uniswap v4 LP managers: which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
+    "version": "",
+    "author": "Envelop",
+    "repository": "https://github.com/dao-envelop/claude-plugins",
+    "manifestPath": {
+      "source": "github",
+      "repo": "dao-envelop/unisafe-plugin"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1495684296",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1495684296-unisafe",
+    "name": "unisafe",
+    "description": "Operate Envelop unisafe Uniswap v4 LP managers from your agent: the envelop-mcp-lp skill, the hosted server (history, operators, pool ranking, move suggestions, Think Tank, the cloud executor) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest). The operator can never withdraw funds.",
+    "version": "",
+    "author": "Envelop",
+    "repository": "https://github.com/dao-envelop/claude-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://gitlab.com/envelop/protocol-v2/stablelp-ui.git",
+      "path": "mcp/plugin",
+      "ref": "master"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1495684296",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

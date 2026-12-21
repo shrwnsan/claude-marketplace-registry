@@ -1,0 +1,928 @@
+[
+  {
+    "id": "1223003840-regdata-workflows",
+    "name": "regdata-workflows",
+    "description": "Compliance and research workflows over official business registries - insolvency and credit-risk, KYC/AML and KYB with Central and Eastern European depth, property, compliance audits and B2B lead-gen. Includes the getregdata MCP server: one tool per registry, plus a one-call Poland KYB verdict.",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "skills": [
+        "./skills/regdata",
+        "./skills/regdata-kyc-aml",
+        "./skills/regdata-credit-risk",
+        "./skills/regdata-property",
+        "./skills/regdata-compliance",
+        "./skills/regdata-lead-gen",
+        "./skills/ksiegi-wieczyste"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223003840-regdata-company-lookup",
+    "name": "regdata-company-lookup",
+    "description": "Free company lookups straight from official public registry APIs, plus global LEI resolution - no Apify token and no per-result cost. Resolve and verify a company by name or national identifier.",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "skills": [
+        "./skills/companies-house-uk",
+        "./skills/sec-edgar-us",
+        "./skills/czech-company-registry",
+        "./skills/poland-company-registry",
+        "./skills/norway-company-registry",
+        "./skills/france-company-lookup",
+        "./skills/switzerland-zefix",
+        "./skills/denmark-cvr",
+        "./skills/finland-company-registry",
+        "./skills/ireland-cro",
+        "./skills/greece-gemi",
+        "./skills/croatia-sudreg",
+        "./skills/latvia-company-registry",
+        "./skills/lithuania-company-registry",
+        "./skills/romania-company-registry",
+        "./skills/israel-companies-registry",
+        "./skills/brazil-cnpj",
+        "./skills/mexico-denue",
+        "./skills/peru-ruc",
+        "./skills/costa-rica-hacienda",
+        "./skills/dominican-republic-rnc",
+        "./skills/south-korea-dart",
+        "./skills/japan-company-registry",
+        "./skills/australia-abn-lookup",
+        "./skills/new-zealand-nzbn",
+        "./skills/singapore-acra",
+        "./skills/thailand-dbd",
+        "./skills/hong-kong-companies",
+        "./skills/vietnam-business",
+        "./skills/gleif-lei-lookup"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223003840-regdata-due-diligence",
+    "name": "regdata-due-diligence",
+    "description": "Enhanced due-diligence screening from official sources - sanctions and PEP lists, US federal debarment, US litigation, offshore-leaks red flags, EU VAT/EORI validation and EU lobbying disclosure. All free public APIs.",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "skills": [
+        "./skills/sanctions-pep-screening",
+        "./skills/sam-gov-exclusions",
+        "./skills/us-court-records",
+        "./skills/icij-offshore-leaks",
+        "./skills/vies-vat-validation",
+        "./skills/eu-transparency-register"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223003840-regdata-procurement",
+    "name": "regdata-procurement",
+    "description": "Public funding and procurement research - EU tenders (TED), US federal awards, World Bank contracts and EU grant recipients. Doubles as a due-diligence signal and a B2B lead source. All free public APIs.",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "skills": [
+        "./skills/eu-ted-procurement",
+        "./skills/us-federal-awards",
+        "./skills/world-bank-contracts",
+        "./skills/eu-financial-transparency"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223003840-australia-abn-lookup",
+    "name": "australia-abn-lookup",
+    "description": "name: australia-abn-lookup",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/australia-abn-lookup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-brazil-cnpj",
+    "name": "brazil-cnpj",
+    "description": "name: brazil-cnpj",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/brazil-cnpj",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-companies-house-uk",
+    "name": "companies-house-uk",
+    "description": "name: companies-house-uk",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/companies-house-uk",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-costa-rica-hacienda",
+    "name": "costa-rica-hacienda",
+    "description": "name: costa-rica-hacienda",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/costa-rica-hacienda",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-croatia-sudreg",
+    "name": "croatia-sudreg",
+    "description": "name: croatia-sudreg",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/croatia-sudreg",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-czech-company-registry",
+    "name": "czech-company-registry",
+    "description": "name: czech-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/czech-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-denmark-cvr",
+    "name": "denmark-cvr",
+    "description": "name: denmark-cvr",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/denmark-cvr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-dominican-republic-rnc",
+    "name": "dominican-republic-rnc",
+    "description": "name: dominican-republic-rnc",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/dominican-republic-rnc",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-eu-financial-transparency",
+    "name": "eu-financial-transparency",
+    "description": "name: eu-financial-transparency",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/eu-financial-transparency",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-eu-ted-procurement",
+    "name": "eu-ted-procurement",
+    "description": "name: eu-ted-procurement",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/eu-ted-procurement",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-eu-transparency-register",
+    "name": "eu-transparency-register",
+    "description": "name: eu-transparency-register",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/eu-transparency-register",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-finland-company-registry",
+    "name": "finland-company-registry",
+    "description": "name: finland-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/finland-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-france-company-lookup",
+    "name": "france-company-lookup",
+    "description": "name: france-company-lookup",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/france-company-lookup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-gleif-lei-lookup",
+    "name": "gleif-lei-lookup",
+    "description": "name: gleif-lei-lookup",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/gleif-lei-lookup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-greece-gemi",
+    "name": "greece-gemi",
+    "description": "name: greece-gemi",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/greece-gemi",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-hong-kong-companies",
+    "name": "hong-kong-companies",
+    "description": "name: hong-kong-companies",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/hong-kong-companies",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-icij-offshore-leaks",
+    "name": "icij-offshore-leaks",
+    "description": "name: icij-offshore-leaks",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/icij-offshore-leaks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-ireland-cro",
+    "name": "ireland-cro",
+    "description": "name: ireland-cro",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/ireland-cro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-israel-companies-registry",
+    "name": "israel-companies-registry",
+    "description": "name: israel-companies-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/israel-companies-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-japan-company-registry",
+    "name": "japan-company-registry",
+    "description": "name: japan-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/japan-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-ksiegi-wieczyste",
+    "name": "ksiegi-wieczyste",
+    "description": "name: ksiegi-wieczyste",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/ksiegi-wieczyste",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-latvia-company-registry",
+    "name": "latvia-company-registry",
+    "description": "name: latvia-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/latvia-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-lithuania-company-registry",
+    "name": "lithuania-company-registry",
+    "description": "name: lithuania-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/lithuania-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-mexico-denue",
+    "name": "mexico-denue",
+    "description": "name: mexico-denue",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/mexico-denue",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-new-zealand-nzbn",
+    "name": "new-zealand-nzbn",
+    "description": "name: new-zealand-nzbn",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/new-zealand-nzbn",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-norway-company-registry",
+    "name": "norway-company-registry",
+    "description": "name: norway-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/norway-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-peru-ruc",
+    "name": "peru-ruc",
+    "description": "name: peru-ruc",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/peru-ruc",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-poland-company-registry",
+    "name": "poland-company-registry",
+    "description": "name: poland-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/poland-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata-compliance",
+    "name": "regdata-compliance",
+    "description": "name: regdata-compliance",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata-compliance",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata-credit-risk",
+    "name": "regdata-credit-risk",
+    "description": "name: regdata-credit-risk",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata-credit-risk",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata-kyc-aml",
+    "name": "regdata-kyc-aml",
+    "description": "name: regdata-kyc-aml",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata-kyc-aml",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata-lead-gen",
+    "name": "regdata-lead-gen",
+    "description": "name: regdata-lead-gen",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata-lead-gen",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata-property",
+    "name": "regdata-property",
+    "description": "name: regdata-property",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata-property",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-regdata",
+    "name": "regdata",
+    "description": "name: regdata",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/regdata",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-romania-company-registry",
+    "name": "romania-company-registry",
+    "description": "name: romania-company-registry",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/romania-company-registry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-sam-gov-exclusions",
+    "name": "sam-gov-exclusions",
+    "description": "name: sam-gov-exclusions",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/sam-gov-exclusions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-sanctions-pep-screening",
+    "name": "sanctions-pep-screening",
+    "description": "name: sanctions-pep-screening",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/sanctions-pep-screening",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-sec-edgar-us",
+    "name": "sec-edgar-us",
+    "description": "name: sec-edgar-us",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/sec-edgar-us",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-singapore-acra",
+    "name": "singapore-acra",
+    "description": "name: singapore-acra",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/singapore-acra",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-south-korea-dart",
+    "name": "south-korea-dart",
+    "description": "name: south-korea-dart",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/south-korea-dart",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-switzerland-zefix",
+    "name": "switzerland-zefix",
+    "description": "name: switzerland-zefix",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/switzerland-zefix",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-thailand-dbd",
+    "name": "thailand-dbd",
+    "description": "name: thailand-dbd",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/thailand-dbd",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-us-court-records",
+    "name": "us-court-records",
+    "description": "name: us-court-records",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/us-court-records",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-us-federal-awards",
+    "name": "us-federal-awards",
+    "description": "name: us-federal-awards",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/us-federal-awards",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-vies-vat-validation",
+    "name": "vies-vat-validation",
+    "description": "name: vies-vat-validation",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/vies-vat-validation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-vietnam-business",
+    "name": "vietnam-business",
+    "description": "name: vietnam-business",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/vietnam-business",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223003840-world-bank-contracts",
+    "name": "world-bank-contracts",
+    "description": "name: world-bank-contracts",
+    "version": "1.0.0",
+    "author": "Nolpak14",
+    "repository": "https://github.com/Nolpak14/getregdata",
+    "manifestPath": "skills/world-bank-contracts",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223003840",
+      "marketplaceName": "getregdata",
+      "hasSkillMd": true
+    }
+  }
+]

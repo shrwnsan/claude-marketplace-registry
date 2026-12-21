@@ -2,11 +2,11 @@
   {
     "id": "1423802373-session-activity",
     "name": "session-activity",
-    "description": "Chips above the prompt for the skills, agents, MCP servers, permissions, hooks and rules that activated this session",
+    "description": "Chips above the prompt for each skill, subagent, MCP server, permission decision, hook and rule that activated this session. Press one to see why.",
     "version": "",
     "author": "tinesoft",
     "repository": "https://github.com/tinesoft/claude-mods",
-    "manifestPath": "session-activity",
+    "manifestPath": "./mods/session-activity",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -16,6 +16,59 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1423802373-craftory",
+    "name": "craftory",
+    "description": "An SDLC framework, built on top of Matt Pocock's skills, as a mod. A phase rail above the prompt takes a feature from idea to merged PR (Align, Spec, Tickets, Build, Review, Ship, Retro).",
+    "version": "",
+    "author": "tinesoft",
+    "repository": "https://github.com/tinesoft/claude-mods",
+    "manifestPath": "./mods/craftory",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1423802373",
+      "marketplaceName": "claude-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1423802373-land-pr",
+    "name": "land-pr",
+    "description": "name: land-pr",
+    "version": "1.0.0",
+    "author": "tinesoft",
+    "repository": "https://github.com/tinesoft/claude-mods",
+    "manifestPath": ".claude/skills/land-pr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1423802373",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1423802373-screen-recording",
+    "name": "screen-recording",
+    "description": "name: screen-recording",
+    "version": "1.0.0",
+    "author": "tinesoft",
+    "repository": "https://github.com/tinesoft/claude-mods",
+    "manifestPath": ".claude/skills/screen-recording",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1423802373",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
     }
   }
 ]

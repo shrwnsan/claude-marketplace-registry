@@ -21,8 +21,8 @@
   {
     "id": "1190834387-typesafe-jev",
     "name": "typesafe-jev",
-    "description": "Ask Jev for typed judgments with calibrated probabilities instead of parsing prose, through TypeSafe directly or OpenRouter's Decisions API. Adds one MCP tool, evaluate, and two skills. The evaluate binary installs separately, and a TypeSafe or OpenRouter key is optional.",
-    "version": "0.10.0",
+    "description": "Ask for typed judgments with probabilities instead of parsing prose, through TypeSafe or OpenRouter (Jev: noul, choice, score, box) or Ollama (Clef: noul, choice, score). Adds one MCP tool, evaluate, and two skills. The evaluate binary installs separately, and a TypeSafe or OpenRouter key is optional.",
+    "version": "0.12.1",
     "author": "Racecraft Lab",
     "repository": "https://github.com/racecraft-lab/racecraft-plugins-public",
     "manifestPath": "./typesafe-jev/plugin",
@@ -35,40 +35,6 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
-    }
-  },
-  {
-    "id": "1190834387-plugin-publish",
-    "name": "plugin-publish",
-    "description": "name: plugin-publish",
-    "version": "1.0.0",
-    "author": "Racecraft Lab",
-    "repository": "https://github.com/racecraft-lab/racecraft-plugins-public",
-    "manifestPath": ".claude/skills/plugin-publish",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1190834387",
-      "marketplaceName": "racecraft-plugins-public",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1190834387-scaffold-skill",
-    "name": "scaffold-skill",
-    "description": "name: scaffold-skill",
-    "version": "1.0.0",
-    "author": "Racecraft Lab",
-    "repository": "https://github.com/racecraft-lab/racecraft-plugins-public",
-    "manifestPath": ".claude/skills/scaffold-skill",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1190834387",
-      "marketplaceName": "racecraft-plugins-public",
-      "hasSkillMd": true
     }
   },
   {

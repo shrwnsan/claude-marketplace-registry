@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1000463814-unraid-mcp",
+    "name": "unraid-mcp",
+    "description": "Query, monitor, and manage Unraid servers via the Python MCP server (GraphQL). System info, Docker, VMs, array/parity, notifications, plugins, rclone, live telemetry.",
+    "version": "",
+    "author": "Jacob Magar",
+    "repository": "https://github.com/dinglebear-ai/unraid",
+    "manifestPath": "./agents/unraid-py",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1000463814",
+      "marketplaceName": "unraid",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1000463814-runraid",
+    "name": "runraid",
+    "description": "Unraid monitoring via the Rust MCP server + CLI (single static binary). Bearer/OAuth auth, systemd or Docker deployment.",
+    "version": "",
+    "author": "Jacob Magar",
+    "repository": "https://github.com/dinglebear-ai/unraid",
+    "manifestPath": "./agents/unraid-rs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1000463814",
+      "marketplaceName": "unraid",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

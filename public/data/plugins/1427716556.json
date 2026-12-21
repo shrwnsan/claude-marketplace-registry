@@ -1,0 +1,61 @@
+[
+  {
+    "id": "1427716556-gongbang",
+    "name": "gongbang",
+    "description": "",
+    "version": "",
+    "author": "Develeep",
+    "repository": "https://github.com/develeep/dev-gongbang",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1427716556",
+      "marketplaceName": "dev-gongbang",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1427716556-gongbang-dev",
+    "name": "gongbang-dev",
+    "description": "gongbang에 만드는 중인 in-progress 스킬까지 더한 버전. gongbang과 함께 설치한다.",
+    "version": "",
+    "author": "Develeep",
+    "repository": "https://github.com/develeep/dev-gongbang",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1427716556",
+      "marketplaceName": "dev-gongbang",
+      "skills": [
+        "./skills/in-progress/"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1427716556-gongbang-mods",
+    "name": "gongbang-mods",
+    "description": "Claude Code 터미널 화면을 꾸미는 mod 묶음. 도구 호출 한 줄 접기, 카드형 메시지와 마크다운, 세션 목표와 컨텍스트 우측 패널, run-flow 보호 경로 쓰기 차단.",
+    "version": "0.3.0",
+    "author": "Develeep",
+    "repository": "https://github.com/develeep/dev-gongbang",
+    "manifestPath": "./mods/gongbang-mods",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1427716556",
+      "marketplaceName": "dev-gongbang",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "1450695907-interview",
+    "name": "interview",
+    "description": "Claude asks structured multiple-choice questions, each with a recommended default, before it starts a task, then recaps the plan for your approval.",
+    "version": "",
+    "author": "cweeperde",
+    "repository": "https://github.com/cweeperde/claude-skills",
+    "manifestPath": "./plugins/interview",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450695907",
+      "marketplaceName": "claude-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450695907-writing-unslop",
+    "name": "writing-unslop",
+    "description": "Finds and removes AI slop in writing: inflated, vague or unverified text and typical LLM phrasing, in prose, docs, code comments and commit messages.",
+    "version": "",
+    "author": "cweeperde",
+    "repository": "https://github.com/cweeperde/claude-skills",
+    "manifestPath": "./plugins/writing-unslop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450695907",
+      "marketplaceName": "claude-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450695907-handoff",
+    "name": "handoff",
+    "description": "Writes a short HANDOFF.md with the verified state, decisions, open problems and next steps, so a later session can resume the work, and resumes from one.",
+    "version": "",
+    "author": "cweeperde",
+    "repository": "https://github.com/cweeperde/claude-skills",
+    "manifestPath": "./plugins/handoff",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450695907",
+      "marketplaceName": "claude-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450695907-release",
+    "name": "release",
+    "description": "Cuts a release: finds out how the project releases, proposes the version, prepares everything and pushes only after your approval. Remembers each project's release rules, re-checked against their sources before use.",
+    "version": "",
+    "author": "cweeperde",
+    "repository": "https://github.com/cweeperde/claude-skills",
+    "manifestPath": "./plugins/release",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450695907",
+      "marketplaceName": "claude-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

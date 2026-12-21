@@ -19,6 +19,44 @@
     }
   },
   {
+    "id": "1411287098-bouncer",
+    "name": "bouncer",
+    "description": "Checks each mod at the door and lists what it can reach, from Claude Code's own validator.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/bouncer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1411287098-chapters",
+    "name": "chapters",
+    "description": "A diff, told in ordered chapters with risk marks, and a pane that walks you through them.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/chapters",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1411287098-cloakroom",
     "name": "cloakroom",
     "description": "Check your secrets at the door. Claude gets a ticket; the real value only comes back where you allow it.",
@@ -155,10 +193,29 @@
     "id": "1411287098-last-look",
     "name": "last-look",
     "description": "Holds destructive commands until you approve, and shows what they would destroy.",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "author": "modmyclaude",
     "repository": "https://github.com/modmyclaude/claude-code-mods",
     "manifestPath": "./mods/last-look",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1411287098-mulligan",
+    "name": "mulligan",
+    "description": "A do-over for risky shell commands: it saves your files first, and /mulligan puts them back.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/mulligan",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -228,6 +285,25 @@
     }
   },
   {
+    "id": "1411287098-pop-quiz",
+    "name": "pop-quiz",
+    "description": "Two short questions about Claude's latest code change, answers one press away. Off by default.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/pop-quiz",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1411287098-porthole",
     "name": "porthole",
     "description": "A live preview of the app you are building, right beside the chat.",
@@ -235,6 +311,25 @@
     "author": "modmyclaude",
     "repository": "https://github.com/modmyclaude/claude-code-mods",
     "manifestPath": "./mods/porthole",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1411287098-rain-check",
+    "name": "rain-check",
+    "description": "Hit your usage limit? Your prompt waits and goes out when the limit resets.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/rain-check",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -285,6 +380,44 @@
     }
   },
   {
+    "id": "1411287098-swear-jar",
+    "name": "swear-jar",
+    "description": "Counts the model's verbal tics, from \"You're absolutely right\" to the em dash.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/swear-jar",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1411287098-switchboard",
+    "name": "switchboard",
+    "description": "Every Claude Code session on your machine in one pane, and which one needs you.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/switchboard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1411287098-thermostat",
     "name": "thermostat",
     "description": "Shows when your prompt cache goes cold, and stops the expensive send.",
@@ -304,10 +437,29 @@
     }
   },
   {
+    "id": "1411287098-umpire",
+    "name": "umpire",
+    "description": "Runs your tests after Claude edits code and makes the call. Off by default.",
+    "version": "0.2.0",
+    "author": "modmyclaude",
+    "repository": "https://github.com/modmyclaude/claude-code-mods",
+    "manifestPath": "./mods/umpire",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1411287098",
+      "marketplaceName": "claude-code-mods",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1411287098-wardrobe",
     "name": "wardrobe",
-    "description": "Restyle Claude Code live, including colourblind-safe and high-contrast themes.",
-    "version": "0.1.1",
+    "description": "Restyle Claude Code live: twenty-four looks, a moving scene behind the chat in the desktop app, and colourblind-safe and high-contrast themes.",
+    "version": "0.8.1",
     "author": "modmyclaude",
     "repository": "https://github.com/modmyclaude/claude-code-mods",
     "manifestPath": "./mods/wardrobe",
