@@ -66,17 +66,22 @@ function main(): void {
   const args = process.argv.slice(2);
   const write = args.includes('--write');
   const endIdx = args.indexOf('--end');
-  const freezeEnd = endIdx !== -1 && args[endIdx + 1] ? (args[endIdx + 1] as string) : DEFAULT_FREEZE_END;
+  const freezeEnd =
+    endIdx !== -1 && args[endIdx + 1] ? (args[endIdx + 1] as string) : DEFAULT_FREEZE_END;
 
   const historyPath = path.join(__dirname, '..', 'public', 'data', 'history.json');
   const history: HistorySnapshot[] = JSON.parse(fs.readFileSync(historyPath, 'utf-8'));
 
-  const { result, changed, alreadyNull } = nullPluginsInFreezeWindow(history, FREEZE_START, freezeEnd);
+  const { result, changed, alreadyNull } = nullPluginsInFreezeWindow(
+    history,
+    FREEZE_START,
+    freezeEnd
+  );
 
   console.log(
     `Freeze window: ${FREEZE_START} .. ${freezeEnd} — ${changed} snapshot(s) would change, ${alreadyNull} already null, ${history.length} total`
   );
-  history.forEach((snap, i) => {
+  history.forEach((snap) => {
     const inWindow = inFreezeWindow(snap.date, FREEZE_START, freezeEnd);
     if (inWindow && snap.plugins !== null) {
       console.log(`  would null: ${dayOf(snap.date)} (plugins: ${snap.plugins} -> null)`);
