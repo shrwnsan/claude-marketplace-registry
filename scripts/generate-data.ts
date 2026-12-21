@@ -29,6 +29,30 @@ interface Marketplace {
   manifest?: any;
   /** skills.sh verdict summary (Gen/Socket/Snyk), when audit data exists. */
   securityAudit?: SecurityAuditSummary;
+  /** Cataloging confidence — see deriveMarketplaceQuality. */
+  quality?: MarketplaceQuality;
+}
+
+export type MarketplaceQuality = 'verified' | 'unverified' | 'retired';
+
+/**
+ * Verification state surfaced as a badge on the site:
+ * - 'verified': the scan validated a .claude-plugin/marketplace.json AND
+ *   Jev's triage (when it has scored the repo) does not flag it as a likely
+ *   scan false positive.
+ * - 'unverified': no validated manifest, or Jev scores it < 0.5 marketplace
+ *   probability (likely discovery-scan false positives).
+ * - 'retired' is reserved for entries dropped from processed.json; the
+ *   generator only emits entries present in processed.json, so retired
+ *   entries never reach the site data.
+ */
+export function deriveMarketplaceQuality(
+  mp: { id: string; hasManifest?: boolean },
+  jevEntries?: Record<string, { isMarketplace?: number } | undefined>
+): MarketplaceQuality {
+  const score = jevEntries?.[mp.id]?.isMarketplace;
+  if (typeof score === 'number' && score < 0.5) return 'unverified';
+  return mp.hasManifest ? 'verified' : 'unverified';
 }
 
 export interface Plugin {
@@ -414,10 +438,14 @@ class DataGenerator {
       hasManifest: mp.hasManifest ?? !!mp.manifest,
       manifest: mp.manifest,
     }));
+    const enrichment = loadJevEnrichment(this.inputDir);
     return applySecurityAudit(
-      applyJevEnrichment(normalized, loadJevEnrichment(this.inputDir)),
+      applyJevEnrichment(normalized, enrichment),
       loadSecurityAudit(this.inputDir)
-    );
+    ).map((mp) => ({
+      ...mp,
+      quality: deriveMarketplaceQuality(mp, enrichment?.entries),
+    }));
   }
 
   private loadPluginData(): Plugin[] {

@@ -7,6 +7,7 @@ import LoadingState from '@/components/ui/LoadingState';
 import SortSelect from '@/components/ui/SortSelect';
 import ValidatedManifestBadge from '@/components/ui/ValidatedManifestBadge';
 import SecurityAuditBadge from '@/components/ui/SecurityAuditBadge';
+import QualityBadge from '@/components/ui/QualityBadge';
 import { Check, Star, ChevronRight, Filter, Grid, List, X } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -30,6 +31,9 @@ const MarketplacesPage: React.FC = () => {
   }, [router.query.q]);
   const [selectedTopic, setSelectedTopic] = useState('All');
   const [validatedOnly, setValidatedOnly] = useState(false);
+  // Unverified (scan-probable) entries are hidden by default so empty grids
+  // and dead-end landings stay out of the default browsing experience.
+  const [showUnverified, setShowUnverified] = useState(false);
   const [sortBy, setSortBy] = useState<'stars' | 'name' | 'updated'>('stars');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [visibleCount, setVisibleCount] = useState(12);
@@ -37,7 +41,7 @@ const MarketplacesPage: React.FC = () => {
   // Selections persist in the URL (shareable, survives back/forward).
   const updateQuery = React.useCallback(
     (patch: Record<string, string>) => {
-      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic']);
+      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic', 'unverified']);
       router.replace({ pathname: '/marketplaces', query }, undefined, { shallow: true });
     },
     [router]
@@ -56,9 +60,25 @@ const MarketplacesPage: React.FC = () => {
   const { data: marketplaceData, loading, error } = useRealMarketplaceData();
   const marketplaces = marketplaceData?.marketplaces || [];
 
+  // Quality default-filter: unverified entries drop out of counts and
+  // listings unless explicitly surfaced. Records without a quality field
+  // (data generated before the field existed) count as verified.
+  const listedMarketplaces = useMemo(
+    () =>
+      marketplaces.filter(
+        (m: { quality?: string }) => showUnverified || (m.quality ?? 'verified') !== 'unverified'
+      ),
+    [marketplaces, showUnverified]
+  );
+
+  // Deep-link support: /marketplaces?unverified=1 (back/forward safe)
+  useEffect(() => {
+    setShowUnverified(router.query.unverified === '1');
+  }, [router.query.unverified]);
+
   // Curated functional categories, counted from real data (raw GitHub topics
   // like "claude-code" are too generic to be useful filters).
-  const categoryCounts = useMemo(() => countByCategory(marketplaces), [marketplaces]);
+  const categoryCounts = useMemo(() => countByCategory(listedMarketplaces), [listedMarketplaces]);
 
   // A raw GitHub topic arriving via ?topic= (chart deep links) — not one of
   // the curated categories but still a valid filter.
@@ -81,7 +101,7 @@ const MarketplacesPage: React.FC = () => {
 
   // Filter and sort marketplaces
   const filteredAndSortedMarketplaces = useMemo(() => {
-    const filtered = marketplaces.filter((marketplace) => {
+    const filtered = listedMarketplaces.filter((marketplace) => {
       const matchesSearch =
         searchQuery === '' ||
         marketplace.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -112,7 +132,7 @@ const MarketplacesPage: React.FC = () => {
     });
 
     return filtered;
-  }, [marketplaces, searchQuery, selectedTopic, validatedOnly, sortBy]);
+  }, [listedMarketplaces, searchQuery, selectedTopic, validatedOnly, sortBy]);
 
   // Pagination
   const visibleMarketplaces = filteredAndSortedMarketplaces.slice(0, visibleCount);
@@ -133,6 +153,12 @@ const MarketplacesPage: React.FC = () => {
     setValidatedOnly(checked);
     setVisibleCount(12);
     updateQuery({ validated: checked ? '1' : '' });
+  };
+
+  const handleShowUnverifiedChange = (checked: boolean) => {
+    setShowUnverified(checked);
+    setVisibleCount(12);
+    updateQuery({ unverified: checked ? '1' : '' });
   };
 
   const handleSortChange = (sort: 'stars' | 'name' | 'updated') => {
@@ -323,6 +349,23 @@ const MarketplacesPage: React.FC = () => {
                   Validated marketplace.json
                 </label>
 
+                <label className='group flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap cursor-pointer select-none'>
+                  <input
+                    id='marketplace-unverified-filter'
+                    type='checkbox'
+                    checked={showUnverified}
+                    onChange={(e) => handleShowUnverifiedChange(e.target.checked)}
+                    className='peer sr-only'
+                  />
+                  <span
+                    aria-hidden='true'
+                    className='flex items-center justify-center w-[18px] h-[18px] rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-transparent transition-colors group-hover:border-gray-400 dark:group-hover:border-gray-500 peer-checked:bg-primary-600 peer-checked:border-primary-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-primary-500 peer-focus-visible:ring-offset-2 dark:peer-focus-visible:ring-offset-gray-900'
+                  >
+                    <Check className='w-3 h-3' strokeWidth={3} />
+                  </span>
+                  Show unverified
+                </label>
+
                 <SortSelect
                   id='marketplace-sort'
                   label='Sort by:'
@@ -394,6 +437,11 @@ const MarketplacesPage: React.FC = () => {
                               {marketplace.description}
                             </p>
                           </div>
+                          {marketplace.quality && marketplace.quality !== 'verified' && (
+                            <div className='flex-shrink-0 ml-2'>
+                              <QualityBadge quality={marketplace.quality} />
+                            </div>
+                          )}
                           {marketplace.hasManifest && (
                             <div className='flex-shrink-0 ml-2'>
                               <ValidatedManifestBadge />
@@ -448,6 +496,9 @@ const MarketplacesPage: React.FC = () => {
                                 {marketplace.name}
                               </Link>
                             </h3>
+                            {marketplace.quality && marketplace.quality !== 'verified' && (
+                              <QualityBadge quality={marketplace.quality} />
+                            )}
                             {marketplace.hasManifest && <ValidatedManifestBadge />}
                             {marketplace.securityAudit && (
                               <SecurityAuditBadge audit={marketplace.securityAudit} />
@@ -501,7 +552,8 @@ const MarketplacesPage: React.FC = () => {
                       setSearchQuery('');
                       setSelectedTopic('All');
                       setValidatedOnly(false);
-                      updateQuery({ q: '', topic: '', validated: '' });
+                      setShowUnverified(false);
+                      updateQuery({ q: '', topic: '', validated: '', unverified: '' });
                     }}
                     className='btn btn-primary'
                     aria-label='Clear all filters'

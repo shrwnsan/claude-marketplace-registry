@@ -9,6 +9,7 @@ import { useRealMarketplaceData } from '@/hooks/useRealMarketplaceData';
 import { usePluginShard } from '@/hooks/usePluginShard';
 import ValidatedManifestBadge from '@/components/ui/ValidatedManifestBadge';
 import SecurityAuditBadge from '@/components/ui/SecurityAuditBadge';
+import QualityBadge from '@/components/ui/QualityBadge';
 import {
   Star,
   Github,
@@ -277,6 +278,7 @@ const MarketplaceDetailPage: React.FC<MarketplaceDetailPageProps> = ({
                 <div className='flex-1 min-w-0'>
                   <h1 className='text-2xl sm:text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2 flex flex-wrap items-center gap-x-2.5 gap-y-1'>
                     {displayName}
+                    {marketplace?.quality && <QualityBadge quality={marketplace.quality} />}
                     {marketplace?.hasManifest && (
                       <ValidatedManifestBadge className='w-6 h-6 text-success-500' />
                     )}
@@ -564,9 +566,21 @@ const MarketplaceDetailPage: React.FC<MarketplaceDetailPageProps> = ({
                 </div>
               ) : !shardLoading ? (
                 <p className='text-center text-gray-500 dark:text-gray-400 py-10'>
-                  {marketplacePlugins.length === 0
-                    ? 'No plugins discovered in this marketplace yet.'
-                    : 'No plugins match your search.'}
+                  {marketplacePlugins.length === 0 ? (
+                    marketplace?.quality === 'unverified' ? (
+                      <>
+                        <span className='block text-lg font-semibold text-gray-700 dark:text-gray-300 mb-2'>
+                          Not indexed yet
+                        </span>
+                        This repository was discovered by scan but not indexed as a marketplace — no
+                        validated marketplace.json was found, so there is no plugin list to show.
+                      </>
+                    ) : (
+                      'No plugins discovered in this marketplace yet.'
+                    )
+                  ) : (
+                    'No plugins match your search.'
+                  )}
                 </p>
               ) : null}
             </section>
