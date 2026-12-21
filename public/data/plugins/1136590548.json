@@ -2,7 +2,7 @@
   {
     "id": "1136590548-ecc",
     "name": "ecc",
-    "description": "Harness-native ECC operator layer - 71 agents, 311 skills, 97 legacy command shims, reusable hooks, rules, selective install profiles, and production-ready workflows for Claude Code, Codex, OpenCode, Cursor, and related agent harnesses",
+    "description": "Harness-native ECC operator layer - 72 agents, 327 skills, 98 legacy command shims, reusable hooks, rules, selective install profiles, and production-ready workflows for Claude Code, Codex, OpenCode, Cursor, and related agent harnesses",
     "version": "2.2.3",
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
@@ -699,23 +699,6 @@
     }
   },
   {
-    "id": "1136590548-claude-devfleet",
-    "name": "claude-devfleet",
-    "description": "name: claude-devfleet",
-    "version": "1.0.0",
-    "author": "Affaan Mustafa",
-    "repository": "https://github.com/affaan-m/ECC",
-    "manifestPath": "skills/claude-devfleet",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1136590548",
-      "marketplaceName": "ECC",
-      "hasSkillMd": true
-    }
-  },
-  {
     "id": "1136590548-click-path-audit",
     "name": "click-path-audit",
     "description": "name: click-path-audit",
@@ -876,6 +859,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/config-gc",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-config-health",
+    "name": "config-health",
+    "description": "name: config-health",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/config-health",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1464,6 +1464,23 @@
     }
   },
   {
+    "id": "1136590548-devfleet",
+    "name": "devfleet",
+    "description": "name: devfleet",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/devfleet",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-django-celery",
     "name": "django-celery",
     "description": "name: django-celery",
@@ -1658,6 +1675,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/e2e-testing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-ecc-contribution-review",
+    "name": "ecc-contribution-review",
+    "description": "name: ecc-contribution-review",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/ecc-contribution-review",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -2127,6 +2161,40 @@
     }
   },
   {
+    "id": "1136590548-godot-patterns",
+    "name": "godot-patterns",
+    "description": "name: godot-patterns",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/godot-patterns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-godot-testing",
+    "name": "godot-testing",
+    "description": "name: godot-testing",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/godot-testing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-golang-patterns",
     "name": "golang-patterns",
     "description": "name: golang-patterns",
@@ -2535,6 +2603,23 @@
     }
   },
   {
+    "id": "1136590548-issue-review",
+    "name": "issue-review",
+    "description": "name: issue-review",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/issue-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-iterative-retrieval",
     "name": "iterative-retrieval",
     "description": "name: iterative-retrieval",
@@ -2909,6 +2994,23 @@
     }
   },
   {
+    "id": "1136590548-leanrea",
+    "name": "leanrea",
+    "description": "name: leanrea",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/leanrea",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-liquid-glass-design",
     "name": "liquid-glass-design",
     "description": "name: liquid-glass-design",
@@ -3171,6 +3273,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/mle-workflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-module-governance",
+    "name": "module-governance",
+    "description": "name: module-governance",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/module-governance",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -3759,6 +3878,23 @@
     }
   },
   {
+    "id": "1136590548-platform-factory",
+    "name": "platform-factory",
+    "description": "name: platform-factory",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/platform-factory",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-postgres-patterns",
     "name": "postgres-patterns",
     "description": "name: postgres-patterns",
@@ -4099,6 +4235,23 @@
     }
   },
   {
+    "id": "1136590548-rails-security",
+    "name": "rails-security",
+    "description": "name: rails-security",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/rails-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-ralphinho-rfc-pipeline",
     "name": "ralphinho-rfc-pipeline",
     "description": "name: ralphinho-rfc-pipeline",
@@ -4320,6 +4473,23 @@
     }
   },
   {
+    "id": "1136590548-roundhouse-x402",
+    "name": "roundhouse-x402",
+    "description": "name: roundhouse-x402",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/roundhouse-x402",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-rules-distill",
     "name": "rules-distill",
     "description": "name: rules-distill",
@@ -4395,6 +4565,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/santa-method",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-scientific-db-openalex-database",
+    "name": "scientific-db-openalex-database",
+    "description": "name: scientific-db-openalex-database",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/scientific-db-openalex-database",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -4565,6 +4752,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/seo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-short-video-distribution",
+    "name": "short-video-distribution",
+    "description": "name: short-video-distribution",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/short-video-distribution",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -5000,6 +5204,23 @@
     }
   },
   {
+    "id": "1136590548-terraform-patterns",
+    "name": "terraform-patterns",
+    "description": "name: terraform-patterns",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/terraform-patterns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-test-collaboration",
     "name": "test-collaboration",
     "description": "name: test-collaboration",
@@ -5058,6 +5279,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/token-card",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-typescript-patterns",
+    "name": "typescript-patterns",
+    "description": "name: typescript-patterns",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/typescript-patterns",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -5255,6 +5493,23 @@
     }
   },
   {
+    "id": "1136590548-web-perimeter-owasp-2025-audit",
+    "name": "web-perimeter-owasp-2025-audit",
+    "description": "name: web-perimeter-owasp-2025-audit",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/web-perimeter-owasp-2025-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1136590548-windows-desktop-e2e",
     "name": "windows-desktop-e2e",
     "description": "name: windows-desktop-e2e",
@@ -5296,6 +5551,23 @@
     "author": "Affaan Mustafa",
     "repository": "https://github.com/affaan-m/ECC",
     "manifestPath": "skills/x-api",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1136590548",
+      "marketplaceName": "ECC",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1136590548-yoruba-localization-testing",
+    "name": "yoruba-localization-testing",
+    "description": "name: yoruba-localization-testing",
+    "version": "1.0.0",
+    "author": "Affaan Mustafa",
+    "repository": "https://github.com/affaan-m/ECC",
+    "manifestPath": "skills/yoruba-localization-testing",
     "isValid": true,
     "errors": [],
     "warnings": [],

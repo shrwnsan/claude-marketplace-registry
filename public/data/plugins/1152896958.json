@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1152896958-paparats",
+    "name": "paparats",
+    "description": "Self-hosted semantic code search MCP for Claude Code & Cursor. Multi-repo, AST-aware, stays local. Includes a skill that tells the agent when to search and when to grep.",
+    "version": "",
+    "author": "IBazylchuk",
+    "repository": "https://github.com/IBazylchuk/paparats-mcp",
+    "manifestPath": "./claude-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1152896958",
+      "marketplaceName": "paparats-mcp",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1152896958-extract-terminology",
+    "name": "extract-terminology",
+    "description": "name: extract-terminology",
+    "version": "1.0.0",
+    "author": "IBazylchuk",
+    "repository": "https://github.com/IBazylchuk/paparats-mcp",
+    "manifestPath": ".claude/skills/extract-terminology",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1152896958",
+      "marketplaceName": "paparats-mcp",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1152896958-review-pr-comments",
+    "name": "review-pr-comments",
+    "description": "name: review-pr-comments",
+    "version": "1.0.0",
+    "author": "IBazylchuk",
+    "repository": "https://github.com/IBazylchuk/paparats-mcp",
+    "manifestPath": ".claude/skills/review-pr-comments",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1152896958",
+      "marketplaceName": "paparats-mcp",
+      "hasSkillMd": true
+    }
+  }
+]

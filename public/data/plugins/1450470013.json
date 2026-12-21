@@ -1,0 +1,117 @@
+[
+  {
+    "id": "1450470013-howmanyusers",
+    "name": "howmanyusers",
+    "description": "Find how many users your backend can sustain with Arjay McCandless’s load-testing method. Run a code pre-scan or simulate real user journeys, confirm capacity with a five-minute hold, and profile bottlenecks.",
+    "version": "",
+    "author": "Anton Safonov",
+    "repository": "https://github.com/tonysafonov/skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/tonysafonov/howmanyusers.git",
+      "ref": "v0.1.1"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450470013",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450470013-codex-migration",
+    "name": "codex-migration",
+    "description": "Migrate project workflows between Claude Code and Codex and verify parity with repeatable checks.",
+    "version": "",
+    "author": "Anton Safonov",
+    "repository": "https://github.com/tonysafonov/skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/tonysafonov/claude-codex.git",
+      "ref": "v0.2.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450470013",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450470013-mcp-diet",
+    "name": "mcp-diet",
+    "description": "Measure and cut what an MCP server costs an agent's context: tool definitions, answers, server instructions for tool search. Before/after numbers, slimming patterns, a real-agent check. Case: Yandex Tracker, 71 tools / ~24.8k tokens to 9 tools / ~1.2k.",
+    "version": "",
+    "author": "Anton Safonov",
+    "repository": "https://github.com/tonysafonov/skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/tonysafonov/mcp-diet.git",
+      "ref": "v0.2.1"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450470013",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450470013-adr",
+    "name": "adr",
+    "description": "Architecture decision records that agents actually see: harvested from the Claude Code sessions, diff and PR where a decision was made, tied to code through applies_to, and surfaced by a hook whenever an agent reads a covered file.",
+    "version": "",
+    "author": "Anton Safonov",
+    "repository": "https://github.com/tonysafonov/skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/tonysafonov/adr.git",
+      "ref": "v0.2.2"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450470013",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1450470013-goalpost",
+    "name": "goalpost",
+    "description": "Tests your coding agent can't game: a scored audit of the test setup, harness recipes (real Postgres per test, parallel runs, inherited contract suites), and enforcement: a Stop hook that runs the affected tests, a test lock, an edit watch and a CI check that fails PRs which weaken the suite.",
+    "version": "",
+    "author": "Anton Safonov",
+    "repository": "https://github.com/tonysafonov/skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/tonysafonov/goalpost.git",
+      "ref": "v0.2.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1450470013",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

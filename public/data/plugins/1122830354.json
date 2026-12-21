@@ -19,6 +19,23 @@
     }
   },
   {
+    "id": "1122830354-architecture",
+    "name": "architecture",
+    "description": "description: Get a high-level overview of the codebase architecture",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/architecture",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1122830354-constellation-troubleshooting",
     "name": "constellation-troubleshooting",
     "description": "name: constellation-troubleshooting",
@@ -36,6 +53,40 @@
     }
   },
   {
+    "id": "1122830354-deps",
+    "name": "deps",
+    "description": "description: Analyze dependencies for a file or symbol",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/deps",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1122830354-diagnose",
+    "name": "diagnose",
+    "description": "description: Quick health check for Constellation connectivity and authentication",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/diagnose",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1122830354-impact-analysis",
     "name": "impact-analysis",
     "description": "name: impact-analysis",
@@ -43,6 +94,57 @@
     "author": "ShiftinBits Inc.",
     "repository": "https://github.com/ShiftinBits/constellation-claude",
     "manifestPath": "skills/impact-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1122830354-impact",
+    "name": "impact",
+    "description": "description: Analyze the impact of changing a symbol or file",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/impact",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1122830354-status",
+    "name": "status",
+    "description": "description: Check Constellation API connectivity and authentication status",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1122830354",
+      "marketplaceName": "constellation-claude",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1122830354-unused",
+    "name": "unused",
+    "description": "description: Find orphaned/dead code that is exported but never imported",
+    "version": "1.0.0",
+    "author": "ShiftinBits Inc.",
+    "repository": "https://github.com/ShiftinBits/constellation-claude",
+    "manifestPath": "skills/unused",
     "isValid": true,
     "errors": [],
     "warnings": [],

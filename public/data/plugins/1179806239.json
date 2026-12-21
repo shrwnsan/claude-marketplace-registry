@@ -76,9 +76,11 @@
     "author": "mrkhachaturov",
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": {
-      "source": "url",
-      "url": "https://github.com/SalesforceAIResearch/agentforce-adlc.git",
-      "sha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb"
+      "source": "git-subdir",
+      "url": "https://github.com/forcedotcom/sf-skills.git",
+      "path": "plugins/builder/agentforce-adlc",
+      "ref": "main",
+      "sha": "4bbae5c421e51b40e4169afa72c4496372a602a7"
     },
     "isValid": true,
     "errors": [],
@@ -124,7 +126,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/AikidoSec/aikido-claude-plugin.git",
-      "sha": "8fdc995a44102a30ad54164e0bdd249d158c725c"
+      "sha": "e72df7749ff54736bc1a6b57acff0c7799c9bda7"
     },
     "isValid": true,
     "errors": [],
@@ -188,31 +190,6 @@
     }
   },
   {
-    "id": "1179806239-airwallex-dev",
-    "name": "airwallex-dev",
-    "description": "Build Airwallex payment integrations in your own codebase. Generates the checkout, card-element, onboarding, and subscription-billing code for an Airwallex integration and wires it into your project: Hosted Payment Page, Drop-in and Split Card elements, connected-account KYC onboarding, and Billing Hosted Checkout for subscriptions and card-saving. Also plans card-on-file merchant-initiated flows for AI providers such as top-ups and auto-recharge.",
-    "version": "",
-    "author": "Airwallex",
-    "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
-    "manifestPath": {
-      "source": "git-subdir",
-      "url": "https://github.com/airwallex/airwallex-marketplace.git",
-      "path": "plugins/airwallex-dev",
-      "ref": "master",
-      "sha": "877551077786664d1cbeb32013443291c66e69e6"
-    },
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1179806239",
-      "marketplaceName": "ccode-personal-plugins",
-      "skills": [],
-      "strict": false,
-      "modsCount": 0
-    }
-  },
-  {
     "id": "1179806239-aiven",
     "name": "aiven",
     "description": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes.",
@@ -245,7 +222,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/gemini-cli-extensions/alloydb.git",
-      "sha": "2954566c7f791d0cef47cabeae76f7a75dd42f2b"
+      "sha": "f9b3280bdcfe8910451f00b2a40eb32685766cd1"
     },
     "isValid": true,
     "errors": [],
@@ -343,7 +320,7 @@
       "url": "https://github.com/amd/skills.git",
       "path": "skills",
       "ref": "main",
-      "sha": "6916fb371d1cba40757b223cf16b4cd4912b202f"
+      "sha": "d4417422312c82d4761d3255b69bfcd411147cf3"
     },
     "isValid": true,
     "errors": [],
@@ -485,7 +462,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/astronomer/agents.git",
-      "sha": "486ee63d01f8126c52fbc92c36cd36ec31708dcd"
+      "sha": "35b9610bb2710c37ca11326c4cbf7818b6725fec"
     },
     "isValid": true,
     "errors": [],
@@ -703,7 +680,7 @@
       "url": "https://github.com/aws/agent-toolkit-for-aws.git",
       "path": "plugins/aws-core",
       "ref": "main",
-      "sha": "34b3eccfd8b619ea0cb4ba04a9be9dfefebd94e7"
+      "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd"
     },
     "isValid": true,
     "errors": [],
@@ -778,7 +755,7 @@
       "url": "https://github.com/aws/agent-toolkit-for-aws.git",
       "path": "plugins/aws-startup-advisor",
       "ref": "main",
-      "sha": "613dc216a1cf0836b81a28d7f3a81f2b72034394"
+      "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd"
     },
     "isValid": true,
     "errors": [],
@@ -942,8 +919,8 @@
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": {
       "source": "url",
-      "url": "https://github.com/gemini-cli-extensions/bigquery-data-analytics.git",
-      "sha": "6f9b35627d208b03e840271f6522a28f76e7f8df"
+      "url": "https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin.git",
+      "sha": "93e87e9c8145a4c728d44c2959d4eba596f81e92"
     },
     "isValid": true,
     "errors": [],
@@ -991,7 +968,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/blackrock/advisor-center-agent-skills.git",
-      "sha": "591c758960c18c26fe8342ddb8ad3ba4dcfac6fe"
+      "sha": "736344f85fd43d5038f35170abd034f8fd0e1684"
     },
     "isValid": true,
     "errors": [],
@@ -1274,6 +1251,25 @@
     }
   },
   {
+    "id": "1179806239-champion-kit",
+    "name": "champion-kit",
+    "description": "Help Claude Code champions run hackathons and office hours, find patterns worth sharing, help teammates climb the steps of AI adoption, and write a shareable AI maturity report.",
+    "version": "",
+    "author": "Anthropic",
+    "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
+    "manifestPath": "./plugins/champion-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1179806239",
+      "marketplaceName": "ccode-personal-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1179806239-chrome-devtools-mcp",
     "name": "chrome-devtools-mcp",
     "description": "Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze network requests, check console messages with source-mapped stack traces, and automate browser actions with Puppeteer.",
@@ -1473,7 +1469,7 @@
   {
     "id": "1179806239-claude-security",
     "name": "claude-security",
-    "description": "Deep vulnerability scanning of your own code, run entirely inside your Claude Code session at a chosen effort tier, with every finding challenged before it is reported and the verification tally computed in code. Turns surviving findings into targeted patches, each verified by a panel of agents, that you apply when you choose.",
+    "description": "Find and fix vulnerabilities before attackers exploit them. A team of agents maps your code, hunts for exploitable flaws and challenges every finding, so you spend your time on real bugs. Get patches analyzed by a panel of agents, and apply them when you choose. Triage other scanners' results, build a threat model, review pull requests with a GitHub Action, and see your hosted Claude Security findings.",
     "version": "",
     "author": "Anthropic",
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
@@ -1639,7 +1635,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/cloudflare/skills.git",
-      "sha": "b052c32bab7dd493513260228a36c88294f343f1"
+      "sha": "cbf893b954222276bf1af57e5f23379231e0efb9"
     },
     "isValid": true,
     "errors": [],
@@ -1765,7 +1761,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/coderabbitai/skills.git",
-      "sha": "3e8763d24d543b48615b82535d02288de3ddae40"
+      "sha": "45bd1ae2c471cd861b8b6903f7dcab7c57aa0e59"
     },
     "isValid": true,
     "errors": [],
@@ -1863,29 +1859,6 @@
     }
   },
   {
-    "id": "1179806239-convex",
-    "name": "convex",
-    "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-    "version": "",
-    "author": "Convex",
-    "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
-    "manifestPath": {
-      "source": "url",
-      "url": "https://github.com/get-convex/convex-backend-skill.git",
-      "sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692"
-    },
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1179806239",
-      "marketplaceName": "ccode-personal-plugins",
-      "skills": [],
-      "strict": false,
-      "modsCount": 0
-    }
-  },
-  {
     "id": "1179806239-crowdsec",
     "name": "crowdsec",
     "description": "Operational skill for installing, configuring, operating, and debugging CrowdSec (cscli, LAPI/CAPI, hub, bouncers, WAF/AppSec) across bare-metal, Docker, and Kubernetes.",
@@ -1895,7 +1868,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/crowdsecurity/crowdsec-skill.git",
-      "sha": "8802dbe68a0552fe55dc605b6278f57e57578526"
+      "sha": "9bca8a76de2cbf5e6b70a8b2cfeadeffe53512da"
     },
     "isValid": true,
     "errors": [],
@@ -1918,7 +1891,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/CrowdStrike/foundry-skills.git",
-      "sha": "61572f38592d47c747e2595182459781bf0bc679"
+      "sha": "90082f829c6c2c4192b1459a01488863a1e82d1e"
     },
     "isValid": true,
     "errors": [],
@@ -1941,7 +1914,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/CrowdStrike/fusion-skills.git",
-      "sha": "38527dc5afa970543859c31ca5dbf69352bfaa28"
+      "sha": "d4e2abf93b1f0900fcc67fe040e98d086fa1fb0c"
     },
     "isValid": true,
     "errors": [],
@@ -2025,7 +1998,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/astronomer/agents.git",
-      "sha": "486ee63d01f8126c52fbc92c36cd36ec31708dcd"
+      "sha": "35b9610bb2710c37ca11326c4cbf7818b6725fec"
     },
     "isValid": true,
     "errors": [],
@@ -2071,7 +2044,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/astronomer/agents.git",
-      "sha": "486ee63d01f8126c52fbc92c36cd36ec31708dcd"
+      "sha": "35b9610bb2710c37ca11326c4cbf7818b6725fec"
     },
     "isValid": true,
     "errors": [],
@@ -2121,7 +2094,7 @@
       "url": "https://github.com/databricks/databricks-agent-skills.git",
       "path": "plugins/databricks/claude",
       "ref": "main",
-      "sha": "e77e37e8a4dabbe2662b680c180bb72a05eca48d"
+      "sha": "c1964266c7aa6063d89036691d0594420ffa0129"
     },
     "isValid": true,
     "errors": [],
@@ -2144,7 +2117,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/datadog-labs/claude-code-plugin.git",
-      "sha": "195f570c002beab3d7bd342739034d0019aa4863"
+      "sha": "a1603119c813f528b2d925a0ccadd73bf930550b"
     },
     "isValid": true,
     "errors": [],
@@ -2378,7 +2351,7 @@
       "url": "https://github.com/dropbox/dropbox-ai-plugins.git",
       "path": "claude",
       "ref": "main",
-      "sha": "60cea151b269e9ab47266279d80839c471e0d8c6"
+      "sha": "078f0ca36df40f054829b58731a5f86a561d9668"
     },
     "isValid": true,
     "errors": [],
@@ -2598,7 +2571,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/figma/mcp-server-guide.git",
-      "sha": "f2789420e7e8b4e2465dfeb1e12e1fc6a31397e5"
+      "sha": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3"
     },
     "isValid": true,
     "errors": [],
@@ -2974,10 +2947,10 @@
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": {
       "source": "git-subdir",
-      "url": "https://github.com/greptileai/claude-plugin.git",
+      "url": "https://github.com/greptileai/skills.git",
       "path": "plugins/greptile",
-      "ref": "greptile--v1.2.3",
-      "sha": "f0b7379ca06e40896fdae93fe166e851d1c9db67"
+      "ref": "greptile--v1.3.1",
+      "sha": "4a13eb124ab175d018869fe7cc4d203e374571dc"
     },
     "isValid": true,
     "errors": [],
@@ -3751,7 +3724,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/lusha-oss/lusha-mcp-plugin.git",
-      "sha": "c3017a3d6831e444b781044337f0394e76b12d89"
+      "sha": "4bcf5c743d5799d7c02727dd991585208f7a47b1"
     },
     "isValid": true,
     "errors": [],
@@ -3969,7 +3942,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/MicrosoftDocs/mcp.git",
-      "sha": "f8ffde185dfd232dbf5d187c22ce299eadc3d583"
+      "sha": "f0a9478a954c9b3a7c6525a5183466902ca60731"
     },
     "isValid": true,
     "errors": [],
@@ -4017,7 +3990,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/mintlify/mintlify-claude-plugin.git",
-      "sha": "acd6d2e0128c4f235d55cfb8d8c91ecbdd5df8cc"
+      "sha": "c1c1700d405dc375c2d90a1d4f8b283e6422b7ec"
     },
     "isValid": true,
     "errors": [],
@@ -4065,7 +4038,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "sha": "b31dc0a43ff5d19bcf386a3476a216f3b39a6f55"
+      "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6"
     },
     "isValid": true,
     "errors": [],
@@ -4113,7 +4086,7 @@
       "url": "https://github.com/mondaycom/mcp.git",
       "path": "plugins/monday-crm",
       "ref": "master",
-      "sha": "8fdc0b4af07a4b7e1059ca3f8320d64968737b8e"
+      "sha": "1261f96cd447d814107ef3496341502c9486d53d"
     },
     "isValid": true,
     "errors": [],
@@ -4188,7 +4161,7 @@
       "url": "https://github.com/neondatabase/agent-skills.git",
       "path": "plugins/neon-postgres",
       "ref": "main",
-      "sha": "827249744ed96416d799b68fb6bf033f4068b18a"
+      "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7"
     },
     "isValid": true,
     "errors": [],
@@ -4909,7 +4882,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/postmanlabs/postman-plugin.git",
-      "sha": "c6352ef5605cd46d3f817e15c601eeb9a56c08f7"
+      "sha": "d1f1cb9d0fba1c7442469fa68e14846ec966daf0"
     },
     "isValid": true,
     "errors": [],
@@ -4976,7 +4949,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/prisma/claude-plugin.git",
-      "sha": "815dbc4a045a29e3b81510ba0e3ab806f1baaf0e"
+      "sha": "82edd74d81892bcccf7294cbbf76752d76391da5"
     },
     "isValid": true,
     "errors": [],
@@ -5087,7 +5060,7 @@
       "url": "https://github.com/qodo-ai/qodo-skills.git",
       "path": "packages/qodo",
       "ref": "main",
-      "sha": "b8c21854199c538b1c35c981c12a93bab4839ef2"
+      "sha": "588e413a73b466ec4fe9cec79a34051d13f06ab3"
     },
     "isValid": true,
     "errors": [],
@@ -5444,14 +5417,16 @@
   {
     "id": "1179806239-runway-api",
     "name": "runway-api",
-    "description": "Video generation at scale. Generate videos, images, and audio with Runway's API — batch ad campaigns, product videos, multishot stories, and creative iteration. Supports seedance2, gen4.5, veo3, Nano, Banana Pro, and more.",
+    "description": "Get guidance for integrating video, image and audio generation with the Runway API and official SDKs. Connect to your Runway Dev account to inspect available models and task errors, manage Model Routers and existing real-time avatars, and inspect recorded routing decisions.",
     "version": "",
     "author": "Runway",
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": {
-      "source": "url",
+      "source": "git-subdir",
       "url": "https://github.com/runwayml/skills.git",
-      "sha": "e3dffc15498e9588e7815f37b9ecf10e8bc2c902"
+      "path": "claude",
+      "ref": "main",
+      "sha": "6e98d3f3540705331acd748d75427f4bd7c90ce1"
     },
     "isValid": true,
     "errors": [],
@@ -5520,7 +5495,7 @@
       "url": "https://github.com/forcedotcom/sf-skills.git",
       "path": "plugins/builder/salesforce-development",
       "ref": "main",
-      "sha": "3c15867bdb9dacd515960174c661c706d041bb63"
+      "sha": "d3088edf8776a3c23f55aadead587eb3903be2d3"
     },
     "isValid": true,
     "errors": [],
@@ -5580,18 +5555,18 @@
     }
   },
   {
-    "id": "1179806239-sap-fiori-mcp-server",
-    "name": "sap-fiori-mcp-server",
-    "description": "MCP server for SAP Fiori development tools for Claude Code. Build and modify SAP Fiori applications with AI assistance.",
+    "id": "1179806239-sap-ux-fiori-tools",
+    "name": "sap-ux-fiori-tools",
+    "description": "MCP server and skills for SAP Fiori development. Build, modify, and test SAP Fiori Elements applications with AI assistance.",
     "version": "",
     "author": "SAP SE",
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": {
       "source": "git-subdir",
       "url": "https://github.com/SAP/open-ux-tools.git",
-      "path": "packages/fiori-mcp-server",
+      "path": "plugins-coding-agents/fiori",
       "ref": "main",
-      "sha": "69e2c50833f10e6892d7c8f42b98b13133d8fdc3"
+      "sha": "08afc41ddb24c1be3142c4fe609971c7f3501ca1"
     },
     "isValid": true,
     "errors": [],
@@ -5702,7 +5677,7 @@
     "id": "1179806239-security-guidance",
     "name": "security-guidance",
     "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
-    "version": "2.0.14",
+    "version": "2.0.26",
     "author": "Anthropic",
     "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
     "manifestPath": "./plugins/security-guidance",
@@ -5979,7 +5954,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/slackapi/slack-mcp-plugin.git",
-      "sha": "ad6be88096678812c448b0279390b4d25bce0164"
+      "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095"
     },
     "isValid": true,
     "errors": [],
@@ -6192,7 +6167,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/confluentinc/agent-skills.git",
-      "sha": "f3d95b7e6855b690b7670ecee033404e082ab169"
+      "sha": "204b36f10e9be41819557988e8f5291711fda986"
     },
     "isValid": true,
     "errors": [],
@@ -6217,7 +6192,7 @@
       "url": "https://github.com/stripe/ai.git",
       "path": "providers/claude/plugin",
       "ref": "main",
-      "sha": "97b2164821c378f246c3903852057b36a8bd0296"
+      "sha": "deae744bc0cbf6034b4b6f22f51c690b71a4e779"
     },
     "isValid": true,
     "errors": [],
@@ -6309,7 +6284,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/obra/superpowers.git",
-      "sha": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
     },
     "isValid": true,
     "errors": [],
@@ -6451,6 +6426,25 @@
     }
   },
   {
+    "id": "1179806239-theme-examples",
+    "name": "theme-examples",
+    "description": "An example plugin to read, copy and change: thirty-eight animated backdrops behind the chat in the Claude desktop app, with frosted-glass panels, one per project or per session. Needs a version of Claude Desktop that draws a plugin's backdrop.",
+    "version": "",
+    "author": "Anthropic",
+    "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
+    "manifestPath": "./plugins/theme-examples",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1179806239",
+      "marketplaceName": "ccode-personal-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1179806239-togetherai-skills",
     "name": "togetherai-skills",
     "description": "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference, evaluations, sandboxes, dedicated endpoints, and GPU clusters.",
@@ -6483,7 +6477,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/twilio/ai.git",
-      "sha": "8aba46fb65dc8d9a20f4b301a68352064b4159a5"
+      "sha": "803790a281f0ef11d2928ffb41bc8422237fb434"
     },
     "isValid": true,
     "errors": [],
@@ -6625,7 +6619,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/Unity-Technologies/unity-agent-plugin.git",
-      "sha": "ba48956ae8bee4ef8a3ef3d75dec03c16aa5cc89"
+      "sha": "81b6079e465246dbca42987469e80b71c2cca9d2"
     },
     "isValid": true,
     "errors": [],
@@ -6648,7 +6642,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git",
-      "sha": "a6aa73ada02a9fb1f5415bec491f9942c519b297"
+      "sha": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b"
     },
     "isValid": true,
     "errors": [],
@@ -6765,7 +6759,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/vercel/vercel-plugin.git",
-      "sha": "882e66c2698689324c341b7bb8fd8beb92c27bf6"
+      "sha": "50af4780eed8b2f69bc2290d20c670744f1e739c"
     },
     "isValid": true,
     "errors": [],
@@ -6857,7 +6851,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/wix/skills.git",
-      "sha": "8fc544d319c4a4dfc7ccf3ba4adf328e1fa9866f"
+      "sha": "e2bc48ebb04d355aaa413cfdd55574ed6d0df969"
     },
     "isValid": true,
     "errors": [],
@@ -6919,6 +6913,29 @@
     }
   },
   {
+    "id": "1179806239-xcode",
+    "name": "xcode",
+    "description": "Work with Xcode projects from Claude Code: build, run, and test schemes, render SwiftUI previews, drive simulators and devices, read build logs and diagnostics, and search Apple developer documentation.",
+    "version": "",
+    "author": "Apple Inc.",
+    "repository": "https://github.com/mrkhachaturov/ccode-personal-plugins",
+    "manifestPath": {
+      "source": "command",
+      "command": "xcrun agent plugin path --plugin-format claude",
+      "mode": "link"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1179806239",
+      "marketplaceName": "ccode-personal-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1179806239-youdotcom-agent-skills",
     "name": "youdotcom-agent-skills",
     "description": "You.com agent skills for web search, research with citations, and content extraction. Guided integrations for Vercel AI SDK, Claude Agent SDK, OpenAI Agents SDK, crewAI, LangChain, Microsoft Teams.ai, direct REST API, and bash CLI.",
@@ -6953,7 +6970,7 @@
       "url": "https://github.com/zapier/zapier-mcp.git",
       "path": "plugins/zapier",
       "ref": "main",
-      "sha": "5360f152b96735712e5f925ad728732cb86888df"
+      "sha": "54a12277a12c60df51ec16cf4e4ef0b27b166649"
     },
     "isValid": true,
     "errors": [],
@@ -7069,7 +7086,7 @@
     "manifestPath": {
       "source": "url",
       "url": "https://github.com/zscaler/zscaler-mcp-server.git",
-      "sha": "809f68d6c921e0829fb2e07e9b797e7e70cf720b"
+      "sha": "6340cd24087a5681bc9ca2ba1c477748fbcc7bcb"
     },
     "isValid": true,
     "errors": [],

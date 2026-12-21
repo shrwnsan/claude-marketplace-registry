@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1286821214-yandex-direct",
+    "name": "yandex-direct",
+    "description": "Read-only Yandex Direct via the Ask Ads remote MCP: campaigns, performance stats, balance & overdraft, plus Yandex Metrica conversions and Yandex Webmaster search data. Zero setup — sign in with Yandex (OAuth), nothing to install. Includes a skill and /yandex-direct:audit command.",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/yandex-direct",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1286821214-yandex-direct-api",
+    "name": "yandex-direct-api",
+    "description": "Full Yandex Direct API v5 via the local mcp-yandex-direct npm server: statistics, keywords, bids, budgets — including write tools. Sign in with Yandex right in the chat; a ready-made token is optional (for CI). Requires Node.js 20+.",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/yandex-direct-api",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1286821214-vk-ads",
+    "name": "vk-ads",
+    "description": "VK Ads (VK Реклама) via the local mcp-vk-ads npm server: ad plans, banners, statistics, budgets. Connect from the chat with your VK Ads API app (client_id + client_secret, auto-refreshed); a ready-made token is optional (agency clients, CI). Requires Node.js 20+.",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/vk-ads",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1286821214-yandex-metrica",
+    "name": "yandex-metrica",
+    "description": "Yandex Metrica web analytics via the local mcp-yandex-metrica npm server: counters, goals, traffic and conversion reports. Sign in with Yandex right in the chat; a ready-made token is optional (for CI). Requires Node.js 20+.",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/yandex-metrica",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1286821214-yandex-webmaster",
+    "name": "yandex-webmaster",
+    "description": "Yandex Webmaster via the local mcp-yandex-webmaster npm server: site diagnostics, indexing, search queries, sitemaps, external links, recrawl. Sign in with Yandex right in the chat; a ready-made token is optional (for CI). Requires Node.js 20+.",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/yandex-webmaster",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1286821214-yandex-wordstat",
+    "name": "yandex-wordstat",
+    "description": "Yandex Wordstat search demand via the mcp-yandex-wordstat npm server: keyword frequency, related queries, seasonality and regional demand. Requires Node.js 20+ and a Yandex Cloud API key (prompted on enable).",
+    "version": "",
+    "author": "Ask Ads",
+    "repository": "https://github.com/askads/claude-plugins",
+    "manifestPath": "./plugins/yandex-wordstat",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1286821214",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

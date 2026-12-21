@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1430274110-dotfiles-sync",
+    "name": "dotfiles-sync",
+    "description": "Keep your dotfiles in sync across machines: the global Claude Code config, the Git and SSH config, the CLAUDE.md and .claude/ files your projects keep out of Git, and the VS Code and GitHub CLI settings, encrypted with age in a private Git repo through chezmoi. Syncs on its own at session start and end; a skill handles setup, new machines, and conflicts.",
+    "version": "",
+    "author": "qiaeru",
+    "repository": "https://github.com/qiaeru/skill-dotfiles-sync",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1430274110",
+      "marketplaceName": "skill-dotfiles-sync",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1430274110-syncing-dotfiles",
+    "name": "syncing-dotfiles",
+    "description": "name: syncing-dotfiles",
+    "version": "1.0.0",
+    "author": "qiaeru",
+    "repository": "https://github.com/qiaeru/skill-dotfiles-sync",
+    "manifestPath": "skills/syncing-dotfiles",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1430274110",
+      "marketplaceName": "skill-dotfiles-sync",
+      "hasSkillMd": true
+    }
+  }
+]

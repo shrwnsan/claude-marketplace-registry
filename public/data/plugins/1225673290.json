@@ -1,0 +1,667 @@
+[
+  {
+    "id": "1225673290-pdlc",
+    "name": "pdlc",
+    "description": "An auditable, on-disk PDLC state machine for AI software engineering: a staged workflow (PRD → design → TDD → implement → review → ship → retro) with hard contracts + objective checks from real exit codes, so an autonomous loop can drive it to convergence unattended (fail-stop / budget guards) — tool-agnostic, richest in Claude Code, plus Codex via adapters.",
+    "version": "1.7.25",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1225673290-pdlc-add-app",
+    "name": "pdlc-add-app",
+    "description": "name: pdlc-add-app",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-add-app",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-add-service",
+    "name": "pdlc-add-service",
+    "description": "name: pdlc-add-service",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-add-service",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-adopt",
+    "name": "pdlc-adopt",
+    "description": "name: pdlc-adopt",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-adopt",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-api-mock",
+    "name": "pdlc-api-mock",
+    "description": "name: pdlc-api-mock",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-api-mock",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-arch",
+    "name": "pdlc-arch",
+    "description": "name: pdlc-arch",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-arch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-bootstrap",
+    "name": "pdlc-bootstrap",
+    "description": "name: pdlc-bootstrap",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-bootstrap",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-changelog",
+    "name": "pdlc-changelog",
+    "description": "name: pdlc-changelog",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-changelog",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-code-gen",
+    "name": "pdlc-code-gen",
+    "description": "name: pdlc-code-gen",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-code-gen",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-db-design",
+    "name": "pdlc-db-design",
+    "description": "name: pdlc-db-design",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-db-design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-db-migrate",
+    "name": "pdlc-db-migrate",
+    "description": "name: pdlc-db-migrate",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-db-migrate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-deploy",
+    "name": "pdlc-deploy",
+    "description": "name: pdlc-deploy",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-deploy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-design",
+    "name": "pdlc-design",
+    "description": "name: pdlc-design",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-e2e",
+    "name": "pdlc-e2e",
+    "description": "name: pdlc-e2e",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-e2e",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-feature",
+    "name": "pdlc-feature",
+    "description": "name: pdlc-feature",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-feature",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-fix",
+    "name": "pdlc-fix",
+    "description": "name: pdlc-fix",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-fix",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-i18n",
+    "name": "pdlc-i18n",
+    "description": "name: pdlc-i18n",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-i18n",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-implement",
+    "name": "pdlc-implement",
+    "description": "name: pdlc-implement",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-implement",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-lint",
+    "name": "pdlc-lint",
+    "description": "name: pdlc-lint",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-lint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-loop-next",
+    "name": "pdlc-loop-next",
+    "description": "name: pdlc-loop-next",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-loop-next",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-loop-run",
+    "name": "pdlc-loop-run",
+    "description": "name: pdlc-loop-run",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-loop-run",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-onboard",
+    "name": "pdlc-onboard",
+    "description": "name: pdlc-onboard",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-onboard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-perf",
+    "name": "pdlc-perf",
+    "description": "name: pdlc-perf",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-perf",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-prd",
+    "name": "pdlc-prd",
+    "description": "name: pdlc-prd",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-prd",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-quality",
+    "name": "pdlc-quality",
+    "description": "name: pdlc-quality",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-refactor",
+    "name": "pdlc-refactor",
+    "description": "name: pdlc-refactor",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-refactor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-relate",
+    "name": "pdlc-relate",
+    "description": "name: pdlc-relate",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-relate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-retro",
+    "name": "pdlc-retro",
+    "description": "name: pdlc-retro",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-retro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-review",
+    "name": "pdlc-review",
+    "description": "name: pdlc-review",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-security",
+    "name": "pdlc-security",
+    "description": "name: pdlc-security",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-settings",
+    "name": "pdlc-settings",
+    "description": "name: pdlc-settings",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-settings",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-ship",
+    "name": "pdlc-ship",
+    "description": "name: pdlc-ship",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-ship",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-standard",
+    "name": "pdlc-standard",
+    "description": "name: pdlc-standard",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-standard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-status",
+    "name": "pdlc-status",
+    "description": "name: pdlc-status",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-task",
+    "name": "pdlc-task",
+    "description": "name: pdlc-task",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-task",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-tdd",
+    "name": "pdlc-tdd",
+    "description": "name: pdlc-tdd",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-tdd",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-test-setup",
+    "name": "pdlc-test-setup",
+    "description": "name: pdlc-test-setup",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-test-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-ui-design-pro",
+    "name": "pdlc-ui-design-pro",
+    "description": "name: pdlc-ui-design-pro",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-ui-design-pro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1225673290-pdlc-ui-design",
+    "name": "pdlc-ui-design",
+    "description": "name: pdlc-ui-design",
+    "version": "1.0.0",
+    "author": "kanfu-panda",
+    "repository": "https://github.com/kanfu-panda/pdlc-skills",
+    "manifestPath": "skills/pdlc-ui-design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225673290",
+      "marketplaceName": "pdlc-skills",
+      "hasSkillMd": true
+    }
+  }
+]

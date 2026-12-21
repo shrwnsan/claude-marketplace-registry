@@ -2,11 +2,11 @@
   {
     "id": "1407177532-shabash",
     "name": "shabash",
-    "description": "Daily standup, brag doc for performance reviews, Claude Code session search, chat export to markdown, and a fix for Claude Code deleting your old sessions, written from the history on your computer, for Claude Code and Codex: /shabash:standup, /shabash:brag, /shabash:search, /shabash:export, /shabash:threads, /shabash:keep. Nothing goes to Shabash.",
+    "description": "Write your daily standup and brag doc from your Claude Code and Codex sessions. Find, resume and export old sessions, stop Claude Code deleting them after 30 days, and check what your agent finished.",
     "version": "",
     "author": "shabash-dev",
     "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "./",
+    "manifestPath": "./plugins/shabash",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -19,105 +19,41 @@
     }
   },
   {
-    "id": "1407177532-brag",
-    "name": "brag",
-    "description": "name: brag",
-    "version": "1.0.0",
+    "id": "1407177532-shabash-cloud",
+    "name": "shabash-cloud",
+    "description": "For Shabash users: each Claude Code cloud session sends its to-do list to your Mac sealed with your key, and the git steps you chose in Shabash are held. Does nothing without your SHABASH_CLOUD_KEY.",
+    "version": "",
     "author": "shabash-dev",
     "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/brag",
+    "manifestPath": "./cloud",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1407177532",
       "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
     }
   },
   {
-    "id": "1407177532-export",
-    "name": "export",
-    "description": "name: export",
-    "version": "1.0.0",
+    "id": "1407177532-shabash-workflow",
+    "name": "shabash-workflow",
+    "description": "For people without the Shabash Mac app: reminds your agent to keep a checklist and follow your git steps. Skip it if you have the Mac app, which sends these reminders already.",
+    "version": "",
     "author": "shabash-dev",
     "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/export",
+    "manifestPath": "./plugins/shabash-workflow",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1407177532",
       "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1407177532-keep",
-    "name": "keep",
-    "description": "name: keep",
-    "version": "1.0.0",
-    "author": "shabash-dev",
-    "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/keep",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1407177532",
-      "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1407177532-search",
-    "name": "search",
-    "description": "name: search",
-    "version": "1.0.0",
-    "author": "shabash-dev",
-    "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/search",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1407177532",
-      "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1407177532-standup",
-    "name": "standup",
-    "description": "name: standup",
-    "version": "1.0.0",
-    "author": "shabash-dev",
-    "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/standup",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1407177532",
-      "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1407177532-threads",
-    "name": "threads",
-    "description": "name: threads",
-    "version": "1.0.0",
-    "author": "shabash-dev",
-    "repository": "https://github.com/shabash-dev/shabash-plugins",
-    "manifestPath": "skills/threads",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1407177532",
-      "marketplaceName": "shabash-plugins",
-      "hasSkillMd": true
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
     }
   }
 ]

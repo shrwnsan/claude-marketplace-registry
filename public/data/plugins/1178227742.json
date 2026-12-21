@@ -1,37 +1,59 @@
 [
   {
-    "id": "1178227742-actual-cli",
-    "name": "actual-cli",
-    "description": "Feature-complete companion for the actual CLI",
+    "id": "1178227742-actual",
+    "name": "actual",
+    "description": "Checks plans and changes against the ADR rules in .actual/rules/, briefs the agent on them, and lets you override a denied rule. Needs the actual CLI; install both as https://docs.actual.ai/install-plugin describes",
     "version": "",
     "author": "actual-software",
-    "repository": "https://github.com/actual-software/actual-skill",
-    "manifestPath": "./",
+    "repository": "https://github.com/actual-software/actual-plugin",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/actual-software/actual-plugin.git",
+      "ref": "v3.8.0",
+      "sha": "36c65b98b2fb85064169f51152b41f9cf65dbff3"
+    },
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1178227742",
-      "marketplaceName": "actual-skill",
+      "marketplaceName": "actual-plugin",
       "skills": [],
       "strict": false,
-      "modsCount": 0
+      "modsCount": 1
     }
   },
   {
-    "id": "1178227742-actual",
-    "name": "actual",
-    "description": "name: actual",
+    "id": "1178227742-adr-bootstrap",
+    "name": "adr-bootstrap",
+    "description": "name: adr-bootstrap",
     "version": "1.0.0",
     "author": "actual-software",
-    "repository": "https://github.com/actual-software/actual-skill",
-    "manifestPath": "skills/actual",
+    "repository": "https://github.com/actual-software/actual-plugin",
+    "manifestPath": "skills/adr-bootstrap",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1178227742",
-      "marketplaceName": "actual-skill",
+      "marketplaceName": "actual-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1178227742-adr-draft",
+    "name": "adr-draft",
+    "description": "name: adr-draft",
+    "version": "1.0.0",
+    "author": "actual-software",
+    "repository": "https://github.com/actual-software/actual-plugin",
+    "manifestPath": "skills/adr-draft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1178227742",
+      "marketplaceName": "actual-plugin",
       "hasSkillMd": true
     }
   }

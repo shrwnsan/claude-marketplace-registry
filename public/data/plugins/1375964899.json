@@ -1,5 +1,24 @@
 [
   {
+    "id": "1375964899-criterio-pmo",
+    "name": "criterio-pmo",
+    "description": "La familia PMO completa, gobierno de proyectos: instala de una vez a Vera, Samuel y Alba y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-pmo:pmo-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-pmo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1375964899-criterio-portfolio",
     "name": "criterio-portfolio",
     "description": "Oficina de proyectos: consolidación de portafolio, estado contra plan, RAID, control de cambios, proveedores, presupuesto, comité y cierre. Procesa la documentación que ya existe y dice qué cambió, qué se contradice y qué lleva semanas en silencio.",
@@ -57,9 +76,28 @@
     }
   },
   {
+    "id": "1375964899-criterio-clo",
+    "name": "criterio-clo",
+    "description": "La familia CLO completa, contratos y cumplimiento: instala de una vez a Fidel y Constanza y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-clo:clo-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-clo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1375964899-criterio-legal",
     "name": "criterio-legal",
-    "description": "Fidel, los contratos: el registro de contratos contra sus documentos, los vencimientos y los preavisos de renovación, las obligaciones con su evidencia, quién firmó con qué facultad y lo pagado contra lo pactado y sus garantías. Colombia y Ecuador; cada fecha y cada monto los calcula el código y cada dato cita su documento. Sin opinión jurídica.",
+    "description": "Fidel, los contratos: el registro de contratos contra sus documentos, los vencimientos y los preavisos de renovación, las obligaciones con su evidencia, quién firmó con qué facultad y lo pagado contra lo pactado y sus garantías. Cada fecha y cada monto los calcula el código y cada dato cita su documento. Sin opinión jurídica.",
     "version": "",
     "author": "josenanez",
     "repository": "https://github.com/josenanez/criterio",
@@ -78,7 +116,7 @@
   {
     "id": "1375964899-criterio-compliance",
     "name": "criterio-compliance",
-    "description": "Constanza, el cumplimiento: la matriz de obligaciones de la organización contra su evidencia, periodo a periodo, las obligaciones de cumplimiento de los contratos, las políticas por revisar, las normas nuevas sin evaluar y los plazos del canal de denuncias. Colombia y Ecuador; las obligaciones las define la organización y cada dato cita su documento.",
+    "description": "Constanza, el cumplimiento: la matriz de obligaciones de la organización contra su evidencia, periodo a periodo, las obligaciones de cumplimiento de los contratos, las políticas por revisar, las normas nuevas sin evaluar y los plazos del canal de denuncias. Las obligaciones las define la organización y cada dato cita su documento.",
     "version": "",
     "author": "josenanez",
     "repository": "https://github.com/josenanez/criterio",
@@ -95,9 +133,28 @@
     }
   },
   {
+    "id": "1375964899-criterio-cfo",
+    "name": "criterio-cfo",
+    "description": "La familia CFO completa, el área financiera: instala de una vez a Clara, Tomás y Áurea y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cfo:cfo-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cfo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1375964899-criterio-finance",
     "name": "criterio-finance",
-    "description": "Clara, la contralora: el cierre mensual con su checklist y su evidencia, las conciliaciones bancarias y de cuentas, la factura electrónica de la DIAN y del SRI contra la contabilidad y el paquete del auditor. NIIF adoptadas en Colombia y Ecuador; cada cifra la calcula el código y cada dato cita su documento.",
+    "description": "Clara, la contralora: el cierre mensual con su checklist y su evidencia, las conciliaciones bancarias y de cuentas, la factura electrónica de cada país del registro —el XML de su autoridad tributaria, o la factura con su CAI en Honduras— contra la contabilidad y el paquete del auditor. El marco contable adoptado en cada país; cada cifra la calcula el código y cada dato cita su documento.",
     "version": "",
     "author": "josenanez",
     "repository": "https://github.com/josenanez/criterio",
@@ -121,6 +178,576 @@
     "author": "josenanez",
     "repository": "https://github.com/josenanez/criterio",
     "manifestPath": "./plugins/criterio-budget",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-treasury",
+    "name": "criterio-treasury",
+    "description": "Áurea, tesorería: la caja contra su mínimo y su proyección, cada pago programado contra quién puede aprobarlo, la exposición cambiaria contra su límite, y la deuda contra su vencimiento y sus covenants, calculados desde el balance que cierra Clara. Nunca mueve dinero ni entra a un portal bancario.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-treasury",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-ea",
+    "name": "criterio-ea",
+    "description": "La familia EA completa, la oficina del presidente: instala de una vez a Ofelia y a Rostrum, el portal de todas las familias.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-ea",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-assistant",
+    "name": "criterio-assistant",
+    "description": "Ofelia, la asistente ejecutiva: la agenda del ejecutivo contra sus compromisos, la preparación de cada sesión de un órgano con la ficha de cada decisión, el borrador del acta, el seguimiento de los compromisos de dirección y la correspondencia que pide respuesta. Procesa exportaciones, no cuentas; prepara, no recomienda ni decide, y nunca envía.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-assistant",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cco",
+    "name": "criterio-cco",
+    "description": "La familia CCO completa, el área comercial: instala de una vez a Augusto y Valeria y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cco:cco-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cco",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-revenue",
+    "name": "criterio-revenue",
+    "description": "Valeria, de la venta a la factura: cada descuento contra su política, cada venta ganada contra su contrato en las fichas de Fidel, cada contrato firmado contra su factura en las de Clara y cada comisión contra el plan. Cada cifra la calcula el código y cada dato cita su documento; no aprueba descuentos ni liquida comisiones.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-revenue",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-sales",
+    "name": "criterio-sales",
+    "description": "Augusto, el pronóstico: el embudo del CRM contra su evidencia —cada oportunidad contra el documento que exige su etapa, las detenidas y los cierres que se corren— y el pronóstico comprometido contra lo que lo sostiene, con la meta contra lo cerrado. Procesa exportaciones de Salesforce, de HubSpot o de cualquier CRM en CSV o Excel; nunca escribe en el CRM ni califica a quien vende.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-sales",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-ciso",
+    "name": "criterio-ciso",
+    "description": "La familia CISO completa, la seguridad de la información: instala de una vez a Alexis, Guillermo y Amparo y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-ciso:ciso-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-ciso",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-resilience",
+    "name": "criterio-resilience",
+    "description": "Amparo, la respuesta y la recuperación: cada incidente contra el plazo de contención de su severidad, cada notificación de la matriz contra la que se hizo, la revisión posterior y las pruebas de continuidad y de restauración contra su calendario. Nunca notifica a nadie ni ejecuta una prueba.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-resilience",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-security",
+    "name": "criterio-security",
+    "description": "Alexis, el gobierno y los controles: la declaración de aplicabilidad contra la evidencia de cada control, las revisiones de acceso, las evaluaciones de terceros críticos y las aceptaciones de riesgo vencidas. Procesa los documentos y las tablas de la organización; nunca acepta un riesgo, declara cumplido un control ni abre credenciales, llaves o respaldos.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-vulnerability",
+    "name": "criterio-vulnerability",
+    "description": "Guillermo, las vulnerabilidades: cada hallazgo de las exportaciones del escáner contra el plazo de su severidad en la política, el catálogo KEV de CISA, las excepciones vencidas, los cierres que ningún escaneo prueba y los activos sin escanear. Nunca corre un escaneo ni publica lo abierto en Rostrum sin que la configuración lo diga.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-vulnerability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-chro",
+    "name": "criterio-chro",
+    "description": "La familia CHRO completa —el talento—: instala de una vez a Norma y Cándido y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-chro:chro-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-chro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-roles",
+    "name": "criterio-roles",
+    "description": "Norma, los perfiles de cargo: cada perfil contra la ocupación de su estándar —la CUOC del DANE u O*NET—, los requisitos sin tarea, lo que la ley del país y la política no permiten pedir, el nivel de estudios contra el nivel de competencia y los perfiles que se solapan. Procesa los documentos de la organización; nunca aprueba un perfil ni evalúa a una persona.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-roles",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-talent",
+    "name": "criterio-talent",
+    "description": "Cándido, la selección: cada afirmación de la hoja de vida contra su soporte, cada candidato contra el perfil requisito por requisito y con la cita, la autorización y la conservación de los datos y cada vacante contra su plazo. Nunca rechaza, puntúa ni ordena candidatos, y no usa la fotografía, la edad, el sexo, el origen ni la salud de nadie.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-talent",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-payroll",
+    "name": "criterio-payroll",
+    "description": "Mercedes, la nómina: cada salario contra el mínimo del país, cada aporte contra su tasa y su base, la planilla de la seguridad social contra la nómina, las horas extra contra su tope y su recargo, y las prestaciones contra lo causado y su fecha, en Colombia, Ecuador y Perú. No liquida ni paga, y solo calcula con reglas verificadas en su fuente oficial.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-payroll",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-audit-plan",
+    "name": "criterio-audit-plan",
+    "description": "Prudencia, el plan de auditoría: el plan contra la matriz de riesgos y el universo auditable, los riesgos altos sin un trabajo, las unidades fuera de su ciclo, los cambios sin acta, los trabajos atrasados, las horas contra la capacidad, el requisito temático vigente y la evaluación externa de calidad, sobre las Normas Globales de Auditoría Interna. Nunca decide qué se audita ni aprueba el plan.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-audit-plan",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-audit-work",
+    "name": "criterio-audit-work",
+    "description": "Justo, los trabajos de auditoría: cada hallazgo con su criterio, su condición, su causa, su efecto, su prioridad y su papel, cada paso del programa con su papel, cada papel con su revisión, el informe contra los papeles y la objetividad de cada asignación, sobre las Normas Globales de Auditoría Interna. Nunca emite una opinión ni cambia la prioridad de un hallazgo.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-audit-work",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cae",
+    "name": "criterio-cae",
+    "description": "La familia CAE completa —la auditoría interna—: instala de una vez a Prudencia, Justo y Remedios y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cae:cae-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cae",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-remediation",
+    "name": "criterio-remediation",
+    "description": "Remedios, el seguimiento de los hallazgos: cada plan de acción con su responsable, su fecha y su evidencia, las reprogramaciones, los cierres sin evidencia, los hallazgos que vuelven, los riesgos aceptados que no llegaron al consejo y los hallazgos externos fuera del registro. Nunca cierra un hallazgo ni acepta un riesgo.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-remediation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cdo",
+    "name": "criterio-cdo",
+    "description": "La familia CDO completa —los datos—: instala de una vez a Custodia y Ariadna y a Rostrum, el portal de todas las familias, y las configura en una sola conversación con /criterio-cdo:cdo-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cdo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-data-governance",
+    "name": "criterio-data-governance",
+    "description": "Custodia, el gobierno de los datos: el catálogo contra sus dueños y su clasificación, las políticas contra su revisión, lo que se conserva contra su plazo, los términos de los informes contra el glosario y las bases con datos personales contra el registro. Procesa exportaciones y metadatos; nunca se conecta a una base ni procesa un dato personal.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-data-governance",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-data-quality",
+    "name": "criterio-data-quality",
+    "description": "Ariadna, la calidad y el linaje: cada cifra de un informe de dirección contra su fuente, su corte y su linaje, y cada regla de calidad contra su umbral y su corrida, sobre BCBS 239 e ISO/IEC 25012. Procesa exportaciones; nunca se conecta a una base ni corrige una cifra.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-data-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cro",
+    "name": "criterio-cro",
+    "description": "La familia CRO completa —los riesgos—: instala de una vez a Severo y Casandra y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cro:cro-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-risk-appetite",
+    "name": "criterio-risk-appetite",
+    "description": "Severo, el apetito por riesgo: cada exposición contra su límite y su plan, cada límite contra su dueño y su revisión, cada reporte contra el plazo del marco, cada riesgo alto de la matriz contra su límite o su indicador, y la declaración de apetito contra la revisión de la junta. Procesa exportaciones; nunca fija un límite, aprueba un exceso ni calcula capital.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-risk-appetite",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-risk-events",
+    "name": "criterio-risk-events",
+    "description": "Casandra, los indicadores y los eventos: cada indicador clave contra sus umbrales y su acción, y cada evento de pérdida contra su causa, su monto, su proceso, su plazo de registro, su repetición y la matriz de riesgos. Procesa exportaciones; nunca califica un riesgo, cierra un evento ni calcula una pérdida esperada.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-risk-events",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-campaigns",
+    "name": "criterio-campaigns",
+    "description": "Próspero, lo que se invierte: cada campaña contra su presupuesto, su meta y su fecha de fin, cada factura de pauta contra su campaña y su orden, y cada resultado reportado contra la exportación de la plataforma. Procesa exportaciones; nunca aprueba un presupuesto ni se conecta a una plataforma.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-campaigns",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-claims",
+    "name": "criterio-claims",
+    "description": "Lucía, lo que se anuncia: cada afirmación de una pieza aprobada contra su soporte, cada comparativa contra su fuente, cada promoción contra sus condiciones, cada pieza contra su aprobación y su identificación como publicidad, y cada base de contactos contra su autorización. Procesa exportaciones y documentos; nunca aprueba una pieza ni procesa los datos de una persona.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-claims",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cmo",
+    "name": "criterio-cmo",
+    "description": "La familia CMO completa —el mercadeo—: instala de una vez a Lucía y Próspero y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cmo:cmo-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cmo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-assets",
+    "name": "criterio-assets",
+    "description": "Domingo, los activos y los proveedores: cada activo contra su dueño y el soporte de su fabricante, cada licencia contra su uso, cada proveedor contra su nivel de servicio y la factura de la nube contra su presupuesto. Procesa exportaciones y documentos; nunca elige un proveedor ni se conecta a la nube.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-assets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-changes",
+    "name": "criterio-changes",
+    "description": "Fausto, los cambios y el servicio: cada cambio en producción contra su aprobación y su revisión, cada despliegue contra su cambio, cada incidente mayor contra su problema y su causa, y cada servicio contra el nivel acordado. Procesa exportaciones y documentos; nunca aprueba un cambio ni se conecta a una herramienta.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-changes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1375964899",
+      "marketplaceName": "criterio",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1375964899-criterio-cto",
+    "name": "criterio-cto",
+    "description": "La familia CTO completa —la tecnología—: instala de una vez a Fausto y Domingo y a Rostrum, el portal de todas las familias, y los configura en una sola conversación con /criterio-cto:cto-setup.",
+    "version": "",
+    "author": "josenanez",
+    "repository": "https://github.com/josenanez/criterio",
+    "manifestPath": "./plugins/criterio-cto",
     "isValid": true,
     "errors": [],
     "warnings": [],

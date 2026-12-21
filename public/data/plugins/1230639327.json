@@ -3,7 +3,7 @@
     "id": "1230639327-leek-skills",
     "name": "leek-skills",
     "description": "Personal skills collection",
-    "version": "0.69.0",
+    "version": "0.99.4",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
     "manifestPath": "./",
@@ -16,6 +16,8 @@
       "skills": [
         "./skills/architecture-satisfaction",
         "./skills/autopilot",
+        "./skills/blog-writing",
+        "./skills/brand-guidelines",
         "./skills/browser-test",
         "./skills/chatter-scout",
         "./skills/closeout",
@@ -23,6 +25,7 @@
         "./skills/code-smells-audit",
         "./skills/codebase-design",
         "./skills/commit",
+        "./skills/context-doctor",
         "./skills/dependency-audit",
         "./skills/diagnosing-bugs",
         "./skills/domain-modeling",
@@ -34,6 +37,7 @@
         "./skills/grill-with-docs",
         "./skills/grilling",
         "./skills/handoff",
+        "./skills/harness-tools",
         "./skills/housekeeper",
         "./skills/implement",
         "./skills/implement-spec",
@@ -41,14 +45,15 @@
         "./skills/laravel-herd-worktrees",
         "./skills/panel",
         "./skills/pr",
-        "./skills/prune-tests",
         "./skills/prototype",
+        "./skills/prune-tests",
         "./skills/release",
         "./skills/repository-cleanup",
         "./skills/research",
-        "./skills/retro",
         "./skills/resolve-review-comments",
         "./skills/resolving-merge-conflicts",
+        "./skills/retro",
+        "./skills/run-after",
         "./skills/scratch-cleanup",
         "./skills/scratch-status",
         "./skills/setup",
@@ -60,6 +65,7 @@
         "./skills/to-tickets",
         "./skills/triage",
         "./skills/triage-github-pr",
+        "./skills/ui-design",
         "./skills/upgrade-plan",
         "./skills/verify",
         "./skills/wait-what",
@@ -69,7 +75,7 @@
         "./skills/writing-for-agents"
       ],
       "strict": true,
-      "modsCount": 0
+      "modsCount": 1
     }
   },
   {
@@ -97,6 +103,40 @@
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
     "manifestPath": "skills/autopilot",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1230639327-blog-writing",
+    "name": "blog-writing",
+    "description": "name: blog-writing",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/blog-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1230639327-brand-guidelines",
+    "name": "brand-guidelines",
+    "description": "name: brand-guidelines",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/brand-guidelines",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -216,6 +256,23 @@
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
     "manifestPath": "skills/commit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1230639327-context-doctor",
+    "name": "context-doctor",
+    "description": "name: context-doctor",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/context-doctor",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -403,6 +460,23 @@
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
     "manifestPath": "skills/handoff",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1230639327-harness-tools",
+    "name": "harness-tools",
+    "description": "name: harness-tools",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/harness-tools",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -668,6 +742,23 @@
     }
   },
   {
+    "id": "1230639327-run-after",
+    "name": "run-after",
+    "description": "name: run-after",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/run-after",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1230639327-scratch-cleanup",
     "name": "scratch-cleanup",
     "description": "name: scratch-cleanup",
@@ -845,6 +936,23 @@
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
     "manifestPath": "skills/triage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1230639327",
+      "marketplaceName": "agent-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1230639327-ui-design",
+    "name": "ui-design",
+    "description": "name: ui-design",
+    "version": "1.0.0",
+    "author": "leek",
+    "repository": "https://github.com/leek/agent-skills",
+    "manifestPath": "skills/ui-design",
     "isValid": true,
     "errors": [],
     "warnings": [],

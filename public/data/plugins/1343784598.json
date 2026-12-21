@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1343784598-proqi",
+    "name": "proqi",
+    "description": "Operate an explicit Proqi scratchpad session through its JSON CLI, or diagnose a Proqi failure read-only first. Requires the proqi executable.",
+    "version": "0.15.0",
+    "author": "Oliver Borchers",
+    "repository": "https://github.com/oborchers/proqi",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1343784598",
+      "marketplaceName": "proqi",
+      "skills": [
+        "./proqi",
+        "./proqi-debug"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1343784598-proqi-debug",
+    "name": "proqi-debug",
+    "description": "name: proqi-debug",
+    "version": "1.0.0",
+    "author": "Oliver Borchers",
+    "repository": "https://github.com/oborchers/proqi",
+    "manifestPath": "skills/proqi-debug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1343784598",
+      "marketplaceName": "proqi",
+      "hasSkillMd": true
+    }
+  }
+]

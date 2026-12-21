@@ -3,7 +3,7 @@
     "id": "1141791199-ar",
     "name": "ar",
     "description": "Autonomous task automation with file creation policies and session persistence",
-    "version": "1.0.0",
+    "version": "1.0.0rc6",
     "author": "Andrew Hundt",
     "repository": "https://github.com/ahundt/autorun",
     "manifestPath": "./plugins/autorun",
@@ -19,10 +19,29 @@
     }
   },
   {
+    "id": "1141791199-autorun-skills",
+    "name": "autorun-skills",
+    "description": "General-purpose agent skills: writing, decision-ready reports, goal prompts, skill authoring, naming, Mermaid, CLI demos, tmux testing",
+    "version": "1.0.0rc6",
+    "author": "Andrew Hundt",
+    "repository": "https://github.com/ahundt/autorun",
+    "manifestPath": "./plugins/autorun-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1141791199",
+      "marketplaceName": "autorun",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1141791199-pdf-extractor",
     "name": "pdf-extractor",
     "description": "PDF data extraction with 9 backend support (markitdown, docling, marker, pdfplumber, pdfminer, pypdf2, pymupdf4llm, pdfbox, pdftotext)",
-    "version": "1.0.0",
+    "version": "1.0.0rc6",
     "author": "Andrew Hundt",
     "repository": "https://github.com/ahundt/autorun",
     "manifestPath": "./plugins/pdf-extractor",

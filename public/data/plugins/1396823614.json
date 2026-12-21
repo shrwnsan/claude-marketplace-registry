@@ -78,7 +78,7 @@
   {
     "id": "1396823614-answer-buttons",
     "name": "answer-buttons",
-    "description": "Three small buttons under Claude's last answer: Plain English, Shorter, and Plain & short",
+    "description": "Five small buttons under Claude's last answer: Plain English, Shorter, Plain & short, Status, and Prompt (turns the answer into a question box)",
     "version": "",
     "author": "mutlumehmet",
     "repository": "https://github.com/mutlumehmet/claude-plugins",
@@ -135,7 +135,7 @@
   {
     "id": "1396823614-shared-file-guard",
     "name": "shared-file-guard",
-    "description": "Refuses a shell write to a shared file (STATUS.md, CLAUDE.md, MEMORY.md, or the files you name) that this session has not read, or that another session changed since",
+    "description": "Refuses a shell write to a shared file (STATUS.md, CLAUDE.md, MEMORY.md, or the files you name) that this session has not read, or that another session changed since, and a git commit that makes a listed shared file much shorter",
     "version": "",
     "author": "mutlumehmet",
     "repository": "https://github.com/mutlumehmet/claude-plugins",
@@ -192,11 +192,106 @@
   {
     "id": "1396823614-findmutlu-sounds",
     "name": "findmutlu-sounds",
-    "description": "A short sound when Claude needs you, a long job finishes, a test fails or a push lands. Packs from StarCraft, Warcraft, Age of Empires, Command & Conquer, Diablo, Counter-Strike, Duke Nukem, Rick and Morty, The Big Lebowski and more, or your own",
+    "description": "A short sound when Claude needs you, a long job finishes, a test fails or a push lands. Packs from StarCraft, Warcraft, Age of Empires, Command & Conquer, Diablo, Counter-Strike, Duke Nukem, Rick and Morty, The Big Lebowski, Borat and more, or your own",
     "version": "",
     "author": "mutlumehmet",
     "repository": "https://github.com/mutlumehmet/claude-plugins",
     "manifestPath": "./plugins/findmutlu-sounds",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1396823614",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1396823614-orca-strator",
+    "name": "orca-strator",
+    "description": "Start here: Orca Strator in one install. Every seat's usage, moving sessions to the seat with room, messages across seats and handovers when context fills. Then type /orca.",
+    "version": "",
+    "author": "mutlumehmet",
+    "repository": "https://github.com/mutlumehmet/claude-plugins",
+    "manifestPath": "./plugins/orca-strator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1396823614",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1396823614-orca-peers",
+    "name": "orca-peers",
+    "description": "Part of Orca Strator, included in orca-strator. Install alone only if you just want /peers: every session in every account, with its context use and message address.",
+    "version": "",
+    "author": "mutlumehmet",
+    "repository": "https://github.com/mutlumehmet/claude-plugins",
+    "manifestPath": "./plugins/orca-peers",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1396823614",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1396823614-orca-quota",
+    "name": "orca-quota",
+    "description": "Part of Orca Strator, included in orca-strator. Install alone only if you just want the usage band, /quota and the warning before a limit.",
+    "version": "",
+    "author": "mutlumehmet",
+    "repository": "https://github.com/mutlumehmet/claude-plugins",
+    "manifestPath": "./plugins/orca-quota",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1396823614",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1396823614-orca-move",
+    "name": "orca-move",
+    "description": "Part of Orca Strator, included in orca-strator. Install alone only if you just want to move sessions between seats.",
+    "version": "",
+    "author": "mutlumehmet",
+    "repository": "https://github.com/mutlumehmet/claude-plugins",
+    "manifestPath": "./plugins/orca-move",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1396823614",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1396823614-orca-fleet",
+    "name": "orca-fleet",
+    "description": "Part of Orca Strator, included in orca-strator. Install alone only if you just want the orchestrator, lane and checker roles with handovers.",
+    "version": "",
+    "author": "mutlumehmet",
+    "repository": "https://github.com/mutlumehmet/claude-plugins",
+    "manifestPath": "./plugins/orca-fleet",
     "isValid": true,
     "errors": [],
     "warnings": [],

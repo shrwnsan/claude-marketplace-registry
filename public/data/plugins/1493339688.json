@@ -1,0 +1,667 @@
+[
+  {
+    "id": "1493339688-ecu",
+    "name": "ecu",
+    "description": "Build Unreal Engine 5.9 editor plugins and C++ with Claude.",
+    "version": "",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1493339688-add-asset-type",
+    "name": "add-asset-type",
+    "description": "description: Add a custom asset type to an Unreal plugin - the asset class, its asset definition (UAssetDefinitionDefault), a factory for the Content Browser's Add menu, and a naming prefix.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-asset-type",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-backend-service",
+    "name": "add-backend-service",
+    "description": "description: Plan or add durable inventory, player progression, shared storage or a game backend in Unreal C++. Compare SpacetimeDB, Nakama, PlayFab, AWS or an existing API and isolate the selected pr",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-backend-service",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-commandlet",
+    "name": "add-commandlet",
+    "description": "description: Add a commandlet to an Unreal editor plugin - a headless batch job run with UnrealEditor-Cmd -run=<Name>, for CI or large asset jobs, with logic in a testable class.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-commandlet",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-dedicated-server",
+    "name": "add-dedicated-server",
+    "description": "description: Set up a dedicated server for an Unreal C++ game - a Server build target, server-only code kept out of the client, Windows and Linux server builds and packaging - after verifying server s",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-dedicated-server",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-details-customization",
+    "name": "add-details-customization",
+    "description": "description: Customize how a class or struct appears in the Unreal Editor's Details panel (custom rows, buttons, grouped or hidden properties) from an editor plugin.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-details-customization",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-editor-tab",
+    "name": "add-editor-tab",
+    "description": "description: Add a dockable editor tab (nomad tab) with a Slate panel to an Unreal editor plugin, plus a menu entry that opens it.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-editor-tab",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-mcp-toolset",
+    "name": "add-mcp-toolset",
+    "description": "description: Add an Unreal MCP toolset to a plugin so agents (in the Unreal Assistant panel or a terminal) can call its features as tools - use a C++ Toolset Registry class by default or a verified Py",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-mcp-toolset",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-menu-button",
+    "name": "add-menu-button",
+    "description": "description: Add a menu entry or toolbar button to the Unreal Editor (Tools menu, level editor toolbar, Content Browser right-click menu) that runs an action from an editor plugin.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-menu-button",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-module",
+    "name": "add-module",
+    "description": "description: Add a C++ module (Editor or Runtime) to an existing Unreal plugin, with the right type, loading phase and Build.cs dependencies.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-module",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-online-service",
+    "name": "add-online-service",
+    "description": "description: Add a platform online feature to an Unreal C++ game - sign-in, sessions, friends, presence, achievements, leaderboards, stats or cloud saves - for Steam, Epic Online Services, Xbox, PlayS",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-online-service",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-replicated-feature",
+    "name": "add-replicated-feature",
+    "description": "description: Add a multiplayer feature to Unreal C++ - replicated properties, server RPCs or a replicated component - with the server having the final say, every client request checked, and tests with",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-replicated-feature",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-add-settings-page",
+    "name": "add-settings-page",
+    "description": "description: Add UDeveloperSettings for an Unreal plugin in Editor Preferences or Project Settings. Choose per-user or shared storage and verify persistence.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/add-settings-page",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-blueprint",
+    "name": "blueprint",
+    "description": "description: Inspect an existing gameplay Blueprint without changing it. Trace execution and data pins, diagnose Accessed None, compare instances or check whether a reflected C++ function has known ca",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/blueprint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-build",
+    "name": "build",
+    "description": "description: Build the Unreal project and its plugins - Live Coding through the Unreal MCP for function-body changes, or a full build (closing the editor from a terminal session, or a handoff when run",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/build",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-diagnose-missing-assets",
+    "name": "diagnose-missing-assets",
+    "description": "description: Trace a missing or incorrectly loaded Unreal asset from its source reference to its runtime consumer. Diagnose packaged content and asynchronous loading without changing the project.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/diagnose-missing-assets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-doctor",
+    "name": "doctor",
+    "description": "description: Check that this machine and project are ready for ECU - Node, the Unreal project and engine, build tools, the Unreal MCP, clang-format - and say how to fix whatever is missing.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/doctor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-editor-script",
+    "name": "editor-script",
+    "description": "description: Preview and run a scoped editor-only Python batch in Unreal Editor for asset audits, imports, naming or repetitive content work. Use an existing MCP tool first when it covers the operatio",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/editor-script",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-fab",
+    "name": "fab",
+    "description": "description: Search Fab listings, sellers and your library. Compare licenses, prices and editor compatibility or interpret a recorded download or import status without changing the project or account.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/fab",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-fix-bug",
+    "name": "fix-bug",
+    "description": "description: Diagnose gameplay UI (UMG, Slate, CommonUI), focus, repeated callbacks and stale displays. Trace material appearance, skeletal animation, montages, Gameplay Ability System (GAS) activatio",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/fix-bug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-fix-crash",
+    "name": "fix-crash",
+    "description": "description: Investigate an Unreal Editor or game crash from a local report or call stack, reproduce the failure and verify a narrow C++ fix. Use for crashes, assertions and fatal errors.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/fix-crash",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-inspect-material-shaders",
+    "name": "inspect-material-shaders",
+    "description": "description: Inspect Unreal material bindings, graph wiring, unsaved previews and shader costs from supplied evidence only.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/inspect-material-shaders",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-install-rules",
+    "name": "install-rules",
+    "description": "description: Copy ECU's Unreal standards into this project's .claude/rules/ecu/ as path-scoped rules, so Claude follows them whenever it works on Unreal C++.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/install-rules",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-new-editor-plugin",
+    "name": "new-editor-plugin",
+    "description": "description: Create an Unreal project plugin with Editor, Runtime or mixed modules. Use for new plugins, editor tools and extending a native plugin starter.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/new-editor-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-package-game",
+    "name": "package-game",
+    "description": "description: Package a Win64 Development game with Unreal AutomationTool, check its archived executable and optionally verify the startup map. Run only for an explicit game packaging request.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/package-game",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-plan",
+    "name": "plan",
+    "description": "description: Explain an existing gameplay Blueprint or plan Unreal C++ work. For changes, check the project, list risks, write a step-by-step plan and wait for approval before coding. Use before any c",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/plan",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-profile",
+    "name": "profile",
+    "description": "description: Profile Unreal performance (CPU, GPU, frame time, memory) against a repeatable baseline with Unreal Insights, stat counters or captures. Assess material shader costs from supplied records",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/profile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-refactor-clean",
+    "name": "refactor-clean",
+    "description": "description: Clean up Unreal C++ safely - find dead code, unused includes and Build.cs dependencies, duplicates and leftover debug output, and remove them one at a time with a build and test after eac",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/refactor-clean",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-refactor",
+    "name": "refactor",
+    "description": "description: Restructure Unreal C++ without changing what it does - tests green first, small steps with a build and test after each, CoreRedirects for renamed reflected code, then review. Use for movi",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/refactor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-review-level-switches",
+    "name": "review-level-switches",
+    "description": "description: Review a proposed Unreal Editor level switch, reload or creation for risks to unsaved work. Compare open and saved map evidence. Keep runtime travel and packaged startup separate.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/review-level-switches",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-review",
+    "name": "review",
+    "description": "description: Review existing Blueprint graphs and call paths read-only. Independently review Unreal C++ and plugin changes against standards and security rules, then fix findings until no CRITICAL or ",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-test",
+    "name": "test",
+    "description": "description: Run a plugin's Unreal automation tests - in the open editor through the Unreal MCP, or headless with UnrealEditor-Cmd - and report each result.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-trace-ability",
+    "name": "trace-ability",
+    "description": "description: Diagnose Unreal Gameplay Ability System (GAS) activation, grants, avatar changes, Gameplay Tag checks, costs, cooldowns and prediction from existing evidence.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/trace-ability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-trace-animation",
+    "name": "trace-animation",
+    "description": "description: Diagnose skeletal animation in Unreal Engine. Trace Animation Blueprints, animation instances, state transitions, montages, slots, layers, notifies and missing motion from supplied eviden",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/trace-animation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-trace-gameplay-ui",
+    "name": "trace-gameplay-ui",
+    "description": "description: Diagnose gameplay UI problems in Unreal Engine. Trace UMG, Slate and CommonUI widget focus, input routing, repeated callbacks and incorrect displayed values. Keep editor Details panels an",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/trace-gameplay-ui",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-unreal-mcp",
+    "name": "unreal-mcp",
+    "description": "description: Use Unreal MCP safely for any task inside the open Unreal Editor (UE 5.9). Discover toolsets, compare Fab listings and library items, inspect editor UI, diagnose gameplay UI focus and rou",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/unreal-mcp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-unreal-standards",
+    "name": "unreal-standards",
+    "description": "description: UE 5.9 rules for writing or reviewing Unreal C++, Slate, Build.cs and plugin descriptors. Covers module boundaries, lifecycle, testing and task-specific references.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/unreal-standards",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-upgrade-engine",
+    "name": "upgrade-engine",
+    "description": "description: Assess an Unreal Engine version upgrade, inventory compatibility risks and prepare a staged migration and rollback plan. Read-only by default.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/upgrade-engine",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1493339688-validate-content",
+    "name": "validate-content",
+    "description": "description: Check existing Unreal project data with C++ validators. Report exact asset coverage, errors, warnings and missing evidence without editing content.",
+    "version": "1.0.0",
+    "author": "mrbusysky",
+    "repository": "https://github.com/mrbusysky/ecu",
+    "manifestPath": "skills/validate-content",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493339688",
+      "marketplaceName": "ecu",
+      "hasSkillMd": true
+    }
+  }
+]

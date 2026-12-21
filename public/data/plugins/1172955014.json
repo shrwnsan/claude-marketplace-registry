@@ -1,0 +1,677 @@
+[
+  {
+    "id": "1172955014-all-skills",
+    "name": "all-skills",
+    "description": "Complete collection of all 28 DevOps, SRE, AI tooling, Linux, and OpenWrt skills",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-skills",
+    "name": "agency-skills",
+    "description": "6 specialised agency skills: DevOps, SRE, incident response, security, database optimization, and technical writing",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [
+        "./agency-database-optimizer",
+        "./agency-devops-automator",
+        "./agency-incident-response-commander",
+        "./agency-security-engineer",
+        "./agency-sre",
+        "./agency-technical-writer"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-infra-linux",
+    "name": "infra-linux",
+    "description": "6 host administration, containerization, CI/CD, Ansible, Amnezia VPN, and policy routing skills",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [
+        "./administering-linux",
+        "./docker-ops",
+        "./gitlab-ci",
+        "./ansible-playbook",
+        "./amnezia-vpn",
+        "./linux-routing"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-ai-tools",
+    "name": "ai-tools",
+    "description": "7 skills covering LiteLLM, Open WebUI, Open Terminal, ELK, OpenCodex, interview prep, and context audits",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [
+        "./litellm-guide",
+        "./open-webui-guide",
+        "./open-terminal-guide",
+        "./elk-kibana-dashboards",
+        "./preview-interview",
+        "./opencodex-guide",
+        "./context-audit"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-openwrt-routing",
+    "name": "openwrt-routing",
+    "description": "3 skills for OpenWrt: AmneziaWG, Podkop (sing-box selective routing), and zapret DPI bypass",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [
+        "./amneziawg-openwrt-guide",
+        "./podkop-openwrt-guide",
+        "./zapret-openwrt-guide"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-nextcloud",
+    "name": "nextcloud",
+    "description": "2 skills for full Nextcloud management via OCS API and WebDAV: files, sharing, users, and the Collectives wiki (pages, markdown, search, shares)",
+    "version": "1.0.0",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [
+        "./nextcloud-admin",
+        "./nextcloud-collectives"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-database-optimizer",
+    "name": "agency-database-optimizer",
+    "description": "PostgreSQL, MySQL, and MariaDB query optimization, indexing, schema design, EXPLAIN analysis, and migration safety",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-database-optimizer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-devops-automator",
+    "name": "agency-devops-automator",
+    "description": "CI/CD pipelines, Terraform, Ansible, Kubernetes, Helm, Vault, release rollouts, and rollback automation",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-devops-automator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-incident-response-commander",
+    "name": "agency-incident-response-commander",
+    "description": "Live production outage coordination, SEV classification, mitigation, rollback, postmortems, and stakeholder comms",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-incident-response-commander",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-security-engineer",
+    "name": "agency-security-engineer",
+    "description": "Threat modeling, authentication/authorization, secrets management, security hardening, and cloud/k8s audit",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-security-engineer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-sre",
+    "name": "agency-sre",
+    "description": "Reliability engineering, SLO/SLI definition, alerting rules, observability, capacity planning, and resilience",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-sre",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-agency-technical-writer",
+    "name": "agency-technical-writer",
+    "description": "Technical documentation, READMEs, runbooks, migration guides, architecture decision records, and operator docs",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./agency-technical-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-plain-tech-text",
+    "name": "plain-tech-text",
+    "description": "Rewrite and audit Russian and English technical text by УТР (ГОСТ Р 58049-2017) and ASD-STE100 rules, adaptive by genre, with a linter and a meaning check",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./plain-tech-text",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-administering-linux",
+    "name": "administering-linux",
+    "description": "Linux system administration, systemd service management, journald logs, disk/RAM troubleshooting, and SSH hardening",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./administering-linux",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-atlassian",
+    "name": "atlassian",
+    "description": "Python utilities for Jira (issues, JQL search, workflows, sprints, worklogs), Confluence (pages, CQL search, comments, labels, storage-format formatting) and Bitbucket Server/DC (pull requests, code, commits). Cloud and Data Center.",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./atlassian",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-docker-ops",
+    "name": "docker-ops",
+    "description": "Dockerfile optimization, Docker Compose v2 patterns, container healthchecks, networks, volumes, and registry management",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./docker-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-gitlab-ci",
+    "name": "gitlab-ci",
+    "description": "GitLab CI pipeline configuration (.gitlab-ci.yml), rules, cache/artifacts, custom runners, DinD, and container registries",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./gitlab-ci",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-ansible-playbook",
+    "name": "ansible-playbook",
+    "description": "Ansible playbooks, roles, inventory management, Ansible Vault secrets, linting, dry-runs, and best practices",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./ansible-playbook",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-amnezia-vpn",
+    "name": "amnezia-vpn",
+    "description": "Optimal AmneziaWG 1.0–3.1 and Xray VLESS (REALITY/XHTTP/FinalMask/VLESS Encryption) configuration: parameter recipes, vpn:// and vless:// keys, validation, compatibility (not install, not OpenWrt UCI)",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./amnezia-vpn",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-linux-routing",
+    "name": "linux-routing",
+    "description": "Linux policy-based routing (ip rule / ip route), fwmark, nftables NAT/masquerade, split-tunneling, and conntrack",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./linux-routing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-context-audit",
+    "name": "context-audit",
+    "description": "Audit static prefix, system prompts, tool schemas, and history estimates against provider prompt usage; compare captured context snapshots without automatic config writes",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./context-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-litellm-guide",
+    "name": "litellm-guide",
+    "description": "LiteLLM SDK, proxy gateway, 100+ LLM providers, load balancing, virtual keys, MCP/A2A, and router development",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./litellm-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-open-webui-guide",
+    "name": "open-webui-guide",
+    "description": "Open WebUI installation, OAuth/LDAP auth, custom pipelines, functions, RAG pipeline, API integration, and scaling",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./open-webui-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-open-terminal-guide",
+    "name": "open-terminal-guide",
+    "description": "Open Terminal self-hosted REST API for AI agent code execution, sandboxed commands, and file operations",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./open-terminal-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-nextcloud-admin",
+    "name": "nextcloud-admin",
+    "description": "Nextcloud file sharing, user management, and administration via OCS API and WebDAV protocols",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./nextcloud-admin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-nextcloud-collectives",
+    "name": "nextcloud-collectives",
+    "description": "Nextcloud Collectives wiki management via OCS API and WebDAV: collectives, markdown pages, page tree, search, tags, attachments, public shares, and trash",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./nextcloud-collectives",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-elk-kibana-dashboards",
+    "name": "elk-kibana-dashboards",
+    "description": "Elasticsearch query DSL, Kibana Lens/TSVB visualization dashboards, KQL log analysis, and data views",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./elk-kibana-dashboards",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-preview-interview",
+    "name": "preview-interview",
+    "description": "Technical, architectural, and behavioral interview preparation frameworks, question banks, and mock sessions",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./preview-interview",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-amneziawg-openwrt-guide",
+    "name": "amneziawg-openwrt-guide",
+    "description": "AmneziaWG protocol on OpenWrt routers: package setup, UCI network/firewall config, LuCI interface, and watchdog",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./amneziawg-openwrt-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-podkop-openwrt-guide",
+    "name": "podkop-openwrt-guide",
+    "description": "Podkop with sing-box on OpenWrt: selective domain/IP routing, FakeIP, Clash API integration, and rule testing",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./podkop-openwrt-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-zapret-openwrt-guide",
+    "name": "zapret-openwrt-guide",
+    "description": "zapret-openwrt: DPI desynchronization via nfqws, auto-hostlists, LuCI config, and strategy diagnostics",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./zapret-openwrt-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-opencodex-guide",
+    "name": "opencodex-guide",
+    "description": "Drive a running opencodex proxy from the CLI — account pools, provider routing, model catalog, and management API",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./opencodex-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-telegram-formatting",
+    "name": "telegram-formatting",
+    "description": "Telegram Rich Markdown and Rich HTML, tg-rich-messages builder, Bot API payloads, delivery and media",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./telegram-formatting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1172955014-pr-lens-diagrams",
+    "name": "pr-lens-diagrams",
+    "description": "Animated architecture and data-flow diagrams with PR Lens: graph.json → SVG, seamless GIF and MP4",
+    "version": "",
+    "author": "nordz0r",
+    "repository": "https://github.com/nordz0r/skills",
+    "manifestPath": "./pr-lens-diagrams",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1172955014",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

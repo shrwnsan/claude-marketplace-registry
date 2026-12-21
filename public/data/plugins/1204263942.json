@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1204263942-rote",
+    "name": "rote",
+    "description": "New to rote? /rote:setup walks you through importing your MCP servers, compiling one of your skills, and checking it gives the same answer. Compile an AI agent skill into a deterministic workflow for DBOS, Temporal, Cloudflare Workflows, Inngest, or plain Python with /rote:compile, fill in its emitted stub modules with /rote:implement, then trigger the deployed workflows from Claude over MCP with /rote:serve.",
+    "version": "0.19.4",
+    "author": "trevhud",
+    "repository": "https://github.com/trevhud/rote",
+    "manifestPath": "./plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1204263942",
+      "marketplaceName": "rote",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1204263942-rote-compile",
+    "name": "rote-compile",
+    "description": "name: rote-compile",
+    "version": "1.0.0",
+    "author": "trevhud",
+    "repository": "https://github.com/trevhud/rote",
+    "manifestPath": "skills/rote-compile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1204263942",
+      "marketplaceName": "rote",
+      "hasSkillMd": true
+    }
+  }
+]

@@ -2,7 +2,7 @@
   {
     "id": "1414936254-bash-lsp-intelligence",
     "name": "bash-lsp-intelligence",
-    "description": "Gives Claude Code bash-language-server for Bash and POSIX shell scripts, formats and checks every script Claude edits with shfmt and ShellCheck using your own configuration, and teaches Claude to trace sourced files and same-named functions before a rename.",
+    "description": "Bash and shell script code intelligence for Claude Code: connects bash-language-server (LSP), formats and lints every script Claude edits with shfmt and ShellCheck using your own configuration, reports the diagnostics, and teaches Claude to trace sourced files and same-named functions before a rename.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -21,7 +21,7 @@
   {
     "id": "1414936254-block-no-verify",
     "name": "block-no-verify",
-    "description": "Blocks Claude's git commands that skip commit hooks or signing (--no-verify, --no-gpg-sign, commit.gpgsign=false), so your quality gates always run.",
+    "description": "Security guardrail for git: blocks Claude's commits and pushes that skip pre-commit hooks or signing (--no-verify, --no-gpg-sign, commit.gpgsign=false), so your hooks, linters and commit signing always run.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -38,9 +38,28 @@
     }
   },
   {
+    "id": "1414936254-file-tree-pane",
+    "name": "file-tree-pane",
+    "description": "A live file explorer panel beside the chat: your project's file tree with git status, diffs and line counts, what Claude reads, writes and commits, search, file previews and your editor one key away. A Claude Code mod for productivity.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/file-tree-pane",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1414936254-github-operations",
     "name": "github-operations",
-    "description": "Carries a GitHub pull request from open to merge, cleans up a Git repository without losing work, and brings the GitHub MCP server with it.",
+    "description": "GitHub automation for Claude Code, with GitHub's MCP server or gh: takes pull requests from branch to merge (CI checks, code review comments, fixes), writes PR and issue templates, discussion forms, labels and Dependabot setup, repairs failing GitHub Actions CI, and runs repository audits and cleanup of branches, worktrees and stashes behind a verified backup.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -59,7 +78,7 @@
   {
     "id": "1414936254-hook-engineering",
     "name": "hook-engineering",
-    "description": "Designs, writes, audits and debugs Claude Code hooks end to end: the event and configuration that decide when a hook runs, the input and output contract that decides what it does, prompt, agent and background hooks, workspace trust and security, and how mods interact with hooks, checked against the current docs and changelog.",
+    "description": "Designs, writes, audits and debugs Claude Code hooks: hook events, matchers and configuration, exit codes and JSON decision control, prompt, agent and async hooks, MCP tool hooks, security and workspace trust, and how mods interact with hooks, checked against the current docs and changelog. Automation you can trust.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -76,13 +95,89 @@
     }
   },
   {
-    "id": "1414936254-plugin-evals",
-    "name": "plugin-evals",
-    "description": "Makes Claude an expert in Claude Code plugin evals: designs suites that prove what a plugin adds, writes cases, graders and mocks, runs and gates them in CI, and reads the results, always checked against the CLI and docs you have today.",
+    "id": "1414936254-instruction-engineering",
+    "name": "instruction-engineering",
+    "description": "Writes, edits, reviews, audits, debugs and refactors Claude Code instructions and memory files (CLAUDE.md, CLAUDE.local.md and .claude/rules at user and project scope) against the current loading rules, with a read-only checker and an independent reviewer agent. Documentation that Claude actually follows.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": "./plugins/plugin-evals",
+    "manifestPath": "./plugins/instruction-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-macos-grep-guard",
+    "name": "macos-grep-guard",
+    "description": "Development guard for macOS: stops recursive grep from silently skipping gitignored and binary files, blocks BSD awk's ignored IGNORECASE, and adds the macOS form when a BSD or zsh command fails.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/macos-grep-guard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-model-trace",
+    "name": "model-trace",
+    "description": "Usage observability for Claude Code: shows, as Claude works, each skill, agent, MCP server, plugin, hook and web tool it uses in the session, how many times and at what time, with an export to Markdown or HTML. A Claude Code mod.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/model-trace",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-mods-engineering",
+    "name": "mods-engineering",
+    "description": "Designs, builds, reviews, tests and debugs Claude Code mods: panes, bands, function hooks and the hooks module, checking every interface against the current mods API docs and the type declarations your own Claude Code build writes. Plugin development for the Claude Code interface.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/mods-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-plugin-engineering",
+    "name": "plugin-engineering",
+    "description": "Builds and maintains a public Claude Code plugin marketplace on GitHub from the official docs, distilled for plugins that third parties install: marketplaces, manifests, skills, agents, hooks, mods, MCP servers, settings, validation and releases, checked against the latest release notes. Includes the complete plugin CLI reference: every claude plugin and claude plugin marketplace subcommand, /plugin form and session flag, with exact flags, messages, JSON fields, exit codes and minimum versions. Tests plugins and runs their evals with CI gates, troubleshoots and debugs why one won't install, load or run, and ships a PostToolUse hook that runs claude plugin validate --strict, and a mod's tests, on a plugin after Claude edits or writes a file in it.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/plugin-engineering",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -97,7 +192,7 @@
   {
     "id": "1414936254-plugin-test-bench",
     "name": "plugin-test-bench",
-    "description": "Proves your Claude Code plugin works the way your users receive it: installs a copy in a throwaway config, checks it loads, runs your eval suite against that copy, and reviews your eval cases so they measure what the plugin adds.",
+    "description": "Testing for Claude Code plugins before release: installs a copy the way your users receive it in a throwaway config, checks it loads, runs your plugin eval suite against that copy, and reviews your evals so they measure what the plugin adds. Quality you can prove.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -116,7 +211,7 @@
   {
     "id": "1414936254-project-maintainer",
     "name": "project-maintainer",
-    "description": "Keeps a project's memory in its .claude folder: decisions recorded as ADRs, technical debt tracked in a ledger, and a handoff that carries each session's state to the next one.",
+    "description": "Keeps a project's memory and documentation in its .claude folder: architecture decisions recorded as ADRs, technical debt tracked in a ledger, and a session handoff that carries each session's state to the next one for continuity.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -135,7 +230,7 @@
   {
     "id": "1414936254-prompt-writer",
     "name": "prompt-writer",
-    "description": "Turns a goal, idea or draft into one copy-ready prompt tuned to the target Claude model and effort: it clarifies intent, checks current official facts and recommends the setup to run it with.",
+    "description": "Prompt engineering for Claude: turns a goal, idea or draft into one copy-ready prompt or system prompt tuned to the target Claude model and effort, clarifies intent, checks current official facts, helps with model migration and recommends the setup to run it with.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -154,7 +249,7 @@
   {
     "id": "1414936254-python-lsp-intelligence",
     "name": "python-lsp-intelligence",
-    "description": "Gives Claude Code the basedpyright language server for Python, checks every Python file Claude edits with ruff and basedpyright using your own configuration, and teaches Claude to navigate by symbol, resolve aliases and imports, and fix findings without suppressing them.",
+    "description": "Python code intelligence for Claude Code: connects the basedpyright language server (LSP), lints, formats and type-checks every Python file Claude edits with ruff and basedpyright using your own configuration, and teaches Claude to navigate by symbol, resolve aliases and imports, and fix diagnostics without suppressing them.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -173,7 +268,7 @@
   {
     "id": "1414936254-skill-diagnostics",
     "name": "skill-diagnostics",
-    "description": "Audits Claude skills for best-practice conformance, portability and whether a model can run them without guessing, with file-and-line evidence and one verdict.",
+    "description": "Audits Claude skills against the official best practices and gates them: five validation scripts, four independent reviewers, a cold executor and an adversarial verifier give one report with file-and-line evidence and one verdict, and a gate has Claude audit every skill it creates or changes before it finishes.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -190,9 +285,28 @@
     }
   },
   {
+    "id": "1414936254-skills-engineering",
+    "name": "skills-engineering",
+    "description": "Writes and audits Claude skills wherever they live, from personal, project and plugin folders to Claude accounts, the Skills API and URLs: authoring-skills researches your goal, your setup and the skill's domain in current official sources, gets your approval on a versioned design and a plan, then builds the skill and self-reviews it with the plugin's skill checks, and auditing-skills runs the same checks, then nine specialized reviewer agents in parallel, each returning quoted file-and-line evidence, severity, an exact fix and a verdict.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/skills-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1414936254-svelte-development",
     "name": "svelte-development",
-    "description": "Writes, reviews and migrates Svelte 5 and SvelteKit 3 code by current practice, checking every change against the official Svelte docs and autofixer, the Svelte language server and your project's own check.",
+    "description": "Writes and reviews Svelte 5 and SvelteKit 3 frontend code by current practice (runes, snippets, Astro and Tailwind CSS projects) and runs the migration from Svelte 4 and SvelteKit 2, checking every change against the official Svelte docs MCP server and autofixer, the Svelte language server (LSP) and your project's own svelte-check.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -209,9 +323,66 @@
     }
   },
   {
+    "id": "1414936254-tailwind-development",
+    "name": "tailwind-development",
+    "description": "Designs, builds and refactors Tailwind CSS v4 (tailwindcss) frontend interfaces with a product designer's craft: UI design, design-system tokens, responsive design and dark mode, every utility class and variant grounded in its exact official documentation page and verified in your project.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/tailwind-development",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-tool-ledger",
+    "name": "tool-ledger",
+    "description": "Audit and observability panel for every tool call of the session: what ran, on what, whether Claude or a subagent made it, and whether it finished, failed or was denied by permissions or hooks. A Claude Code mod.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/tool-ledger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-turn-meter",
+    "name": "turn-meter",
+    "description": "Shows how long each turn took (duration), how many tools it used in the main thread and in subagents, and the tokens it spent, in a status band above the prompt, with usage at a glance and a notification when a long turn ends. A Claude Code mod.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/turn-meter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1414936254-typescript6-lsp-intelligence",
     "name": "typescript6-lsp-intelligence",
-    "description": "Connects your TypeScript 6 language server to Claude Code, type-checks every file Claude edits with your own TypeScript under a strictest policy, and teaches Claude to find the program that owns a file and fix compiler findings without unsafe assertions or suppressions.",
+    "description": "TypeScript and JavaScript code intelligence for Claude Code: connects your TypeScript 6 language server (LSP), type-checks every file Claude edits with your own tsc --strict under your project's tsconfig, and teaches Claude to find the program that owns a file and fix compiler diagnostics without unsafe assertions or suppressions.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -230,7 +401,7 @@
   {
     "id": "1414936254-typescript7-lsp-intelligence",
     "name": "typescript7-lsp-intelligence",
-    "description": "Connects the native TypeScript 7 language server to Claude Code, type-checks every file Claude edits with your own native TypeScript 7 compiler under a strictest policy, and teaches Claude to find the program that owns a file and fix compiler findings without unsafe assertions or suppressions.",
+    "description": "TypeScript and JavaScript code intelligence for Claude Code: connects the native TypeScript 7 language server (LSP), type-checks every file Claude edits with your own native TypeScript 7 compiler (tsc) under a strictest policy, and teaches Claude to find the program that owns a file and fix compiler diagnostics without unsafe assertions or suppressions.",
     "version": "",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -247,13 +418,32 @@
     }
   },
   {
-    "id": "1414936254-github-workflow",
-    "name": "github-workflow",
-    "description": "name: github-workflow",
+    "id": "1414936254-work-lifecycle",
+    "name": "work-lifecycle",
+    "description": "Plans and builds work in stages, from goal to verified result: researches current official sources and the code, writes a self-contained, verifiable plan before anything changes, blocks Claude from finishing while a task lacks recorded evidence, and implements code test-first with each red and green run recorded and checked against a baseline. Work you can verify.",
+    "version": "",
+    "author": "nerymurillohnd",
+    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
+    "manifestPath": "./plugins/work-lifecycle",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1414936254",
+      "marketplaceName": "the-claude-factory",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1414936254-docs-maintenance",
+    "name": "docs-maintenance",
+    "description": "name: docs-maintenance",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/github-workflow",
+    "manifestPath": ".claude/skills/docs-maintenance",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -264,13 +454,13 @@
     }
   },
   {
-    "id": "1414936254-plugin-consistency",
-    "name": "plugin-consistency",
-    "description": "name: plugin-consistency",
+    "id": "1414936254-plugin-catalog-changes",
+    "name": "plugin-catalog-changes",
+    "description": "name: plugin-catalog-changes",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/plugin-consistency",
+    "manifestPath": ".claude/skills/plugin-catalog-changes",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -281,13 +471,13 @@
     }
   },
   {
-    "id": "1414936254-plugin-development",
-    "name": "plugin-development",
-    "description": "name: plugin-development",
+    "id": "1414936254-plugin-icons",
+    "name": "plugin-icons",
+    "description": "name: plugin-icons",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/plugin-development",
+    "manifestPath": ".claude/skills/plugin-icons",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -298,47 +488,13 @@
     }
   },
   {
-    "id": "1414936254-plugin-hooks-guidance",
-    "name": "plugin-hooks-guidance",
-    "description": "name: plugin-hooks-guidance",
+    "id": "1414936254-plugin-releases",
+    "name": "plugin-releases",
+    "description": "name: plugin-releases",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/plugin-hooks-guidance",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1414936254",
-      "marketplaceName": "the-claude-factory",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1414936254-plugin-mcp-guidance",
-    "name": "plugin-mcp-guidance",
-    "description": "name: plugin-mcp-guidance",
-    "version": "1.0.0",
-    "author": "nerymurillohnd",
-    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/plugin-mcp-guidance",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1414936254",
-      "marketplaceName": "the-claude-factory",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1414936254-release-and-versioning",
-    "name": "release-and-versioning",
-    "description": "name: release-and-versioning",
-    "version": "1.0.0",
-    "author": "nerymurillohnd",
-    "repository": "https://github.com/nerymurillohnd/the-claude-factory",
-    "manifestPath": ".claude/skills/release-and-versioning",
+    "manifestPath": ".claude/skills/plugin-releases",
     "isValid": true,
     "errors": [],
     "warnings": [],

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1304301517-avito-mcp-plugin",
+    "name": "avito-mcp-plugin",
+    "description": "Переносимый плагин для AI-агентов: skills + встроенный MCP-сервер (FastMCP v3) для парсинга и мониторинга Avito",
+    "version": "0.5.0",
+    "author": "evgenygurin",
+    "repository": "https://github.com/evgenygurin/avito-mcp-plugin",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1304301517",
+      "marketplaceName": "avito-mcp-plugin",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1304301517-scraping-avito",
+    "name": "scraping-avito",
+    "description": "name: scraping-avito",
+    "version": "1.0.0",
+    "author": "evgenygurin",
+    "repository": "https://github.com/evgenygurin/avito-mcp-plugin",
+    "manifestPath": "skills/scraping-avito",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1304301517",
+      "marketplaceName": "avito-mcp-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1304301517-using-avito-mcp",
+    "name": "using-avito-mcp",
+    "description": "name: using-avito-mcp",
+    "version": "1.0.0",
+    "author": "evgenygurin",
+    "repository": "https://github.com/evgenygurin/avito-mcp-plugin",
+    "manifestPath": "skills/using-avito-mcp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1304301517",
+      "marketplaceName": "avito-mcp-plugin",
+      "hasSkillMd": true
+    }
+  }
+]

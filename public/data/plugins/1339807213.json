@@ -21,7 +21,7 @@
   {
     "id": "1339807213-crew",
     "name": "crew",
-    "description": "Six subagents, each pinned to the cheapest model that holds for its job.",
+    "description": "Six subagents, each pinned to the cheapest model that holds for its job, reporting progress and issues to a Portal task board.",
     "version": "",
     "author": "tanvoid0",
     "repository": "https://github.com/tanvoid0/claude-code-plugins",
@@ -40,11 +40,30 @@
   {
     "id": "1339807213-hands",
     "name": "hands",
-    "description": "Start, stop and look at the app in front of you. Detects the stack once and caches it.",
+    "description": "Start, stop, look at and drive the app in front of you - a window, an emulator or a page - without taking over the desktop. Learns how each project builds and tests.",
     "version": "",
     "author": "tanvoid0",
     "repository": "https://github.com/tanvoid0/claude-code-plugins",
     "manifestPath": "./hands",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1339807213",
+      "marketplaceName": "claude-code-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1339807213-flow",
+    "name": "flow",
+    "description": "Ask every question up front, end each turn with a passing check, and merge and tidy the branches and worktrees agents leave behind.",
+    "version": "",
+    "author": "tanvoid0",
+    "repository": "https://github.com/tanvoid0/claude-code-plugins",
+    "manifestPath": "./flow",
     "isValid": true,
     "errors": [],
     "warnings": [],

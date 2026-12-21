@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1424615239-kitden",
+    "name": "kitden",
+    "description": "Ask what your coding agents load and whether your skills fit. Uses the Kitden program, which you install yourself.",
+    "version": "",
+    "author": "KonstantinStarovoytov",
+    "repository": "https://github.com/KonstantinStarovoytov/kitden",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/KonstantinStarovoytov/kitden.git",
+      "path": "plugins/kitden",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1424615239",
+      "marketplaceName": "kitden",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1424615239-client-fact",
+    "name": "client-fact",
+    "description": "name: client-fact",
+    "version": "1.0.0",
+    "author": "KonstantinStarovoytov",
+    "repository": "https://github.com/KonstantinStarovoytov/kitden",
+    "manifestPath": ".claude/skills/client-fact",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1424615239",
+      "marketplaceName": "kitden",
+      "hasSkillMd": true
+    }
+  }
+]

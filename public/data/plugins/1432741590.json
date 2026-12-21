@@ -1,0 +1,140 @@
+[
+  {
+    "id": "1432741590-tokendoctor",
+    "name": "tokendoctor",
+    "description": "The same Claude Code for up to 38% less. Replays your own past sessions to show what each change would have saved, then changes only what you pick.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/tokendoctor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-awake",
+    "name": "awake",
+    "description": "Keeps the computer awake while an agent works, and lets it sleep when the agent goes quiet.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/awake",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-localix-loop",
+    "name": "localix-loop",
+    "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/localix-loop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-dispatch",
+    "name": "dispatch",
+    "description": "Sends each task to the agent that already did the work: finds the subagent or past session that knows it, wakes it with its memory, and queues the rest by priority.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/dispatch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-localix-twin",
+    "name": "localix-twin",
+    "description": "Disposable twins of a computer for agents and people: macOS, Linux, Android and iPhone to see, click, type into, run and style in seconds, then throw away.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/localixai/localix-twin.git",
+      "path": "plugin",
+      "ref": "v0.2.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-test-anything",
+    "name": "test-anything",
+    "description": "Your agent tests any app: it explores a web app, or a native one on macOS, Linux, Android or iPhone, reports bugs with video and evidence, and leaves flows that replay with no model.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/test-anything",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1432741590-demo-anything",
+    "name": "demo-anything",
+    "description": "Your agent films a polished demo of your app: it writes a scenario, the plugin plays it with a human feel, records it crisp and cuts it into an MP4, a README GIF and a poster.",
+    "version": "",
+    "author": "localixai",
+    "repository": "https://github.com/localixai/plugins",
+    "manifestPath": "./plugins/demo-anything",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1432741590",
+      "marketplaceName": "plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

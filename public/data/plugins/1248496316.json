@@ -2,8 +2,8 @@
   {
     "id": "1248496316-llm-orchestrator",
     "name": "llm-orchestrator",
-    "description": "Agent orchestration toolkit. 19 skills, 15 commands, 7 native subagents, file-based memory, native Claude Code hooks, and an opt-in review cadence with a lock over the rules that state it.",
-    "version": "0.18.0",
+    "description": "Agent orchestration toolkit. 19 skills, 15 commands, 7 native subagents, file-based memory, native Claude Code hooks, and an opt-in review cadence whose rules change when you say so in the conversation.",
+    "version": "0.23.3",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
     "manifestPath": "./",
@@ -128,6 +128,23 @@
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
     "manifestPath": "skills/handing-off-to-fresh-context",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1248496316",
+      "marketplaceName": "llm-orchestrator",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1248496316-lanes",
+    "name": "lanes",
+    "description": "name: lanes",
+    "version": "1.0.0",
+    "author": "felipemelendez",
+    "repository": "https://github.com/felipemelendez/llm-orchestrator",
+    "manifestPath": "skills/lanes",
     "isValid": true,
     "errors": [],
     "warnings": [],

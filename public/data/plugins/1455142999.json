@@ -1,0 +1,268 @@
+[
+  {
+    "id": "1455142999-large-file-reader",
+    "name": "large-file-reader",
+    "description": "Big files and connector results are read by Haiku first; Claude gets short notes and a path to the full thing. A side pane shows each hand-off to Haiku live. /input-router full lets the next one through whole",
+    "version": "0.3.1",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/large-file-reader",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-effort-level-switcher",
+    "name": "effort-level-switcher",
+    "description": "Reads each prompt, picks the effort level it needs with a four-question framework, and offers Switch to that level, or sets it by itself in auto mode",
+    "version": "0.2.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/effort-level-switcher",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-subagent-model-router",
+    "name": "subagent-model-router",
+    "description": "Modified copy of an MIT-licensed Jev model router that uses Haiku in place of Jev. Haiku reads each subagent task at agent.spawn and answers in JSON with a tier and a confidence from 0 to 1; a task moves to a cheaper model only when that confidence is at least minDowngradeConfidence, and up only at a high bar (minUpgradeConfidence, 0.85); Opus is reached only when allowDeep is on. Logs every pick, the model it replaced and the estimated cost difference to ~/.claude/mods-logs/savings.jsonl. No API key and no network call of its own. Never changes the main chat's model; main-chat effort routing is off by default.",
+    "version": "0.6.2",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/subagent-model-router",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-prompt-cache-timer",
+    "name": "prompt-cache-timer",
+    "description": "Counts down until the chat's prompt cache goes cold, above the prompt. When a big chat goes cold, offers a handoff to a fresh chat. Keep warm pings the cache in the background so it does not go cold",
+    "version": "0.3.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/prompt-cache-timer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-context-handoff",
+    "name": "context-handoff",
+    "description": "At 250k tokens, offers Refresh: writes a handoff of the whole chat, shows the steps with progress bars, then copies it or starts a new chat with it. Logs every run to ~/.claude/handoffs/handoff.log and saves a draft first",
+    "version": "0.1.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/context-handoff",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-web-research-saver",
+    "name": "web-research-saver",
+    "description": "Keeps web research out of the main chat: Haiku shortens Claude's own big search results, and /research-router has a cheap worker or subagents read real pages and give Claude a short brief with sources",
+    "version": "0.3.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/web-research-saver",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-browser-screenshot-compressor",
+    "name": "browser-screenshot-compressor",
+    "description": "Cheaper browser tasks: shrinks every screenshot Claude takes while it drives a browser, or has Haiku describe it in words. /efficient-browser full lets one full-size screenshot through",
+    "version": "0.2.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/browser-screenshot-compressor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-mods-manager",
+    "name": "mods-manager",
+    "description": "A Mods pane that finds every mod on this Mac by itself, turns each one on or off in every chat, and opens the side-pane ones",
+    "version": "0.2.1",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/mods-manager",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-token-savings-tracker",
+    "name": "token-savings-tracker",
+    "description": "/savings opens the Token Savings Tracker pane: every token the other mods saved, with today's and this chat's totals",
+    "version": "0.2.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/token-savings-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-mcp-schema-auditor",
+    "name": "mcp-schema-auditor",
+    "description": "/mcp-cost shows how many tokens each MCP server's tool definitions cost in every request, ranked, and suggests which to disable with /mcp. It never changes your config",
+    "version": "0.1.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/mcp-schema-auditor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-context-bloat-auditor",
+    "name": "context-bloat-auditor",
+    "description": "/context-audit lists the always-loaded items that cost the most tokens (CLAUDE.md files, memory, skills, agents), flags items over 2,000 tokens and duplicate names, and shows home paths as ~. Read-only",
+    "version": "0.1.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/context-bloat-auditor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-context-meter",
+    "name": "context-meter",
+    "description": "A live band above the prompt: what fills the context window by category, how close it is to compaction, this session's cost as the engine reports it, and today's tokens saved by the other mods",
+    "version": "0.1.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/context-meter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-compaction-pruner",
+    "name": "compaction-pruner",
+    "description": "Off by default. When you compact, shortens old large tool results with simple local rules, keeps the original text (secrets masked) in a folder you can open, and lets core write the summary. It deletes nothing and makes no network or model calls. /prune dry shows what it would do first",
+    "version": "0.1.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/compaction-pruner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1455142999-scratchpad-keeper",
+    "name": "scratchpad-keeper",
+    "description": "Saves subagent reports and scratchpad documents to a folder you choose before the session ends. Triage, secret masking and expiry are plain local code; you are asked Save, Skip or Always. Optional session notes use one Haiku call and keep only notes whose quote is found verbatim in the transcript. It does not save tokens",
+    "version": "0.3.0",
+    "author": "rome2o",
+    "repository": "https://github.com/rome2o/tokenpower-claude",
+    "manifestPath": "./plugins/scratchpad-keeper",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1455142999",
+      "marketplaceName": "tokenpower-claude",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

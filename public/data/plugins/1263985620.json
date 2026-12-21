@@ -1,0 +1,4148 @@
+[
+  {
+    "id": "1263985620-crawlora-skills",
+    "name": "crawlora-skills",
+    "description": "182 Agent Skills for structured public web research through the Crawlora REST API, including AI-crawler readiness, physical-product opportunity research, public-company fundamentals comparison, business-location screening, sports, fantasy, horse racing, commerce, media, finance, and more. Additional per-platform skills are available through the skills CLI.",
+    "version": "1.24.57",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "skills": [
+        "./skills/crawlora",
+        "./skills/crawlora-datasets",
+        "./skills/product-price-research",
+        "./skills/youtube-research",
+        "./skills/app-review-mining",
+        "./skills/app-store-research",
+        "./skills/sports-betting-research",
+        "./skills/serp-keyword-research",
+        "./skills/topic-demand-validation",
+        "./skills/finance-markets-research",
+        "./skills/crypto-market-research",
+        "./skills/news-briefing-research",
+        "./skills/prediction-markets-research",
+        "./skills/movie-tv-research",
+        "./skills/entertainment-discovery-research",
+        "./skills/startup-launch-research",
+        "./skills/job-market-research",
+        "./skills/social-media-research",
+        "./skills/travel-hotel-research",
+        "./skills/travel-accommodation-research",
+        "./skills/spothero-parking-research",
+        "./skills/podcast-discovery-research",
+        "./skills/sports-scores-research",
+        "./skills/lichess-game-research",
+        "./skills/football-match-performance-analysis",
+        "./skills/twitch-research",
+        "./skills/kick-streamer-research",
+        "./skills/wattpad-story-research",
+        "./skills/music-podcast-research",
+        "./skills/book-research",
+        "./skills/gaming-research",
+        "./skills/itchio-game-jam-research",
+        "./skills/itchio-indie-game-research",
+        "./skills/modrinth-research",
+        "./skills/anime-manga-research",
+        "./skills/developer-oss-research",
+        "./skills/restaurant-food-delivery-research",
+        "./skills/allrecipes-research",
+        "./skills/clinical-trial-research",
+        "./skills/business-review-trust-research",
+        "./skills/local-business-reputation-research",
+        "./skills/resale-secondhand-research",
+        "./skills/real-estate-autos-research",
+        "./skills/yahoo-network-research",
+        "./skills/web-utilities-research",
+        "./skills/website-monitoring",
+        "./skills/patents-research",
+        "./skills/gdelt-research",
+        "./skills/apple-maps-research",
+        "./skills/news-media-research",
+        "./skills/collectibles-market-research",
+        "./skills/pokemon-tcg-metagame-research",
+        "./skills/luxury-resale-research",
+        "./skills/live-events-ticketing-research",
+        "./skills/dining-demand-research",
+        "./skills/opensea-research",
+        "./skills/auction-research",
+        "./skills/courtlistener-research",
+        "./skills/apk-teardown-research",
+        "./skills/pet-services-research",
+        "./skills/google-maps-research",
+        "./skills/local-business-prospecting",
+        "./skills/local-competitive-landscape",
+        "./skills/influencer-discovery",
+        "./skills/journalist-media-research",
+        "./skills/tiktok-ad-research",
+        "./skills/tiktok-trend-research",
+        "./skills/tiktok-creator-research",
+        "./skills/competitor-intelligence",
+        "./skills/techstack-prospecting",
+        "./skills/customer-feedback-analysis",
+        "./skills/google-trends-research",
+        "./skills/sec-filings-research",
+        "./skills/earnings-event-research",
+        "./skills/supplier-sourcing-research",
+        "./skills/podcast-guest-research",
+        "./skills/startup-acquisition-research",
+        "./skills/housing-market-research",
+        "./skills/app-market-opportunity-research",
+        "./skills/chrome-extension-research",
+        "./skills/steam-market-opportunity-research",
+        "./skills/crowdfunding-campaign-research",
+        "./skills/event-venue-research",
+        "./skills/hiring-demand-analysis",
+        "./skills/restaurant-menu-benchmarking",
+        "./skills/retail-assortment-gap-analysis",
+        "./skills/short-term-rental-market-research",
+        "./skills/used-car-market-comparison",
+        "./skills/software-vendor-shortlisting",
+        "./skills/fotmob-research",
+        "./skills/multi-sport-match-research",
+        "./skills/microsoft-store-research",
+        "./skills/xbox-research",
+        "./skills/deal-discovery-research",
+        "./skills/substack-research",
+        "./skills/google-finance-research",
+        "./skills/company-ranking-research",
+        "./skills/health-provider-research",
+        "./skills/prescription-price-research",
+        "./skills/rental-housing-research",
+        "./skills/relocation-cost-comparison",
+        "./skills/brand-mention-research",
+        "./skills/reddit-stock-sentiment-research",
+        "./skills/congressional-disclosure-research",
+        "./skills/newsletter-topic-landscape",
+        "./skills/football-player-comparison",
+        "./skills/football-viewing-guide",
+        "./skills/used-car-price-history-analysis",
+        "./skills/investor-fit-research",
+        "./skills/developer-talent-discovery",
+        "./skills/institutional-ownership-research",
+        "./skills/patent-landscape-analysis",
+        "./skills/flight-itinerary-comparison",
+        "./skills/book-market-positioning",
+        "./skills/film-box-office-comparison",
+        "./skills/streaming-availability-comparison",
+        "./skills/forecast-consensus-comparison",
+        "./skills/sec-insider-transaction-analysis",
+        "./skills/chain-store-footprint-analysis",
+        "./skills/app-privacy-disclosure-comparison",
+        "./skills/game-price-history-research",
+        "./skills/podcast-topic-landscape",
+        "./skills/broadcast-coverage-comparison",
+        "./skills/business-complaint-pattern-analysis",
+        "./skills/open-source-project-shortlisting",
+        "./skills/mlb-statcast-player-comparison",
+        "./skills/cricket-player-team-comparison",
+        "./skills/twitch-category-opportunity-research",
+        "./skills/music-release-landscape",
+        "./skills/nft-collection-liquidity-research",
+        "./skills/creator-membership-comparison",
+        "./skills/supply-chain-concentration-analysis",
+        "./skills/job-posting-comparison",
+        "./skills/app-release-feedback-analysis",
+        "./skills/youtube-content-gap-analysis",
+        "./skills/company-identity-reconciliation",
+        "./skills/pet-care-provider-shortlisting",
+        "./skills/cross-corpus-research",
+        "./skills/medication-information-research",
+        "./skills/sports-team-player-research",
+        "./skills/flashscore-match-analysis",
+        "./skills/ai-crawler-readiness",
+        "./skills/casino-game-research",
+        "./skills/fantasy-sports-research",
+        "./skills/german-amateur-football-research",
+        "./skills/horse-racing-research",
+        "./skills/consumer-product-opportunity",
+        "./skills/company-fundamentals-comparison",
+        "./skills/business-location-screening",
+        "./skills/esports-tournament-research",
+        "./skills/short-drama-catalog-research",
+        "./skills/magic-metagame-research",
+        "./skills/fortnite-island-analytics",
+        "./skills/pokemon-go-event-planner",
+        "./skills/pokemon-team-research",
+        "./skills/mtg-card-legality",
+        "./skills/valorant-team-analysis",
+        "./skills/salary-benchmark-research",
+        "./skills/flight-price-calendar",
+        "./skills/f1-race-strategy-analysis",
+        "./skills/camera-lens-comparison",
+        "./skills/meme-origin-research",
+        "./skills/steam-achievement-planner",
+        "./skills/rdr2-completion-tracker",
+        "./skills/rdr2-horse-finder",
+        "./skills/chess-opening-analysis",
+        "./skills/board-game-recommender",
+        "./skills/dota2-draft-research",
+        "./skills/flight-delay-research",
+        "./skills/japan-restaurant-discovery",
+        "./skills/gta6-missables-guide",
+        "./skills/gta6-completion-tracker",
+        "./skills/gta6-radio-discovery",
+        "./skills/gta6-mission-guide",
+        "./skills/gta6-property-research",
+        "./skills/gta6-map-explorer",
+        "./skills/gta6-vehicle-research",
+        "./skills/game-map-explorer",
+        "./skills/speedrun-record-research",
+        "./skills/community-event-discovery",
+        "./skills/fc27-evolution-research",
+        "./skills/webtoon-reading-discovery"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1263985620-ai-crawler-readiness",
+    "name": "ai-crawler-readiness",
+    "description": "name: ai-crawler-readiness",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/ai-crawler-readiness",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-allrecipes-research",
+    "name": "allrecipes-research",
+    "description": "name: allrecipes-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/allrecipes-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-amazon-jobs-research",
+    "name": "amazon-jobs-research",
+    "description": "name: amazon-jobs-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/amazon-jobs-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-amazon-research",
+    "name": "amazon-research",
+    "description": "name: amazon-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/amazon-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-anime-manga-research",
+    "name": "anime-manga-research",
+    "description": "name: anime-manga-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/anime-manga-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-apk-teardown-research",
+    "name": "apk-teardown-research",
+    "description": "name: apk-teardown-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/apk-teardown-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-app-market-opportunity-research",
+    "name": "app-market-opportunity-research",
+    "description": "name: app-market-opportunity-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/app-market-opportunity-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-app-privacy-disclosure-comparison",
+    "name": "app-privacy-disclosure-comparison",
+    "description": "name: app-privacy-disclosure-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/app-privacy-disclosure-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-app-release-feedback-analysis",
+    "name": "app-release-feedback-analysis",
+    "description": "name: app-release-feedback-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/app-release-feedback-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-app-review-mining",
+    "name": "app-review-mining",
+    "description": "name: app-review-mining",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/app-review-mining",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-app-store-research",
+    "name": "app-store-research",
+    "description": "name: app-store-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/app-store-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-apple-jobs-research",
+    "name": "apple-jobs-research",
+    "description": "name: apple-jobs-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/apple-jobs-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-apple-maps-research",
+    "name": "apple-maps-research",
+    "description": "name: apple-maps-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/apple-maps-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-ats-job-boards-research",
+    "name": "ats-job-boards-research",
+    "description": "name: ats-job-boards-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/ats-job-boards-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-auction-research",
+    "name": "auction-research",
+    "description": "name: auction-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/auction-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-bluesky-research",
+    "name": "bluesky-research",
+    "description": "name: bluesky-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/bluesky-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-board-game-recommender",
+    "name": "board-game-recommender",
+    "description": "name: board-game-recommender",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/board-game-recommender",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-book-market-positioning",
+    "name": "book-market-positioning",
+    "description": "name: book-market-positioning",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/book-market-positioning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-book-research",
+    "name": "book-research",
+    "description": "name: book-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/book-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-brand-mention-research",
+    "name": "brand-mention-research",
+    "description": "name: brand-mention-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/brand-mention-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-broadcast-coverage-comparison",
+    "name": "broadcast-coverage-comparison",
+    "description": "name: broadcast-coverage-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/broadcast-coverage-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-business-complaint-pattern-analysis",
+    "name": "business-complaint-pattern-analysis",
+    "description": "name: business-complaint-pattern-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/business-complaint-pattern-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-business-location-screening",
+    "name": "business-location-screening",
+    "description": "name: business-location-screening",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/business-location-screening",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-business-review-trust-research",
+    "name": "business-review-trust-research",
+    "description": "name: business-review-trust-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/business-review-trust-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-camera-lens-comparison",
+    "name": "camera-lens-comparison",
+    "description": "name: camera-lens-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/camera-lens-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-casino-game-research",
+    "name": "casino-game-research",
+    "description": "name: casino-game-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/casino-game-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-chain-store-footprint-analysis",
+    "name": "chain-store-footprint-analysis",
+    "description": "name: chain-store-footprint-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/chain-store-footprint-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-chess-opening-analysis",
+    "name": "chess-opening-analysis",
+    "description": "name: chess-opening-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/chess-opening-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-chrome-extension-research",
+    "name": "chrome-extension-research",
+    "description": "name: chrome-extension-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/chrome-extension-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-clinical-trial-research",
+    "name": "clinical-trial-research",
+    "description": "name: clinical-trial-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/clinical-trial-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-collectibles-market-research",
+    "name": "collectibles-market-research",
+    "description": "name: collectibles-market-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/collectibles-market-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-community-event-discovery",
+    "name": "community-event-discovery",
+    "description": "name: community-event-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/community-event-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-company-fundamentals-comparison",
+    "name": "company-fundamentals-comparison",
+    "description": "name: company-fundamentals-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/company-fundamentals-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-company-identity-reconciliation",
+    "name": "company-identity-reconciliation",
+    "description": "name: company-identity-reconciliation",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/company-identity-reconciliation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-company-ranking-research",
+    "name": "company-ranking-research",
+    "description": "name: company-ranking-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/company-ranking-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-competitor-intelligence",
+    "name": "competitor-intelligence",
+    "description": "name: competitor-intelligence",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/competitor-intelligence",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-congressional-disclosure-research",
+    "name": "congressional-disclosure-research",
+    "description": "name: congressional-disclosure-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/congressional-disclosure-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-consumer-product-opportunity",
+    "name": "consumer-product-opportunity",
+    "description": "name: consumer-product-opportunity",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/consumer-product-opportunity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-costco-research",
+    "name": "costco-research",
+    "description": "name: costco-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/costco-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-courtlistener-research",
+    "name": "courtlistener-research",
+    "description": "name: courtlistener-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/courtlistener-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-crawlora-datasets",
+    "name": "crawlora-datasets",
+    "description": "name: crawlora-datasets",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/crawlora-datasets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-crawlora",
+    "name": "crawlora",
+    "description": "name: crawlora",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/crawlora",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-creator-membership-comparison",
+    "name": "creator-membership-comparison",
+    "description": "name: creator-membership-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/creator-membership-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-cricket-player-team-comparison",
+    "name": "cricket-player-team-comparison",
+    "description": "name: cricket-player-team-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/cricket-player-team-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-cross-corpus-research",
+    "name": "cross-corpus-research",
+    "description": "name: cross-corpus-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/cross-corpus-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-crowdfunding-campaign-research",
+    "name": "crowdfunding-campaign-research",
+    "description": "name: crowdfunding-campaign-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/crowdfunding-campaign-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-crypto-market-research",
+    "name": "crypto-market-research",
+    "description": "name: crypto-market-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/crypto-market-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-customer-feedback-analysis",
+    "name": "customer-feedback-analysis",
+    "description": "name: customer-feedback-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/customer-feedback-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-cycling-stage-race-research",
+    "name": "cycling-stage-race-research",
+    "description": "name: cycling-stage-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/cycling-stage-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-deal-discovery-research",
+    "name": "deal-discovery-research",
+    "description": "name: deal-discovery-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/deal-discovery-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-developer-oss-research",
+    "name": "developer-oss-research",
+    "description": "name: developer-oss-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/developer-oss-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-developer-talent-discovery",
+    "name": "developer-talent-discovery",
+    "description": "name: developer-talent-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/developer-talent-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-dining-demand-research",
+    "name": "dining-demand-research",
+    "description": "name: dining-demand-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/dining-demand-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-dota2-draft-research",
+    "name": "dota2-draft-research",
+    "description": "name: dota2-draft-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/dota2-draft-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-earnings-event-research",
+    "name": "earnings-event-research",
+    "description": "name: earnings-event-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/earnings-event-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-ebay-research",
+    "name": "ebay-research",
+    "description": "name: ebay-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/ebay-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-entertainment-discovery-research",
+    "name": "entertainment-discovery-research",
+    "description": "name: entertainment-discovery-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/entertainment-discovery-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-esports-tournament-research",
+    "name": "esports-tournament-research",
+    "description": "name: esports-tournament-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/esports-tournament-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-event-venue-research",
+    "name": "event-venue-research",
+    "description": "name: event-venue-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/event-venue-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-f1-race-strategy-analysis",
+    "name": "f1-race-strategy-analysis",
+    "description": "name: f1-race-strategy-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/f1-race-strategy-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-facebook-research",
+    "name": "facebook-research",
+    "description": "name: facebook-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/facebook-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-fantasy-sports-research",
+    "name": "fantasy-sports-research",
+    "description": "name: fantasy-sports-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/fantasy-sports-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-fc27-evolution-research",
+    "name": "fc27-evolution-research",
+    "description": "name: fc27-evolution-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/fc27-evolution-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-film-box-office-comparison",
+    "name": "film-box-office-comparison",
+    "description": "name: film-box-office-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/film-box-office-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-finance-markets-research",
+    "name": "finance-markets-research",
+    "description": "name: finance-markets-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/finance-markets-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-fiverr-research",
+    "name": "fiverr-research",
+    "description": "name: fiverr-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/fiverr-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-flashscore-match-analysis",
+    "name": "flashscore-match-analysis",
+    "description": "name: flashscore-match-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/flashscore-match-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-flight-delay-research",
+    "name": "flight-delay-research",
+    "description": "name: flight-delay-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/flight-delay-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-flight-itinerary-comparison",
+    "name": "flight-itinerary-comparison",
+    "description": "name: flight-itinerary-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/flight-itinerary-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-flight-price-calendar",
+    "name": "flight-price-calendar",
+    "description": "name: flight-price-calendar",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/flight-price-calendar",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-football-match-performance-analysis",
+    "name": "football-match-performance-analysis",
+    "description": "name: football-match-performance-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/football-match-performance-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-football-player-comparison",
+    "name": "football-player-comparison",
+    "description": "name: football-player-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/football-player-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-football-viewing-guide",
+    "name": "football-viewing-guide",
+    "description": "name: football-viewing-guide",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/football-viewing-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-forecast-consensus-comparison",
+    "name": "forecast-consensus-comparison",
+    "description": "name: forecast-consensus-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/forecast-consensus-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-formula-e-race-research",
+    "name": "formula-e-race-research",
+    "description": "name: formula-e-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/formula-e-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-formula1-race-research",
+    "name": "formula1-race-research",
+    "description": "name: formula1-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/formula1-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-fortnite-island-analytics",
+    "name": "fortnite-island-analytics",
+    "description": "name: fortnite-island-analytics",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/fortnite-island-analytics",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-fotmob-research",
+    "name": "fotmob-research",
+    "description": "name: fotmob-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/fotmob-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-game-map-explorer",
+    "name": "game-map-explorer",
+    "description": "name: game-map-explorer",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/game-map-explorer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-game-price-history-research",
+    "name": "game-price-history-research",
+    "description": "name: game-price-history-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/game-price-history-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gaming-research",
+    "name": "gaming-research",
+    "description": "name: gaming-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gaming-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gdelt-research",
+    "name": "gdelt-research",
+    "description": "name: gdelt-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gdelt-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-german-amateur-football-research",
+    "name": "german-amateur-football-research",
+    "description": "name: german-amateur-football-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/german-amateur-football-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-google-finance-research",
+    "name": "google-finance-research",
+    "description": "name: google-finance-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/google-finance-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-google-jobs-research",
+    "name": "google-jobs-research",
+    "description": "name: google-jobs-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/google-jobs-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-google-maps-research",
+    "name": "google-maps-research",
+    "description": "name: google-maps-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/google-maps-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-google-trends-research",
+    "name": "google-trends-research",
+    "description": "name: google-trends-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/google-trends-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-completion-tracker",
+    "name": "gta6-completion-tracker",
+    "description": "name: gta6-completion-tracker",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-completion-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-map-explorer",
+    "name": "gta6-map-explorer",
+    "description": "name: gta6-map-explorer",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-map-explorer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-missables-guide",
+    "name": "gta6-missables-guide",
+    "description": "name: gta6-missables-guide",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-missables-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-mission-guide",
+    "name": "gta6-mission-guide",
+    "description": "name: gta6-mission-guide",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-mission-guide",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-property-research",
+    "name": "gta6-property-research",
+    "description": "name: gta6-property-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-property-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-radio-discovery",
+    "name": "gta6-radio-discovery",
+    "description": "name: gta6-radio-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-radio-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-gta6-vehicle-research",
+    "name": "gta6-vehicle-research",
+    "description": "name: gta6-vehicle-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/gta6-vehicle-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-health-provider-research",
+    "name": "health-provider-research",
+    "description": "name: health-provider-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/health-provider-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-hiring-demand-analysis",
+    "name": "hiring-demand-analysis",
+    "description": "name: hiring-demand-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/hiring-demand-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-hm-research",
+    "name": "hm-research",
+    "description": "name: hm-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/hm-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-horse-racing-research",
+    "name": "horse-racing-research",
+    "description": "name: horse-racing-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/horse-racing-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-housing-market-research",
+    "name": "housing-market-research",
+    "description": "name: housing-market-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/housing-market-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-indeed-research",
+    "name": "indeed-research",
+    "description": "name: indeed-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/indeed-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-indycar-race-research",
+    "name": "indycar-race-research",
+    "description": "name: indycar-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/indycar-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-influencer-discovery",
+    "name": "influencer-discovery",
+    "description": "name: influencer-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/influencer-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-instagram-research",
+    "name": "instagram-research",
+    "description": "name: instagram-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/instagram-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-institutional-ownership-research",
+    "name": "institutional-ownership-research",
+    "description": "name: institutional-ownership-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/institutional-ownership-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-investor-fit-research",
+    "name": "investor-fit-research",
+    "description": "name: investor-fit-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/investor-fit-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-itchio-game-jam-research",
+    "name": "itchio-game-jam-research",
+    "description": "name: itchio-game-jam-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/itchio-game-jam-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-itchio-indie-game-research",
+    "name": "itchio-indie-game-research",
+    "description": "name: itchio-indie-game-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/itchio-indie-game-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-japan-restaurant-discovery",
+    "name": "japan-restaurant-discovery",
+    "description": "name: japan-restaurant-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/japan-restaurant-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-job-market-research",
+    "name": "job-market-research",
+    "description": "name: job-market-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/job-market-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-job-posting-comparison",
+    "name": "job-posting-comparison",
+    "description": "name: job-posting-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/job-posting-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-journalist-media-research",
+    "name": "journalist-media-research",
+    "description": "name: journalist-media-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/journalist-media-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-kick-streamer-research",
+    "name": "kick-streamer-research",
+    "description": "name: kick-streamer-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/kick-streamer-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-kohls-research",
+    "name": "kohls-research",
+    "description": "name: kohls-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/kohls-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-lichess-game-research",
+    "name": "lichess-game-research",
+    "description": "name: lichess-game-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/lichess-game-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-linkedin-research",
+    "name": "linkedin-research",
+    "description": "name: linkedin-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/linkedin-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-live-events-ticketing-research",
+    "name": "live-events-ticketing-research",
+    "description": "name: live-events-ticketing-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/live-events-ticketing-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-local-business-prospecting",
+    "name": "local-business-prospecting",
+    "description": "name: local-business-prospecting",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/local-business-prospecting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-local-business-reputation-research",
+    "name": "local-business-reputation-research",
+    "description": "name: local-business-reputation-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/local-business-reputation-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-local-competitive-landscape",
+    "name": "local-competitive-landscape",
+    "description": "name: local-competitive-landscape",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/local-competitive-landscape",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-lululemon-research",
+    "name": "lululemon-research",
+    "description": "name: lululemon-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/lululemon-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-luxury-resale-research",
+    "name": "luxury-resale-research",
+    "description": "name: luxury-resale-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/luxury-resale-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-macys-research",
+    "name": "macys-research",
+    "description": "name: macys-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/macys-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-magic-metagame-research",
+    "name": "magic-metagame-research",
+    "description": "name: magic-metagame-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/magic-metagame-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-medication-information-research",
+    "name": "medication-information-research",
+    "description": "name: medication-information-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/medication-information-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-meme-origin-research",
+    "name": "meme-origin-research",
+    "description": "name: meme-origin-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/meme-origin-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-meta-jobs-research",
+    "name": "meta-jobs-research",
+    "description": "name: meta-jobs-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/meta-jobs-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-microsoft-store-research",
+    "name": "microsoft-store-research",
+    "description": "name: microsoft-store-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/microsoft-store-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-mlb-statcast-player-comparison",
+    "name": "mlb-statcast-player-comparison",
+    "description": "name: mlb-statcast-player-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/mlb-statcast-player-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-modrinth-research",
+    "name": "modrinth-research",
+    "description": "name: modrinth-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/modrinth-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-moto2-race-research",
+    "name": "moto2-race-research",
+    "description": "name: moto2-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/moto2-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-moto3-race-research",
+    "name": "moto3-race-research",
+    "description": "name: moto3-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/moto3-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-motogp-race-research",
+    "name": "motogp-race-research",
+    "description": "name: motogp-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/motogp-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-movie-tv-research",
+    "name": "movie-tv-research",
+    "description": "name: movie-tv-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/movie-tv-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-mtg-card-legality",
+    "name": "mtg-card-legality",
+    "description": "name: mtg-card-legality",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/mtg-card-legality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-multi-sport-match-research",
+    "name": "multi-sport-match-research",
+    "description": "name: multi-sport-match-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/multi-sport-match-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-music-podcast-research",
+    "name": "music-podcast-research",
+    "description": "name: music-podcast-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/music-podcast-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-music-release-landscape",
+    "name": "music-release-landscape",
+    "description": "name: music-release-landscape",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/music-release-landscape",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-nascar-race-research",
+    "name": "nascar-race-research",
+    "description": "name: nascar-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/nascar-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-news-briefing-research",
+    "name": "news-briefing-research",
+    "description": "name: news-briefing-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/news-briefing-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-news-media-research",
+    "name": "news-media-research",
+    "description": "name: news-media-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/news-media-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-newsletter-topic-landscape",
+    "name": "newsletter-topic-landscape",
+    "description": "name: newsletter-topic-landscape",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/newsletter-topic-landscape",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-nft-collection-liquidity-research",
+    "name": "nft-collection-liquidity-research",
+    "description": "name: nft-collection-liquidity-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/nft-collection-liquidity-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-nike-research",
+    "name": "nike-research",
+    "description": "name: nike-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/nike-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-oldnavy-research",
+    "name": "oldnavy-research",
+    "description": "name: oldnavy-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/oldnavy-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-open-source-project-shortlisting",
+    "name": "open-source-project-shortlisting",
+    "description": "name: open-source-project-shortlisting",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/open-source-project-shortlisting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-opensea-research",
+    "name": "opensea-research",
+    "description": "name: opensea-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/opensea-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-patent-landscape-analysis",
+    "name": "patent-landscape-analysis",
+    "description": "name: patent-landscape-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/patent-landscape-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-patents-research",
+    "name": "patents-research",
+    "description": "name: patents-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/patents-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pet-care-provider-shortlisting",
+    "name": "pet-care-provider-shortlisting",
+    "description": "name: pet-care-provider-shortlisting",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pet-care-provider-shortlisting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pet-services-research",
+    "name": "pet-services-research",
+    "description": "name: pet-services-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pet-services-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pgatour-research",
+    "name": "pgatour-research",
+    "description": "name: pgatour-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pgatour-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pinterest-research",
+    "name": "pinterest-research",
+    "description": "name: pinterest-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pinterest-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-podcast-discovery-research",
+    "name": "podcast-discovery-research",
+    "description": "name: podcast-discovery-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/podcast-discovery-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-podcast-guest-research",
+    "name": "podcast-guest-research",
+    "description": "name: podcast-guest-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/podcast-guest-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-podcast-topic-landscape",
+    "name": "podcast-topic-landscape",
+    "description": "name: podcast-topic-landscape",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/podcast-topic-landscape",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pokemon-go-event-planner",
+    "name": "pokemon-go-event-planner",
+    "description": "name: pokemon-go-event-planner",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pokemon-go-event-planner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pokemon-tcg-metagame-research",
+    "name": "pokemon-tcg-metagame-research",
+    "description": "name: pokemon-tcg-metagame-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pokemon-tcg-metagame-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-pokemon-team-research",
+    "name": "pokemon-team-research",
+    "description": "name: pokemon-team-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/pokemon-team-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-prediction-markets-research",
+    "name": "prediction-markets-research",
+    "description": "name: prediction-markets-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/prediction-markets-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-prescription-price-research",
+    "name": "prescription-price-research",
+    "description": "name: prescription-price-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/prescription-price-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-product-price-research",
+    "name": "product-price-research",
+    "description": "name: product-price-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/product-price-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-rdr2-completion-tracker",
+    "name": "rdr2-completion-tracker",
+    "description": "name: rdr2-completion-tracker",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/rdr2-completion-tracker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-rdr2-horse-finder",
+    "name": "rdr2-horse-finder",
+    "description": "name: rdr2-horse-finder",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/rdr2-horse-finder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-real-estate-autos-research",
+    "name": "real-estate-autos-research",
+    "description": "name: real-estate-autos-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/real-estate-autos-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-reddit-research",
+    "name": "reddit-research",
+    "description": "name: reddit-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/reddit-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-reddit-stock-sentiment-research",
+    "name": "reddit-stock-sentiment-research",
+    "description": "name: reddit-stock-sentiment-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/reddit-stock-sentiment-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-relocation-cost-comparison",
+    "name": "relocation-cost-comparison",
+    "description": "name: relocation-cost-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/relocation-cost-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-rental-housing-research",
+    "name": "rental-housing-research",
+    "description": "name: rental-housing-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/rental-housing-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-resale-secondhand-research",
+    "name": "resale-secondhand-research",
+    "description": "name: resale-secondhand-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/resale-secondhand-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-restaurant-food-delivery-research",
+    "name": "restaurant-food-delivery-research",
+    "description": "name: restaurant-food-delivery-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/restaurant-food-delivery-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-restaurant-menu-benchmarking",
+    "name": "restaurant-menu-benchmarking",
+    "description": "name: restaurant-menu-benchmarking",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/restaurant-menu-benchmarking",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-retail-assortment-gap-analysis",
+    "name": "retail-assortment-gap-analysis",
+    "description": "name: retail-assortment-gap-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/retail-assortment-gap-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-salary-benchmark-research",
+    "name": "salary-benchmark-research",
+    "description": "name: salary-benchmark-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/salary-benchmark-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-samsclub-research",
+    "name": "samsclub-research",
+    "description": "name: samsclub-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/samsclub-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-sec-filings-research",
+    "name": "sec-filings-research",
+    "description": "name: sec-filings-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/sec-filings-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-sec-insider-transaction-analysis",
+    "name": "sec-insider-transaction-analysis",
+    "description": "name: sec-insider-transaction-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/sec-insider-transaction-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-serp-keyword-research",
+    "name": "serp-keyword-research",
+    "description": "name: serp-keyword-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/serp-keyword-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-shop-app-research",
+    "name": "shop-app-research",
+    "description": "name: shop-app-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/shop-app-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-shopify-research",
+    "name": "shopify-research",
+    "description": "name: shopify-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/shopify-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-short-drama-catalog-research",
+    "name": "short-drama-catalog-research",
+    "description": "name: short-drama-catalog-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/short-drama-catalog-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-short-term-rental-market-research",
+    "name": "short-term-rental-market-research",
+    "description": "name: short-term-rental-market-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/short-term-rental-market-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-social-media-research",
+    "name": "social-media-research",
+    "description": "name: social-media-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/social-media-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-software-vendor-shortlisting",
+    "name": "software-vendor-shortlisting",
+    "description": "name: software-vendor-shortlisting",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/software-vendor-shortlisting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-speedrun-record-research",
+    "name": "speedrun-record-research",
+    "description": "name: speedrun-record-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/speedrun-record-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-sports-betting-research",
+    "name": "sports-betting-research",
+    "description": "name: sports-betting-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/sports-betting-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-sports-scores-research",
+    "name": "sports-scores-research",
+    "description": "name: sports-scores-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/sports-scores-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-sports-team-player-research",
+    "name": "sports-team-player-research",
+    "description": "name: sports-team-player-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/sports-team-player-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-spothero-parking-research",
+    "name": "spothero-parking-research",
+    "description": "name: spothero-parking-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/spothero-parking-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-startup-acquisition-research",
+    "name": "startup-acquisition-research",
+    "description": "name: startup-acquisition-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/startup-acquisition-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-startup-launch-research",
+    "name": "startup-launch-research",
+    "description": "name: startup-launch-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/startup-launch-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-steam-achievement-planner",
+    "name": "steam-achievement-planner",
+    "description": "name: steam-achievement-planner",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/steam-achievement-planner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-steam-market-opportunity-research",
+    "name": "steam-market-opportunity-research",
+    "description": "name: steam-market-opportunity-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/steam-market-opportunity-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-streaming-availability-comparison",
+    "name": "streaming-availability-comparison",
+    "description": "name: streaming-availability-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/streaming-availability-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-substack-research",
+    "name": "substack-research",
+    "description": "name: substack-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/substack-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-supplier-sourcing-research",
+    "name": "supplier-sourcing-research",
+    "description": "name: supplier-sourcing-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/supplier-sourcing-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-supply-chain-concentration-analysis",
+    "name": "supply-chain-concentration-analysis",
+    "description": "name: supply-chain-concentration-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/supply-chain-concentration-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-target-research",
+    "name": "target-research",
+    "description": "name: target-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/target-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-techstack-prospecting",
+    "name": "techstack-prospecting",
+    "description": "name: techstack-prospecting",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/techstack-prospecting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-tesla-jobs-research",
+    "name": "tesla-jobs-research",
+    "description": "name: tesla-jobs-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/tesla-jobs-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-threads-research",
+    "name": "threads-research",
+    "description": "name: threads-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/threads-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-tiktok-ad-research",
+    "name": "tiktok-ad-research",
+    "description": "name: tiktok-ad-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/tiktok-ad-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-tiktok-creator-research",
+    "name": "tiktok-creator-research",
+    "description": "name: tiktok-creator-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/tiktok-creator-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-tiktok-research",
+    "name": "tiktok-research",
+    "description": "name: tiktok-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/tiktok-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-tiktok-trend-research",
+    "name": "tiktok-trend-research",
+    "description": "name: tiktok-trend-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/tiktok-trend-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-topic-demand-validation",
+    "name": "topic-demand-validation",
+    "description": "name: topic-demand-validation",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/topic-demand-validation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-travel-accommodation-research",
+    "name": "travel-accommodation-research",
+    "description": "name: travel-accommodation-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/travel-accommodation-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-travel-hotel-research",
+    "name": "travel-hotel-research",
+    "description": "name: travel-hotel-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/travel-hotel-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-twitch-category-opportunity-research",
+    "name": "twitch-category-opportunity-research",
+    "description": "name: twitch-category-opportunity-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/twitch-category-opportunity-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-twitch-research",
+    "name": "twitch-research",
+    "description": "name: twitch-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/twitch-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-ulta-research",
+    "name": "ulta-research",
+    "description": "name: ulta-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/ulta-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-upwork-research",
+    "name": "upwork-research",
+    "description": "name: upwork-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/upwork-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-used-car-market-comparison",
+    "name": "used-car-market-comparison",
+    "description": "name: used-car-market-comparison",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/used-car-market-comparison",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-used-car-price-history-analysis",
+    "name": "used-car-price-history-analysis",
+    "description": "name: used-car-price-history-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/used-car-price-history-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-valorant-team-analysis",
+    "name": "valorant-team-analysis",
+    "description": "name: valorant-team-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/valorant-team-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-walmart-research",
+    "name": "walmart-research",
+    "description": "name: walmart-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/walmart-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-wattpad-story-research",
+    "name": "wattpad-story-research",
+    "description": "name: wattpad-story-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/wattpad-story-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-wayfair-research",
+    "name": "wayfair-research",
+    "description": "name: wayfair-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/wayfair-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-web-utilities-research",
+    "name": "web-utilities-research",
+    "description": "name: web-utilities-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/web-utilities-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-website-monitoring",
+    "name": "website-monitoring",
+    "description": "name: website-monitoring",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/website-monitoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-webtoon-reading-discovery",
+    "name": "webtoon-reading-discovery",
+    "description": "name: webtoon-reading-discovery",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/webtoon-reading-discovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-wish-research",
+    "name": "wish-research",
+    "description": "name: wish-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/wish-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-worldsbk-race-research",
+    "name": "worldsbk-race-research",
+    "description": "name: worldsbk-race-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/worldsbk-race-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-wrc-rally-research",
+    "name": "wrc-rally-research",
+    "description": "name: wrc-rally-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/wrc-rally-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-wta-tennis-research",
+    "name": "wta-tennis-research",
+    "description": "name: wta-tennis-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/wta-tennis-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-x-research",
+    "name": "x-research",
+    "description": "name: x-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/x-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-xbox-research",
+    "name": "xbox-research",
+    "description": "name: xbox-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/xbox-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-yahoo-network-research",
+    "name": "yahoo-network-research",
+    "description": "name: yahoo-network-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/yahoo-network-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-youtube-content-gap-analysis",
+    "name": "youtube-content-gap-analysis",
+    "description": "name: youtube-content-gap-analysis",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/youtube-content-gap-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-youtube-research",
+    "name": "youtube-research",
+    "description": "name: youtube-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/youtube-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-zalando-research",
+    "name": "zalando-research",
+    "description": "name: zalando-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/zalando-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-zappos-research",
+    "name": "zappos-research",
+    "description": "name: zappos-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/zappos-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1263985620-zara-research",
+    "name": "zara-research",
+    "description": "name: zara-research",
+    "version": "1.0.0",
+    "author": "Crawlora-org",
+    "repository": "https://github.com/Crawlora-org/crawlora-skills",
+    "manifestPath": "skills/zara-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263985620",
+      "marketplaceName": "crawlora-skills",
+      "hasSkillMd": true
+    }
+  }
+]

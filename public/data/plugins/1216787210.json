@@ -1,0 +1,269 @@
+[
+  {
+    "id": "1216787210-tmb",
+    "name": "tmb",
+    "description": "TMB multi-agent Claude Code plugin with SQLite trajectory MCP — STABLE channel (tags from main branch only).",
+    "version": "",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/trustmybot/plugin.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1216787210-tmb-rc",
+    "name": "tmb-rc",
+    "description": "TMB release-candidate channel — points at the 'rc' branch which is fast-forwarded to whichever vX.Y.Z-rc.N tag is currently being validated. Install only if you want to test pre-release builds and tolerate breakage. Promotes to 'tmb' (main) once validated.",
+    "version": "",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/trustmybot/plugin.git",
+      "ref": "rc"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1216787210-tmb-audit",
+    "name": "tmb_audit",
+    "description": "name: tmb_audit",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-cheatcode",
+    "name": "tmb_cheatcode",
+    "description": "name: tmb_cheatcode",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_cheatcode",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-comment-triage",
+    "name": "tmb_comment-triage",
+    "description": "name: tmb_comment-triage",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_comment-triage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-concerns-protocol",
+    "name": "tmb_concerns-protocol",
+    "description": "name: tmb_concerns-protocol",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_concerns-protocol",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-doc-review",
+    "name": "tmb_doc-review",
+    "description": "name: tmb_doc-review",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_doc-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-docs-conventions",
+    "name": "tmb_docs-conventions",
+    "description": "name: tmb_docs-conventions",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_docs-conventions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-planning",
+    "name": "tmb_planning",
+    "description": "name: tmb_planning",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_planning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-push-gate",
+    "name": "tmb_push-gate",
+    "description": "name: tmb_push-gate",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_push-gate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-recovery",
+    "name": "tmb_recovery",
+    "description": "name: tmb_recovery",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_recovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-review",
+    "name": "tmb_review",
+    "description": "name: tmb_review",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-skill-creator",
+    "name": "tmb_skill-creator",
+    "description": "name: tmb_skill-creator",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_skill-creator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-spec-authoring",
+    "name": "tmb_spec-authoring",
+    "description": "name: tmb_spec-authoring",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_spec-authoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1216787210-tmb-swe-checklist",
+    "name": "tmb_swe-checklist",
+    "description": "name: tmb_swe-checklist",
+    "version": "1.0.0",
+    "author": "trustmybot",
+    "repository": "https://github.com/trustmybot/plugin",
+    "manifestPath": "skills/tmb_swe-checklist",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1216787210",
+      "marketplaceName": "plugin",
+      "hasSkillMd": true
+    }
+  }
+]

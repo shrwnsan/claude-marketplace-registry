@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1273757876-listennotes-podcast-search",
+    "name": "listennotes-podcast-search",
+    "description": "",
+    "version": "",
+    "author": "PodcastAPI",
+    "repository": "https://github.com/PodcastAPI/skills",
+    "manifestPath": "./plugins/podcast-search-claude",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1273757876",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1273757876-podcast-api",
+    "name": "podcast-api",
+    "description": "Build secure Listen Notes Podcast API integrations with endpoint, workflow, testing, and policy guidance",
+    "version": "",
+    "author": "PodcastAPI",
+    "repository": "https://github.com/PodcastAPI/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1273757876",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/podcast-api"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1273757876-podcast-mcp",
+    "name": "podcast-mcp",
+    "description": "name: podcast-mcp",
+    "version": "1.0.0",
+    "author": "PodcastAPI",
+    "repository": "https://github.com/PodcastAPI/skills",
+    "manifestPath": "skills/podcast-mcp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1273757876",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  }
+]

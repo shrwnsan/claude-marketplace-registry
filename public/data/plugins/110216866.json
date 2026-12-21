@@ -1,12 +1,31 @@
 [
   {
     "id": "110216866-daily-dev",
-    "name": "daily.dev",
+    "name": "daily-dev",
     "description": "Overcome LLM knowledge cutoffs with real-time developer content. daily.dev aggregates articles from thousands of sources, validated by community engagement, with structured taxonomy for precise discovery.",
-    "version": "0.7.0",
+    "version": "0.35.0",
     "author": "daily.dev",
     "repository": "https://github.com/dailydotdev/daily",
-    "manifestPath": "./.claude-plugin/plugins/daily.dev",
+    "manifestPath": "./.claude-plugin/plugins/daily-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "110216866-developer-distribution",
+    "name": "developer-distribution",
+    "description": "Free weekly trends on what developers read on daily.dev, with two skills that turn them into post ideas and post reviews. No account needed.",
+    "version": "0.1.2",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "./.claude-plugin/plugins/developer-distribution",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -21,20 +40,154 @@
   {
     "id": "110216866-daily-dev-ask",
     "name": "daily-dev-ask",
-    "description": "Answer technical questions using daily.dev's knowledge base. Searches articles from the developer community and synthesizes answers with source links.",
-    "version": "0.7.0",
+    "description": "name: daily-dev-ask",
+    "version": "1.0.0",
     "author": "daily.dev",
     "repository": "https://github.com/dailydotdev/daily",
-    "manifestPath": "./.claude-plugin/plugins/daily.dev",
+    "manifestPath": "skills/daily-dev-ask",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "110216866",
       "marketplaceName": "daily",
-      "skills": [],
-      "strict": false,
-      "modsCount": 0
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-company-page",
+    "name": "daily-dev-company-page",
+    "description": "name: daily-dev-company-page",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-company-page",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-content-ideas",
+    "name": "daily-dev-content-ideas",
+    "description": "name: daily-dev-content-ideas",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-content-ideas",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-content-review",
+    "name": "daily-dev-content-review",
+    "description": "name: daily-dev-content-review",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-content-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-content-strategy",
+    "name": "daily-dev-content-strategy",
+    "description": "name: daily-dev-content-strategy",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-content-strategy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-growth-routine",
+    "name": "daily-dev-growth-routine",
+    "description": "name: daily-dev-growth-routine",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-growth-routine",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-onboarding",
+    "name": "daily-dev-onboarding",
+    "description": "name: daily-dev-onboarding",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-onboarding",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-profile",
+    "name": "daily-dev-profile",
+    "description": "name: daily-dev-profile",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-profile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "110216866-daily-dev-routine",
+    "name": "daily-dev-routine",
+    "description": "name: daily-dev-routine",
+    "version": "1.0.0",
+    "author": "daily.dev",
+    "repository": "https://github.com/dailydotdev/daily",
+    "manifestPath": "skills/daily-dev-routine",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "110216866",
+      "marketplaceName": "daily",
+      "hasSkillMd": true
     }
   }
 ]

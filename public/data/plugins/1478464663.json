@@ -1,0 +1,104 @@
+[
+  {
+    "id": "1478464663-principles",
+    "name": "principles",
+    "description": "Stack-agnostic engineering principles: SOLID and simple design, clean architecture with hexagonal boundaries, tactical DDD, testing and the TDD loop, logging, and asynchronous messaging.",
+    "version": "4.2.3",
+    "author": "Jorge Costa Maciá",
+    "repository": "https://github.com/JorgeCostaMacia/code-harness",
+    "manifestPath": "./.agents/skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478464663",
+      "marketplaceName": "code-harness",
+      "skills": [
+        "./solid",
+        "./clean-architecture",
+        "./ddd",
+        "./testing",
+        "./logging",
+        "./messaging"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478464663-dotnet",
+    "name": "dotnet",
+    "description": "The .NET realization of the principles: build, versioning and restore, the C# code style enforced as build errors, clean architecture, DDD building blocks and validation, testing, logging with Serilog, and EF Core on PostgreSQL.",
+    "version": "4.2.3",
+    "author": "Jorge Costa Maciá",
+    "repository": "https://github.com/JorgeCostaMacia/code-harness",
+    "manifestPath": "./.agents/skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478464663",
+      "marketplaceName": "code-harness",
+      "skills": [
+        "./build-dotnet",
+        "./code-style-dotnet",
+        "./clean-architecture-dotnet",
+        "./ddd-dotnet",
+        "./validation-dotnet",
+        "./testing-dotnet",
+        "./logging-dotnet",
+        "./efcore-dotnet",
+        "./efcore-postgres-dotnet"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478464663-bus",
+    "name": "bus",
+    "description": "The .NET realization of the messaging principles with the JorgeCostaMacia.Bus family and its Kafka and RabbitMQ transports.",
+    "version": "4.2.3",
+    "author": "Jorge Costa Maciá",
+    "repository": "https://github.com/JorgeCostaMacia/code-harness",
+    "manifestPath": "./.agents/skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478464663",
+      "marketplaceName": "code-harness",
+      "skills": [
+        "./bus-dotnet",
+        "./bus-kafka-dotnet",
+        "./bus-rabbitmq-dotnet"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1478464663-node",
+    "name": "node",
+    "description": "The Node.js realization of the principles: the build with pnpm and supply-chain hardening, the TypeScript code style (Prettier, ESLint, strict types), testing with Vitest and Playwright, and Astro sites.",
+    "version": "4.2.3",
+    "author": "Jorge Costa Maciá",
+    "repository": "https://github.com/JorgeCostaMacia/code-harness",
+    "manifestPath": "./.agents/skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1478464663",
+      "marketplaceName": "code-harness",
+      "skills": [
+        "./build-node",
+        "./code-style-node",
+        "./testing-node",
+        "./astro"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

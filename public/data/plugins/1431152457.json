@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1431152457-lantern-works-deals",
+    "name": "lantern-works-deals",
+    "description": "Lantern Works skill + read-only MCP server via uvx lantern-works-deals-mcp. GPU rental prices checked daily, with price history, first (compare_gpu_prices, get_price_changes, get_price_trend, get_price_moves, find_available_gpus, optimize_stack, optimize_agent_stack, estimate_job_cost, search_deals, compare_deals, get_deal, rebuild_quote). Some result links are referral links.",
+    "version": "",
+    "author": "connormatthewdouglas",
+    "repository": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
+    "manifestPath": "./plugins/lantern-works-deals",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1431152457",
+      "marketplaceName": "agent-work-stack-deals",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1431152457-agent-work-stack-deals",
+    "name": "agent-work-stack-deals",
+    "description": "name: lantern-works-deals",
+    "version": "1.0.0",
+    "author": "connormatthewdouglas",
+    "repository": "https://github.com/connormatthewdouglas/agent-work-stack-deals",
+    "manifestPath": ".",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1431152457",
+      "marketplaceName": "agent-work-stack-deals",
+      "hasSkillMd": true
+    }
+  }
+]

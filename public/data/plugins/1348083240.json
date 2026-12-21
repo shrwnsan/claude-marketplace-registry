@@ -3,7 +3,7 @@
     "id": "1348083240-katharsis",
     "name": "katharsis",
     "description": "An output style that classifies each message by exchange type and shapes the reply to fit it: the answer first, a ceiling per type, reference codes that survive the session, and decisions handed back as questions",
-    "version": "0.10.1",
+    "version": "0.13.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",
     "manifestPath": "./",
@@ -15,7 +15,58 @@
       "marketplaceName": "Katharsis",
       "skills": [],
       "strict": false,
-      "modsCount": 0
+      "modsCount": 1
+    }
+  },
+  {
+    "id": "1348083240-commit",
+    "name": "commit",
+    "description": "name: commit",
+    "version": "1.0.0",
+    "author": "Holden Hewett",
+    "repository": "https://github.com/OpenScribbler/Katharsis",
+    "manifestPath": "skills/commit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1348083240",
+      "marketplaceName": "Katharsis",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1348083240-pr",
+    "name": "pr",
+    "description": "name: pr",
+    "version": "1.0.0",
+    "author": "Holden Hewett",
+    "repository": "https://github.com/OpenScribbler/Katharsis",
+    "manifestPath": "skills/pr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1348083240",
+      "marketplaceName": "Katharsis",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1348083240-review-reply",
+    "name": "review-reply",
+    "description": "name: review-reply",
+    "version": "1.0.0",
+    "author": "Holden Hewett",
+    "repository": "https://github.com/OpenScribbler/Katharsis",
+    "manifestPath": "skills/review-reply",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1348083240",
+      "marketplaceName": "Katharsis",
+      "hasSkillMd": true
     }
   },
   {

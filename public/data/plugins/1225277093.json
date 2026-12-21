@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1225277093-xmind",
+    "name": "xmind",
+    "description": "Create and edit local Xmind mind maps with AI agents",
+    "version": "",
+    "author": "xmindltd",
+    "repository": "https://github.com/xmindltd/xmind-cli",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225277093",
+      "marketplaceName": "xmind-cli",
+      "skills": [
+        "./skills/xmind-file"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1225277093-xmind-file",
+    "name": "xmind-file",
+    "description": "name: xmind-file",
+    "version": "1.0.0",
+    "author": "xmindltd",
+    "repository": "https://github.com/xmindltd/xmind-cli",
+    "manifestPath": "skills/xmind-file",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1225277093",
+      "marketplaceName": "xmind-cli",
+      "hasSkillMd": true
+    }
+  }
+]

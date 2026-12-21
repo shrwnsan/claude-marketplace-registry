@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1493916337-long-session",
+    "name": "long-session",
+    "description": "Tells Claude to write a handoff when the context passes a token threshold (once per 50k band, and before running a plan approved late), checks CLAUDE.md and skill files against size budgets, and adds a measured git and handoff board at session start. Local Python, no network.",
+    "version": "",
+    "author": "makeusmania",
+    "repository": "https://github.com/makeusmania/claude-plugins",
+    "manifestPath": "./plugins/long-session",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1493916337",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

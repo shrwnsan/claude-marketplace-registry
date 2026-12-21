@@ -1,0 +1,735 @@
+[
+  {
+    "id": "1160323352-fabric-skills",
+    "name": "fabric-skills",
+    "description": "Complete bundle: all Microsoft Skills for Fabric for developers and consumers",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/fabric-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/fabriciq",
+        "./skills/semantic-model-authoring",
+        "./skills/plan-cli",
+        "./skills/project-osmos",
+        "./skills/spark-cli",
+        "./skills/sqldw-cli",
+        "./skills/eventhouse-cli",
+        "./skills/eventstream-cli",
+        "./skills/eventschemaset-cli",
+        "./skills/activator-cli",
+        "./skills/sqldb-cli",
+        "./skills/databasehub-cli",
+        "./skills/azmon-mirroredcatalogs-operations-cli",
+        "./skills/dataflows-cli",
+        "./skills/search-consumption-cli",
+        "./skills/onelake-catalog-cli",
+        "./skills/ontology-cli",
+        "./skills/variable-library-cli",
+        "./skills/deployment-pipelines-authoring-cli",
+        "./skills/fabric-policies-cli",
+        "./skills/databricks-migration",
+        "./skills/pipeline-migration",
+        "./skills/synapse-migration",
+        "./skills/hdinsight-migration",
+        "./skills/e2e-medallion-architecture",
+        "./skills/git-integration-operations-cli",
+        "./skills/e2e-fabric-cost-estimation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-skills-for-fabric",
+    "name": "skills-for-fabric",
+    "description": "[DEPRECATED ALIAS of fabric-skills@fabric-collection — pre-0.3.0 users only; new installs should use fabric-skills.] Complete bundle: all Microsoft Skills for Fabric for developers and consumers",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/fabric-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/fabriciq",
+        "./skills/semantic-model-authoring",
+        "./skills/plan-cli",
+        "./skills/project-osmos",
+        "./skills/spark-cli",
+        "./skills/sqldw-cli",
+        "./skills/eventhouse-cli",
+        "./skills/eventstream-cli",
+        "./skills/eventschemaset-cli",
+        "./skills/activator-cli",
+        "./skills/sqldb-cli",
+        "./skills/databasehub-cli",
+        "./skills/azmon-mirroredcatalogs-operations-cli",
+        "./skills/dataflows-cli",
+        "./skills/search-consumption-cli",
+        "./skills/onelake-catalog-cli",
+        "./skills/ontology-cli",
+        "./skills/variable-library-cli",
+        "./skills/deployment-pipelines-authoring-cli",
+        "./skills/fabric-policies-cli",
+        "./skills/databricks-migration",
+        "./skills/pipeline-migration",
+        "./skills/synapse-migration",
+        "./skills/hdinsight-migration",
+        "./skills/e2e-medallion-architecture",
+        "./skills/git-integration-operations-cli",
+        "./skills/e2e-fabric-cost-estimation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-fabric-authoring",
+    "name": "fabric-authoring",
+    "description": "[DEPRECATED ALIAS of fabric-skills@fabric-collection — the persona-axis bundles were retired; new installs should use fabric-skills.] Complete bundle: all Microsoft Skills for Fabric for developers and consumers",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/fabric-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/fabriciq",
+        "./skills/semantic-model-authoring",
+        "./skills/plan-cli",
+        "./skills/project-osmos",
+        "./skills/spark-cli",
+        "./skills/sqldw-cli",
+        "./skills/eventhouse-cli",
+        "./skills/eventstream-cli",
+        "./skills/eventschemaset-cli",
+        "./skills/activator-cli",
+        "./skills/sqldb-cli",
+        "./skills/databasehub-cli",
+        "./skills/azmon-mirroredcatalogs-operations-cli",
+        "./skills/dataflows-cli",
+        "./skills/search-consumption-cli",
+        "./skills/onelake-catalog-cli",
+        "./skills/ontology-cli",
+        "./skills/variable-library-cli",
+        "./skills/deployment-pipelines-authoring-cli",
+        "./skills/fabric-policies-cli",
+        "./skills/databricks-migration",
+        "./skills/pipeline-migration",
+        "./skills/synapse-migration",
+        "./skills/hdinsight-migration",
+        "./skills/e2e-medallion-architecture",
+        "./skills/git-integration-operations-cli",
+        "./skills/e2e-fabric-cost-estimation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-fabric-consumption",
+    "name": "fabric-consumption",
+    "description": "[DEPRECATED ALIAS of fabric-skills@fabric-collection — the persona-axis bundles were retired; new installs should use fabric-skills.] Complete bundle: all Microsoft Skills for Fabric for developers and consumers",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/fabric-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/fabriciq",
+        "./skills/semantic-model-authoring",
+        "./skills/plan-cli",
+        "./skills/project-osmos",
+        "./skills/spark-cli",
+        "./skills/sqldw-cli",
+        "./skills/eventhouse-cli",
+        "./skills/eventstream-cli",
+        "./skills/eventschemaset-cli",
+        "./skills/activator-cli",
+        "./skills/sqldb-cli",
+        "./skills/databasehub-cli",
+        "./skills/azmon-mirroredcatalogs-operations-cli",
+        "./skills/dataflows-cli",
+        "./skills/search-consumption-cli",
+        "./skills/onelake-catalog-cli",
+        "./skills/ontology-cli",
+        "./skills/variable-library-cli",
+        "./skills/deployment-pipelines-authoring-cli",
+        "./skills/fabric-policies-cli",
+        "./skills/databricks-migration",
+        "./skills/pipeline-migration",
+        "./skills/synapse-migration",
+        "./skills/hdinsight-migration",
+        "./skills/e2e-medallion-architecture",
+        "./skills/git-integration-operations-cli",
+        "./skills/e2e-fabric-cost-estimation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-fabric-operations",
+    "name": "fabric-operations",
+    "description": "[DEPRECATED ALIAS of fabric-skills@fabric-collection — the persona-axis bundles were retired; new installs should use fabric-skills.] Complete bundle: all Microsoft Skills for Fabric for developers and consumers",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/fabric-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/fabriciq",
+        "./skills/semantic-model-authoring",
+        "./skills/plan-cli",
+        "./skills/project-osmos",
+        "./skills/spark-cli",
+        "./skills/sqldw-cli",
+        "./skills/eventhouse-cli",
+        "./skills/eventstream-cli",
+        "./skills/eventschemaset-cli",
+        "./skills/activator-cli",
+        "./skills/sqldb-cli",
+        "./skills/databasehub-cli",
+        "./skills/azmon-mirroredcatalogs-operations-cli",
+        "./skills/dataflows-cli",
+        "./skills/search-consumption-cli",
+        "./skills/onelake-catalog-cli",
+        "./skills/ontology-cli",
+        "./skills/variable-library-cli",
+        "./skills/deployment-pipelines-authoring-cli",
+        "./skills/fabric-policies-cli",
+        "./skills/databricks-migration",
+        "./skills/pipeline-migration",
+        "./skills/synapse-migration",
+        "./skills/hdinsight-migration",
+        "./skills/e2e-medallion-architecture",
+        "./skills/git-integration-operations-cli",
+        "./skills/e2e-fabric-cost-estimation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-powerbi-authoring",
+    "name": "powerbi-authoring",
+    "description": "Developer skills for authoring Microsoft Power BI solutions.",
+    "version": "0.3.24",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "./plugins/powerbi-authoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "skills": [
+        "./skills/semantic-model-authoring",
+        "./skills/powerbi-report-cli"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1160323352-activator-cli",
+    "name": "activator-cli",
+    "description": "name: activator-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/activator-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-azmon-mirroredcatalogs-operations-cli",
+    "name": "azmon-mirroredcatalogs-operations-cli",
+    "description": "name: azmon-mirroredcatalogs-operations-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/azmon-mirroredcatalogs-operations-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-databasehub-cli",
+    "name": "databasehub-cli",
+    "description": "name: databasehub-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/databasehub-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-databricks-migration",
+    "name": "databricks-migration",
+    "description": "name: databricks-migration",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/databricks-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-dataflows-cli",
+    "name": "dataflows-cli",
+    "description": "name: dataflows-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/dataflows-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-deployment-pipelines-authoring-cli",
+    "name": "deployment-pipelines-authoring-cli",
+    "description": "name: deployment-pipelines-authoring-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/deployment-pipelines-authoring-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-e2e-fabric-cost-estimation",
+    "name": "e2e-fabric-cost-estimation",
+    "description": "name: e2e-fabric-cost-estimation",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/e2e-fabric-cost-estimation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-e2e-medallion-architecture",
+    "name": "e2e-medallion-architecture",
+    "description": "name: e2e-medallion-architecture",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/e2e-medallion-architecture",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-eventhouse-cli",
+    "name": "eventhouse-cli",
+    "description": "name: eventhouse-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/eventhouse-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-eventschemaset-cli",
+    "name": "eventschemaset-cli",
+    "description": "name: eventschemaset-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/eventschemaset-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-eventstream-cli",
+    "name": "eventstream-cli",
+    "description": "name: eventstream-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/eventstream-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-fabric-policies-cli",
+    "name": "fabric-policies-cli",
+    "description": "name: fabric-policies-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/fabric-policies-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-fabriciq",
+    "name": "fabriciq",
+    "description": "name: fabriciq",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/fabriciq",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-git-integration-operations-cli",
+    "name": "git-integration-operations-cli",
+    "description": "name: git-integration-operations-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/git-integration-operations-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-hdinsight-migration",
+    "name": "hdinsight-migration",
+    "description": "name: hdinsight-migration",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/hdinsight-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-onelake-catalog-cli",
+    "name": "onelake-catalog-cli",
+    "description": "name: onelake-catalog-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/onelake-catalog-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-ontology-cli",
+    "name": "ontology-cli",
+    "description": "name: ontology-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/ontology-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-pipeline-migration",
+    "name": "pipeline-migration",
+    "description": "name: pipeline-migration",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/pipeline-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-plan-cli",
+    "name": "plan-cli",
+    "description": "name: plan-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/plan-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-powerbi-report-cli",
+    "name": "powerbi-report-cli",
+    "description": "name: powerbi-report-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/powerbi-report-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-project-osmos",
+    "name": "project-osmos",
+    "description": "name: project-osmos",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/project-osmos",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-search-consumption-cli",
+    "name": "search-consumption-cli",
+    "description": "name: search-consumption-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/search-consumption-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-semantic-model-authoring",
+    "name": "semantic-model-authoring",
+    "description": "name: semantic-model-authoring",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/semantic-model-authoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-spark-cli",
+    "name": "spark-cli",
+    "description": "name: spark-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/spark-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-sqldb-cli",
+    "name": "sqldb-cli",
+    "description": "name: sqldb-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/sqldb-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-sqldw-cli",
+    "name": "sqldw-cli",
+    "description": "name: sqldw-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/sqldw-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-synapse-migration",
+    "name": "synapse-migration",
+    "description": "name: synapse-migration",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/synapse-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1160323352-variable-library-cli",
+    "name": "variable-library-cli",
+    "description": "name: variable-library-cli",
+    "version": "1.0.0",
+    "author": "microsoft",
+    "repository": "https://github.com/microsoft/skills-for-fabric",
+    "manifestPath": "skills/variable-library-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1160323352",
+      "marketplaceName": "skills-for-fabric",
+      "hasSkillMd": true
+    }
+  }
+]

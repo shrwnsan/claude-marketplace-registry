@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1026380141-code-buddy",
+    "name": "code-buddy",
+    "description": "Skill to operate the buddy CLI correctly (headless, provider pinning, permissions, verify loop) + read-only MCP server.",
+    "version": "2.0.0",
+    "author": "Patrice Huetz",
+    "repository": "https://github.com/phuetz/code-buddy",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1026380141",
+      "marketplaceName": "code-buddy",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1026380141-lm-resizer",
+    "name": "lm-resizer",
+    "description": "Filter noisy command output before it reaches the model; raw output stays recoverable. Skill + MCP server.",
+    "version": "0.2.1",
+    "author": "Patrice Huetz",
+    "repository": "https://github.com/phuetz/code-buddy",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/phuetz/lm-resizer.git",
+      "ref": "master"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1026380141",
+      "marketplaceName": "code-buddy",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1026380141-code-explorer",
+    "name": "code-explorer",
+    "description": "Map the codebase first: symbols, callers, impact/blast radius, hotspots over a pre-indexed knowledge graph. Skill + MCP server.",
+    "version": "0.2.0",
+    "author": "Patrice Huetz",
+    "repository": "https://github.com/phuetz/code-buddy",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/phuetz/code-explorer.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1026380141",
+      "marketplaceName": "code-buddy",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1423555085-taskgraph",
+    "name": "taskgraph",
+    "description": "AI-powered task management system for ambitious development workflows with intelligent orchestration, complexity analysis, and automated coordination",
+    "version": "1.0.0",
+    "author": "Stephen Miller",
+    "repository": "https://github.com/stephennmiller/taskgraph-ai",
+    "manifestPath": "./packages/claude-code-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1423555085",
+      "marketplaceName": "taskgraph-ai",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1423555085-taskgraph-hooks",
+    "name": "taskgraph-hooks",
+    "description": "Hooks that load TaskGraph state at session start, keep the task in progress in view, and keep Claude going while its acceptance criteria are unchecked. Use with the taskgraph plugin.",
+    "version": "1.0.0",
+    "author": "Stephen Miller",
+    "repository": "https://github.com/stephennmiller/taskgraph-ai",
+    "manifestPath": "./packages/claude-code-hooks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1423555085",
+      "marketplaceName": "taskgraph-ai",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

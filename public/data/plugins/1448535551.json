@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1448535551-onboarding",
+    "name": "onboarding",
+    "description": "Start here. /welcome sets up the working folder, writes the org AI rules as an ambient CLAUDE.md, interviews the person and builds their first real project; org-guide answers 'is this allowed?'; migrate-project moves a claude.ai Project or mega-prompt into a folder; build-brand-voice writes the voice file from real samples.",
+    "version": "0.2.0",
+    "author": "dlee-labs",
+    "repository": "https://github.com/dlee-labs/claude-starter-kit",
+    "manifestPath": "./plugins/onboarding",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448535551",
+      "marketplaceName": "claude-starter-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1448535551-guardrails",
+    "name": "guardrails",
+    "description": "Hard gates that hold in any permission mode: blocks skipping git hooks, force pushes, inline hook overrides, GAM deletes in any spelling, and recursive deletes at a root folder, for both Bash and PowerShell. Fails closed. Install for everyone.",
+    "version": "0.2.0",
+    "author": "dlee-labs",
+    "repository": "https://github.com/dlee-labs/claude-starter-kit",
+    "manifestPath": "./plugins/guardrails",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448535551",
+      "marketplaceName": "claude-starter-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1448535551-it-admin",
+    "name": "it-admin",
+    "description": "IT admin skills with guardrails built in: student-activity-review (GoGuardian and Workspace audit exports), account-lifecycle (end-of-year cleanup in reversible stages), unifi-review (read-only RF and VLAN review), automation-port (Power Automate flows to scheduled scripts, with where-it-runs and credential placement).",
+    "version": "0.2.0",
+    "author": "dlee-labs",
+    "repository": "https://github.com/dlee-labs/claude-starter-kit",
+    "manifestPath": "./plugins/it-admin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1448535551",
+      "marketplaceName": "claude-starter-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

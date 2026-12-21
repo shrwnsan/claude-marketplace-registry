@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "1081140442-lark-cli-router",
+    "name": "lark-cli-router",
+    "description": "Routes Feishu/Lark/Doubao operations through the version-matched guides embedded in lark-cli. Use for documents, wiki, sheets, Base, minutes, meetings, calendar, messaging, mail, tasks, approval, authentication, permissions and lark-cli troubleshooting.",
+    "version": "1.0.19",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./lark-cli-router",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-cookie-copy",
+    "name": "cookie-copy",
+    "description": "Copies selected-site cookies between local profiles of the same macOS Chrome. Use for cookie copy, 复制 Cookie, 搬登录态 or reusing an existing ChatGPT session in an isolated profile. Supports Google and ChatGPT/OpenAI site selections, destination backups and restore, and expected-account verification for ChatGPT.",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./cookie-copy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-floorplan-finder",
+    "name": "floorplan-finder",
+    "description": "Finds existing residential floor plans online and checks layout, entrance orientation, and source identity. Use for 找户型图、按楼栋房号找原图、核对同款或镜像户型. Not for designing, generating, or certifying architectural drawings.",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./floorplan-finder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-app-evolver",
+    "name": "app-evolver",
+    "description": "Improves an existing application using its code, product contract, authorized work history and competitor evidence. Use for 取长补短、取其精华去其糟粕、参考竞品优化应用 or evolving an app from successful and failed work. Carries authorized changes through implementation and user-result verification, including REA and reverse Skill composition; use skill-evolver for Skills.",
+    "version": "1.1.17",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./app-evolver",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-skill-evolver",
+    "name": "skill-evolver",
+    "description": "Researches and improves a specified existing Skill using successful/failed work and competitor evidence. Use for 优化这个Skill, 从成功和失败经验改进Skill, or 研究竞品后优化指定技能. Routine creation and editing use skill-creator.",
+    "version": "1.0.5",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./skill-evolver",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-bilibili-source",
+    "name": "bilibili-source",
+    "description": "Fetches real, citable Bilibili (B站) video data — stats, metadata, tags, and full danmaku text — via login-free API calls, never hand-typed or estimated. Use when citing view/like/favorite counts, analyzing why a video performed, or archiving a Bilibili source into a knowledge base. Accepts BVID, av numbers, b23.tv links, or full URLs; subtitles and 收藏夹 (favorites) enumeration need the user's Bilibili login.",
+    "version": "1.4.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./bilibili-source",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-kimi-use",
+    "name": "kimi-use",
+    "description": "",
+    "version": "1.8.13",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./kimi-use",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-agent-message",
+    "name": "agent-message",
+    "description": "Bridges local Claude Code, Codex, and Antigravity (agy) sessions when native tools can't reach the target (replaces peer-message). Supports local DSH durable inboxes. Use for cross-product messaging, one-command reply, kqueue event-driven wait, unified inbox, delivery verification (Held included), shared-work ownership leases, or inbound peer assertions. Not for same-product/subagent messaging (use native tools), spawning agents, full history, or cross-machine messaging (use Agent Use: https://useagent.app). Triggers: agent-message、peer-message、跨产品通信、原生工具未覆盖的会话、脚本回帖、peer 送达排查、共享在制品归属核实、Antigravity/agy 跨会话通信。",
+    "version": "2.1.4",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./agent-message",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-peer-message",
+    "name": "peer-message",
+    "description": "Deprecated compatibility alias for agent-message (replaces peer-message). Local Claude Code, Codex, and Antigravity messaging and coordination now live in agent-message; scripts in this package forward to agent-message when installed. The cross-machine network preview is retired (use Agent Use: https://useagent.app).",
+    "version": "1.30.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./peer-message",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-cli-demo-generator",
+    "name": "cli-demo-generator",
+    "description": "Generate professional animated CLI demos and terminal recordings with VHS. Supports automated generation, batch processing, and interactive recording for documentation and tutorials",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./cli-demo-generator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-cloudflare-troubleshooting",
+    "name": "cloudflare-troubleshooting",
+    "description": "Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, or any Cloudflare-related problems. Focus on systematic investigation using Cloudflare API to examine actual configuration rather than making assumptions.",
+    "version": "1.1.3",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./cloudflare-troubleshooting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-competitors-analysis",
+    "name": "competitors-analysis",
+    "description": "Discover, clone, update, and analyze competitor repositories with evidence-based competitive intelligence. Use when tracking competitors, reviewing competitor source code, adding a competitor repository, comparing product capabilities, building a competitor landscape, checking latest competitor code, or when the user says 竞品分析, competitor scan, analyze competitor, or compare with X. Repository-backed findings must come from local cloned code with file:line citations; market-landscape claims must cite their source and volatility.",
+    "version": "1.6.7",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./competitors-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-claude-code",
+    "name": "daymade-claude-code",
+    "description": "Claude Code operations suite that bundles cross-project prior-work retrieval across code, docs, Skills, meetings, WeChat archives, and conversation history; provider-separated Claude Code and Codex history readers; identity- and lineage-gated continuation workflows; plugin/skill troubleshooting; CLAUDE.md progressive disclosure optimization; statusline configuration; exported .txt repair; full claude.ai conversation extraction with tool-call rendering and file download; plugin marketplace development and suite consolidation; writing/testing/debugging Claude Code hooks; permission-prompt triage for subagents, background workers, and Agent Team teammates; multi-provider profile isolation; personal-memory migration into tool-agnostic AGENTS.md reference docs; one-shot local timers that ping Claude right after subscription quota reset to start a fresh 5-hour usage window; working web search installed on an agent whose relayed model backend cannot execute the built-in one; and terminal-output-to-PNG rendering for visual CLI verification under one shared namespace. Install once to get the full Claude Code power-user toolkit.",
+    "version": "5.3.63",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-claude-code",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./claude-code-ops-router",
+        "./local-conversation-history",
+        "./read-claude-code-history",
+        "./read-codex-history",
+        "./continue-claude-code-work",
+        "./continue-codex-work",
+        "./claude-skills-troubleshooting",
+        "./claude-md-progressive-disclosurer",
+        "./statusline-generator",
+        "./claude-export-txt-better",
+        "./marketplace-dev",
+        "./claude-code-permission-triage",
+        "./terminal-screenshot",
+        "./claude-usage-analyst",
+        "./claude-switch-models-setup",
+        "./read-claude-web-conversation",
+        "./claude-migrate-memory-to-doc",
+        "./claude-code-hooks",
+        "./prior-work-retrieval",
+        "./claude-code-ping-start-5h-quota",
+        "./agent-web-search-setup",
+        "./tech-selection"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-codex",
+    "name": "daymade-codex",
+    "description": "OpenAI Codex operations and design exploration suite bundling model-aware long-context workstation setup, local Codex delegation, generated-image review, static visual-direction selection, and runnable HTML interaction Design Boards under one shared namespace.",
+    "version": "2.4.33",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-codex",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./codex-image-gallery",
+        "./local-codex",
+        "./design-style-picker",
+        "./interaction-design-board",
+        "./codex-1m-context-window-setup"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-docs",
+    "name": "daymade-docs",
+    "description": "Word/PDF/PPTX/HTML→MD;MD/Word→PDF;new Word;PDF HTML/translate;Excel/xlsm/Mac;photo/signed scan;Mermaid;DOCX review;doc cleanup Reads one bundled Daymade specialist. New slide decks use deck-creator when installed; generic PDF reading/editing and spreadsheet analysis stay with their own Skills. Retired ppt-creator stays manual-only.",
+    "version": "1.29.11",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-docs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./docs-router",
+        "./doc-to-markdown",
+        "./mermaid-tools",
+        "./pdf-creator",
+        "./ppt-creator",
+        "./docx-creator",
+        "./docs-cleaner",
+        "./pdf-to-html",
+        "./photo-to-scanned-pdf",
+        "./excel-automation",
+        "./read-docx-review"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-financial",
+    "name": "daymade-financial",
+    "description": "Financial data and investment-research suite covering the full China A-share and global equity data pipeline: Bigdata.com (RavenPack) structured financials and news sentiment, US equity fundamentals via yfinance, Gangtise (岗底斯) OpenAPI research suite installation and orchestration, A-share news and policy aggregation, A-share pharmaceutical sector daily reporting, structured devil's-advocate pressure-testing of investment theses, and adversarial due diligence on inflated benchmark claims with replicability mapping. Install once for the complete financial research workflow.",
+    "version": "1.5.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-financial",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./financial-router",
+        "./bigdata-skill",
+        "./financial-data-collector",
+        "./gangtise-copilot",
+        "./ashare-news-fetcher",
+        "./daymade-sector-research",
+        "./pharma-daily-report",
+        "./devils-advocate",
+        "./benchmark-due-diligence"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-macos",
+    "name": "daymade-macos",
+    "description": "Apple-platform development and operations suite for macOS window capture, TCC and Keychain dialog diagnosis, Full Disk Access repair, iOS/macOS app development, disk cleanup, launchd watchdogs, symptom-driven macOS troubleshooting, and remote-desktop IME guards.",
+    "version": "1.36.15",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-macos",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./capture-screen",
+        "./developing-ios-apps",
+        "./macos-cleaner",
+        "./macos-permissions",
+        "./macos-watchdog",
+        "./macos-load-doctor",
+        "./macos-troubleshooting",
+        "./macos-remote-ime-guard"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-audio",
+    "name": "daymade-audio",
+    "description": "Audio processing suite covering the full speech pipeline: ASR transcription (Qwen3, StepFun) with batch-mode guards against music-only repetition-loop hallucinations, speaker diarization and CAM++ voiceprint identification for multi-speaker recordings, transcript error correction, structured meeting minutes generation, and TTS voice synthesis (StepFun). Install once for the complete audio workflow.",
+    "version": "1.65.43",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-audio",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./audio-router",
+        "./asr-transcribe-to-text",
+        "./stepfun-asr",
+        "./transcript-fixer",
+        "./meeting-minutes-taker",
+        "./stepfun-tts"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-daymade-skill",
+    "name": "daymade-skill",
+    "description": "Daymade skills core suite. Bundles skill creation, quality review, real Claude/Codex Skill-surface governance, suite-migration reconciliation, and marketplace development tooling under one shared namespace. Skill governance separates canonical source, installed inventory, discovery policy, the fresh model-visible catalog, and router-resolved cold resources instead of optimizing cache counts; it preserves Claude's official versioned-cache lifecycle and verifies selected entries in the real host prompt. It distinguishes in-place Marketplace source replacement from destructive remove-and-restore, preserves plugin options/secrets/data, and requires install-ledger commit identity plus declaration-scope and plugin-state readback. Skill verification separates risk classification from evaluation spend: bounded fixes use targeted checks, narrow behavior changes use sampled replays, and paired baselines, graders, benchmarks, or a viewer run only after explicit user authorization or a decision-bearing evidence plan plus opt-in; that authorization does not change the risk tier. Existing-skill edits verify preservation against a frozen baseline. Changes to existing runtime contracts use a full old-vs-new audit, and packaging requires a content-bound attestation. When the official skill-creator plugin is also installed, skill-creator detects the coexistence and offers a consent-based, reversible SessionStart routing hook so the daymade edition wins deterministically; on machines without the official plugin nothing is ever installed.",
+    "version": "1.85.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./daymade-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [
+        "./skill-creator",
+        "./skill-reviewer",
+        "./skills-search",
+        "./skill-governance"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-deep-research",
+    "name": "deep-research",
+    "description": "Generate evidence-tracked research reports with reusable source and claim records, original-source verification, and evidence-family tracking. Coordinate provider-specific Skills across selected modes, retain original artifacts, and synthesize by decision; select depth and routes by the question.",
+    "version": "2.14.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./deep-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-douban-skill",
+    "name": "douban-skill",
+    "description": "Export and sync Douban (豆瓣) book/movie/music/game collections to local CSV files via Frodo API. Supports full export (all history) and RSS incremental sync (recent items). Use when the user wants to export Douban reading/watching/listening/gaming history, back up their Douban data, set up incremental sync, or mentions 豆瓣/douban collections. Triggers on: 豆瓣, douban, 读书记录, 观影记录, 书影音, 导出豆瓣, export, backup, sync, collection.",
+    "version": "1.1.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./douban-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-fact-checker",
+    "name": "fact-checker",
+    "description": "Verifies factual claims in documents using web search and official sources, then proposes corrections with user confirmation. Use when the user asks to fact-check, verify information, validate claims, check accuracy, or update outdated information in documents. Supports AI model specs, technical documentation, statistics, and general factual statements",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./fact-checker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-feishu-doc-scraper",
+    "name": "feishu-doc-scraper",
+    "description": "Extracts Feishu/Lark Docs, Wiki, Sheets, and Minutes (妙记) transcripts into faithful local Markdown via the lark-cli API — no LLM paraphrasing, browser-DOM fallback when lark-cli can't reach content. Use whenever the source is a Feishu/Lark URL and fidelity matters — 导出飞书文档/合集/妙记转写, 把飞书 wiki 转 markdown, or archiving a collection — even if the user just says \"save this\". Also covers owner-exported .docx → Markdown.",
+    "version": "1.14.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./feishu-doc-scraper",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-github-contributor",
+    "name": "github-contributor",
+    "description": "Ships pull requests to open-source projects you don't maintain — CONTRIBUTING compliance, PR-size/scope checks, minimal-diff implementation, AI-disclosure PR descriptions, and rebase or bot-review replies. Use for 提 PR / 上游 PR / 贡献代码, \"open a PR\", \"fix this upstream\", \"rebase against main\", \"respond to the bot review\". Not for reviewing PRs as maintainer (use github-review-pr) or general GitHub CRUD (use github-ops).",
+    "version": "1.3.4",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./github-contributor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-github-ops",
+    "name": "github-ops",
+    "description": "Operates GitHub via gh CLI and REST/GraphQL — PRs, issues, Actions, self-hosted Runner inventory/capacity, repos, collaborators, org permissions, 2FA — with explicit target, authorization, and independent readback. Use when a write reports success but state didn't change, or choosing gh/REST/GraphQL/UI-only. Not for local Git recovery (use git-safety-net), maintainer PR review (use github-review-pr), or upstream contribution (use github-contributor).",
+    "version": "1.20.34",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./github-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-github-review-pr",
+    "name": "github-review-pr",
+    "description": "Reviews PRs against the live base with immutable objects and three-way merges. Use for PR review/merge readiness, main changed, closed-PR reconsideration, open-PR sweeps, review-led repair, or explicitly requested independent review of your own contribution. Not for GitHub CRUD (use github-ops), authoring/maintaining your PR (use github-contributor), or merging without fresh review.",
+    "version": "1.4.13",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./github-review-pr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-git-safety-net",
+    "name": "git-safety-net",
+    "description": "Audits, preserves and recovers local Git state before cleanup: unpushed or wrong-branch commits, dirty worktrees, duplicate clones, stashes, dangling commits, squash-merge uncertainty. Use when the user fears lost work, wants to recover a commit, asks if a branch is actually merged, asks whether a branch, worktree or clone is safe to delete, or wants one clean main (误删分支 / 还有没有丢的东西). Not for GitHub PR operations.",
+    "version": "1.33.25",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./git-safety-net",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-i18n-expert",
+    "name": "i18n-expert",
+    "description": "Complete internationalization/localization setup and auditing for UI codebases. Configure i18n frameworks, replace hard-coded strings with translation keys, ensure locale parity between en-US and zh-CN, and validate pluralization and formatting. Use when setting up i18n for React/Next.js/Vue apps, auditing existing implementations, replacing hard-coded strings, ensuring proper error code mapping, or validating pluralization and date/time/number formatting across locales",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./i18n-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-ima-copilot",
+    "name": "ima-copilot",
+    "description": "One-stop companion and installer for the official Tencent IMA skill (ima.qq.com). Installs upstream ima-skill to Claude Code/Codex/OpenClaw via npx skills add, guides API key setup, detects and fixes known issues (including the missing-YAML-frontmatter bug in submodule SKILL.md files) with user consent, and implements a personalized fan-out search strategy with priority-based knowledge base boosting and silent truncation detection",
+    "version": "1.2.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./ima-copilot",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-llm-eval-harness",
+    "name": "llm-eval-harness",
+    "description": "Tests/benchmarks a third-party LLM endpoint (OpenAI- or Anthropic-compatible): availability, fidelity, speed, concurrency, protocol compliance, quality regression. Use before hand-rolling a curl loop, when onboarding a provider, or debugging \"system prompt 不生效\" / a tok/s claim — 测评/压测一个模型或渠道. Not for TTS/voice-clone supplier eval (use the audio skill).",
+    "version": "1.9.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./llm-eval-harness",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-llm-icon-finder",
+    "name": "llm-icon-finder",
+    "description": "Find and access AI/LLM model brand icons from lobe-icons library in SVG/PNG/WEBP formats",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./llm-icon-finder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-product-analysis",
+    "name": "product-analysis",
+    "description": "Multi-path parallel product analysis with cross-model test-time compute scaling. Spawns parallel agents (Claude Code agent teams + Codex CLI) to explore product from multiple perspectives, then synthesizes findings into actionable optimization plans. Can invoke competitors-analysis for competitive benchmarking. Use when \"product audit\", \"self-review\", \"发布前审查\", \"产品分析\", \"analyze our product\", \"UX audit\", or \"信息架构审计\".",
+    "version": "1.0.7",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./product-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-prompt-optimizer",
+    "name": "prompt-optimizer",
+    "description": "Transform vague prompts into precise, well-structured specifications using EARS (Easy Approach to Requirements Syntax) methodology. Use when users provide loose requirements, ambiguous feature descriptions, need to enhance prompts for AI-generated code/products/documents, request prompt optimization, or want to improve requirements engineering. Applies domain theories (GTD, BJ Fogg, Gestalt, AIDA, Zero Trust) and structured Role/Skills/Workflows/Examples/Formats framework",
+    "version": "1.2.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./prompt-optimizer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-promptfoo-evaluation",
+    "name": "promptfoo-evaluation",
+    "description": "Configures and runs LLM evaluation using Promptfoo framework. Use when setting up prompt testing, creating evaluation configs (promptfooconfig.yaml), writing Python custom assertions, implementing llm-rubric for LLM-as-judge, or managing few-shot examples in prompts. Triggers on keywords like promptfoo, eval, LLM evaluation, prompt testing, or model comparison",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./promptfoo-evaluation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-qa-expert",
+    "name": "qa-expert",
+    "description": "QA process setup with AAA test cases, P0-P4 bug tracking, metrics reports, OWASP security testing and third-party handoffs. Use for test planning, approved-batch execution and checkpoint recovery through the bundled master prompt.",
+    "version": "1.2.19",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./qa-expert",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-repomix-safe-mixer",
+    "name": "repomix-safe-mixer",
+    "description": "Safely package codebases with repomix by automatically detecting and removing hardcoded credentials before packing. Use when packaging code for distribution, creating reference packages, or when the user mentions security concerns about sharing code with repomix",
+    "version": "1.0.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./repomix-safe-mixer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-repomix-unmixer",
+    "name": "repomix-unmixer",
+    "description": "Extract files from repomix packaged formats (XML, Markdown, JSON) with automatic format detection and validation",
+    "version": "1.0.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./repomix-unmixer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-scrapling-skill",
+    "name": "scrapling-skill",
+    "description": "Install, troubleshoot, and use Scrapling CLI for extracting HTML, Markdown, or text from webpages. Diagnoses missing extras, Playwright browser runtime issues, TLS verification failures, and WeChat public article extraction patterns. Use when users mention Scrapling, `scrapling extract`, `uv tool install scrapling`, or need to decide between static and browser-backed fetching",
+    "version": "1.0.3",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./scrapling-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-slides-creator",
+    "name": "slides-creator",
+    "description": "Deprecated slide-creation entry retained as a compatibility notice. Use to check the retirement status of slides-creator or identify a legacy installation. This package does not generate slides or delegate presentation creation.",
+    "version": "2.1.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./slides-creator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-teams-channel-post-writer",
+    "name": "teams-channel-post-writer",
+    "description": "Create professional Microsoft Teams channel posts with Adaptive Cards, formatted announcements, and corporate communication standards",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./teams-channel-post-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-terraform-skill",
+    "name": "terraform-skill",
+    "description": "Diagnoses and designs safe Terraform releases, provisioners (remote-exec/local-exec/file, cloud-init, Compose, Caddy), multi-environment isolation, and fresh-host bootstrap. Use when writing or reviewing plan/apply wrappers or provisioners; when staging/production config may differ; when a rollout can mutate a shared gateway; or debugging drift, TLS, container restarts, DNS duplication, or snapshot contamination.",
+    "version": "1.5.17",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./terraform-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-tunnel-doctor",
+    "name": "tunnel-doctor",
+    "description": "MUST be used first for tunnel / proxy-path connectivity failures or slow throughput (网络故障 / 连不上 / 代理或隧道下超时). Diagnoses Tailscale, proxy, TUN, DNS and SSH-tunnel problems on macOS and Windows/WSL, e.g. Tailscale ping works but SSH fails, curl works but browser gets 503, Git/Docker fails behind the proxy, or downloads crawl despite a reachable proxy. Not for application-layer bugs (use debugging-network-issues).",
+    "version": "1.18.33",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./tunnel-doctor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-twitter-reader",
+    "name": "twitter-reader",
+    "description": "Fetch Twitter/X post content including long-form Articles with full images and metadata. Use when Claude needs to retrieve tweet/article content, author info, engagement metrics (likes, retweets, bookmarks), and embedded media. Supports individual posts and X Articles (long-form content). Automatically downloads all images to local attachments folder and generates complete Markdown with proper image references. Preferred over Jina for X Articles with images.",
+    "version": "1.4.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./twitter-reader",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-ui-designer",
+    "name": "ui-designer",
+    "description": "Extract design systems from reference UI images and generate implementation-ready UI design prompts. Use when users provide UI screenshots/mockups and want to create consistent designs",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./ui-designer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-video-comparer",
+    "name": "video-comparer",
+    "description": "Compare two videos and generate interactive HTML reports with quality metrics (PSNR, SSIM) and frame-by-frame visual comparisons. Use when analyzing compression results, evaluating codec performance, or assessing video quality differences",
+    "version": "1.0.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./video-comparer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-windows-remote-desktop-connection-doctor",
+    "name": "windows-remote-desktop-connection-doctor",
+    "description": "Diagnoses Windows App (Remote Desktop / AVD / W365 / direct PC) connection problems on macOS: transport selection (UDP Shortpath vs WebSocket), VPN/proxy interference, and stuck \"Configuring remote PC...\" dialogs. Use when a VDI connection is slow/stuck, transport shows WebSocket not UDP, or Windows App freezes at a progress dialog. Not for general network diagnosis (use debugging-network-issues or tunnel-doctor).",
+    "version": "1.2.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./windows-remote-desktop-connection-doctor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-youtube-downloader",
+    "name": "youtube-downloader",
+    "description": "Fetch existing YouTube transcripts/subtitles or archive spoken video content as text, and download YouTube videos/audio or HLS streams (m3u8) with yt-dlp and ffmpeg. Use for transcript/subtitle retrieval, text-first video archiving, video/audio downloads, protected streams with authentication headers, and download failures including nsig, 403 or browser-cookie issues.",
+    "version": "1.4.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./youtube-downloader",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-debugging-network-issues",
+    "name": "debugging-network-issues",
+    "description": "Investigates network, streaming and protocol failures with falsification-first layered experiments, the general fallback for unknown root causes. Use for ECONNRESET / RST_STREAM / SSE stalls, CDN/CGNAT timeouts or certificate errors, throughput collapse where everything returns 200 but transfers crawl, or LAN identity/topology mysteries. Not for known Tailscale/TUN/DNS/proxy-path conflicts (use tunnel-doctor).",
+    "version": "1.12.9",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./debugging-network-issues",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-auto-repo-setup",
+    "name": "auto-repo-setup",
+    "description": "Evidence-driven repository setup, repair, handoff, and safe Git workflow for Claude Code or Codex. Detects the actual stack from project instructions and manifests instead of assuming Python, ffmpeg, uv, or .env; preserves local work during sync/conflict handling; diagnoses repeated SessionStart output before editing config; and defaults routine startup behavior to AGENTS.md/CLAUDE.md or a normal Agent request. Lifecycle hooks are an explicit pre-prompt exception with guarded, idempotent Claude Code setup and runtime-specific Codex verification.",
+    "version": "2.2.5",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./auto-repo-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-llm-wiki-setup",
+    "name": "llm-wiki-setup",
+    "description": "Co-creates a personal investment-research LLM Wiki (Karpathy's pattern) by interviewing the user for THEIR OWN analysis framework, not a template — a living CLAUDE.md of pure markdown + wikilinks, no RAG in place of compilation. Use to build a compounding 投研第二大脑 / 投研知识库 / 个人投研 wiki, ingest research reports / earnings calls into an existing wiki, or run post-earnings prediction→fulfillment reviews.",
+    "version": "1.2.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./llm-wiki-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-marketplace-health-check",
+    "name": "marketplace-health-check",
+    "description": "Runs an evidence-based health audit of this skills marketplace repo — code safety, docs/SSOT, security/PII, PR/issue triage, manifest integrity — via a parallel workflow, then verifies findings by priority. Use for 全面体检 / 检查仓库状态 / 审计一下仓库, a pre-release sweep, or \"is this repo OK\" even without saying \"workflow\". Not for building marketplace.json (use marketplace-dev) or cache drift (use skill-governance).",
+    "version": "1.2.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./marketplace-health-check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-setup-notifications-via-wecom",
+    "name": "setup-notifications-via-wecom",
+    "description": "Set up and send technical status notifications through WeCom (Enterprise WeChat) webhooks. Use this skill whenever the user needs to send notifications, alerts, backup completion reports, or status updates via WeCom; when they mention 企业微信, 企微机器人, webhook, or alerting; or when a message needs to be clear, unambiguous, and technically precise rather than vague or condescending.",
+    "version": "1.4.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./setup-notifications-via-wecom",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-notify-wecom",
+    "name": "notify-wecom",
+    "description": "Send a single one-off message to a WeCom (Enterprise WeChat) group bot. Use this skill whenever the user says \"/notify-wecom\", \"send a quick WeCom message\", \"企微通知一下\", \"临时发一条企业微信\", or any one-shot notification that does not need a reusable template or setup workflow.",
+    "version": "1.1.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./notify-wecom",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-github-sensitive-data-cleanup",
+    "name": "github-sensitive-data-cleanup",
+    "description": "Scan and remove sensitive data (secrets, API keys, private domains/IPs, PII) from GitHub repository history. Use this skill whenever the user says scan sensitive data, clean git history, remove secrets from repo, sanitize GitHub history, 清理敏感数据, 历史重写, force push, 泄露, or needs to repair a public repo after accidental secret/private context leakage. Also use before any force push to a public repository to verify visibility, backup, and scan results.",
+    "version": "2.1.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./github-sensitive-data-cleanup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-frontend-visual-qa",
+    "name": "frontend-visual-qa",
+    "description": "Audits rendered UI, whole-site route censuses and task/object-link handoffs in web apps, decks, dashboards, design systems, Markdown/Obsidian and Electron. Uses real-browser journeys and Playwright for typography, overflow, responsive, routing, data-viz, browser-output or native-shell defects and reference comparisons. Excludes source-only citation checks, greenfield design (ui-designer) and QA setup (qa-expert).",
+    "version": "1.24.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./frontend-visual-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-openclaw",
+    "name": "openclaw",
+    "description": "Manage OpenClaw (龙虾 / lobster) instance configurations, gateway health, and plugin lifecycle — audit, diff, copy, add-model, list, and switch models across openclaw.json files; diagnose a parked or down gateway, plugin register failures, and hooks blocked after an upgrade; confirm whether an install is out of date. Use when juggling multiple OpenClaw / Claude Code wrapper instances, applying DeepSeek model patches, managing default models and aliases, or validating config.",
+    "version": "1.3.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./openclaw",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-download-gemini-images",
+    "name": "download-gemini-images",
+    "description": "Download, export, save, or package images from a Google Gemini conversation page — uploaded images or generated image previews. Use when the task needs logged-in Chrome/Gemini state, opening Gemini image lightboxes, downloading the larger displayed files, renaming them in order, and producing a ZIP archive.",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./download-gemini-images",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-gemini-history-analyzer",
+    "name": "gemini-history-analyzer",
+    "description": "Analyze Google Takeout exports of Gemini conversation history — extract, categorize, and mine transcripts and attachments for insights, then optionally distill them into a personal knowledge base. Use when the user mentions Gemini Takeout, Gemini export, Gemini history, analyzing Gemini conversation data, or drags a takeout zip into the project.",
+    "version": "1.0.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./gemini-history-analyzer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-wps-doc-scraper",
+    "name": "wps-doc-scraper",
+    "description": "Faithfully archive public WPS / KDocs / 金山文档 links — especially embedded ProcessOn .pof mind maps and canvases — as raw source data, original SVG/PNG, and Markdown. Use when a user gives a kdocs.cn or wps.processon.com link and asks to scrape, save, download, 扒下来, 归档, or 转 Markdown without logging in.",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./wps-doc-scraper",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-openclaw-model-switch",
+    "name": "openclaw-model-switch",
+    "description": "Switch or repair the model configuration of an OpenClaw instance (e.g., Kimi k2p6 → k3): change the default model, add model definitions, and fix model-config failures — 401 \"Invalid token\", \"No available channel / model not found\", thinking-level rejections, and config edits that don't take effect. Ships a config-discovering switch script with backup + mirror sync, an endpoint probe protocol, and a field-tested trap catalog (env-var key hijack, provider-plugin thinking restrictions, relay availability).",
+    "version": "1.2.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./openclaw-model-switch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-tibo-reset-codex",
+    "name": "tibo-reset-codex",
+    "description": "",
+    "version": "2.9.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./tibo-reset-codex",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-varun-reset-antigravity",
+    "name": "varun-reset-antigravity",
+    "description": "",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./varun-reset-antigravity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-excalidraw-use",
+    "name": "excalidraw-use",
+    "description": "Places existing images onto an Excalidraw whiteboard, turns a slide deck into clean per-slide images, and inspects a .excalidraw file. Use whenever someone mentions Excalidraw, a whiteboard/canvas, .excalidraw, 白板 or 画板 — e.g. \"put these screenshots on my board\" — or a workshop delivered by hand-drawing over screenshots on a shared canvas. Not for generating a diagram from a text description.",
+    "version": "1.1.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./excalidraw-use",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-meme-creator",
+    "name": "meme-creator",
+    "description": "Creates static image memes from recognizable original templates and video/GIF memes with frame-accurate image overlays. Use for memes, 梗图, 表情包, reaction GIFs, captioning an established template, covering faces in video, or 把 logo/头像贴到视频里跟着动. Reuse the canonical static template; never substitute a lookalike redraw. Not for transcript editing, programmatic scene generation, or subtitles.",
+    "version": "1.2.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./meme-creator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-data-analysis-discipline",
+    "name": "data-analysis-discipline",
+    "description": "Analytical judgment SSOT — load before analyzing CSVs, exports, funnels, or diagnosing spikes/drops (\"分析数据/排查异常/复盘数据\"). Enforces North-Star anchoring, raw archival, full baselines, right-censoring/scale controls, unknown-aware rates, and primary-source checks. Not for charts (data-visualization-discipline), HTML reports (report-with-html), or growth audits (product-growth).",
+    "version": "1.0.1",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./data-analysis-discipline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-data-visualization-discipline",
+    "name": "data-visualization-discipline",
+    "description": "数据可视化的判断层 SSOT——画任何图表、dashboard、看板之前先加载它，不是画完之后。管\"该不该这么画\"：这张图想让读者得出什么结论、用均值还是中位数、能不能聚合、堆叠还是折线、能不能上双轴、配色与颜色数量、同一实体跨图是否同色同位、表格该留几列。介质无关：HTML 报告页、React/Vue dashboard、PPT 原生图表、matplotlib/plotly/ECharts/D3、渲染成 PNG 的图，一律适用。Use when 动手画图之前，或评审既有图表（\"这几张图有什么问题\"、\"图例为什么不一致\"）。Not for 报告页的排版/组件/交互（用 report-with-html:report-with-html）或 PPT 原生图表的实现与渲染陷阱（用 deck-creator:deck-creator）。",
+    "version": "1.1.13",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./data-visualization-discipline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-report-with-html",
+    "name": "report-with-html",
+    "description": "Produces standalone reader-facing HTML reports/dashboards and review workbenches — evidence-backed, browser-verified. Use for a visual HTML report or requests for “可视化报告”“图表报告” or a standalone HTML dashboard; load data-visualization-discipline before charts. Not for product UI, chat or Markdown unless asked to become a report, or PowerPoint.",
+    "version": "1.7.16",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./report-with-html",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-ghostty-use",
+    "name": "ghostty-use",
+    "description": "Backs up Codex/Claude/agy sessions across terminals, restores IDs in Ghostty and locates open tabs (保存会话/重启前备份/恢复窗口/会话找不到). Lists, attaches, saves and moves UU Remote sessions to ordinary Ghostty tabs (网易 UU). Audits survivors and takes automatic change-only snapshots (定期增量快照). Switches unmanaged Codex accounts (额度耗尽换号). Minions native_runtime uses Account Manager. Targets Ghostty input and background /compact (批量压缩). Use dedicated workflows for --resume help, standalone screenshots and general tmux administration.",
+    "version": "1.20.9",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./ghostty-use",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-product-growth",
+    "name": "product-growth",
+    "description": "Diagnose growth from business data and actively discovered feedback; distinguish attribution from causal effects and validate useful actions across product types. Use for growth sources, missing channels/metrics, activation, retention, revenue or ecosystem adoption.",
+    "version": "1.0.2",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./product-growth",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-ai-quota-calibrator",
+    "name": "ai-quota-calibrator",
+    "description": "Calibrates black-box AI subscription quotas into API dollars, runway, and top burning sessions by reconciling tokscale spend against live provider fractions (Antigravity, Codex, custom caps). Use when asked how big a 5h/weekly quota is, why a pool hit rate limit, or 额度相当于多少钱/反推配额/谁烧光了额度. Not for ccusage audits (claude-usage-analyst) or Codex reset news (tibo-reset-codex).",
+    "version": "1.2.5",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./ai-quota-calibrator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-sol-orchestrator",
+    "name": "sol-orchestrator",
+    "description": "Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or Antigravity CLI. Use for parallel implementation, independent Git review, resuming workers with feedback, or the Antigravity /swarm bridge. If asked to install or use this Skill inside Codex itself, explain the host choice and skip setup.",
+    "version": "1.0.3",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./sol-orchestrator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1081140442-github-repo-rescue",
+    "name": "github-repo-rescue",
+    "description": "Rescues deleted, wiped, or takedown-threatened GitHub repos from verified forks into offline Git bundles and independent private non-fork backups with all branches, tags, and submodules. Use for 抢救仓库, 从 Fork 备份, 上游删库, 私有非 fork 归档, or rescue repo from forks. Not for local Git recovery (git-safety-net) or routine GitHub CRUD (github-ops).",
+    "version": "1.0.0",
+    "author": "daymade",
+    "repository": "https://github.com/daymade/claude-code-skills",
+    "manifestPath": "./github-repo-rescue",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1081140442",
+      "marketplaceName": "claude-code-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

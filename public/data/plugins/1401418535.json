@@ -1,0 +1,591 @@
+[
+  {
+    "id": "1401418535-plugin-naming",
+    "name": "plugin-naming",
+    "description": "플러그인·스킬·커맨드·에이전트 이름을 kebab-case 규칙과 glossary 사전으로 강제한다. 이름만 다루며 배포·배치 정책은 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-marketplace-directory-structure",
+    "name": "marketplace-directory-structure",
+    "description": "마켓플레이스 루트와 개별 플러그인의 디렉터리 구조를 강제한다. 어떤 파일을 어디에 두는지만 다루며 이름 규칙·배치 정책은 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/marketplace-directory-structure",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-plugin-versioning",
+    "name": "plugin-versioning",
+    "description": "플러그인 버전 값과 plugin.json · CHANGELOG.md · marketplace 엔트리 · git 태그의 정합성을 강제한다. 버전만 다루며 이름·디렉터리 구조·배포 정책은 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-versioning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-plugin-authoring",
+    "name": "plugin-authoring",
+    "description": "플러그인 파일의 내용 형식을 강제한다 — 스킬·커맨드·에이전트 프런트매터, 스킬 본문·참조 문서 크기, README 절 구성과 실제 구성요소의 일치. 이름·위치·버전은 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-authoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-plugin-dependency",
+    "name": "plugin-dependency",
+    "description": "플러그인 사이의 의존 관계를 강제한다 — 존재 · 순환 · common 과 번들의 층 · 마켓플레이스 경계 · public→internal 금지 · 버전 범위 겹침. 범위 문자열 형식과 이름·위치는 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-dependency",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-plugin-workflow",
+    "name": "plugin-workflow",
+    "description": "플러그인 마켓플레이스가 GitHub 플로우에 더하는 단계를 맡는다 — 플러그인 생성·이름 변경·삭제 순서, 검증 전체 실행, 설치 확인 뒤 플러그인별 태그·릴리즈, eval 실행. 이슈·브랜치·PR·머지 규칙은 github-workflow 가 본다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-workflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-github-workflow",
+    "name": "github-workflow",
+    "description": "GitHub 저장소의 변경이 이슈에서 머지까지 가는 경로를 강제한다 — feature·bugfix 이슈·PR 템플릿, 이슈 번호 브랜치, 기본 브랜치 보호, 리베이스 뒤 머지 커밋, 기본 브랜치에서만 태그.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/github-workflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-java-naming",
+    "name": "java-naming",
+    "description": "Java 코드의 이름을 Java 컨벤션으로 강제한다 — 패키지 소문자, 타입 UpperCamelCase, public 타입과 파일명, 상수 UPPER_SNAKE_CASE, 메서드·필드 lowerCamelCase. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/java-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-kotlin-naming",
+    "name": "kotlin-naming",
+    "description": "Kotlin 코드의 이름을 Kotlin 컨벤션으로 강제한다 — 패키지 소문자 시작, 타입 UpperCamelCase, 클래스 하나뿐인 파일과 파일명, const val SCREAMING_SNAKE_CASE, 함수·프로퍼티 lowerCamelCase. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/kotlin-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-typescript-naming",
+    "name": "typescript-naming",
+    "description": "TypeScript 소스의 식별자를 TypeScript 관례로 강제한다 — 타입·클래스·enum PascalCase, 변수·함수 camelCase(snake_case 금지), interface I 접두사·enum 멤버·타입 매개변수·class 멤버 경고. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/typescript-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-node-naming",
+    "name": "node-naming",
+    "description": "Node.js 프로젝트의 이름을 npm 규칙과 JavaScript 관례로 강제한다 — package.json name, 환경 변수 UPPER_SNAKE_CASE, 클래스 PascalCase, 변수·함수 camelCase, 파일 이름 밑줄 경고. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/node-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-python-naming",
+    "name": "python-naming",
+    "description": "Python 코드의 이름을 PEP 8 로 강제한다 — 모듈 파일 소문자 snake_case, 클래스 CapWords, 함수·메서드 snake_case, 매개변수·변수 mixedCase 경고, 예외 클래스 Error 접미사. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/python-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-go-naming",
+    "name": "go-naming",
+    "description": "Go 코드의 이름을 Go 컨벤션으로 강제한다 — 패키지 소문자 한 단어, 함수·타입·변수·상수·필드 MixedCaps(밑줄 금지), 이니셜리즘 대문자, 게터 Get 생략, 파일 이름 소문자, 리시버 짧은 약자. 새로 생긴 위반만 막고 단어 선택은 스킬이 판단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/go-naming",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-domain-document-sync",
+    "name": "domain-document-sync",
+    "description": "도메인 지식 문서를 3계층(카탈로그 _index → 도메인 메타 _meta → 개념 concept)으로 두고 코드와 맞춰 둔다 — 언어·프레임워크 무관한 코드 분석으로 문서 생성, 필요한 도메인만 읽기, 편집 규약 주입, 코드 변경 시 문서 동기 게이트.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/domain-document-sync",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-java-spring-aitest-coverage",
+    "name": "java-spring-aitest-coverage",
+    "description": "Java · Spring Boot(Gradle) 프로젝트에서 AI 가 바꾼 코드를 @AiTest 로 덮게 한다 — 변경 메서드 케이스 매트릭스 테스트 생성, testcontainer 테스트 환경 생성, 작업 완료 시 변경 메서드 JaCoCo 100% 게이트.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/java-spring-aitest-coverage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-kotlin-spring-aitest-coverage",
+    "name": "kotlin-spring-aitest-coverage",
+    "description": "Kotlin · Spring Boot(Gradle Kotlin DSL) 프로젝트에서 AI 가 바꾼 코드를 @AiTest 로 덮게 한다 — 변경 메서드 케이스 매트릭스 테스트 생성, testcontainer 테스트 환경 생성, 작업 완료 시 변경 메서드 JaCoCo 100% 게이트.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/kotlin-spring-aitest-coverage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-common-stress-test",
+    "name": "common-stress-test",
+    "description": "부하·스트레스 테스트를 정량으로 설계하고 판정한다 — 언어 무관. 운영 호스트 부하 차단, open 모델·thresholds·p99 점검, 단계 결과로 지속 가능 용량·knee·USL·Little 정합성 산출, Mann-Whitney U·Cliff's delta 회귀 판정, local·Docker·k8s 환경 템플릿.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/common-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-java-spring-stress-test",
+    "name": "java-spring-stress-test",
+    "description": "Java · Spring Boot 3.x 서버를 부하 측정할 때 프레임워크 몫을 맡는다 — Actuator · Prometheus 지연 히스토그램과 in-flight · Tomcat 스레드 계측, 측정을 무효로 만드는 설정(devtools · DEBUG 로그 · show-sql · fork 0 JMH) 탐지, 스레드 · 커넥션 풀 손잡이 점검, JMH 마이크로벤치마크.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/java-spring-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-python-fastapi-stress-test",
+    "name": "python-fastapi-stress-test",
+    "description": "FastAPI 서버 부하 측정을 준비한다 — 지연 히스토그램 · in-flight 게이지 계측(멀티 워커면 prometheus 멀티프로세스 모드), 개발 서버 · 리로드 · debug 같은 무효 설정 탐지, 워커 · 스레드 토큰 · DB 풀 손잡이, pyperf 마이크로벤치마크.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/python-fastapi-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-python-django-stress-test",
+    "name": "python-django-stress-test",
+    "description": "Django 서버 부하 측정을 Django 에 맞게 준비한다 — runserver · DEBUG=True · 자동 리로드 · debug-toolbar · DEBUG 로그 같은 무효 설정 탐지, django-prometheus 지연 히스토그램과 in-flight 게이지 · 멀티프로세스 계측, Gunicorn 워커 · 스레드 · CONN_MAX_AGE · DB 풀 손잡이, pyperf 마이크로벤치마크.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/python-django-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-node-express-stress-test",
+    "name": "node-express-stress-test",
+    "description": "Node.js · Express 앱의 부하 측정을 준비한다 — prom-client 지연 히스토그램 · in-flight 게이지 계측, 측정을 무효로 만드는 설정(NODE_ENV · nodemon · --watch · 프로파일러 · DEBUG · view cache) 탐지, cluster 워커 · UV_THREADPOOL_SIZE · keep-alive 손잡이, tinybench · mitata 마이크로벤치마크. 부하 도구 실행 전에 훅이 경고한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/node-express-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-typescript-nestjs-stress-test",
+    "name": "typescript-nestjs-stress-test",
+    "description": "NestJS 서버 부하 측정을 준비한다 — prom-client 지연 히스토그램 · in-flight 게이지 계측, nest start · ts-node · debug 로그 같은 무효 설정 탐지, Express/Fastify 어댑터 · 요청 스코프 · DB 풀 손잡이 확인, tinybench 마이크로벤치마크.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/typescript-nestjs-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-go-gin-stress-test",
+    "name": "go-gin-stress-test",
+    "description": "Go · Gin 서버를 부하 측정할 때 프레임워크 몫을 맡는다 — Prometheus 지연 히스토그램 · in-flight · 런타임 계측, 측정을 무효로 만드는 설정(debug 모드 · -race 빌드 · pprof 공개 · GOMAXPROCS 고정) 탐지, GOMAXPROCS · GOMEMLIMIT · 서버 타임아웃 · DB 풀 손잡이 점검, go test -bench · benchstat 마이크로벤치마크.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/go-gin-stress-test",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-code-edit-guardrail",
+    "name": "code-edit-guardrail",
+    "description": "Claude 가 코드를 고칠 때 넘지 말아야 할 선을 프로젝트 설정 하나로 강제한다 — 언어 무관. 코드를 고치고 테스트를 안 고치면 완료 차단, 고친 경로의 린트 · 포맷 · 타입 검사 명령 실패 시 완료 차단, 공유자원 편집은 사용자 확인.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/code-edit-guardrail",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-git-secret-validate",
+    "name": "git-secret-validate",
+    "description": "Git 에 키 · 토큰 · 비밀번호가 들어가는 것을 막는다 — git commit · push 전에 실릴 변경의 시크릿과 민감 파일(.env · 키 파일) 차단, 파일 작성 시 ignore 안 된 파일의 새 시크릿 · 민감 파일 경고. 탐지는 gitleaks, 없으면 내장 패턴.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/git-secret-validate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-common-performance-review",
+    "name": "common-performance-review",
+    "description": "코드 변경의 성능을 빠짐없이 리뷰한다 — 언어 무관. 시간 · 공간 복잡도 · DB 쿼리(N+1 · 인덱스 · 페이지네이션) · 네트워크 · IO · 동시성 · 캐싱 · 페이로드 · 자원 해제 · 정규식 9개 범주 필수 판정, 루프 안 쿼리 · await · 무한 조회 등 19개 패턴 탐지와 작성 시 알림, 측정 방법 제시.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/common-performance-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-common-document-slop-review",
+    "name": "common-document-slop-review",
+    "description": "AI 가 문서를 만들거나 고칠 때마다 slop 을 막는다 — 대화 잔재 · 플레이스홀더 · 챗봇 토큰 · 깨진 링크는 차단, 출처 없는 주장 · 날짜 없는 시점 · 근거 없는 수치 · 상투 표현 · 형식 과잉은 알림. 주장을 파일 · 코드 · 링크로 대조하는 리뷰를 문서를 고친 세션 끝에 요구한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/common-document-slop-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-reference-search",
+    "name": "reference-search",
+    "description": "논문 · 연구 결과(분야 무관) · 다른 회사의 기술 사례 · 공식 문서 · 표준을 출처별 에이전트로 나눠 병렬로 찾는다 — 요청에 맞는 출처와 에이전트 수를 고르고, 키 없는 학술 API로 실제 메타데이터를 받아 병합 · 검증한다. 문서에 새로 쓰는 DOI · arXiv ID 가 실제로 없으면 차단한다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/reference-search",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-common-evidence-review",
+    "name": "common-evidence-review",
+    "description": "AI 가 한 변경과 주장이 진짜 필요한지 · 맞는지를 작성 맥락 없는 검증자가 실행 근거로 판정한다 — 결론을 뺀 열린 질문만 넘김, 근거 먼저 · 없으면 판정 불가, 버그 주장은 수정 전 실패 · 후 통과 재현, 테스트 약화(skip · 단언 감소) 알림, 코드를 고치고 검증 없이 끝내면 한 번 되돌림.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/common-evidence-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-plugin-enforcement-effectiveness",
+    "name": "plugin-enforcement-effectiveness",
+    "description": "플러그인이 훅 · 에이전트 프런트매터 · 규칙 원본에 적어 둔 강제가 실행에서 알림 없이 꺼지지 않았는지 재현해 막는다 — 훅 · MCP 명령 사슬, 무시되는 에이전트 필드, 가려지는 이름, 조항 ↔ TC 연결, eval 유무, 훅 · MCP 서버 실제 실행. 형식 · 위치 · 순서는 관여하지 않는다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./internal-plugins/plugin-enforcement-effectiveness",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1401418535-common-design-soundness-review",
+    "name": "common-design-soundness-review",
+    "description": "구현 전 소프트웨어 설계(구조 · 플로우 · 결정)의 앞뒤가 맞는지 작성 맥락 없는 검증자가 판정한다 — 플랜 모드 계획 · 대화 속 설계안 · 설계 문서가 대상. 설계 요약을 먼저 내고 근거 · 반박, 모순 · 전개, 플로우의 막힘과 요구에 기여하지 않는 단계, 요구마다 대응 결정을 본다. 검토 없이 플랜 모드를 나가거나 설계 문서를 고치고 끝내면 한 번 되돌린다.",
+    "version": "0.1.0",
+    "author": "jaemyeong-hwnag",
+    "repository": "https://github.com/jaemyeong-hwnag/claude-marketplaces",
+    "manifestPath": "./public-plugins/common-design-soundness-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1401418535",
+      "marketplaceName": "claude-marketplaces",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

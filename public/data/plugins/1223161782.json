@@ -1,0 +1,167 @@
+[
+  {
+    "id": "1223161782-agent-collab-workspace",
+    "name": "agent-collab-workspace",
+    "description": "4 multi-agent collaboration skills: fan-out planner, context budget with proposal-only memory, debate, and an acceptance gate that reconciles lane output; 3 redirect stubs remain until 0.7.0.",
+    "version": "0.6.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/WenyuChiou/agent-collab-skills.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223161782-aim-higher",
+    "name": "aim-higher",
+    "description": "Separate, optional planning skill: before non-trivial work, write an 8-line plan header that aims at the outcome above the task and names how the result will be checked.",
+    "version": "0.1.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/WenyuChiou/aim-higher.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1223161782-agent-acceptance-gate",
+    "name": "agent-acceptance-gate",
+    "description": "name: agent-acceptance-gate",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-acceptance-gate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-context-budget",
+    "name": "agent-context-budget",
+    "description": "name: agent-context-budget",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-context-budget",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-debate",
+    "name": "agent-debate",
+    "description": "name: agent-debate",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-debate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-output-reconciler",
+    "name": "agent-output-reconciler",
+    "description": "name: agent-output-reconciler",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-output-reconciler",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-plan-act-reflect",
+    "name": "agent-plan-act-reflect",
+    "description": "name: agent-plan-act-reflect",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-plan-act-reflect",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-shared-memory",
+    "name": "agent-shared-memory",
+    "description": "name: agent-shared-memory",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-shared-memory",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1223161782-agent-task-splitter",
+    "name": "agent-task-splitter",
+    "description": "name: agent-task-splitter",
+    "version": "1.0.0",
+    "author": "WenyuChiou",
+    "repository": "https://github.com/WenyuChiou/agent-collab-skills",
+    "manifestPath": "skills/agent-task-splitter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1223161782",
+      "marketplaceName": "agent-collab-skills",
+      "hasSkillMd": true
+    }
+  }
+]

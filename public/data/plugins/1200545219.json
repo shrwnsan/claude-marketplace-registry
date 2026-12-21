@@ -1,0 +1,140 @@
+[
+  {
+    "id": "1200545219-axonflow",
+    "name": "axonflow",
+    "description": "Policy enforcement, PII detection, and audit trails for Claude Code. Automatically evaluates governed tool inputs against 80+ governance policies, scans outputs for sensitive data, and records every decision in a compliance-grade audit trail. Self-hosted via Docker — all data stays on your infrastructure.",
+    "version": "1.16.3",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200545219-audit-search",
+    "name": "audit-search",
+    "description": "name: audit-search",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/audit-search",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-axonflow-status",
+    "name": "axonflow-status",
+    "description": "name: axonflow-status",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/axonflow-status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-create-override",
+    "name": "create-override",
+    "description": "name: create-override",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/create-override",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-explain-decision",
+    "name": "explain-decision",
+    "description": "name: explain-decision",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/explain-decision",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-list-overrides",
+    "name": "list-overrides",
+    "description": "name: list-overrides",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/list-overrides",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-list-recent-decisions",
+    "name": "list-recent-decisions",
+    "description": "name: list-recent-decisions",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/list-recent-decisions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200545219-revoke-override",
+    "name": "revoke-override",
+    "description": "name: revoke-override",
+    "version": "1.0.0",
+    "author": "AxonFlow",
+    "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
+    "manifestPath": "skills/revoke-override",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200545219",
+      "marketplaceName": "axonflow-claude-plugin",
+      "hasSkillMd": true
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1350588560-mcp-doctor",
+    "name": "mcp-doctor",
+    "description": "Lint the MCP server you're building for what breaks the agent calling it, fix what it finds, and, with your OK, fuzz it for a SHIP / FIX-FIRST / BLOCK verdict. Python, TypeScript and Go.",
+    "version": "",
+    "author": "vishalhabib99",
+    "repository": "https://github.com/vishalhabib99/mcp-doctor",
+    "manifestPath": "./plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1350588560",
+      "marketplaceName": "mcp-doctor",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1350588560-mcp-doctor-guard",
+    "name": "mcp-doctor-guard",
+    "description": "Guard Claude Code's own tools: hold a secret about to be sent out, or a write to .git hooks/config or shell rc files, after the session read outside content.",
+    "version": "",
+    "author": "vishalhabib99",
+    "repository": "https://github.com/vishalhabib99/mcp-doctor",
+    "manifestPath": "./plugin-guard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1350588560",
+      "marketplaceName": "mcp-doctor",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

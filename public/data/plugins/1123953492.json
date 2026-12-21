@@ -1,0 +1,95 @@
+[
+  {
+    "id": "1123953492-workflow-kit",
+    "name": "workflow-kit",
+    "description": "Claude Code を使う際の個人的な作業スタイル（文体ガイド、判断ルール等）をスキルとして集約するプラグイン",
+    "version": "0.3.0",
+    "author": "rfdnxbro",
+    "repository": "https://github.com/rfdnxbro/claude-code-marketplace",
+    "manifestPath": "./plugins/workflow-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1123953492",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1123953492-usage-gauge",
+    "name": "usage-gauge",
+    "description": "入力欄の上にコンテキスト・5時間・週間・週間 Fable・クレジットの使用量ゲージを並べる mod",
+    "version": "0.1.1",
+    "author": "rfdnxbro",
+    "repository": "https://github.com/rfdnxbro/claude-code-marketplace",
+    "manifestPath": "./plugins/usage-gauge",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1123953492",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1123953492-skill-preview",
+    "name": "skill-preview",
+    "description": "入力中の /スキル名 や実行されたスキルの SKILL.md を右ペインに表示し、組み込み・Anthropic 提供のスキルとコマンドの説明を日本語で出す mod",
+    "version": "0.2.1",
+    "author": "rfdnxbro",
+    "repository": "https://github.com/rfdnxbro/claude-code-marketplace",
+    "manifestPath": "./plugins/skill-preview",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1123953492",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1123953492-ja-reply-guard",
+    "name": "ja-reply-guard",
+    "description": "Claude の返答が英語だらけになったとき、日本語で書くよう促す mod",
+    "version": "0.1.0",
+    "author": "rfdnxbro",
+    "repository": "https://github.com/rfdnxbro/claude-code-marketplace",
+    "manifestPath": "./plugins/ja-reply-guard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1123953492",
+      "marketplaceName": "claude-code-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1123953492-create-plugin",
+    "name": "create-plugin",
+    "description": "name: creating-plugins",
+    "version": "1.0.0",
+    "author": "rfdnxbro",
+    "repository": "https://github.com/rfdnxbro/claude-code-marketplace",
+    "manifestPath": ".claude/skills/create-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1123953492",
+      "marketplaceName": "claude-code-marketplace",
+      "hasSkillMd": true
+    }
+  }
+]

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "1208439364-bdk",
+    "name": "bdk",
+    "description": "Broneq Dev Kit - reusable dev workflows, skills, agents, and hooks for any project",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "broneq/bdk",
+      "path": "plugins/bdk",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1208439364-git-identity",
+    "name": "git-identity",
+    "description": "Bind a project to a GitHub account and a git commit identity. Every gh call and every commit in it then uses the right one - carried by the environment, not by a prompt a subagent can miss.",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "broneq/bdk",
+      "path": "plugins/git-identity",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1208439364-bdk-skill-kit",
+    "name": "bdk-skill-kit",
+    "description": "Deterministic checks and authoring guidance for Agent Skills and Claude Code subagents: the skill-check validator and the skill-check skill.",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "broneq/bdk",
+      "path": "plugins/bdk-skill-kit",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1208439364-bdk-craft",
+    "name": "bdk-craft",
+    "description": "Engineering craft skills that change what an agent does: test-driven development, debugging, refactoring, testing strategy and Mermaid diagrams. Works alone, without bdk.",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "broneq/bdk",
+      "path": "plugins/bdk-craft",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1208439364-bdk-explain",
+    "name": "bdk-explain",
+    "description": "Explains code, a flow or a concept as one self-contained, interactive HTML page opened in your browser, without leaving files in git status. Works alone, without bdk.",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "broneq/bdk",
+      "path": "plugins/bdk-explain",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1208439364-capitan",
+    "name": "capitan",
+    "description": "Turns a session into an orchestrator that delegates every task to its own agent, git worktree and Herdr workspace.",
+    "version": "",
+    "author": "broneq",
+    "repository": "https://github.com/broneq/bdk",
+    "manifestPath": {
+      "source": "github",
+      "repo": "broneq/capitan",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1208439364",
+      "marketplaceName": "bdk",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

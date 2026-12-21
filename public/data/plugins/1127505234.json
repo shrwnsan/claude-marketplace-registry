@@ -3,7 +3,7 @@
     "id": "1127505234-workflows",
     "name": "workflows",
     "description": "One loop — work — for code, data, writing and workshop presentations: an approved plan as the run's only authority, delegated implementation, independent verification against computed gates, and human review",
-    "version": "6.56.0",
+    "version": "6.82.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
     "manifestPath": "./",
@@ -53,6 +53,40 @@
     }
   },
   {
+    "id": "1127505234-audit-viewer",
+    "name": "audit-viewer",
+    "description": "name: audit-viewer",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/audit-viewer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1127505234-batch-router",
+    "name": "batch-router",
+    "description": "name: batch-router",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/batch-router",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1127505234-bib-manage",
     "name": "bib-manage",
     "description": "name: bib-manage",
@@ -77,23 +111,6 @@
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
     "manifestPath": "skills/blaw-edgar-search",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-bluebook-audit",
-    "name": "bluebook-audit",
-    "description": "name: bluebook-audit",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/bluebook-audit",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -138,30 +155,13 @@
     }
   },
   {
-    "id": "1127505234-consensus",
-    "name": "consensus",
-    "description": "name: consensus",
+    "id": "1127505234-claude-batch",
+    "name": "claude-batch",
+    "description": "name: claude-batch",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/consensus",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-continuous-learning",
-    "name": "continuous-learning",
-    "description": "name: continuous-learning",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/continuous-learning",
+    "manifestPath": "skills/claude-batch",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -410,6 +410,23 @@
     }
   },
   {
+    "id": "1127505234-edgar",
+    "name": "edgar",
+    "description": "name: edgar",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/edgar",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1127505234-elide-case",
     "name": "elide-case",
     "description": "name: elide-case",
@@ -417,6 +434,40 @@
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
     "manifestPath": "skills/elide-case",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1127505234-expert-production",
+    "name": "expert-production",
+    "description": "name: expert-production",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/expert-production",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1127505234-expert-report-docx",
+    "name": "expert-report-docx",
+    "description": "name: expert-report-docx",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/expert-report-docx",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -478,13 +529,13 @@
     }
   },
   {
-    "id": "1127505234-google-scholar",
-    "name": "google-scholar",
-    "description": "name: google-scholar",
+    "id": "1127505234-general-docx",
+    "name": "general-docx",
+    "description": "name: general-docx",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/google-scholar",
+    "manifestPath": "skills/general-docx",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -682,6 +733,23 @@
     }
   },
   {
+    "id": "1127505234-news-search",
+    "name": "news-search",
+    "description": "name: news-search",
+    "version": "1.0.0",
+    "author": "edwinhu",
+    "repository": "https://github.com/edwinhu/workflows",
+    "manifestPath": "skills/news-search",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1127505234",
+      "marketplaceName": "workflows",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1127505234-nlm",
     "name": "nlm",
     "description": "name: nlm",
@@ -733,13 +801,13 @@
     }
   },
   {
-    "id": "1127505234-obsidian-organize",
-    "name": "obsidian-organize",
-    "description": "name: obsidian-organize",
+    "id": "1127505234-openai-batch",
+    "name": "openai-batch",
+    "description": "name: openai-batch",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/obsidian-organize",
+    "manifestPath": "skills/openai-batch",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -835,23 +903,6 @@
     }
   },
   {
-    "id": "1127505234-pptx-render",
-    "name": "pptx-render",
-    "description": "name: pptx-render",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/pptx-render",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
     "id": "1127505234-prose-rules-econ",
     "name": "prose-rules-econ",
     "description": "name: prose-rules-econ",
@@ -920,74 +971,6 @@
     }
   },
   {
-    "id": "1127505234-readwise-chat",
-    "name": "readwise-chat",
-    "description": "name: readwise-chat",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/readwise-chat",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-readwise-docs",
-    "name": "readwise-docs",
-    "description": "name: readwise-docs",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/readwise-docs",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-readwise-prune",
-    "name": "readwise-prune",
-    "description": "name: readwise-prune",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/readwise-prune",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-readwise-search",
-    "name": "readwise-search",
-    "description": "name: readwise-search",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/readwise-search",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
     "id": "1127505234-readwise",
     "name": "readwise",
     "description": "name: readwise",
@@ -1012,23 +995,6 @@
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
     "manifestPath": "skills/replicate-paper",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-replication-package",
-    "name": "replication-package",
-    "description": "name: replication-package",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/replication-package",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1080,23 +1046,6 @@
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
     "manifestPath": "skills/skill-creator",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1127505234",
-      "marketplaceName": "workflows",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1127505234-source-verify",
-    "name": "source-verify",
-    "description": "name: source-verify",
-    "version": "1.0.0",
-    "author": "edwinhu",
-    "repository": "https://github.com/edwinhu/workflows",
-    "manifestPath": "skills/source-verify",
     "isValid": true,
     "errors": [],
     "warnings": [],

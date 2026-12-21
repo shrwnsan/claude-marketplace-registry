@@ -3,7 +3,7 @@
     "id": "1190568968-upstash",
     "name": "upstash",
     "description": "The Upstash MCP server plus agent skills for every Upstash SDK and CLI — Redis, QStash, Workflow, Box, Blob, Ratelimit, Vector, and Search.",
-    "version": "1.2.7",
+    "version": "1.2.22",
     "author": "Upstash",
     "repository": "https://github.com/upstash/skills",
     "manifestPath": "./",
@@ -16,6 +16,23 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1190568968-redis-best-practices",
+    "name": "redis-best-practices",
+    "description": "name: redis-best-practices",
+    "version": "1.0.0",
+    "author": "Upstash",
+    "repository": "https://github.com/upstash/skills",
+    "manifestPath": "skills/redis-best-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1190568968",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
     }
   },
   {

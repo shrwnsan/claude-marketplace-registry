@@ -116,11 +116,30 @@
   {
     "id": "1131684837-krci-docs",
     "name": "krci-docs",
-    "description": "KubeRocketCI Technical Writer agent - documentation/presentation review, narrated overview video production (scenario + React presentation app), and the full platform release documentation cycle (component release audit, RELEASES.md authoring, upgrade guide and docs versioning), applying the Microsoft Writing Style Guide and project documentation standards",
+    "description": "KubeRocketCI Technical Writer agent - documentation/presentation review and narrated overview video production (scenario + React presentation app), applying the Microsoft Writing Style Guide and project documentation standards",
     "version": "",
     "author": "KubeRocketCI Team",
     "repository": "https://github.com/KubeRocketCI/claude-plugins",
     "manifestPath": "./plugins/krci-docs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1131684837",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1131684837-krci-release",
+    "name": "krci-release",
+    "description": "KubeRocketCI release engineering - release KubeRocketCI components or the platform from a krci-workspace",
+    "version": "",
+    "author": "KubeRocketCI Team",
+    "repository": "https://github.com/KubeRocketCI/claude-plugins",
+    "manifestPath": "./plugins/krci-release",
     "isValid": true,
     "errors": [],
     "warnings": [],

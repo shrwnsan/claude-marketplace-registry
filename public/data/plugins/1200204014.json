@@ -1,0 +1,469 @@
+[
+  {
+    "id": "1200204014-aer-skills",
+    "name": "aer-skills",
+    "description": "Nine-skill stack for top-5 economics manuscripts (AER / AER: Insights / AEJ): topic selection, modern causal identification (DiD / IV / RDD / SCM / Bartik), referee-anticipating robustness, Keith-Head-style introductions, AER booktabs tables, AEA Data and Code Availability deposits (openICPSR-ready), submission preflight, and R&R rebuttal letters. Ships Stata / R / Python templates and classic-AER-paper exemplars.",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "./skills/50-brycewang-aer-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200204014-empirical-analysis-python",
+    "name": "empirical-analysis-python",
+    "description": "Explicit 8-step empirical-analysis pipeline in the traditional Python econometrics stack (pandas + statsmodels + linearmodels + pyfixest + rdrobust + econml + causalml): cleaning -> variable construction -> Table 1 -> diagnostics -> estimation (OLS/IV/DID/RDD/PSM/SCM/DML/Causal Forest) -> robustness -> mechanism/heterogeneity/mediation -> publication-ready tables & figures. Includes epidemiology and ML-causal modes.",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "./plugins/empirical-analysis-python",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200204014-empirical-analysis-stata",
+    "name": "empirical-analysis-stata",
+    "description": "Explicit 8-step empirical-analysis pipeline in the traditional Stata ecosystem (reghdfe + ivreg2 + csdid + did_imputation + sdid + rdrobust + synth + psmatch2 + teffects + esttab + coefplot): from use/import to .tex/.rtf tables and .pdf figures, with the full modern DID toolkit (bacondecomp + honestdid + rwolf + ritest). Includes epidemiology and ML-causal modes. The first choice for referee-level Stata replication packs.",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "./plugins/empirical-analysis-stata",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200204014-empirical-analysis-r",
+    "name": "empirical-analysis-r",
+    "description": "Explicit 8-step empirical-analysis pipeline in the modern tidyverse + econometrics R stack (dplyr + haven + fixest + did + synthdid + rdrobust + MatchIt + WeightIt + grf + DoubleML + mediation + marginaleffects + modelsummary). All eight steps fit in a single .qmd; `quarto render` produces a unified PDF/HTML/Word reproducibility report. Includes epidemiology and ML-causal modes.",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "./plugins/empirical-analysis-r",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200204014-00-full-empirical-analysis-skill-statspai",
+    "name": "00-Full-empirical-analysis-skill_StatsPAI",
+    "description": "name: StatsPAI_skill",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/00-Full-empirical-analysis-skill_StatsPAI",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-00-1-full-empirical-analysis-skill-python",
+    "name": "00.1-Full-empirical-analysis-skill_Python",
+    "description": "name: Full-empirical-analysis-skill",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/00.1-Full-empirical-analysis-skill_Python",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-00-2-full-empirical-analysis-skill-stata",
+    "name": "00.2-Full-empirical-analysis-skill_Stata",
+    "description": "name: Full-empirical-analysis-skill-Stata",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/00.2-Full-empirical-analysis-skill_Stata",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-00-3-full-empirical-analysis-skill-r",
+    "name": "00.3-Full-empirical-analysis-skill_R",
+    "description": "name: Full-empirical-analysis-skill-R",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/00.3-Full-empirical-analysis-skill_R",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-08-ndpvt-web-latex-document-skill",
+    "name": "08-ndpvt-web-latex-document-skill",
+    "description": "name: latex-document",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/08-ndpvt-web-latex-document-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-10-jill0099-causal-inference-mixtape",
+    "name": "10-Jill0099-causal-inference-mixtape",
+    "description": "name: causal-inference-mixtape",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/10-Jill0099-causal-inference-mixtape",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-18-jusi-aalto-stata-accounting-research",
+    "name": "18-jusi-aalto-stata-accounting-research",
+    "description": "name: stata-accounting-research",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/18-jusi-aalto-stata-accounting-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-20-wenddymacro-python-econ-skill",
+    "name": "20-wenddymacro-python-econ-skill",
+    "description": "name: python-econ-computing",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/20-wenddymacro-python-econ-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-36-taoyunudt-literature-review-skill",
+    "name": "36-taoyunudt-literature-review-skill",
+    "description": "name: literature-review",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/36-taoyunudt-literature-review-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-38-peternka-academic-proofreader",
+    "name": "38-peternka-academic-proofreader",
+    "description": "name: academic-proofreader",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/38-peternka-academic-proofreader",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-39-vincentarelbundock-marginaleffects",
+    "name": "39-vincentarelbundock-marginaleffects",
+    "description": "name: marginaleffects",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/39-vincentarelbundock-marginaleffects",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-40-py-econometrics-pyfixest",
+    "name": "40-py-econometrics-pyfixest",
+    "description": "name: pyfixest-reference",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/40-py-econometrics-pyfixest",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-44-matsuikentaro1-humanizer-academic",
+    "name": "44-matsuikentaro1-humanizer_academic",
+    "description": "name: humanizer_academic",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/44-matsuikentaro1-humanizer_academic",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-45-stephenturner-skill-deslop",
+    "name": "45-stephenturner-skill-deslop",
+    "description": "name: deslop",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/45-stephenturner-skill-deslop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-46-hardikpandya-stop-slop",
+    "name": "46-hardikpandya-stop-slop",
+    "description": "name: stop-slop",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/46-hardikpandya-stop-slop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-47-conorbronsdon-avoid-ai-writing",
+    "name": "47-conorbronsdon-avoid-ai-writing",
+    "description": "name: avoid-ai-writing",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/47-conorbronsdon-avoid-ai-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-48-de-aigc-skills",
+    "name": "48-de-AIGC-skills",
+    "description": "name: de-aigc-skills",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/48-de-AIGC-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-49-voidborne-d-humanize-chinese",
+    "name": "49-voidborne-d-humanize-chinese",
+    "description": "name: humanize-chinese",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/49-voidborne-d-humanize-chinese",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-52-keemanxp-slr-prisma",
+    "name": "52-keemanxp-slr-prisma",
+    "description": "name: slr-prisma",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/52-keemanxp-slr-prisma",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-62-phy041-claude-skill-citation-checker",
+    "name": "62-PHY041-claude-skill-citation-checker",
+    "description": "name: check-citations",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/62-PHY041-claude-skill-citation-checker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-65-game-theory-paper-writer",
+    "name": "65-game-theory-paper-writer",
+    "description": "name: game-theory-paper-writer",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/65-game-theory-paper-writer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-70-ssci-polish",
+    "name": "70-ssci-polish",
+    "description": "name: ssci-polish",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": "skills/70-ssci-polish",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1200204014-auto-empirical-research-skills",
+    "name": "Auto-Empirical-Research-Skills",
+    "description": "name: auto-empirical-research-skills",
+    "version": "1.0.0",
+    "author": "Bryce Wang",
+    "repository": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "manifestPath": ".",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200204014",
+      "marketplaceName": "Auto-Empirical-Research-Skills",
+      "hasSkillMd": true
+    }
+  }
+]

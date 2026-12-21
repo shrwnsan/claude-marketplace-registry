@@ -1,0 +1,826 @@
+[
+  {
+    "id": "1162654830-con-common",
+    "name": "con-common",
+    "description": "Skills the other con-skills plugins build on: a jscpd duplication report for code and documentation (analyze-duplicates), and the closing step that suggests fixes to a skill after a run that showed it falling short (suggest-skill-fixes).",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/analyze-duplicates",
+        "./skills/suggest-skill-fixes"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-practices",
+    "name": "con-practices",
+    "description": "House practices per language, for writing code and reviewing pull requests or repositories: a shared general-practices base, and guides for Python, TypeScript (with Vue and Vuetify), Go, Rust, Haskell, shell, and awk.",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/general-practices",
+        "./skills/python-practices",
+        "./skills/ts-practices",
+        "./skills/ts-vue-practices",
+        "./skills/ts-vuetify-practices",
+        "./skills/go-practices",
+        "./skills/rust-practices",
+        "./skills/haskell-practices",
+        "./skills/shell-practices",
+        "./skills/awk-practices"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-code-quality",
+    "name": "con-code-quality",
+    "description": "Functionality-preserving code-quality reviews of one repository or of an organization of related repositories, with shared report conventions and the project inventory and status checks the organization review uses.",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/review-repo-code-quality",
+        "./skills/review-org-code-quality",
+        "./skills/code-quality-report-conventions",
+        "./skills/scan-projects",
+        "./skills/github-project-status"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-project-setup",
+    "name": "con-project-setup",
+    "description": "Set up project tooling end to end: Chromatic visual regression tests, codespell, jscpd duplication checks, git-bug issue tracking, intuit/auto releases, and REUSE licensing compliance.",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/setup-chromatic",
+        "./skills/setup-codespell",
+        "./skills/setup-duplicates-analysis",
+        "./skills/setup-git-bug",
+        "./skills/setup-intuit-auto",
+        "./skills/setup-reuse-compliance",
+        "./skills/con-skill-conventions"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-maintenance",
+    "name": "con-maintenance",
+    "description": "Keep projects moving: review pull requests with several independent agents, merge green dependabot and pre-commit.ci pull requests, review pull request feedback, answer the reviews a pull request receives, update pull requests a dashboard says are waiting on you, triage issues, write scriv changelog fragments, and analyze con/tinuous CI logs to find and bisect regressions (including git-annex).",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/bot-pr-sweep",
+        "./skills/pr-feedback-review",
+        "./skills/pr-iterative-review",
+        "./skills/pr-review-response",
+        "./skills/pr-review-update",
+        "./skills/issue-triage",
+        "./skills/make-scriv-changelog",
+        "./skills/tinuous-analyzer",
+        "./skills/bisect-and-patch-git-annex"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-skill-authoring",
+    "name": "con-skill-authoring",
+    "description": "Write, install, and security-review portable agent skills distributed through APM.",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/author-apm-skills",
+        "./skills/install-apm-skills",
+        "./skills/skill-security-review"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-con-writing",
+    "name": "con-writing",
+    "description": "Writing aids: CRediT author contributions and bylines for papers, and clarity revisions of prose that is hard to follow.",
+    "version": "",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/credit-contributions",
+        "./skills/review-human-prose"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1162654830-analyze-duplicates",
+    "name": "analyze-duplicates",
+    "description": "name: analyze-duplicates",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/analyze-duplicates",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-author-apm-skills",
+    "name": "author-apm-skills",
+    "description": "name: author-apm-skills",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/author-apm-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-awk-practices",
+    "name": "awk-practices",
+    "description": "name: awk-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/awk-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-bisect-and-patch-git-annex",
+    "name": "bisect-and-patch-git-annex",
+    "description": "name: bisect-and-patch-git-annex",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/bisect-and-patch-git-annex",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-bot-pr-sweep",
+    "name": "bot-pr-sweep",
+    "description": "name: bot-pr-sweep",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/bot-pr-sweep",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-code-quality-report-conventions",
+    "name": "code-quality-report-conventions",
+    "description": "name: code-quality-report-conventions",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/code-quality-report-conventions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-con-skill-conventions",
+    "name": "con-skill-conventions",
+    "description": "name: con-skill-conventions",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/con-skill-conventions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-credit-contributions",
+    "name": "credit-contributions",
+    "description": "name: credit-contributions",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/credit-contributions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-general-practices",
+    "name": "general-practices",
+    "description": "name: general-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/general-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-github-project-status",
+    "name": "github-project-status",
+    "description": "name: github-project-status",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/github-project-status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-go-practices",
+    "name": "go-practices",
+    "description": "name: go-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/go-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-haskell-practices",
+    "name": "haskell-practices",
+    "description": "name: haskell-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/haskell-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-install-apm-skills",
+    "name": "install-apm-skills",
+    "description": "name: install-apm-skills",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/install-apm-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-issue-triage",
+    "name": "issue-triage",
+    "description": "name: issue-triage",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/issue-triage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-make-scriv-changelog",
+    "name": "make-scriv-changelog",
+    "description": "name: make-scriv-changelog",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/make-scriv-changelog",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-pr-feedback-review",
+    "name": "pr-feedback-review",
+    "description": "name: pr-feedback-review",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/pr-feedback-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-pr-iterative-review",
+    "name": "pr-iterative-review",
+    "description": "name: pr-iterative-review",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/pr-iterative-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-pr-review-response",
+    "name": "pr-review-response",
+    "description": "name: pr-review-response",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/pr-review-response",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-pr-review-update",
+    "name": "pr-review-update",
+    "description": "name: pr-review-update",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/pr-review-update",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-python-practices",
+    "name": "python-practices",
+    "description": "name: python-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/python-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-review-human-prose",
+    "name": "review-human-prose",
+    "description": "name: review-human-prose",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/review-human-prose",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-review-org-code-quality",
+    "name": "review-org-code-quality",
+    "description": "name: review-org-code-quality",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/review-org-code-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-review-repo-code-quality",
+    "name": "review-repo-code-quality",
+    "description": "name: review-repo-code-quality",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/review-repo-code-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-rust-practices",
+    "name": "rust-practices",
+    "description": "name: rust-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/rust-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-scan-projects",
+    "name": "scan-projects",
+    "description": "name: scan-projects",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/scan-projects",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-chromatic",
+    "name": "setup-chromatic",
+    "description": "name: setup-chromatic",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-chromatic",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-codespell",
+    "name": "setup-codespell",
+    "description": "name: setup-codespell",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-codespell",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-duplicates-analysis",
+    "name": "setup-duplicates-analysis",
+    "description": "name: setup-duplicates-analysis",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-duplicates-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-git-bug",
+    "name": "setup-git-bug",
+    "description": "name: setup-git-bug",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-git-bug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-intuit-auto",
+    "name": "setup-intuit-auto",
+    "description": "name: setup-intuit-auto",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-intuit-auto",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-setup-reuse-compliance",
+    "name": "setup-reuse-compliance",
+    "description": "name: setup-reuse-compliance",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/setup-reuse-compliance",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-shell-practices",
+    "name": "shell-practices",
+    "description": "name: shell-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/shell-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-skill-security-review",
+    "name": "skill-security-review",
+    "description": "name: skill-security-review",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/skill-security-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-suggest-skill-fixes",
+    "name": "suggest-skill-fixes",
+    "description": "name: suggest-skill-fixes",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/suggest-skill-fixes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-tinuous-analyzer",
+    "name": "tinuous-analyzer",
+    "description": "name: tinuous-analyzer",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/tinuous-analyzer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-ts-practices",
+    "name": "ts-practices",
+    "description": "name: ts-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/ts-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-ts-vue-practices",
+    "name": "ts-vue-practices",
+    "description": "name: ts-vue-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/ts-vue-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1162654830-ts-vuetify-practices",
+    "name": "ts-vuetify-practices",
+    "description": "name: ts-vuetify-practices",
+    "version": "1.0.0",
+    "author": "con",
+    "repository": "https://github.com/con/skills",
+    "manifestPath": "skills/ts-vuetify-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1162654830",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  }
+]
