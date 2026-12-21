@@ -345,7 +345,7 @@ class PluginValidator {
     return null;
   }
 
-  private async saveValidationResults(plugins: Plugin[], result: ValidationResult): Promise<void> {
+  private async saveValidationResults(plugins: Plugin[], _result: ValidationResult): Promise<void> {
     console.log('💾 Saving validation results...');
 
     // Save valid plugins only — the sole consumer-facing artifact
@@ -358,7 +358,6 @@ class PluginValidator {
 
     console.log(`✅ Results saved to ${this.outputDir}`);
   }
-
 }
 
 // CLI execution
