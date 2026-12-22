@@ -31,9 +31,11 @@ const MarketplacesPage: React.FC = () => {
   }, [router.query.q]);
   const [selectedTopic, setSelectedTopic] = useState('All');
   const [validatedOnly, setValidatedOnly] = useState(false);
-  // Unverified (scan-probable) entries are hidden by default so empty grids
-  // and dead-end landings stay out of the default browsing experience.
-  const [showUnverified, setShowUnverified] = useState(false);
+  // Rung 1 of the quality rollout: nothing is hidden by default. "Hide
+  // unverified" is opt-in filtering for visitors who want the clean view.
+  // Promotion to default-filtering (rungs 2-3) is gated on the rollout
+  // metrics in scripts/quality-rollout-report.ts — see docs/plans/prd-006.
+  const [hideUnverified, setHideUnverified] = useState(false);
   const [sortBy, setSortBy] = useState<'stars' | 'name' | 'updated'>('stars');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [visibleCount, setVisibleCount] = useState(12);
@@ -41,7 +43,7 @@ const MarketplacesPage: React.FC = () => {
   // Selections persist in the URL (shareable, survives back/forward).
   const updateQuery = React.useCallback(
     (patch: Record<string, string>) => {
-      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic', 'unverified']);
+      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic', 'hide']);
       router.replace({ pathname: '/marketplaces', query }, undefined, { shallow: true });
     },
     [router]
@@ -60,21 +62,29 @@ const MarketplacesPage: React.FC = () => {
   const { data: marketplaceData, loading, error } = useRealMarketplaceData();
   const marketplaces = marketplaceData?.marketplaces || [];
 
-  // Quality default-filter: unverified entries drop out of counts and
-  // listings unless explicitly surfaced. Records without a quality field
-  // (data generated before the field existed) count as verified.
+  // All entries are listed and counted by default; the opt-in filter drops
+  // unverified entries only when the visitor asks for the clean view.
+  // Records without a quality field (data generated before the field
+  // existed) count as verified.
   const listedMarketplaces = useMemo(
     () =>
       marketplaces.filter(
-        (m: { quality?: string }) => showUnverified || (m.quality ?? 'verified') !== 'unverified'
+        (m: { quality?: string }) => !hideUnverified || (m.quality ?? 'verified') !== 'unverified'
       ),
-    [marketplaces, showUnverified]
+    [marketplaces, hideUnverified]
   );
 
-  // Deep-link support: /marketplaces?unverified=1 (back/forward safe)
+  const verifiedCount = useMemo(
+    () =>
+      marketplaces.filter((m: { quality?: string }) => (m.quality ?? 'verified') === 'verified')
+        .length,
+    [marketplaces]
+  );
+
+  // Deep-link support: /marketplaces?hide=1 (back/forward safe)
   useEffect(() => {
-    setShowUnverified(router.query.unverified === '1');
-  }, [router.query.unverified]);
+    setHideUnverified(router.query.hide === '1');
+  }, [router.query.hide]);
 
   // Curated functional categories, counted from real data (raw GitHub topics
   // like "claude-code" are too generic to be useful filters).
@@ -155,10 +165,10 @@ const MarketplacesPage: React.FC = () => {
     updateQuery({ validated: checked ? '1' : '' });
   };
 
-  const handleShowUnverifiedChange = (checked: boolean) => {
-    setShowUnverified(checked);
+  const handleHideUnverifiedChange = (checked: boolean) => {
+    setHideUnverified(checked);
     setVisibleCount(12);
-    updateQuery({ unverified: checked ? '1' : '' });
+    updateQuery({ hide: checked ? '1' : '' });
   };
 
   const handleSortChange = (sort: 'stars' | 'name' | 'updated') => {
@@ -244,6 +254,11 @@ const MarketplacesPage: React.FC = () => {
                 <p className='text-lg text-gray-600 dark:text-gray-400 mb-8'>
                   Discover {filteredAndSortedMarketplaces.length} Claude Code marketplaces from
                   across GitHub
+                  {verifiedCount !== filteredAndSortedMarketplaces.length && (
+                    <span className='block text-base mt-1'>
+                      {verifiedCount} verified as marketplaces
+                    </span>
+                  )}
                 </p>
 
                 {/* Search Bar */}
@@ -353,8 +368,8 @@ const MarketplacesPage: React.FC = () => {
                   <input
                     id='marketplace-unverified-filter'
                     type='checkbox'
-                    checked={showUnverified}
-                    onChange={(e) => handleShowUnverifiedChange(e.target.checked)}
+                    checked={hideUnverified}
+                    onChange={(e) => handleHideUnverifiedChange(e.target.checked)}
                     className='peer sr-only'
                   />
                   <span
@@ -363,7 +378,7 @@ const MarketplacesPage: React.FC = () => {
                   >
                     <Check className='w-3 h-3' strokeWidth={3} />
                   </span>
-                  Show unverified
+                  Hide unverified
                 </label>
 
                 <SortSelect
@@ -552,8 +567,8 @@ const MarketplacesPage: React.FC = () => {
                       setSearchQuery('');
                       setSelectedTopic('All');
                       setValidatedOnly(false);
-                      setShowUnverified(false);
-                      updateQuery({ q: '', topic: '', validated: '', unverified: '' });
+                      setHideUnverified(false);
+                      updateQuery({ q: '', topic: '', validated: '', hide: '' });
                     }}
                     className='btn btn-primary'
                     aria-label='Clear all filters'
