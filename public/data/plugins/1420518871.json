@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1420518871-smartuse",
+    "name": "smartuse",
+    "description": "Use Claude Code smartly: one line in, a planner-grade kickoff out; feature docs updated from the diff when Claude calls living-docs after a commit it makes, or when you run /smartuse:living-docs; a reply voice you choose; a deterministic safety floor; an until-done Stop gate for the run-plan loop; a receipt for every run and every plan step; and a heartbeat that says whether Claude is working, waiting on an agent, waiting on you, or stalled. Skills: make-prompt · run-plan · living-docs · reply-style · ledger · receipts · status · doctor · track. Hooks: bash-guard · file-guard · ledger · until-done (Stop gate) · wait-gate · heartbeat · recall · track.",
+    "version": "1.0.9",
+    "author": "JustYK",
+    "repository": "https://github.com/justyk99/smartuse",
+    "manifestPath": "./plugins/smartuse",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1420518871",
+      "marketplaceName": "smartuse",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1420518871-dev-flow",
+    "name": "dev-flow",
+    "description": "name: dev-flow",
+    "version": "1.0.0",
+    "author": "JustYK",
+    "repository": "https://github.com/justyk99/smartuse",
+    "manifestPath": ".claude/skills/dev-flow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1420518871",
+      "marketplaceName": "smartuse",
+      "hasSkillMd": true
+    }
+  }
+]
