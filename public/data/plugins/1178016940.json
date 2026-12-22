@@ -3,7 +3,7 @@
     "id": "1178016940-contentful",
     "name": "contentful",
     "description": "Contentful apps, API, migration, and personalization skills",
-    "version": "2.7.2",
+    "version": "2.9.17",
     "author": "contentful",
     "repository": "https://github.com/contentful/skills",
     "manifestPath": "./",
@@ -23,10 +23,27 @@
         "./skills/contentful-migration",
         "./skills/contentful-nextjs",
         "./skills/contentful-personalization",
-        "./skills/exo-content-bindings"
+        "./skills/author-content-bindings"
       ],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1178016940-author-content-bindings",
+    "name": "author-content-bindings",
+    "description": "name: author-content-bindings",
+    "version": "1.0.0",
+    "author": "contentful",
+    "repository": "https://github.com/contentful/skills",
+    "manifestPath": "skills/author-content-bindings",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1178016940",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
     }
   },
   {
@@ -139,23 +156,6 @@
     "author": "contentful",
     "repository": "https://github.com/contentful/skills",
     "manifestPath": "skills/contentful-personalization",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1178016940",
-      "marketplaceName": "skills",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1178016940-exo-content-bindings",
-    "name": "exo-content-bindings",
-    "description": "name: exo-content-bindings",
-    "version": "1.0.0",
-    "author": "contentful",
-    "repository": "https://github.com/contentful/skills",
-    "manifestPath": "skills/exo-content-bindings",
     "isValid": true,
     "errors": [],
     "warnings": [],
