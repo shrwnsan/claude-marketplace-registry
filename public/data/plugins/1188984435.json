@@ -1,0 +1,40 @@
+[
+  {
+    "id": "1188984435-quarterdeck-goals",
+    "name": "quarterdeck-goals",
+    "description": "Standing goals for Claude Code, like \"sell my birdcage on Facebook Marketplace\" or \"find the best new job ads each week\". Each goal runs on a schedule in a background subagent, asks before it acts, and remembers what you decided. You approve or reject from the Goals pane beside the chat.",
+    "version": "",
+    "author": "shannonbay",
+    "repository": "https://github.com/shannonbay/Quarterdeck",
+    "manifestPath": "./plugins/quarterdeck-goals",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1188984435",
+      "marketplaceName": "Quarterdeck",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1188984435-quarterdeck-guard",
+    "name": "quarterdeck-guard",
+    "description": "Part of Quarterdeck: install Quarterdeck (quarterdeck-goals), not this on its own. It holds each goal run to what you have allowed: it refuses the kinds of action you turned off, makes the rest wait for your approval, and keeps run reports out of your chat.",
+    "version": "",
+    "author": "shannonbay",
+    "repository": "https://github.com/shannonbay/Quarterdeck",
+    "manifestPath": "./plugins/quarterdeck-guard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1188984435",
+      "marketplaceName": "Quarterdeck",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

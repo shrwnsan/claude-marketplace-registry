@@ -1,0 +1,497 @@
+[
+  {
+    "id": "1189353113-apex",
+    "name": "apex",
+    "description": "Opt-in APEX guard hooks: a Kubernetes Secret read deny and a cloud and cluster mutation guard. In Claude Code, enable the plugin first; only then do its /config options appear. Each hook is off until you turn on its option in /config (default off).",
+    "version": "",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "./plugins/apex",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189353113-apex-new-skill",
+    "name": "apex-new-skill",
+    "description": "name: apex-new-skill",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/apex-new-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-dotnet-aws-ecs",
+    "name": "dotnet-aws-ecs",
+    "description": "name: dotnet-aws-ecs",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/dotnet-aws-ecs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-architect",
+    "name": "ecs-architect",
+    "description": "name: ecs-architect",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-architect",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-build",
+    "name": "ecs-build",
+    "description": "name: ecs-build",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-build",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-devops",
+    "name": "ecs-devops",
+    "description": "name: ecs-devops",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-devops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-genai",
+    "name": "ecs-genai",
+    "description": "name: ecs-genai",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-genai",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-modernize",
+    "name": "ecs-modernize",
+    "description": "name: ecs-modernize",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-modernize",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-observability",
+    "name": "ecs-observability",
+    "description": "name: ecs-observability",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-observability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-operation-review",
+    "name": "ecs-operation-review",
+    "description": "name: ecs-operation-review",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-operation-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-recon",
+    "name": "ecs-recon",
+    "description": "name: ecs-recon",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-recon",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-ecs-security",
+    "name": "ecs-security",
+    "description": "name: ecs-security",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/ecs-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-best-practices",
+    "name": "eks-best-practices",
+    "description": "name: eks-best-practices",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-best-practices",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-build",
+    "name": "eks-build",
+    "description": "name: eks-build",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-build",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-cost-intelligence",
+    "name": "eks-cost-intelligence",
+    "description": "name: eks-cost-intelligence",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-cost-intelligence",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-design",
+    "name": "eks-design",
+    "description": "name: eks-design",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-design",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-genai",
+    "name": "eks-genai",
+    "description": "name: eks-genai",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-genai",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-ingress-migration",
+    "name": "eks-ingress-migration",
+    "description": "name: eks-ingress-migration",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-ingress-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-mcp-server",
+    "name": "eks-mcp-server",
+    "description": "name: eks-mcp-server",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-mcp-server",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-operation-review",
+    "name": "eks-operation-review",
+    "description": "name: eks-operation-review",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-operation-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-platform-engineering",
+    "name": "eks-platform-engineering",
+    "description": "name: eks-platform-engineering",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-platform-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-recon",
+    "name": "eks-recon",
+    "description": "name: eks-recon",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-recon",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-security",
+    "name": "eks-security",
+    "description": "name: eks-security",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-upgrade-check",
+    "name": "eks-upgrade-check",
+    "description": "name: eks-upgrade-check",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-upgrade-check",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-eks-well-architected-review",
+    "name": "eks-well-architected-review",
+    "description": "name: eks-well-architected-review",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/eks-well-architected-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-graviton-migration",
+    "name": "graviton-migration",
+    "description": "name: graviton-migration",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/graviton-migration",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-skill-creator",
+    "name": "skill-creator",
+    "description": "name: skill-creator",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/skill-creator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-terraform-skill",
+    "name": "terraform-skill",
+    "description": "name: terraform-skill",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/terraform-skill",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1189353113-update-docs",
+    "name": "update-docs",
+    "description": "name: update-docs",
+    "version": "1.0.0",
+    "author": "aws-samples",
+    "repository": "https://github.com/aws-samples/sample-apex-skills",
+    "manifestPath": "skills/update-docs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189353113",
+      "marketplaceName": "sample-apex-skills",
+      "hasSkillMd": true
+    }
+  }
+]

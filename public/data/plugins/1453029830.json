@@ -2,7 +2,7 @@
   {
     "id": "1453029830-soes-workflow",
     "name": "soes-workflow",
-    "description": "Interview, spec, build, critic, launch, and learn skills, with bundled humanizer, frontend-design, better-ui, and animate.",
+    "description": "interview, spec, build, critic, launch, learn, explain, plus frontend-design, better-ui and animate.",
     "version": "",
     "author": "Soe-Reh",
     "repository": "https://github.com/Soe-Reh/soes-skills",
@@ -21,7 +21,7 @@
   {
     "id": "1453029830-superpowers",
     "name": "superpowers",
-    "description": "Optional: Jesse Vincent's superpowers (brainstorming, TDD, systematic debugging, plans). Installed from its own repo, not copied here.",
+    "description": "Optional: Jesse Vincent's Superpowers (brainstorming, TDD, debugging). Installs from its own repo.",
     "version": "",
     "author": "Soe-Reh",
     "repository": "https://github.com/Soe-Reh/soes-skills",
@@ -41,15 +41,37 @@
     }
   },
   {
-    "id": "1453029830-turbo",
-    "name": "turbo",
-    "description": "Optional: Tobi Hagemann's turbo (plan, implement, polish, ship pipeline). Installed from its own repo, not copied here.",
+    "id": "1453029830-ponytail",
+    "name": "ponytail",
+    "description": "Optional: Dietrich Gebert's ponytail, keeps code changes small. Installs from its own repo.",
     "version": "",
     "author": "Soe-Reh",
     "repository": "https://github.com/Soe-Reh/soes-skills",
     "manifestPath": {
       "source": "github",
-      "repo": "tobihagemann/turbo"
+      "repo": "DietrichGebert/ponytail"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453029830",
+      "marketplaceName": "soes-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453029830-i-have-adhd",
+    "name": "i-have-adhd",
+    "description": "Optional: Ayoub Ghriss's i-have-adhd, makes answers short and action-first. Installs from its own repo.",
+    "version": "",
+    "author": "Soe-Reh",
+    "repository": "https://github.com/Soe-Reh/soes-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "ayghri/i-have-adhd"
     },
     "isValid": true,
     "errors": [],
@@ -131,13 +153,13 @@
     }
   },
   {
-    "id": "1453029830-frontend-design",
-    "name": "frontend-design",
-    "description": "name: frontend-design",
+    "id": "1453029830-explain",
+    "name": "explain",
+    "description": "name: explain",
     "version": "1.0.0",
     "author": "Soe-Reh",
     "repository": "https://github.com/Soe-Reh/soes-skills",
-    "manifestPath": "skills/frontend-design",
+    "manifestPath": "skills/explain",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -148,13 +170,13 @@
     }
   },
   {
-    "id": "1453029830-humanizer",
-    "name": "humanizer",
-    "description": "name: humanizer",
+    "id": "1453029830-frontend-design",
+    "name": "frontend-design",
+    "description": "name: frontend-design",
     "version": "1.0.0",
     "author": "Soe-Reh",
     "repository": "https://github.com/Soe-Reh/soes-skills",
-    "manifestPath": "skills/humanizer",
+    "manifestPath": "skills/frontend-design",
     "isValid": true,
     "errors": [],
     "warnings": [],

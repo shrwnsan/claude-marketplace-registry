@@ -2,18 +2,18 @@
   "success": true,
   "data": {
     "overview": {
-      "totalPlugins": 21405,
-      "totalMarketplaces": 3505,
-      "totalDevelopers": 1759,
-      "totalStars": 2934519,
-      "totalMods": 111,
-      "marketplacesWithMods": 100,
-      "lastUpdated": "2026-12-22T06:27:58.122Z",
+      "totalPlugins": 22084,
+      "totalMarketplaces": 3506,
+      "totalDevelopers": 1820,
+      "totalStars": 2959912,
+      "totalMods": 115,
+      "marketplacesWithMods": 104,
+      "lastUpdated": "2026-12-23T05:42:42.013Z",
       "growthRate": {
-        "plugins": 176.7,
+        "plugins": 185.5,
         "marketplaces": 40.3,
-        "developers": 106.5,
-        "stars": 15.1
+        "developers": 113.6,
+        "stars": 16.1
       }
     },
     "plugins": [
@@ -470,6 +470,11 @@
         "date": "2026-12-22",
         "value": 21405,
         "change": 210
+      },
+      {
+        "date": "2026-12-23",
+        "value": 22084,
+        "change": 679
       }
     ],
     "marketplaces": [
@@ -926,6 +931,11 @@
         "date": "2026-12-22",
         "value": 3505,
         "change": 13
+      },
+      {
+        "date": "2026-12-23",
+        "value": 3506,
+        "change": 1
       }
     ],
     "developers": [
@@ -1381,6 +1391,11 @@
         "date": "2026-12-22",
         "value": 1759,
         "change": 28
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1820,
+        "change": 61
       }
     ],
     "stars": [
@@ -1837,6 +1852,11 @@
         "date": "2026-12-22",
         "value": 2934519,
         "change": 1697
+      },
+      {
+        "date": "2026-12-23",
+        "value": 2959912,
+        "change": 25393
       }
     ],
     "starred": [
@@ -2282,6 +2302,11 @@
         "date": "2026-12-22",
         "value": 1179,
         "change": 5
+      },
+      {
+        "date": "2026-12-23",
+        "value": 1187,
+        "change": 8
       }
     ],
     "period": "all",
@@ -2290,44 +2315,50 @@
       {
         "id": "claude-code",
         "name": "claude-code",
-        "count": 2427,
+        "count": 2417,
         "description": "Marketplaces tagged \"claude-code\" (topics overlap)"
       },
       {
         "id": "claude-skills",
         "name": "claude-skills",
-        "count": 1960,
+        "count": 1955,
         "description": "Marketplaces tagged \"claude-skills\" (topics overlap)"
       },
       {
         "id": "agent-skills",
         "name": "agent-skills",
-        "count": 1397,
+        "count": 1390,
         "description": "Marketplaces tagged \"agent-skills\" (topics overlap)"
-      },
-      {
-        "id": "ai-agents",
-        "name": "ai-agents",
-        "count": 1172,
-        "description": "Marketplaces tagged \"ai-agents\" (topics overlap)"
       },
       {
         "id": "claude-code-plugin",
         "name": "claude-code-plugin",
-        "count": 1170,
+        "count": 1172,
         "description": "Marketplaces tagged \"claude-code-plugin\" (topics overlap)"
+      },
+      {
+        "id": "ai-agents",
+        "name": "ai-agents",
+        "count": 1158,
+        "description": "Marketplaces tagged \"ai-agents\" (topics overlap)"
       },
       {
         "id": "claude",
         "name": "claude",
-        "count": 968,
+        "count": 963,
         "description": "Marketplaces tagged \"claude\" (topics overlap)"
       },
       {
         "id": "codex",
         "name": "codex",
-        "count": 788,
+        "count": 793,
         "description": "Marketplaces tagged \"codex\" (topics overlap)"
+      },
+      {
+        "id": "mcp",
+        "name": "mcp",
+        "count": 684,
+        "description": "Marketplaces tagged \"mcp\" (topics overlap)"
       },
       {
         "id": "developer-tools",
@@ -2336,51 +2367,45 @@
         "description": "Marketplaces tagged \"developer-tools\" (topics overlap)"
       },
       {
-        "id": "mcp",
-        "name": "mcp",
-        "count": 683,
-        "description": "Marketplaces tagged \"mcp\" (topics overlap)"
-      },
-      {
         "id": "claude-plugins",
         "name": "claude-plugins",
-        "count": 535,
+        "count": 536,
         "description": "Marketplaces tagged \"claude-plugins\" (topics overlap)"
       }
     ],
     "insights": [
-      "21405 plugins discovered across 3505 marketplaces",
+      "22084 plugins discovered across 3506 marketplaces",
       "Most starred: ECC (304,791 stars)",
-      "Most common topic: claude-code (2427 marketplaces)",
-      "1436 marketplaces updated in the last 30 days",
-      "2972 independent publishers run a single marketplace each"
+      "Most common topic: claude-code (2417 marketplaces)",
+      "1475 marketplaces updated in the last 30 days",
+      "2987 independent publishers run a single marketplace each"
     ],
     "manifestCoverage": {
-      "withManifest": 1352,
-      "total": 3505,
-      "rate": 38.6
+      "withManifest": 1403,
+      "total": 3506,
+      "rate": 40
     },
     "maintenance": {
-      "recentlyUpdated": 1436,
-      "recentlyUpdatedRate": 41,
+      "recentlyUpdated": 1475,
+      "recentlyUpdatedRate": 42.1,
       "staleOver180Days": 51,
-      "medianDaysSinceUpdate": 40
+      "medianDaysSinceUpdate": 41
     },
     "pluginSkills": {
-      "withSkills": 15952,
-      "total": 21405,
-      "rate": 74.5
+      "withSkills": 16568,
+      "total": 22084,
+      "rate": 75
     },
-    "avgStarsPerMarketplace": 837,
+    "avgStarsPerMarketplace": 844,
     "traction": {
-      "count": 1179,
-      "total": 3505,
-      "share": 33.6,
+      "count": 1187,
+      "total": 3506,
+      "share": 33.9,
       "threshold": 10
     }
   },
   "meta": {
-    "timestamp": "2026-12-22T06:27:58.122Z",
+    "timestamp": "2026-12-23T05:42:42.013Z",
     "requestId": "static-build",
     "responseTime": 0
   }

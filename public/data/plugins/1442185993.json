@@ -1,0 +1,660 @@
+[
+  {
+    "id": "1442185993-ai-pm-skills",
+    "name": "ai-pm-skills",
+    "description": "All tested skills: specify what correct means, build to learn, evaluate it, prove it to the sponsor and the regulator.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/agent-design-and-tooling",
+        "./skills/agent-evals",
+        "./skills/ai-act-classification",
+        "./skills/ai-adoption-plan",
+        "./skills/ai-data-requirements",
+        "./skills/ai-feasibility-spike",
+        "./skills/ai-incident-playbook",
+        "./skills/ai-interaction-patterns",
+        "./skills/ai-opportunity-assessment",
+        "./skills/ai-roi-quantification",
+        "./skills/ai-vendor-evaluation",
+        "./skills/assistant-kpis-cost-per-outcome",
+        "./skills/build-evals",
+        "./skills/conversation-analysis",
+        "./skills/error-analysis",
+        "./skills/llm-feature-prd",
+        "./skills/llm-judge-calibration",
+        "./skills/model-card-ai-registry",
+        "./skills/model-selection",
+        "./skills/multi-turn-evals",
+        "./skills/process-ai-redesign",
+        "./skills/production-evals-monitoring",
+        "./skills/prototype-handover",
+        "./skills/red-team-evals",
+        "./skills/release-to-production",
+        "./skills/retrieval-evaluation",
+        "./skills/synthetic-eval-data",
+        "./skills/system-prompt-and-guardrails",
+        "./skills/trace-review-tool"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-agent-design-and-tooling",
+    "name": "agent-design-and-tooling",
+    "description": "Design an agent's loop, tools, permissions, stop conditions and traces from its autonomy levels, before any framework. Use for \"make it an agent\", a new tool or permission, or a framework debate.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/agent-design-and-tooling"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-agent-evals",
+    "name": "agent-evals",
+    "description": "Test an agent that calls tools or acts on systems and gate its autonomy on measured reliability. Use for \"how do we test our agent?\", a level change, a new tool, or \"it says done, nothing changed\".",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/agent-evals"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-act-classification",
+    "name": "ai-act-classification",
+    "description": "Classify an AI use case under the EU AI Act (role, risk category, obligations, questions for counsel). Use for a new AI use case, an autonomy level change, or a vendor's AI Act claim.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-act-classification"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-adoption-plan",
+    "name": "ai-adoption-plan",
+    "description": "Plan and prove adoption of an AI tool on outcomes: correct results per user, overrides, over-trust test, training by role and level, art. 4 evidence. Use when go-live nears or use stalls.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-adoption-plan"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-data-requirements",
+    "name": "ai-data-requirements",
+    "description": "Specify what an AI feature reads and writes. Use on \"what data do we need\", a DPO asking what is processed, or to set up or review a RAG store: stale answers, mixed sensitivity, unowned docs.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-data-requirements"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-feasibility-spike",
+    "name": "ai-feasibility-spike",
+    "description": "Use when someone wants to prototype or spike an AI feature or agent on the real model before a PRD, or has spike results to read, write up as a go note or offer as validation evidence.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-feasibility-spike"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-incident-playbook",
+    "name": "ai-incident-playbook",
+    "description": "Prepare or run the response to an AI incident: severity, containment, rollback owner, reporting clocks, the regression case it adds. Use at L3+ go-live, after a quality alert or in an incident.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-incident-playbook"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-interaction-patterns",
+    "name": "ai-interaction-patterns",
+    "description": "Decide what users see of an AI answer: sources, a confidence label or score, correction, refusal, hand-off per autonomy level. Use for assistant UX, a \"% sure\" badge, or reviewers who accept all.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-interaction-patterns"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-opportunity-assessment",
+    "name": "ai-opportunity-assessment",
+    "description": "Decide in one page if an AI idea deserves a PRD, in which form, and what to ask the sponsor: a dated pilot, stop conditions, an evidence plan. Use for \"should we do this with AI?\" or an AI pitch.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-opportunity-assessment"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-roi-quantification",
+    "name": "ai-roi-quantification",
+    "description": "Compute a deployed AI product's ROI with the five-line model, a baseline and sourced unit values. Use for a budget renewal, a CFO or comex review, \"what did it return?\" or a scaling decision.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-roi-quantification"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-ai-vendor-evaluation",
+    "name": "ai-vendor-evaluation",
+    "description": "Choose or renew a bought AI product or vendor (copilot, chatbot, document AI) on your own bake-off, cost per correct outcome and contract terms. Use for an RFP, a vendor demo or claim, a renewal.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/ai-vendor-evaluation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-assistant-kpis-cost-per-outcome",
+    "name": "assistant-kpis-cost-per-outcome",
+    "description": "Define an AI assistant's or agent's KPIs (quality by domain, adoption, cost per correct outcome). Use when asked for its dashboard, or when usage grows and nobody knows if it helps.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/assistant-kpis-cost-per-outcome"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-build-evals",
+    "name": "build-evals",
+    "description": "Build or review AI eval sets, graders, thresholds. For an eval stub, disputed quality, which pipeline step fails, a costly class at N of M just over its signed bar. Not to pick between scored models.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/build-evals"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-conversation-analysis",
+    "name": "conversation-analysis",
+    "description": "Classify an AI assistant's conversations by use case, resolution and sentiment, PII masked. Use to build or check the taxonomy, pick the classifier, see what people use it for, or act on the results.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/conversation-analysis"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-error-analysis",
+    "name": "error-analysis",
+    "description": "Turn an AI feature's traces or reviewers' notes into counted, priced failure modes before any metric or judge. Use for unexplained bad answers, \"what should we measure?\", or notes to group.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/error-analysis"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-llm-feature-prd",
+    "name": "llm-feature-prd",
+    "description": "Write the PRD for an LLM feature with autonomy level per step, failure paths, eval plan and guardrails. Use when asked for the PRD of anything that generates, extracts, classifies or acts.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/llm-feature-prd"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-llm-judge-calibration",
+    "name": "llm-judge-calibration",
+    "description": "Check if an LLM judge can be trusted on a failure mode and correct the pass rate it reports. Use for \"can we use LLM-as-judge?\", a judge's agreement with experts, a judge change or drift.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/llm-judge-calibration"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-model-card-ai-registry",
+    "name": "model-card-ai-registry",
+    "description": "Write an AI system's model card and registry entry as its eval record: results per class with intervals, set, judge, signed thresholds, limits, monitoring. Use at go-live, a new version or an audit.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/model-card-ai-registry"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-model-selection",
+    "name": "model-selection",
+    "description": "Choose a model for an AI use case on your own eval suite (cost per success, latency, hosting) and write the decision record. Use for \"which model?\", a new release or a cost review.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/model-selection"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-multi-turn-evals",
+    "name": "multi-turn-evals",
+    "description": "Evaluate whole conversations. Use when a chat assistant forgets, contradicts itself or drifts over turns while one-shot tests pass, or a per-turn average or simulated-chat score is offered as ready.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/multi-turn-evals"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-process-ai-redesign",
+    "name": "process-ai-redesign",
+    "description": "Redesign a business process with AI: autonomy level and gate per step, three scenarios with ROI lines, trade-offs, migration path. Use for \"automate this process\" or an efficiency target.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/process-ai-redesign"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-production-evals-monitoring",
+    "name": "production-evals-monitoring",
+    "description": "Watch an AI feature's answer quality in production (samples, judges, alerts, drift). Use before go-live, for a post-market monitoring plan, or when a pass rate drops and someone wants to roll back.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/production-evals-monitoring"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-prototype-handover",
+    "name": "prototype-handover",
+    "description": "Decide what a PM-built AI prototype becomes: rebuilt by engineers, registered at its EUC tier, or retired. Use when a prototype gets users, nears its kill date, or someone asks to keep it.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/prototype-handover"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-red-team-evals",
+    "name": "red-team-evals",
+    "description": "Plan or read attack tests on an AI assistant or RAG feature: what users can make it say or disclose. Use for jailbreak results, a vendor resistance figure, \"robust\" wording, a campaign before release.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/red-team-evals"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-release-to-production",
+    "name": "release-to-production",
+    "description": "Plan the release of an AI change (prompt, model, KB) through offline eval, shadow, canary and A/B if the sample allows. Use for \"can we ship this?\" or a provider model update.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/release-to-production"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-retrieval-evaluation",
+    "name": "retrieval-evaluation",
+    "description": "Evaluate a RAG or search feature in two stages, retrieval then generation. Use when answers are wrong or cite the wrong document, before changing the LLM, or for a new embedding model or re-index.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/retrieval-evaluation"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-synthetic-eval-data",
+    "name": "synthetic-eval-data",
+    "description": "Generate synthetic eval inputs when real cases are scarce, without fooling yourself. Use pre-launch, for a rare risky class, when privacy blocks real data, or before \"generate 1,000 test questions\".",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/synthetic-eval-data"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-system-prompt-and-guardrails",
+    "name": "system-prompt-and-guardrails",
+    "description": "Write or tune an LLM feature's system prompt and guardrails. Use for a first prompt, a jailbreak, injection or leak, a guardrail refusing too much (false positives), or a redteam result to judge.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/system-prompt-and-guardrails"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1442185993-trace-review-tool",
+    "name": "trace-review-tool",
+    "description": "Spec the thin trace-labelling app a coding agent builds for domain experts, and the fields each model call must log. Use for \"build us a labelling tool\" or before experts review outputs.",
+    "version": "1.4.1",
+    "author": "alexandre-darmon",
+    "repository": "https://github.com/alexandre-darmon/ai-pm-skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1442185993",
+      "marketplaceName": "ai-pm-skills",
+      "skills": [
+        "./skills/trace-review-tool"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
