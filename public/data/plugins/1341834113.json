@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1341834113-lore",
+    "name": "lore",
+    "description": "Shared memory for Claude Code, Codex, and DOXA: capped curated facts, evidence-backed beliefs, FTS5 session search, staged review, learned skills, and signed sync.",
+    "version": "0.62.51",
+    "author": "docwilde",
+    "repository": "https://github.com/docwilde/LORE",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1341834113",
+      "marketplaceName": "LORE",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1341834113-lore-panel",
+    "name": "lore-panel",
+    "description": "Claude Code side panel for LORE: beliefs, pending proposals, curated memory and tool evidence, with decisions asked by lore-rs in place. Needs a Claude Code build with plugin hooks modules.",
+    "version": "0.1.0",
+    "author": "docwilde",
+    "repository": "https://github.com/docwilde/LORE",
+    "manifestPath": "./lore-panel",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1341834113",
+      "marketplaceName": "LORE",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1341834113-lore-export",
+    "name": "lore-export",
+    "description": "name: lore-export",
+    "version": "1.0.0",
+    "author": "docwilde",
+    "repository": "https://github.com/docwilde/LORE",
+    "manifestPath": "skills/lore-export",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1341834113",
+      "marketplaceName": "LORE",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1341834113-lore-import",
+    "name": "lore-import",
+    "description": "name: lore-import",
+    "version": "1.0.0",
+    "author": "docwilde",
+    "repository": "https://github.com/docwilde/LORE",
+    "manifestPath": "skills/lore-import",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1341834113",
+      "marketplaceName": "LORE",
+      "hasSkillMd": true
+    }
+  }
+]

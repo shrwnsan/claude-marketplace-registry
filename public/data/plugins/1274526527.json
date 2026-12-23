@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1274526527-article-valuator",
+    "name": "article-valuator",
+    "description": "Evaluate whether an article is worth reading: fetches the page (or takes pasted text), scores depth, actionability, novelty and relevance, then returns a 10-point verdict with evidence.",
+    "version": "0.1.0",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./article-valuator",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1274526527-readme-craft",
+    "name": "readme-craft",
+    "description": "Generate a standardized, human-sounding, GFM-compliant README.md, using AGENTS.md / CLAUDE.md as extra context when present. Auto-generates a matching SVG banner for the top of the README whenever the environment can produce images (hand-written SVG always works). For web-app and tutorial projects it can also drive a browser to capture real UI screenshots and embed them in the README.",
+    "version": "0.3.1",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./readme-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1274526527-readme-banner",
+    "name": "readme-banner",
+    "description": "Generate GitHub README header banner. Three paths: let an LLM write clean SVG directly (preferred, small and editable), use image AI (Midjourney / DALL-E / SDXL) and vectorize the output, or layer an SVG animation over an AI-generated base image. Output can be static or carry CSS animation; the skill asks up front how many variants you want and which mix of static and animated.",
+    "version": "0.2.1",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./readme-banner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1274526527-changelog-craft",
+    "name": "changelog-craft",
+    "description": "Maintain a Keep a Changelog 1.1.0-compliant, human-sounding CHANGELOG.md. Per-commit mode runs only when the user asks for changelog maintenance or the project requires it, drafts entries for confirmation, and never commits automatically; release mode consolidates Unreleased into a version section, backfilling from git log.",
+    "version": "0.1.1",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./changelog-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1274526527-review-brief",
+    "name": "review-brief",
+    "description": "Generate a self-contained review brief when a change is finished: the original requirement with acceptance criteria, the exact change set (working-tree diff or commit range), bug context and the implementer's self-test record, and dimension-specific review checkpoints, so a fresh agent with zero conversation context can independently review the change.",
+    "version": "0.2.3",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./review-brief",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1274526527-homepage-craft",
+    "name": "homepage-craft",
+    "description": "Generate a beautiful single-file HTML homepage for an open-source project: scans the repo (manifest, README, screenshots, git metadata) and outputs a GitHub-Pages-ready docs/index.html. Detects and orchestrates installed design skills (frontend-design / ui-ux-pro-max / superdesign) for visual quality, falling back to a built-in design baseline when none are present. Optionally auto-deploys to GitHub Pages (commit + push + enable Pages via gh) after asking the user, who also picks the publishing strategy: ship with the main branch + /docs, or isolate on a dedicated gh-pages branch. After the site is live, it can backfill the public address into the project: a link in the README and the repository's Website field, again as an opt-in choice.",
+    "version": "0.3.1",
+    "author": "uwakeme",
+    "repository": "https://github.com/uwakeme/wake-skills",
+    "manifestPath": "./homepage-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1274526527",
+      "marketplaceName": "wake-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

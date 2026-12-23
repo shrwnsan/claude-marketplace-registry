@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1435233658-cloudgpu",
+    "name": "cloudgpu",
+    "description": "Compare per-minute and started-hour GPU rental quotes. Approve a budget before renting, run jobs, download results, and release the GPU. Includes skills for GPU jobs and the hosted model API.",
+    "version": "0.2.3",
+    "author": "cloudgpu-app",
+    "repository": "https://github.com/cloudgpu-app/cloudgpu-mcp",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1435233658",
+      "marketplaceName": "cloudgpu-mcp",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1435233658-cloudgpu-model-api",
+    "name": "cloudgpu-model-api",
+    "description": "name: cloudgpu-model-api",
+    "version": "1.0.0",
+    "author": "cloudgpu-app",
+    "repository": "https://github.com/cloudgpu-app/cloudgpu-mcp",
+    "manifestPath": "skills/cloudgpu-model-api",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1435233658",
+      "marketplaceName": "cloudgpu-mcp",
+      "hasSkillMd": true
+    }
+  }
+]
