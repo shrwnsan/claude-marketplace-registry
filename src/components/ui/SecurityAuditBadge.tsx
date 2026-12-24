@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, ShieldAlert } from 'lucide-react';
+import { Shield, ShieldAlert } from 'lucide-react';
 import type { SecurityAuditSummary } from '../../../scripts/security-audit';
 
 interface SecurityAuditBadgeProps {
@@ -9,8 +9,6 @@ interface SecurityAuditBadgeProps {
 }
 
 const RISK_STYLES: Record<string, string> = {
-  safe: 'text-success-500',
-  low: 'text-success-500',
   medium: 'text-yellow-500',
   high: 'text-orange-500',
   critical: 'text-red-500',
@@ -24,16 +22,24 @@ const RISK_STYLES: Record<string, string> = {
  * are indicative, not authoritative — the tooltip wording reflects that.
  * Renders nothing by design when a marketplace has no audit data; absence
  * handling lives at the call site (`{marketplace.securityAudit && ...}`).
+ *
+ * "Not flagged" (safe/low/unknown/empty risk) renders as a NEUTRAL outline
+ * shield, never a checkmark: all three upstream scanners were demonstrated
+ * bypassable (Trail of Bits / CSA, June 2026) and scored a confirmed-
+ * malicious skill Safe on its creation day, so a green check would
+ * manufacture confidence the data cannot back. Flagged risks are the only
+ * affirmative claims this badge makes.
  */
 const SecurityAuditBadge: React.FC<SecurityAuditBadgeProps> = ({ audit, className }) => {
   const risk = (audit.risk || '').toLowerCase();
-  const Alert =
-    risk === 'medium' || risk === 'high' || risk === 'critical' ? ShieldAlert : ShieldCheck;
+  const flagged = risk === 'medium' || risk === 'high' || risk === 'critical';
+  const Alert = flagged ? ShieldAlert : Shield;
   const color = RISK_STYLES[risk] || 'text-gray-400';
   const date = audit.auditedAt
     ? new Date(audit.auditedAt).toISOString().slice(0, 10)
     : 'unknown date';
-  const label = `skills.sh audit: ${risk} (${audit.auditedSkills}/${audit.totalSkills} skills, ${date})`;
+  const displayRisk = flagged ? risk : 'not flagged';
+  const label = `skills.sh audit: ${displayRisk} (${audit.auditedSkills}/${audit.totalSkills} skills, ${date}) · verdicts indicative`;
   return (
     <span className='group/audit relative inline-flex'>
       <Alert role='img' aria-label={label} className={className || `w-5 h-5 ${color}`} />
