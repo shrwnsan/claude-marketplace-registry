@@ -234,11 +234,19 @@ export function parseAuditResponse(payload: unknown): Record<string, SkillAudits
 }
 
 /** One endpoint fetch with timeout and a single 429 backoff retry. */
+/** Outcome of one audit fetch. Transient failures must never overwrite an
+ * existing verdict with absence: a 404 means skills.sh has not audited the
+ * repo; anything else (5xx, timeout, network error) means we do not know. */
+export type AuditFetchOutcome =
+  | { kind: 'ok'; records: Record<string, SkillAudits> }
+  | { kind: 'not-found' }
+  | { kind: 'transient'; reason: string };
+
 export async function fetchAudits(
   repo: string,
   skills: string[],
   fetchImpl: typeof fetch = fetch
-): Promise<Record<string, SkillAudits> | null> {
+): Promise<AuditFetchOutcome> {
   const url = `${AUDIT_ENDPOINT}?source=${encodeURIComponent(repo)}&skills=${encodeURIComponent(skills.join(','))}`;
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
@@ -250,13 +258,19 @@ export async function fetchAudits(
         await new Promise((r) => setTimeout(r, 2000));
         continue;
       }
-      if (!res.ok) return null;
-      return parseAuditResponse(await res.json());
-    } catch {
-      return null;
+      if (res.status === 404) return { kind: 'not-found' };
+      if (!res.ok) return { kind: 'transient', reason: `HTTP ${res.status}` };
+      const records = parseAuditResponse(await res.json());
+      if (Object.keys(records).length === 0) return { kind: 'not-found' };
+      return { kind: 'ok', records };
+    } catch (error) {
+      return {
+        kind: 'transient',
+        reason: error instanceof Error ? error.message : String(error),
+      };
     }
   }
-  return null; // unreachable; both attempts handled above
+  return { kind: 'transient', reason: 'unreachable' }; // unreachable; both attempts handled above
 }
 
 function isFresh(iso: string | undefined, maxAgeDays: number, now: number): boolean {
@@ -343,25 +357,42 @@ async function main(): Promise<void> {
   }
 
   let fetched = 0;
-  let failed = 0;
+  let notFound = 0;
+  let transient = 0;
   for (const c of run) {
-    const result = await fetchAudits(c.repo, c.slugs);
-    if (!result || Object.keys(result).length === 0) {
-      failed++;
-      continue; // 404/not-yet-audited or transient failure — record nothing
+    const outcome = await fetchAudits(c.repo, c.slugs);
+    if (outcome.kind === 'ok') {
+      const entry: RepoAuditEntry = file.entries[c.mp.id] || {
+        repo: c.repo,
+        auditedAt: '',
+        skills: {},
+      };
+      entry.repo = c.repo;
+      entry.skills = { ...entry.skills, ...outcome.records };
+      entry.auditedAt = new Date().toISOString();
+      file.entries[c.mp.id] = entry;
+      fetched++;
+      process.stdout.write(`  ✓ ${c.repo}: ${Object.keys(outcome.records).length} skill(s)\n`);
+    } else if (outcome.kind === 'not-found') {
+      notFound++;
+      // skills.sh has not audited this repo — record nothing (no negative
+      // caching); it is retried on a later run.
+    } else {
+      transient++;
+      process.stdout.write(`  ⚠ ${c.repo}: transient (${outcome.reason})\n`);
     }
-    const entry: RepoAuditEntry = file.entries[c.mp.id] || {
-      repo: c.repo,
-      auditedAt: '',
-      skills: {},
-    };
-    entry.repo = c.repo;
-    const merged = { ...entry.skills, ...result };
-    entry.skills = merged;
-    entry.auditedAt = new Date().toISOString();
-    file.entries[c.mp.id] = entry;
-    fetched++;
-    process.stdout.write(`  ✓ ${c.repo}: ${Object.keys(result).length} skill(s)\n`);
+  }
+
+  // Outage guard: a run where NOTHING succeeded and every miss was transient
+  // means the endpoint (or our egress) is down — writing now would let one
+  // outage night pass silently, and repeated outages would erode the sidecar
+  // by never refreshing. Preserve the previously committed sidecar instead.
+  if (fetched === 0 && transient > 0 && transient === run.length) {
+    console.error(
+      `✗ All ${run.length} fetch(es) failed transiently with zero successes — ` +
+        'endpoint likely down. Keeping the existing sidecar untouched.'
+    );
+    process.exit(1);
   }
 
   if (fetched === 0 && Object.keys(file.entries).length === 0) {
@@ -382,7 +413,9 @@ async function main(): Promise<void> {
     return;
   }
   fs.writeFileSync(sidecarPath, serialized);
-  console.log(`✅ security-audit.json updated: ${fetched} repo(s) fetched, ${failed} unavailable.`);
+  console.log(
+    `✅ security-audit.json updated: ${fetched} fetched, ${notFound} not-yet-audited, ${transient} transient.`
+  );
 }
 
 if (require.main === module) {

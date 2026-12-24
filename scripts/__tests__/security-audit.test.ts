@@ -8,6 +8,7 @@ import {
   parseAuditResponse,
   type RepoAuditEntry,
   type SecurityAuditFile,
+  fetchAudits,
 } from '../security-audit';
 
 describe('slugFromSkillPath', () => {
@@ -133,5 +134,56 @@ describe('parseAuditResponse', () => {
     expect(parseAuditResponse(null)).toEqual({});
     expect(parseAuditResponse('nope')).toEqual({});
     expect(parseAuditResponse({ pdf: 'garbage', docx: 42 })).toEqual({});
+  });
+});
+
+describe('fetchAudits outcome semantics', () => {
+  const okResponse = () =>
+    ({
+      ok: true,
+      status: 200,
+      json: async () => ({
+        pdf: { ath: { risk: 'safe', analyzedAt: '2026-09-15T12:21:41.621Z' } },
+      }),
+    }) as unknown as Response;
+
+  it('returns ok with records on a populated payload', async () => {
+    const outcome = await fetchAudits('a/b', ['pdf'], (async () => okResponse()) as typeof fetch);
+    expect(outcome.kind).toBe('ok');
+    if (outcome.kind === 'ok') expect(outcome.records.pdf?.ath?.risk).toBe('safe');
+  });
+
+  it('distinguishes 404 (not audited) from transient failures', async () => {
+    const notFound = await fetchAudits(
+      'a/b',
+      ['pdf'],
+      (async () => ({ ok: false, status: 404 }) as unknown as Response) as typeof fetch
+    );
+    expect(notFound.kind).toBe('not-found');
+
+    const serverError = await fetchAudits(
+      'a/b',
+      ['pdf'],
+      (async () => ({ ok: false, status: 500 }) as unknown as Response) as typeof fetch
+    );
+    expect(serverError.kind).toBe('transient');
+  });
+
+  it('classifies an ok-but-empty payload as not-found, not ok', async () => {
+    const outcome = await fetchAudits(
+      'a/b',
+      ['pdf'],
+      (async () =>
+        ({ ok: true, status: 200, json: async () => ({}) }) as unknown as Response) as typeof fetch
+    );
+    expect(outcome.kind).toBe('not-found');
+  });
+
+  it('classifies network errors as transient', async () => {
+    const outcome = await fetchAudits('a/b', ['pdf'], (async () => {
+      throw new Error('boom');
+    }) as unknown as typeof fetch);
+    expect(outcome.kind).toBe('transient');
+    if (outcome.kind === 'transient') expect(outcome.reason).toBe('boom');
   });
 });
