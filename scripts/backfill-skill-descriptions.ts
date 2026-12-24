@@ -53,15 +53,28 @@ function isJunkDescription(description: unknown): boolean {
   return /^[A-Za-z][A-Za-z0-9_-]*:\s/.test(description.trim());
 }
 
-function normalizeSkillPath(manifestPath: string): string {
+/** Normalize a manifestPath for use as a URL path segment under the repo root.
+ * Catalog values are scanner-authored ("./skills/pdf", "."), but they were
+ * originally derived from third-party repo trees, so validate defensively:
+ * reject traversal segments and anything outside the safe path alphabet
+ * rather than interpolating unvalidated text into the fetch URL. Returns
+ * null for unsafe input (treated like a fetch failure: record untouched). */
+export function normalizeSkillPath(manifestPath: string): string | null {
   const cleaned = (manifestPath || '').trim();
-  return cleaned.replace(/^\.\//, '').replace(/\/+$/, '');
+  const path = cleaned.replace(/^\.\//, '').replace(/\/+$/, '');
+  if (path === '' || path === '.') return '';
+  if (!/^[\w./-]+$/.test(path)) return null;
+  if (/(^|\/)\.\.(\/|$)/.test(path)) return null;
+  return path;
 }
 
-function repoFromUrl(url: unknown): string | null {
+/** owner/repo from a GitHub URL, restricted to the characters GitHub allows. */
+export function repoFromUrl(url: unknown): string | null {
   if (typeof url !== 'string') return null;
   const match = /github\.com[/:]([^/]+)\/([^/#?]+?)(?:\.git)?(?:[/?#]|$)/.exec(url);
-  return match ? `${match[1]}/${match[2]}` : null;
+  const repo = match ? `${match[1]}/${match[2]}` : null;
+  if (!repo || !/^[\w.-]+\/[\w.-]+$/.test(repo)) return null;
+  return repo;
 }
 
 type FetchOutcome =
@@ -173,11 +186,13 @@ async function run(): Promise<void> {
         counts.fetchFailures++;
         continue;
       }
-      rawTargets.push({
-        record: disc,
-        repo,
-        skillPath: normalizeSkillPath(String(disc.path ?? '')),
-      });
+      const skillPath = normalizeSkillPath(String(disc.path ?? ''));
+      if (skillPath === null) {
+        counts.untouchedTransient++;
+        counts.fetchFailures++;
+        continue;
+      }
+      rawTargets.push({ record: disc, repo, skillPath });
     }
   }
 
@@ -196,11 +211,13 @@ async function run(): Promise<void> {
       counts.fetchFailures++;
       continue;
     }
-    validTargets.push({
-      record,
-      repo,
-      skillPath: normalizeSkillPath(String(record.manifestPath ?? '')),
-    });
+    const skillPath = normalizeSkillPath(String(record.manifestPath ?? ''));
+    if (skillPath === null) {
+      counts.untouchedTransient++;
+      counts.fetchFailures++;
+      continue;
+    }
+    validTargets.push({ record, repo, skillPath });
   }
 
   // Fetch all unique repo#path pairs with a worker pool; results land in the
@@ -263,7 +280,9 @@ async function run(): Promise<void> {
   console.log('✅ Written. Now run: npm run generate:data && npm run validate:data');
 }
 
-run().catch((error) => {
-  console.error('❌ Backfill failed:', error);
-  process.exit(1);
-});
+if (require.main === module) {
+  run().catch((error) => {
+    console.error('❌ Backfill failed:', error);
+    process.exit(1);
+  });
+}
