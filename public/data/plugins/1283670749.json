@@ -40,7 +40,7 @@
   {
     "id": "1283670749-refactor",
     "name": "refactor",
-    "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README และโครงสร้าง command ของ CLI tool",
+    "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README (รวม banner image อัตโนมัติ และ screenshots สูงสุด 3 รูปในโฟลเดอร์ images/ เดียวกัน) และโครงสร้าง command ของ CLI tool",
     "version": "",
     "author": "natthasath",
     "repository": "https://github.com/natthasath/natthasath-marketplace",
@@ -254,6 +254,63 @@
     "author": "natthasath",
     "repository": "https://github.com/natthasath/natthasath-marketplace",
     "manifestPath": "./plugins/insight",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1283670749",
+      "marketplaceName": "natthasath-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1283670749-mods-gitgraph",
+    "name": "mods-gitgraph",
+    "description": "Mod ที่แสดง git commit graph แบบมีสีในแถบด้านข้าง (pane) เหมือน SourceTree/GitKraken",
+    "version": "",
+    "author": "natthasath",
+    "repository": "https://github.com/natthasath/natthasath-marketplace",
+    "manifestPath": "./mods/mods-gitgraph",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1283670749",
+      "marketplaceName": "natthasath-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1283670749-mods-filetree",
+    "name": "mods-filetree",
+    "description": "Mod ที่แสดง file tree แบบ IDE ในแถบด้านข้าง (pane) ให้เห็นว่า Claude กำลังทำอะไรที่ไฟล์ไหน — fork ของ data-goblin/claude-code-filetree (MIT)",
+    "version": "",
+    "author": "natthasath",
+    "repository": "https://github.com/natthasath/natthasath-marketplace",
+    "manifestPath": "./mods/mods-filetree",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1283670749",
+      "marketplaceName": "natthasath-marketplace",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1283670749-mods-matrixcode",
+    "name": "mods-matrixcode",
+    "description": "Mod ที่แสดง Matrix-style digital rain สีเขียว neon ในแถบด้านข้าง (pane) ความเข้มข้นผูกกับว่า Claude กำลังทำงานหนักแค่ไหน",
+    "version": "",
+    "author": "natthasath",
+    "repository": "https://github.com/natthasath/natthasath-marketplace",
+    "manifestPath": "./mods/mods-matrixcode",
     "isValid": true,
     "errors": [],
     "warnings": [],

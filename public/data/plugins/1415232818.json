@@ -3,7 +3,7 @@
     "id": "1415232818-hivehouse",
     "name": "hivehouse",
     "description": "An agent hub for Claude Code: one hub session passes each task to that project's team of Claude sessions in tmux, which plan, build, review and test on their own and leave pushes and spending to you.",
-    "version": "0.5.9",
+    "version": "0.6.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
     "manifestPath": "./",
@@ -15,7 +15,7 @@
       "marketplaceName": "hivehouse",
       "skills": [],
       "strict": false,
-      "modsCount": 1
+      "modsCount": 0
     }
   },
   {
@@ -162,6 +162,23 @@
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
     "manifestPath": "skills/start",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415232818",
+      "marketplaceName": "hivehouse",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1415232818-tidy",
+    "name": "tidy",
+    "description": "name: tidy",
+    "version": "1.0.0",
+    "author": "Cleveland-RD",
+    "repository": "https://github.com/Cleveland-RD/hivehouse",
+    "manifestPath": "skills/tidy",
     "isValid": true,
     "errors": [],
     "warnings": [],

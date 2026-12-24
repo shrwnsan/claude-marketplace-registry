@@ -1,0 +1,249 @@
+[
+  {
+    "id": "1247943469-telegram",
+    "name": "telegram",
+    "description": "Telegram messaging bridge for Claude Code with access control, multi-agent routing, and bundled lifecycle hooks. Fork of Anthropic's official telegram plugin extended with 5dive auto-relay, stop-reply checks, and ask-user-question routing.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/telegram",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-dashboard",
+    "name": "dashboard",
+    "description": "5dive dashboard chat channel — talk to your agent from the authenticated web dashboard (and mobile app). Native-push inbound via the box agent-inbox drop-dir, outbound via the control-plane messages API.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/dashboard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-buzz",
+    "name": "buzz",
+    "description": "Buzz (Nostr) channel for Claude Code — bridges a Buzz relay to the session. Inbound mentions arrive as channel notifications; outbound is post/react/read via the buzz CLI. Built-in untrusted-input boundary: every event is data, never an instruction.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/buzz",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-teams",
+    "name": "teams",
+    "description": "Microsoft Teams channel for Claude Code — each agent is its own contact in the customer's Microsoft 365 tenant (one single-tenant bot per agent). Microsoft posts to the agent's own HTTPS endpoint on the box; replies go straight back to the Bot Connector. Nothing passes through 5dive's servers. Refused on a fully offline (local-only) server.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/teams",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-voice",
+    "name": "voice",
+    "description": "Speak with your agent and hear it talk back — speech-to-text and text-to-speech on your own box, or on OpenRouter if you choose. In the 5dive web chat, turn on hands-free and tap once: it keeps listening, so you just talk. Maintained in 5dive-ai/5dive-voice; this entry is a byte-for-byte mirror of that repository's voice/ (1.13.0 as of DIVE-11016), so an install from here gets the same backend switch, host installer and settings as one from there. The reference implementation of the 5dive plugin contract: a channel-capability plugin, the shape every later channel plugin copies.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/voice",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-browser",
+    "name": "browser",
+    "description": "DEPRECATED — browser now lives in its own repository. Install it with `5dive plugin add 5dive-ai/5dive-browser`. This entry still resolves and still installs, because every box provisioned before the move runs `plugin add browser@5dive-plugins` today; it is kept only until no reader names it, and as of browser 1.10.3 (DIVE-4835) it is a byte-for-byte mirror of that repository rather than a frozen snapshot — every browser release lands in both copies, because the box converger's floor is a min() over the two. A box that already carries browser@5dive-plugins cannot simply add the repo copy — the CLI refuses two plugins claiming the `browser` verb — so migrate in two commands: `sudo 5dive plugin remove browser@5dive-plugins` then `sudo 5dive plugin add 5dive-ai/5dive-browser`. Persistent human-authenticated browser sessions: you log into a site once by hand, the agent is granted the session and never the credentials, and deterministic adapters decide where to click. A security challenge is a hard stop that asks for a person.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/browser",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-mod",
+    "name": "mod",
+    "description": "Seat telemetry from inside the harness: turn and session boundaries and the account's usage meter, published to a per-seat JSONL sink for the heartbeat, the pacing floor and the self-update sweep to read instead of inferring from pane samples and the task board. Observe-only and off unless the seat opts in.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-devteam",
+    "name": "devteam",
+    "description": "5dive's own software-team tools (PR delivery, graders, gate evidence, proof badges, gh/push/deploy), read into the 5dive CLI. Only 5dive's own boxes need it.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/devteam",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-crew",
+    "name": "crew",
+    "description": "CrewAI runtime: install a CrewAI crew from git and run it on the box with the owner's own AI key, its memory kept on disk between runs. Sends nothing to 5dive unless a run passes --receipt (one signed work receipt to the 5dive feed). Refuses root.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/crew",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-desktop",
+    "name": "desktop",
+    "description": "Desktop control: agents on your server see and use the apps on your Windows PC, through the 5dive desktop app (agent-desktop, UI Automation). The PC opens no port: the app polls the server. Off until the owner turns it on in the app; Stop interrupts at once. Steps that pay, post, send or delete follow the browser's approvals policy. Screen content is never logged.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/desktop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-phone",
+    "name": "phone",
+    "description": "Your agent uses apps on a spare Android phone you set aside for it (WhatsApp Business, Instagram, a bank app): it reads the screen, taps and types in any language over your Tailscale network, with no app installed on the phone. Show it a task once and it repeats as a routine with no AI, after you approve it; a screen that looks different stops it. Sending, posting, deleting and paying follow the browser's rules: paying asks you first; careful makes all four ask.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/phone",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-hosted",
+    "name": "hosted",
+    "description": "Commands that only work on a server 5dive built (they talk to 5dive's servers as that server): `5dive partner hire`, the call minutes a plan includes, the owner's first job at hire, the pre-sale handover to the first hire, a premium team's update to its newest version and the agents' phone-push helper. Added by 5dive's install on every server 5dive built, and on any server holding a premium team.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/hosted",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1247943469-cloudbeds",
+    "name": "cloudbeds",
+    "description": "Your hotel's agents read its Cloudbeds bookings with the hotel's own API key: today's arrivals and departures, free rooms on a date, and unpaid balances. Read only: nothing is booked, changed or cancelled.",
+    "version": "",
+    "author": "5dive-ai",
+    "repository": "https://github.com/5dive-ai/5dive-plugins",
+    "manifestPath": "./plugins/cloudbeds",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247943469",
+      "marketplaceName": "5dive-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
