@@ -16,6 +16,7 @@ import { Octokit } from '@octokit/rest';
 import fs from 'fs';
 import path from 'path';
 import { createPluginDiscovery, MarketplaceInfo, DiscoveredPlugin } from './plugin-discovery';
+import { parseSkillFrontmatter } from './lib/skill-frontmatter';
 
 // Known Claude Code marketplaces and skill repositories to seed the scanner
 const KNOWN_MARKETPLACES = [
@@ -233,6 +234,15 @@ export function mergeRegistryRecords(
   );
 }
 
+/** One skill detected under a repo's skills directories or root. */
+interface DiscoveredSkill {
+  name: string;
+  path: string;
+  hasSkillMd: boolean;
+  /** Present only when SKILL.md parsed cleanly and yielded text (see scripts/lib/skill-frontmatter.ts). */
+  description?: string;
+}
+
 class MarketplaceScanner {
   private octokit: Octokit;
   private outputDir: string;
@@ -242,6 +252,9 @@ class MarketplaceScanner {
   private useMultiStrategy: boolean;
   private pluginDiscovery: ReturnType<typeof createPluginDiscovery>;
   private triageSkip: Set<string> | null = null;
+  /** Scan-health counters: SKILL.md files deep-fetched and parse failures this run. */
+  private skillMdFetched = 0;
+  private skillMdParseFailed = 0;
   private triageSkippedCount = 0;
 
   /**
@@ -756,12 +769,19 @@ class MarketplaceScanner {
                   const content = Buffer.from(skillMdResponse.data.content, 'base64').toString(
                     'utf-8'
                   );
-                  skills.push({
+                  const parsed = parseSkillFrontmatter(content);
+                  this.skillMdFetched++;
+                  if (!parsed.ok) this.skillMdParseFailed++;
+                  const entry: DiscoveredSkill = {
                     name: item.name,
                     path: `${skillPath}/${item.name}`,
                     hasSkillMd: true,
-                    description: this.extractSkillDescription(content),
-                  });
+                  };
+                  if (parsed.ok) {
+                    const description = parsed.fields['description'] || parsed.firstBodyParagraph;
+                    if (description) entry.description = description;
+                  }
+                  skills.push(entry);
                 }
               } catch {
                 // No SKILL.md in this subdirectory
@@ -784,37 +804,25 @@ class MarketplaceScanner {
 
       if ('content' in response.data) {
         const content = Buffer.from(response.data.content, 'base64').toString('utf-8');
-        skills.push({
+        const parsed = parseSkillFrontmatter(content);
+        this.skillMdFetched++;
+        if (!parsed.ok) this.skillMdParseFailed++;
+        const entry: DiscoveredSkill = {
           name: repo,
           path: '.',
           hasSkillMd: true,
-          description: this.extractSkillDescription(content),
-        });
+        };
+        if (parsed.ok) {
+          const description = parsed.fields['description'] || parsed.firstBodyParagraph;
+          if (description) entry.description = description;
+        }
+        skills.push(entry);
       }
     } catch {
       // No root SKILL.md
     }
 
     return skills;
-  }
-
-  private extractSkillDescription(skillMdContent: string): string {
-    // Extract first paragraph or description from SKILL.md
-    const lines = skillMdContent.split('\n');
-    let description = '';
-
-    for (const line of lines) {
-      const trimmed = line.trim();
-      // Skip headers and empty lines
-      if (trimmed.startsWith('#') || trimmed === '') continue;
-      // Skip frontmatter
-      if (trimmed === '---') continue;
-      // Get first non-empty, non-header line
-      description = trimmed.slice(0, 200);
-      break;
-    }
-
-    return description;
   }
 
   private delay(ms: number): Promise<void> {
@@ -869,6 +877,25 @@ class MarketplaceScanner {
     console.log(`- Raw data: ${rawDataPath}`);
     console.log(`- Processed data: ${processedDataPath}`);
     console.log(`- Summary: ${summaryPath}`);
+
+    // Scan-health counters: SKILL.md deep-fetch coverage and parse-failure
+    // rate. Nightly counts land in the ephemeral GitHub Actions job summary
+    // when GITHUB_STEP_SUMMARY is set; nothing repo-named is published.
+    const healthLines = [
+      `## Scan health`,
+      `- SKILL.md deep-fetched this run: ${this.skillMdFetched}`,
+      `- front-matter parse failures: ${this.skillMdParseFailed}`,
+      `- parse-failure rate: ${
+        this.skillMdFetched === 0
+          ? 'n/a'
+          : `${((this.skillMdParseFailed / this.skillMdFetched) * 100).toFixed(1)}%`
+      }`,
+    ];
+    const healthText = healthLines.join('\n') + '\n';
+    console.log(healthText);
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, healthText);
+    }
   }
 
   async generateMarketplaceDataFile(marketplaces: Marketplace[]): Promise<void> {
