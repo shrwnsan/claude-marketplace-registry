@@ -595,7 +595,9 @@ class DataGenerator {
       acceptExpiredBaseline,
     });
     if (carriedIds.length > 0) {
-      console.log(`♻️ Carried ${carriedIds.length} marketplace(s) forward from the previous baseline`);
+      console.log(
+        `♻️ Carried ${carriedIds.length} marketplace(s) forward from the previous baseline`
+      );
     }
     const mergedValid = merged.filter((p) => p.isValid);
 
@@ -690,10 +692,7 @@ class DataGenerator {
         Number.isFinite(h.plugins)
     );
     const growthRate = (current: number, previous?: number | null): number | null =>
-      previous !== undefined &&
-      previous !== null &&
-      Number.isFinite(previous) &&
-      previous > 0
+      previous !== undefined && previous !== null && Number.isFinite(previous) && previous > 0
         ? Number((((current - previous) / previous) * 100).toFixed(1))
         : null;
 

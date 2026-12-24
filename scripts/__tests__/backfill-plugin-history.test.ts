@@ -33,7 +33,9 @@ describe('nullPluginsInFreezeWindow', () => {
   });
 
   it('touches only the plugins key', () => {
-    const history = [snap({ date: '2026-11-01T00:00:00Z', marketplaces: 42, stars: 7, developers: 5, starred: 3 })];
+    const history = [
+      snap({ date: '2026-11-01T00:00:00Z', marketplaces: 42, stars: 7, developers: 5, starred: 3 }),
+    ];
     const { result } = nullPluginsInFreezeWindow(history, START, '2026-12-19');
     expect(result[0]).toEqual({
       date: '2026-11-01T00:00:00Z',
