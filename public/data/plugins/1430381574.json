@@ -21,7 +21,7 @@
   {
     "id": "1430381574-codebase-design",
     "name": "codebase-design",
-    "description": "name: codebase-design",
+    "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -38,7 +38,7 @@
   {
     "id": "1430381574-commit-and-pull-request-convention",
     "name": "commit-and-pull-request-convention",
-    "description": "name: commit-and-pull-request-convention",
+    "description": "How commits and pull requests are written in bookmark-organizer, covering branch names, Conventional Commits subjects, commit bodies, the changelog, and pull request titles and descriptions. Use before committing, writing or rewording a commit message, pushing a branch, or opening, describing or merging a pull request in this repository, even for a one-line change.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -55,7 +55,7 @@
   {
     "id": "1430381574-diagnosing-bugs",
     "name": "diagnosing-bugs",
-    "description": "name: diagnosing-bugs",
+    "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -72,7 +72,7 @@
   {
     "id": "1430381574-domain-modeling",
     "name": "domain-modeling",
-    "description": "name: domain-modeling",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -89,7 +89,7 @@
   {
     "id": "1430381574-grill-with-docs",
     "name": "grill-with-docs",
-    "description": "name: grill-with-docs",
+    "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -106,7 +106,7 @@
   {
     "id": "1430381574-grilling",
     "name": "grilling",
-    "description": "name: grilling",
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -123,7 +123,7 @@
   {
     "id": "1430381574-retro",
     "name": "retro",
-    "description": "name: retro",
+    "description": "Conduct a retrospective on a coding session.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -140,7 +140,7 @@
   {
     "id": "1430381574-run-bookmark-organizer",
     "name": "run-bookmark-organizer",
-    "description": "name: run-bookmark-organizer",
+    "description": "How to launch bookmark-organizer in isolation and drive it, covering building a commit, loading the built extension in Playwright's own Chromium with a temporary profile seeded with made-up bookmarks, opening the bridge, the readiness check and the teardown. Use when asked to run, start or drive the extension or the bridge, or to prove a change in the running app.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -157,7 +157,7 @@
   {
     "id": "1430381574-tdd",
     "name": "tdd",
-    "description": "name: tdd",
+    "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -174,7 +174,7 @@
   {
     "id": "1430381574-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "How to prove that a change to bookmark-organizer works before calling it done, covering what counts as evidence for each kind of change, how sure a claim is, how to drive the app and observe the result in isolation, the feature map of what to drive, and where the evidence goes. Use before saying a change works or is done, before writing the Verification section of a pull request, when reviewing whether a change is proven, and when adding or changing a user-facing feature. Replaces Claude Code's bundled /verify in this repository.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",
@@ -191,7 +191,7 @@
   {
     "id": "1430381574-writing-for-agents",
     "name": "writing-for-agents",
-    "description": "name: writing-for-agents",
+    "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
     "version": "1.0.0",
     "author": "Gjl1u9",
     "repository": "https://github.com/Gjl1u9/bookmark-organizer",

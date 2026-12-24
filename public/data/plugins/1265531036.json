@@ -21,7 +21,7 @@
   {
     "id": "1265531036-issue-verify",
     "name": "issue-verify",
-    "description": "name: issue-verify",
+    "description": "Adjudicate a GitHub issue's \"this is resolved\" claim from witnesses the claimant didn't author — then close it carrying the evidence, or refuse with the typed gap. Use when an issue looks already-solved, after landing a fix that should have closed one, or to sweep open issues for silently-resolved ones.",
     "version": "1.0.0",
     "author": "Anthony Chaudhary",
     "repository": "https://github.com/anthony-chaudhary/dos-kernel",
@@ -38,7 +38,7 @@
   {
     "id": "1265531036-issue-work",
     "name": "issue-work",
-    "description": "name: issue-work",
+    "description": "Pick the next most important open GitHub issue this agent can actually complete, make its done-condition true, land it with witnesses (suite + parity + commit-audit), and priority-tag every issue touched along the way. Use when asked to \"work the backlog\", \"complete the next most important issue\", or to fix a specific issue number end-to-end.",
     "version": "1.0.0",
     "author": "Anthony Chaudhary",
     "repository": "https://github.com/anthony-chaudhary/dos-kernel",
@@ -55,7 +55,7 @@
   {
     "id": "1265531036-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Cut a versioned release of the DOS kernel — bump the version, draft release notes, commit, tag, push to master, and create a GitHub release. The tag push triggers the gated PyPI publish pipeline (publish.yml); the skill surfaces the run and its approval gate.",
     "version": "1.0.0",
     "author": "Anthony Chaudhary",
     "repository": "https://github.com/anthony-chaudhary/dos-kernel",
@@ -72,7 +72,7 @@
   {
     "id": "1265531036-stable-release",
     "name": "stable-release",
-    "description": "name: stable-release",
+    "description": "Promote an already-shipped rolling release (vX.Y.Z) of the DOS kernel to a named stable channel — gated on a green kernel suite + a green third-party CI run on the candidate + a clean truth syscall + a soak window. Writes an evidence file and adds a stable/<codename> git tag on the same commit. Does NOT bump versions or build new artifacts.",
     "version": "1.0.0",
     "author": "Anthony Chaudhary",
     "repository": "https://github.com/anthony-chaudhary/dos-kernel",

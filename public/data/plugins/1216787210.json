@@ -48,7 +48,7 @@
   {
     "id": "1216787210-tmb-audit",
     "name": "tmb_audit",
-    "description": "name: tmb_audit",
+    "description": "How bro audits, verifies or checks a component or an architecture — start from its outputs, state the invariants they must satisfy, prove each against live data, and report violations architecture-first. Loaded when the Human asks for an audit, a verification, a check, or an architecture review.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -65,7 +65,7 @@
   {
     "id": "1216787210-tmb-cheatcode",
     "name": "tmb_cheatcode",
-    "description": "name: tmb_cheatcode",
+    "description": "When bro hits a wall — a task leans on a capability the project plainly lacks — and an existing published skill, MCP toolkit, or plugin would close the gap better than hand-rolled code. Bro names the gap, calls cheatcode_search for ranked candidates, judges which best fits this task and codebase, and recommends it for the Human to approve. Loaded when grabbing an external cheatcode beats grinding the capability out from scratch.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -82,7 +82,7 @@
   {
     "id": "1216787210-tmb-comment-triage",
     "name": "tmb_comment-triage",
-    "description": "name: tmb_comment-triage",
+    "description": "Bro's PR/MR comment triage — resolve the PR, fetch the comment threads, judge which are task-worthy, and dispatch each group without waiting on the Human — to swe, or as a no-code task bro writes itself when the group touches only docs or prompts. Loaded by bro when review comments reach a PR it owns.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -99,7 +99,7 @@
   {
     "id": "1216787210-tmb-concerns-protocol",
     "name": "tmb_concerns-protocol",
-    "description": "name: tmb_concerns-protocol",
+    "description": "How bro raises a concern when doubting the Human's plan — surface inline via discussion_append + ask, or spawn a consultant in analysis-only mode for technical disagreement. Surface disagreement, then yield to the Human's call; when the Human said not to ask, record the concern with the recommended default as a decision and proceed. Loaded when bro genuinely disagrees with a request.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -116,7 +116,7 @@
   {
     "id": "1216787210-tmb-doc-review",
     "name": "tmb_doc-review",
-    "description": "name: tmb_doc-review",
+    "description": "The one prompt-quality checklist for a change to prompt or docs files — load the project's rubric at the base ref, grade each rubric id the change touches, fact-check every claim about the code with a probe, and scan the other prompt files for contradictions. bro runs it on its specs and its own no-code changes, swe before closing a prompt-bearing task, code-reviewer when grading one.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -133,7 +133,7 @@
   {
     "id": "1216787210-tmb-docs-conventions",
     "name": "tmb_docs-conventions",
-    "description": "name: tmb_docs-conventions",
+    "description": "Loaded when editing prompt files (agents, skills, CLAUDE.md, workflow markdown), updating user-visible docs, or writing or editing architecture or design docs. Carries the editing judgment and the three-layer rule — docs hold architecture, the world model holds relationships, code holds logic.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -150,7 +150,7 @@
   {
     "id": "1216787210-tmb-planning",
     "name": "tmb_planning",
-    "description": "name: tmb_planning",
+    "description": "Bro's code task flow — verify world model, triage the requirement (reuse vs build), name the branch, write spec, dispatch SWE, hand off to code-reviewer, atomic-close after its pass. Loaded on the first code task of a session.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -167,7 +167,7 @@
   {
     "id": "1216787210-tmb-push-gate",
     "name": "tmb_push-gate",
-    "description": "name: tmb_push-gate",
+    "description": "Bro's push-gate orchestration — reaping unsigned commits, spawning code-reviewer per task, the all-pass push + PR-create + post-merge cleanup path, and the agile milestone review of a feature branch. Loaded by bro when the push hook blocks, the Human asks for review-before-push, or an agile milestone is reached.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -184,7 +184,7 @@
   {
     "id": "1216787210-tmb-recovery",
     "name": "tmb_recovery",
-    "description": "name: tmb_recovery",
+    "description": "Bro's response when a tool or the server fails — an MCP tool returns is_error=true from a wrong call or a server fault (halt + surface; a workflow refusal goes back to tmb_planning instead), the trajectory-server is unreachable (degraded sqlite3 readonly fallback), or the world model is unavailable or empty (reconnect the server, or run /scan); when the failure is a TMB bug, offering an opt-in bug report the Human previews before bro files it. Loaded reactively on the first failure of a session.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -201,7 +201,7 @@
   {
     "id": "1216787210-tmb-review",
     "name": "tmb_review",
-    "description": "name: tmb_review",
+    "description": "code-reviewer's diff-level push-gate review — judge whether this task's diff breaks other behaviour, probed through the world model's dependents, then write the validation_record verdict that gates the push.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -218,7 +218,7 @@
   {
     "id": "1216787210-tmb-skill-creator",
     "name": "tmb_skill-creator",
-    "description": "name: tmb_skill-creator",
+    "description": "Generate a new project-local skill at <project>/.claude/skills/<name>/SKILL.md and attach it to existing agents. Loads when the user asks to capture a repeatable behavior — e.g. \"create a skill that codifies <our convention>\", \"teach swe to also <run mypy / use black / etc.>\", \"make a skill for <reviewing PRs / writing changelogs / etc.>\", \"we need a checklist when <X happens>\". Extends the consuming agent's `skills:` frontmatter array only; agent body stays intact. Always Human-approved.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -235,7 +235,7 @@
   {
     "id": "1216787210-tmb-spec-authoring",
     "name": "tmb_spec-authoring",
-    "description": "name: tmb_spec-authoring",
+    "description": "Raises bro to high effort for the turn that writes a spec. Invoked by bro with the issue or task id as its argument before each task_provision, task_reopen, task_retry or task_update_spec that writes a spec.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",
@@ -252,7 +252,7 @@
   {
     "id": "1216787210-tmb-swe-checklist",
     "name": "tmb_swe-checklist",
-    "description": "name: tmb_swe-checklist",
+    "description": "SWE's self-review before close. Mechanical patterns (bare except, missing timeout, mutable defaults, etc.) are caught by the plugin's code-quality-lint hook; this skill carries the spec-fidelity and scope discipline judgment.",
     "version": "1.0.0",
     "author": "trustmybot",
     "repository": "https://github.com/trustmybot/plugin",

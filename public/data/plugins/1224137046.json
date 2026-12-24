@@ -21,7 +21,7 @@
   {
     "id": "1224137046-dev-auto",
     "name": "dev-auto",
-    "description": "name: dev-auto",
+    "description": "Explicit-only navigator for the dev-skills workflow. Use when the user names dev-auto or explicitly asks for workflow guidance across requirements, implementation, verification, and delivery. Recommends the next step from current evidence; does not execute the workflow. Generic implementation requests or an isolated \"what next\" do not trigger it. Supports [slug], --status, --next, and --recover.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1224137046-dev-code-review",
     "name": "dev-code-review",
-    "description": "name: dev-code-review",
+    "description": "Review a requested Git diff for bugs, regressions, integration gaps, and material risks before commit. Use for review requests and the review phase of requests such as 帮我 commit. A request for only a commit message belongs to dev-commit-writer. Review is read-only; a broader authorized commit workflow may continue after review.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1224137046-dev-commit-writer",
     "name": "dev-commit-writer",
-    "description": "name: dev-commit-writer",
+    "description": "Write a commit message from a requested Git diff when the user asks for message generation. Does not review, stage, or commit. Requests such as 帮我 commit require the commit workflow, including review when required; asking for a message does not require an explicit skip-review declaration.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1224137046-dev-design-context",
     "name": "dev-design-context",
-    "description": "name: dev-design-context",
+    "description": "Establish or update persistent product and visual design guidance in .design-context.md. Use for initial design setup, a deliberate design-direction reset, or explicit 设计上下文 requests. Discover existing users, components, tokens, assets, and constraints before asking about material gaps. Does not implement UI; ordinary UI work does not require repeating this setup.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1224137046-dev-finish",
     "name": "dev-finish",
-    "description": "name: dev-finish",
+    "description": "Complete an implemented development branch through an authorized local commit/merge, push and PR, preservation, or discard. Inspect scope and applicable verification before delivery; respect an already selected action without repeating a menu. Does not replace implementation or review.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1224137046-dev-fix",
     "name": "dev-fix",
-    "description": "name: dev-fix",
+    "description": "Investigate bugs, regressions, failing tests, or broken behavior by tracing evidence to the root cause, then implement and verify a scoped fix when requested. For explanation-only requests, diagnose without editing. Does not handle new feature design or commit-message-only requests.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1224137046-dev-grill-docs",
     "name": "dev-grill-docs",
-    "description": "name: dev-grill-docs",
+    "description": "Clarify requirements and UI/API contracts before implementation. Trigger for 需求对齐, 拷问需求, 设计文档, PRD/spec, and natural requests such as 帮我对一下接口, 看看接口缺什么, 这个页面能对接了吗, 接口有了看看怎么对接, or 整理给后端确认. For UI/API gap analysis, default to concise standalone HTML with UI comparison, red-box screenshots, and gaps/questions. Reuse current project and API context; no skill name or output recipe required. Single-endpoint lookup belongs to swagger-doc-skill; explicit coding requests retain their implementation scope. Supports --quick, --deep, and --spec-only.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1224137046-dev-image-to-code",
     "name": "dev-image-to-code",
-    "description": "name: dev-image-to-code",
+    "description": "",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1224137046-dev-plan",
     "name": "dev-plan",
-    "description": "name: dev-plan",
+    "description": "Create a concrete implementation plan from a spec or clearly scoped request before coding. Use for implementation-planning requests such as 出个 plan, 技术实施方案, plan this, or consensus plan. Ground steps in the repository and scale tradeoff analysis and independent review to risk. Clarify material requirement gaps when needed; do not force an intake workflow for already clear scope. Supports --quick and --deliberate.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1224137046-dev-spec",
     "name": "dev-spec",
-    "description": "name: dev-spec",
+    "description": "Compatibility alias for dev-grill-docs spec-only mode. Use for explicit dev-spec requests, old dev-spec workflows, or spec-only output without CONTEXT.md / ADR updates. Ordinary requirement alignment belongs to dev-grill-docs. Preserves the feature artifact and acceptance contract, including when installed standalone.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1224137046-dev-tdd",
     "name": "dev-tdd",
-    "description": "name: dev-tdd",
+    "description": "Implement scoped behavior changes using meaningful tests before code where practical. Use for features, behavior-preserving refactors, and direct fixes with a known cause; use dev-fix for bug investigation. Documentation, formatting, and asset-only edits do not need this coding workflow.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1224137046-dev-verify",
     "name": "dev-verify",
-    "description": "name: dev-verify",
+    "description": "Verify implemented changes before claiming they are complete, fixed, passing, or ready for delivery. Match checks to requested behavior and risk, inspect current evidence, and report limits. Use for completion checks, not general factual answers or a replacement for code review.",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1224137046-swagger-doc-skill",
     "name": "swagger-doc-skill",
-    "description": "name: swagger-doc-skill",
+    "description": "",
     "version": "1.0.0",
     "author": "Jason-chen-coder",
     "repository": "https://github.com/Jason-chen-coder/dev-skills",

@@ -2,7 +2,7 @@
   {
     "id": "1115758005-agent-browser",
     "name": "agent-browser",
-    "description": "name: agent-browser",
+    "description": "Automate headless browser interactions using agent-browser CLI. Use when scraping web pages, automating form submissions, testing web apps, or performing browser automation tasks. Works with element refs (@e1, @e2) optimized for AI agent reasoning.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1115758005-agent-engineering",
     "name": "agent-engineering",
-    "description": "name: agent-engineering",
+    "description": "",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1115758005-app-marketing-copy",
     "name": "app-marketing-copy",
-    "description": "name: app-marketing-copy",
+    "description": "Write marketing copy and App Store / Google Play listings (ASO keywords, titles, subtitles, short+long descriptions, feature bullets, release notes), plus screenshot caption sets and text-to-image prompt templates for generating store screenshot backgrounds/promo visuals. Use when asked to: write/refresh app marketing copy, craft app store metadata, brainstorm taglines/value props, produce ad/landing/email copy, or generate prompts for screenshot/creative generation.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1115758005-ascii-pixel-art",
     "name": "ascii-pixel-art",
-    "description": "name: ascii-pixel-art",
+    "description": "Generate animated ASCII art from images with subject detection, blurred pixelated backgrounds, and dynamic visual effects. Use when asked to create ASCII art, convert an image to ASCII, generate pixel art, add animated text art effects, or make retro-style visual art from photos.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -70,7 +70,7 @@
   {
     "id": "1115758005-autopredict",
     "name": "autopredict",
-    "description": "name: autopredict",
+    "description": "Wrap the howdymary/autopredict Polymarket trading-agent repo. Use when you need to scan live Polymarket markets, inspect structural event mispricing, evaluate a market with your own fair probability, run reproducible backtests against a JSON dataset, tune strategy parameters safely, or review the repo's paper/live trading scaffolds and failure modes.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -87,7 +87,7 @@
   {
     "id": "1115758005-autoresearch",
     "name": "autoresearch",
-    "description": "name: autoresearch",
+    "description": "Run a rigorous autonomous experiment loop for any optimization target using explicit hypotheses, repeated trials, structured experiment logs, and local HTML reports. Use when asked to \"run autoresearch\", \"optimize X in a loop\", \"start experiments\", or \"improve this with benchmark-driven iteration\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -104,7 +104,7 @@
   {
     "id": "1115758005-babysit-pr",
     "name": "babysit-pr",
-    "description": "name: babysit-pr",
+    "description": "Create, monitor, and shepherd a GitHub pull request end-to-end: respect repo PR templates, watch CI and reviews, fix branch-related failures, address valid comments, and validate post-merge deployment when possible.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -121,7 +121,7 @@
   {
     "id": "1115758005-bird-fast",
     "name": "bird-fast",
-    "description": "name: bird-fast",
+    "description": "Post tweets, read threads, search X/Twitter from the terminal using the bird CLI. Use when automating Twitter/X, posting from scripts, analyzing tweet threads, monitoring mentions, or working with the Twitter API without OAuth setup.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -138,7 +138,7 @@
   {
     "id": "1115758005-blockchain-auditor",
     "name": "blockchain-auditor",
-    "description": "name: blockchain-auditor",
+    "description": "Security audit smart contracts for exploitable vulnerabilities from an unprivileged context. Use when analyzing Solidity contracts, reviewing bytecode, testing exploits on forks, or searching for ways to extract funds without owner access. Covers verified and unverified contracts, bytecode disassembly, vulnerability ranking, proof-of-concept exploit generation, DeFi protocol attacks, and cross-chain bridge security.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -155,7 +155,7 @@
   {
     "id": "1115758005-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "Explore user intent, requirements and design before implementation through structured dialogue and design proposals. Use when asked to: create features, build components, add functionality, modify behavior, plan projects, or when user says 'help me design X', 'what should we build', 'let's brainstorm', or starts describing a new feature without a design.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -172,7 +172,7 @@
   {
     "id": "1115758005-ceo-review",
     "name": "ceo-review",
-    "description": "name: ceo-review",
+    "description": "Review documents, proposals, and plans through the lens of a CEO. Simulates feedback from a founder-CEO who is technical, data-driven, and focused on long-term vision while navigating market volatility. Use when you want high-level strategic review: does this idea make sense as a company bet? Is the team right-sized? Will this survive a downturn? Is it community-first?",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -189,7 +189,7 @@
   {
     "id": "1115758005-ck-review",
     "name": "ck-review",
-    "description": "name: ck-review",
+    "description": "Review documents, proposals, and plans through the lens of a senior principal engineer. Simulates feedback from a technically deep IC who values clarity, pragmatism, and shipping velocity. Use when you want direct, blunt technical feedback on a proposal, architecture doc, design doc, or spec — especially around structure, tradeoffs, and scope.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -206,7 +206,7 @@
   {
     "id": "1115758005-cloudflare-manager",
     "name": "cloudflare-manager",
-    "description": "name: cloudflare-manager",
+    "description": "Comprehensive Cloudflare account management for deploying Workers, KV Storage, R2, Pages, DNS, and Routes. Use when deploying cloudflare services, managing worker containers, configuring KV/R2 storage, or setting up DNS/routing. Requires CLOUDFLARE_API_KEY in .env and Bun runtime with dependencies installed.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -223,7 +223,7 @@
   {
     "id": "1115758005-codex-advisor",
     "name": "codex-advisor",
-    "description": "name: codex-advisor",
+    "description": "Get a second opinion from OpenAI Codex CLI for plan reviews, code reviews, architecture decisions, and hard problems. Use when you need external validation, want to compare approaches, or are stuck on a difficult problem.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -240,7 +240,7 @@
   {
     "id": "1115758005-content-trend-researcher",
     "name": "content-trend-researcher",
-    "description": "name: content-trend-researcher",
+    "description": "Research content trends and generate data-driven article outlines by analyzing Google Trends, Reddit, LinkedIn, X, Substack, Medium, YouTube, and more. Use when asked to research content ideas, find trending topics, generate article outlines, analyze audience intent, or when user says \"what should I write about\", \"find trending topics in X\", or \"research content ideas\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -257,7 +257,7 @@
   {
     "id": "1115758005-continuous-learning",
     "name": "continuous-learning",
-    "description": "name: continuous-learning",
+    "description": "",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -274,7 +274,7 @@
   {
     "id": "1115758005-coreml-optimizer",
     "name": "coreml-optimizer",
-    "description": "name: coreml-optimizer",
+    "description": "Optimize CoreML models for iOS and macOS deployment. Covers quantization, palettization, pruning, Neural Engine targeting, compute unit selection, and performance profiling. Use when converting ML models to CoreML, optimizing model size/latency, debugging Neural Engine issues, or benchmarking on-device inference.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -291,7 +291,7 @@
   {
     "id": "1115758005-cto-review",
     "name": "cto-review",
-    "description": "name: cto-review",
+    "description": "Review documents, proposals, and plans through the lens of a CTO. Simulates feedback from a technical leader who has built and scaled multiple companies and values platform thinking, mobile-first craft, and iterative execution. Use when you need engineering leadership review: platform strategy, architecture decisions, team structure proposals, or anything that needs a 'will this scale and can we ship fast?' lens.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -308,7 +308,7 @@
   {
     "id": "1115758005-direct-mail-strategist",
     "name": "direct-mail-strategist",
-    "description": "name: direct-mail-strategist",
+    "description": "Expert direct mail marketing strategist for writing compelling copy, designing high-converting mail pieces, and developing measurement strategies. Use when planning direct mail campaigns, writing mailer copy, designing postcards/letters, or measuring campaign effectiveness with incremental lift analysis.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -325,7 +325,7 @@
   {
     "id": "1115758005-evangelion-design",
     "name": "evangelion-design",
-    "description": "name: evangelion-design",
+    "description": "Design original Evangelion-inspired web and mobile interfaces with NERV-like command-center, HUD, psychographic, sync-monitor, breach-warning, and title-card language: sharp geometry, tactical typography, disciplined data density, danger-first palettes, wireframe analysis forms, repeated instrument arrays, and mechanical animation. Use when users ask for Evangelion, NERV, anime control room UI, sci-fi military instrumentation, diagnostic overlays, psychographic displays, sync monitors, countdown screens, or dramatic system-state motion for product interfaces.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -342,7 +342,7 @@
   {
     "id": "1115758005-executing-plans",
     "name": "executing-plans",
-    "description": "name: executing-plans",
+    "description": "Execute a written implementation plan with review checkpoints and structured progress tracking. Use when you have a spec or plan ready to implement, when user says \"execute this plan\", \"implement this spec\", \"carry out these steps\", or \"start working on the plan\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -359,7 +359,7 @@
   {
     "id": "1115758005-freshdesk-api",
     "name": "freshdesk-api",
-    "description": "name: freshdesk-api",
+    "description": "Expert in Freshdesk helpdesk API for building integrations, extracting support data, managing tickets/contacts/companies, and automating support workflows. Use when working with Freshdesk, building helpdesk integrations, analyzing support ticket data, or creating customer support applications.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -376,7 +376,7 @@
   {
     "id": "1115758005-gemini-image-generator",
     "name": "gemini-image-generator",
-    "description": "name: gemini-image-generator",
+    "description": "Generate images using Google's Gemini API. Use when creating images from text prompts, editing existing images, or combining reference images for AI-generated visual content.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -393,7 +393,7 @@
   {
     "id": "1115758005-gemini-visual",
     "name": "gemini-visual",
-    "description": "name: gemini-visual",
+    "description": "Visual and front-end development assistant powered by Google Gemini's multimodal models. Use for UI analysis, design comparison, accessibility audits, color palette extraction, screenshot-to-code conversion, generating UI assets, and text-based design assistance from briefs.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -410,7 +410,7 @@
   {
     "id": "1115758005-github-actions-templates",
     "name": "github-actions-templates",
-    "description": "name: github-actions-templates",
+    "description": "Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when setting up CI/CD with GitHub Actions, automating development workflows, or creating reusable workflow templates.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -427,7 +427,7 @@
   {
     "id": "1115758005-google",
     "name": "google",
-    "description": "name: google",
+    "description": "Personal assistant for Google Workspace using gog CLI. Search Gmail, manage Calendar, organize Drive, update Sheets, track Tasks, and lookup Contacts. Use when triaging email, scheduling meetings, finding availability, searching documents, managing tasks, or any Google service interaction from the terminal.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -444,7 +444,7 @@
   {
     "id": "1115758005-gsplat-optimizer",
     "name": "gsplat-optimizer",
-    "description": "name: gsplat-optimizer",
+    "description": "Optimize 3D Gaussian Splat scenes for real-time rendering on iOS, macOS, and visionOS. Use when working with .ply or .splat files, targeting mobile/Apple GPU performance, or needing LOD, pruning, or compression strategies for 3DGS scenes.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -461,7 +461,7 @@
   {
     "id": "1115758005-hyperagent",
     "name": "hyperagent",
-    "description": "name: hyperagent",
+    "description": "Run a self-referential self-improving agent loop where a meta-agent iteratively modifies a task-agent's code to optimize for any measurable target. Based on Facebook Research's Hyperagents paper (arXiv:2603.19461). Use when asked to \"run hyperagent\", \"self-improve this\", \"optimize with self-modification\", or \"evolve this agent/script\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -478,7 +478,7 @@
   {
     "id": "1115758005-idea-md",
     "name": "idea-md",
-    "description": "name: idea-md",
+    "description": "Create or expand an Idea.md / IDEA.md file from a rough description, existing repo, conversation history, notes, or other early-stage product inputs. Use when the user asks to \"write an Idea.md\", \"turn this into an idea file\", \"capture this product idea\", \"expand this concept\", or wants a repo-grounded concept brief before validation, PRD, or implementation work.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -495,7 +495,7 @@
   {
     "id": "1115758005-imagegen",
     "name": "imagegen",
-    "description": "name: imagegen",
+    "description": "Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/mask, background removal or replacement, transparent background, product shots, concept art, covers, or batch variants); run the bundled CLI (`scripts/image_gen.py`) and require `OPENAI_API_KEY` for live calls.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -512,7 +512,7 @@
   {
     "id": "1115758005-ios-app-tester",
     "name": "ios-app-tester",
-    "description": "name: ios-app-tester",
+    "description": "Test iOS apps using AXe CLI for accessibility auditing, UI automation, and simulator control. Use when testing iOS Simulator apps, automating UI interactions, recording test videos, or auditing accessibility labels and VoiceOver support.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -529,7 +529,7 @@
   {
     "id": "1115758005-llm-advisor",
     "name": "llm-advisor",
-    "description": "name: llm-advisor",
+    "description": "Consult other LLMs (GPT-4.1, o4-mini, Gemini 2.5 Pro, Claude Opus) for second opinions on complex bugs, hard problems, planning, and architecture decisions. Use proactively when stuck for 15+ minutes or facing complex debugging. Use when user says 'ask Gemini/GPT/Claude about X' or 'get a second opinion'.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -546,7 +546,7 @@
   {
     "id": "1115758005-llm-evaluation",
     "name": "llm-evaluation",
-    "description": "name: llm-evaluation",
+    "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, LLM-as-judge, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, comparing prompts/models, or establishing evaluation frameworks. Covers RAGAS for RAG pipelines, evals-as-code CI/CD integration, and modern 2025/2026 practices including structured output evaluation and agentic task success measurement.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -563,7 +563,7 @@
   {
     "id": "1115758005-macos-apps",
     "name": "macos-apps",
-    "description": "name: macos-apps",
+    "description": "Build professional native macOS apps in Swift with SwiftUI and AppKit. Full lifecycle - build, debug, test, optimize, ship. CLI-only, no Xcode. Use when asked to: create macOS apps, build Swift apps, develop SwiftUI interfaces, fix macOS app issues, add macOS app features, or when user says 'build a Mac app', 'create a Swift project', 'develop for macOS'.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -580,7 +580,7 @@
   {
     "id": "1115758005-markdown-fetch",
     "name": "markdown-fetch",
-    "description": "name: markdown-fetch",
+    "description": "Fetch and extract web content as clean Markdown when provided with URLs. Use this skill whenever a user provides a URL (http/https link) that needs to be read, analyzed, summarized, or extracted. Converts web pages to Markdown with 80% fewer tokens than raw HTML. Handles all content types including JS-heavy sites, documentation, articles, and blog posts. Supports three conversion methods (auto, AI, browser rendering). Always use this instead of web_fetch when working with URLs - it's more efficient and provides cleaner output.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -597,7 +597,7 @@
   {
     "id": "1115758005-mcp-builder",
     "name": "mcp-builder",
-    "description": "name: mcp-builder",
+    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP/MCP SDK) or Node/TypeScript (MCP SDK). Covers tool design, output schemas, Streamable HTTP transport, authentication patterns, evaluation creation, and common debugging.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -614,7 +614,7 @@
   {
     "id": "1115758005-mcp-tester",
     "name": "mcp-tester",
-    "description": "name: mcp-tester",
+    "description": "Test and evaluate MCP server tools in the current Claude Code session. Use when auditing MCP configurations, validating tool quality, testing MCP servers end-to-end, generating test cases, checking tool descriptions and schemas, analyzing tool efficiency and redundancy, or debugging MCP integration issues. Covers tool discovery, quality analysis, test generation with AAA pattern, execution, rating, and cross-tool redundancy analysis.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -631,7 +631,7 @@
   {
     "id": "1115758005-nano-banana",
     "name": "nano-banana",
-    "description": "name: nano-banana",
+    "description": "Generate and edit high-quality AI images using Google's Gemini image models (Nano Banana series) via MCP. Use when user wants to create images, edit photos, generate graphics, or needs visual content with text rendering. Supports gemini-3.1-flash-image-preview (Nano Banana 2) and gemini-2.5-flash-image-preview (Nano Banana).",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -648,7 +648,7 @@
   {
     "id": "1115758005-opensea-api",
     "name": "opensea-api",
-    "description": "name: opensea-api",
+    "description": "Interact with the OpenSea NFT marketplace API. Use when fetching NFT metadata, collection info, listings, offers, events, or building NFT applications with OpenSea's REST and Stream APIs.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -665,7 +665,7 @@
   {
     "id": "1115758005-paperclip",
     "name": "paperclip",
-    "description": "name: paperclip",
+    "description": "Interact with the Paperclip control plane API to manage tasks, coordinate agents, track goals, and run your AI-powered company. Use when working with Paperclip issues, agents, projects, or goals.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -682,7 +682,7 @@
   {
     "id": "1115758005-playdate-dev",
     "name": "playdate-dev",
-    "description": "name: playdate-dev",
+    "description": "Playdate game development in Lua with the Playdate SDK. Covers game loop, sprites, graphics, input (crank, buttons, accelerometer), audio, UI, performance, metadata (pdxinfo), and simulator/device workflow. Use when asked to make a Playdate game, implement Playdate-specific mechanics, or apply Playdate design and accessibility guidelines.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -699,7 +699,7 @@
   {
     "id": "1115758005-poke-assistant",
     "name": "poke-assistant",
-    "description": "name: poke-assistant",
+    "description": "Send messages and notifications to Poke (poke.com) via webhook API. Use when alerting the user, sending task completion notifications, status updates, reminders, or any message to their Poke assistant.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -716,7 +716,7 @@
   {
     "id": "1115758005-poplar-direct-mail",
     "name": "poplar-direct-mail",
-    "description": "name: poplar-direct-mail",
+    "description": "Design and send programmatic direct mail using Poplar's HTML templates and API. Use for creating dynamic mail pieces (postcards, bifolds, trifolds, letters) with personalization and triggering mail via API.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -733,7 +733,7 @@
   {
     "id": "1115758005-practical-typography",
     "name": "practical-typography",
-    "description": "name: practical-typography",
+    "description": "Professional typography guidance based on Matthew Butterick's Practical Typography. Use when evaluating, critiquing, or improving document formatting, text layout, font choices, punctuation, spacing, or any typography-related decisions for print or web content.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -750,7 +750,7 @@
   {
     "id": "1115758005-prompt-factory",
     "name": "prompt-factory",
-    "description": "name: prompt-factory",
+    "description": "Generate world-class, production-ready prompts in one shot through intelligent 5-7 question flow and 69 presets across 15 professional domains. Supports XML/Claude/ChatGPT/Gemini formats with quality validation. Returns a single mega-prompt ready to use—skill does NOT implement the work described in the prompt. Optimized for modern LLMs including Claude 3.5+, GPT-4.1, and Gemini 2.5.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -767,7 +767,7 @@
   {
     "id": "1115758005-qmd",
     "name": "qmd",
-    "description": "name: qmd",
+    "description": "Local hybrid search for markdown notes and docs. Use when searching notes, finding related content, or retrieving documents from indexed collections.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -784,7 +784,7 @@
   {
     "id": "1115758005-scientific-critical-thinking",
     "name": "scientific-critical-thinking",
-    "description": "name: scientific-critical-thinking",
+    "description": "Evaluate research rigor and scientific claims. Assess methodology, experimental design, statistical validity, biases, confounding, and evidence quality using GRADE, Cochrane ROB, and preregistration standards. Use for critical analysis of research papers, evaluating AI/ML study claims, reviewing preprints, or fact-checking scientific assertions in any domain.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -801,7 +801,7 @@
   {
     "id": "1115758005-security-best-practices",
     "name": "security-best-practices",
-    "description": "name: security-best-practices",
+    "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger when the user requests: security review, security report, threat assessment, vulnerability scan, security audit, secure-by-default coding, hardening guidance, or security best practices guidance. Supported languages: Python, JavaScript/TypeScript, Go. Covers OWASP Top 10, supply chain security, secrets management, dependency auditing, and modern cloud deployment hardening.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -818,7 +818,7 @@
   {
     "id": "1115758005-security-threat-model",
     "name": "security-threat-model",
-    "description": "name: security-threat-model",
+    "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, then writes a concise actionable Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Covers STRIDE, PASTA, and attacker-goal-based methodologies, with modern considerations for AI/ML systems, cloud-native deployments, and supply chain threats.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -835,7 +835,7 @@
   {
     "id": "1115758005-seo-optimizer",
     "name": "seo-optimizer",
-    "description": "name: seo-optimizer",
+    "description": "Analyze and optimize websites for search engine visibility. Use when asked to run an SEO audit, improve page rankings, fix meta tags, add schema markup, generate a sitemap, optimize for Core Web Vitals, or when user says \"improve my SEO\", \"audit this site's SEO\", or \"help me rank higher on Google\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -852,7 +852,7 @@
   {
     "id": "1115758005-shadertoy",
     "name": "shadertoy",
-    "description": "name: shadertoy",
+    "description": "Write, debug, and optimize Shadertoy shaders and GLSL fragment shaders for procedural graphics. Use when creating visual effects, generative art, or WebGL shaders; when writing .glsl files; or when user says \"write a shader\", \"make a Shadertoy effect\", \"help with GLSL\", or \"create a procedural animation\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -869,7 +869,7 @@
   {
     "id": "1115758005-skill-finder",
     "name": "skill-finder",
-    "description": "name: skill-finder",
+    "description": "Proactively discover, install, and create Claude skills for specialized tasks. AUTOMATICALLY activates when encountering niche domains, unfamiliar APIs, specialized knowledge areas, or when user expresses wanting to learn/know something new. Searches the community registry at claude-plugins.dev and auto-installs matching skills. Creates new skills when no match exists. Use when user says \"I want to know...\", \"help me with [specialized domain]\", or when you recognize a task requires specialized expertise you don't have.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -886,7 +886,7 @@
   {
     "id": "1115758005-skimmable",
     "name": "skimmable",
-    "description": "name: skimmable",
+    "description": "Enforce code readability and state minimisation before opening or updating a pull request. Use when code is functionally complete and needs a final simplification pass focused on skimmability: reducing arguments, removing optionality and overrides, collapsing unnecessary abstractions, preferring discriminated unions, adding assertions at boundaries, handling variants exhaustively, deleting incidental changes, and making the diff shorter, clearer, and easier to review.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -903,7 +903,7 @@
   {
     "id": "1115758005-subway-info",
     "name": "subway-info",
-    "description": "name: subway-info",
+    "description": "Get real-time NYC transit information — subway, bus, ferry, and commuter rail — via the subway-info CLI or REST API at subwayinfo.nyc. Use when asked about NYC subway status, train times, bus routes, ferry schedules, transit delays, MTA service alerts, or \"what's the next train to X\".",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -920,7 +920,7 @@
   {
     "id": "1115758005-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "Systematic step-by-step debugging process for bugs, test failures, and unexpected behavior. Use when a test fails, something isn't working as expected, user says \"this is broken\", \"why isn't X working\", \"help me debug\", or when you encounter any error before proposing a fix.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -937,7 +937,7 @@
   {
     "id": "1115758005-tui-designer",
     "name": "tui-designer",
-    "description": "name: tui-designer",
+    "description": "Design and implement retro/cyberpunk/hacker-style terminal UIs. Covers React (Tuimorphic), SwiftUI (Metal shaders), and CSS approaches. Use when creating terminal aesthetics, CRT effects, neon glow, scanlines, phosphor green displays, or retro-futuristic interfaces.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -954,7 +954,7 @@
   {
     "id": "1115758005-ui-design",
     "name": "ui-design",
-    "description": "name: ui-design",
+    "description": "Opinionated constraints for building better interfaces with agents. Use when building UI components, implementing animations, designing layouts, reviewing frontend accessibility, or working with Tailwind CSS, motion/react, or accessible primitives like Radix/Base UI.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -971,7 +971,7 @@
   {
     "id": "1115758005-video-editor",
     "name": "video-editor",
-    "description": "name: video-editor",
+    "description": "Expert guidance for video editing with ffmpeg, encoding best practices, and quality optimization. Use when working with video files, transcoding, remuxing, encoding settings, color spaces, or troubleshooting video quality issues.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",
@@ -988,7 +988,7 @@
   {
     "id": "1115758005-writing-plans",
     "name": "writing-plans",
-    "description": "name: writing-plans",
+    "description": "Write structured implementation plans from specs or requirements before touching code. Use when given a spec, requirements doc, or feature description, when user says \"plan this out\", \"write a plan for\", \"how should we implement\", or before starting any multi-step coding task.",
     "version": "1.0.0",
     "author": "ckorhonen",
     "repository": "https://github.com/ckorhonen/claude-skills",

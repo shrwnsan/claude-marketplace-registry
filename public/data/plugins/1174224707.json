@@ -21,7 +21,7 @@
   {
     "id": "1174224707-ai-writing-detector",
     "name": "ai-writing-detector",
-    "description": "name: ai-writing-detector",
+    "description": "Use when the user asks to detect, scan, audit, score, or flag AI-writing patterns without rewriting the text, including requests for a deterministic local detector result when the host can execute Node.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
@@ -38,7 +38,7 @@
   {
     "id": "1174224707-avoid-ai-writing-router",
     "name": "avoid-ai-writing-router",
-    "description": "name: avoid-ai-writing-router",
+    "description": "Use when a request combines AI-writing audit, structure audit, rewrite, file editing, voice preservation, false-positive interpretation, verification, or when the user invokes Avoid AI Writing without naming a mode.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
@@ -55,7 +55,7 @@
   {
     "id": "1174224707-false-positive-reviewer",
     "name": "false-positive-reviewer",
-    "description": "name: false-positive-reviewer",
+    "description": "Use when a user asks what AI-writing flags mean, whether detector output proves AI authorship, or wants a careful interpretation of possible false positives, especially for academic, hiring, publication, disciplinary, or other consequential decisions.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
@@ -72,7 +72,7 @@
   {
     "id": "1174224707-file-edit-in-place",
     "name": "file-edit-in-place",
-    "description": "name: file-edit-in-place",
+    "description": "Use when the user names a local file and explicitly asks to clean, rewrite, humanize, or remove AI-writing patterns in that file itself, with minimal targeted edits and post-edit verification.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
@@ -89,7 +89,7 @@
   {
     "id": "1174224707-preservation-verifier",
     "name": "preservation-verifier",
-    "description": "name: preservation-verifier",
+    "description": "Use when the user provides an original and rewritten version, asks whether a rewrite preserved protected content, or wants a deterministic check for code, frontmatter, quotes, tables, links, paths, numbers, headings, and residual AI-pattern regressions.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",
@@ -106,7 +106,7 @@
   {
     "id": "1174224707-voice-preserving-rewriter",
     "name": "voice-preserving-rewriter",
-    "description": "name: voice-preserving-rewriter",
+    "description": "Use when the user asks to rewrite, humanize, clean up, or remove AI-isms from text while preserving the writer's voice, facts, intent, structure, register, and protected material.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/avoid-ai-writing",

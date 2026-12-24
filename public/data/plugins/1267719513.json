@@ -21,7 +21,7 @@
   {
     "id": "1267719513-tg-bot-ops",
     "name": "tg-bot-ops",
-    "description": "name: tg-bot-ops",
+    "description": "Use when running a Telegram bot in production: webhook or long polling, allowed_updates, webhook secret token, bot settings from code (setMySettings, getMe, privacy mode, callback_query_mode), botinvite links, 429 and retry_after, file retries, broadcast limits and paid broadcasts, lost updates on shutdown, a poison update after new Bot API types, t.me outage and fallback domains, local Bot API server.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1267719513-tg-capability-map",
     "name": "tg-capability-map",
-    "description": "name: tg-capability-map",
+    "description": "Use before promising a Telegram feature or designing around one: what a bot can do in Bot API, what lives only in the client or MTProto (scheduled posts, channel stats, poll stats, channel stories, folders, boosts, welcome messages, communities), and what never to promise from a bot.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1267719513-tg-classic-messages",
     "name": "tg-classic-messages",
-    "description": "name: tg-classic-messages",
+    "description": "Use when sending or editing ordinary Telegram bot messages: sendMessage text, MarkdownV2/HTML escaping and entities, quotes, date_time, custom emoji, link previews, photos and documents with captions, albums, upload size limits, protect_content, copy, forward, delete. Also use to choose between a classic message and a rich message.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1267719513-tg-markdown-to-rich",
     "name": "tg-markdown-to-rich",
-    "description": "name: tg-markdown-to-rich",
+    "description": "Use when converting an existing Markdown file or stdin into a Telegram Rich Message (InputRichMessage.markdown) for sendRichMessage, including file_id, URL, and multipart upload media bindings.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1267719513-tg-miniapp-launch-auth",
     "name": "tg-miniapp-launch-auth",
-    "description": "name: tg-miniapp-launch-auth",
+    "description": "Use when choosing how a Telegram Mini App opens (keyboard, inline or menu button, main app, direct link, startapp, join request) or when a server must trust a Mini App user: validating initData by HMAC or Ed25519, signature in the check string, auth_date, isVersionAtLeast gating, origin protection, test launch links in the test environment.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1267719513-tg-miniapp-ui",
     "name": "tg-miniapp-ui",
-    "description": "name: tg-miniapp-ui",
+    "description": "Use when building or debugging the interface of a Telegram Mini App: theme colors and dark mode, safe areas and notches, fullscreen, keyboard and viewport height, MainButton and SecondaryButton, BackButton, haptic feedback, performance on weak Android, or a layout bug that shows up only on a real iPhone, Android or Desktop client.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1267719513-tg-operator-cards",
     "name": "tg-operator-cards",
-    "description": "name: tg-operator-cards",
+    "description": "Use when turning the facts of one bot event — a payment, an order, an enrollment, a moderation decision — into a card for the person who runs the bot, in an admin chat or a private chat with the owner: a review card awaiting a decision or a receipt, read in two seconds on a phone.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1267719513-tg-polls",
     "name": "tg-polls",
-    "description": "name: tg-polls",
+    "description": "Use when sending a native Telegram poll or quiz with sendPoll or from a user account (Telethon/MTProto), or reading its results: a post with text plus poll in one message (poll description), media on the poll or on options, up to 12 options, multiple answers, participants adding options, revoting, shuffle, hidden results, members-only and country-limited voting, quiz with several correct answers.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1267719513-tg-reply-rewrite",
     "name": "tg-reply-rewrite",
-    "description": "name: tg-reply-rewrite",
+    "description": "Use when rewriting an existing bot or agent reply, alert, log summary, or status report before it goes to Telegram and the reader is not an engineer — so a person on a phone understands what happened, how urgent it is, and what to do next, without changing any fact.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1267719513-tg-rich-digest",
     "name": "tg-rich-digest",
-    "description": "name: tg-rich-digest",
+    "description": "Use when composing a daily or weekly digest, community summary, newsletter, or channel article from source material and sending it through a Telegram bot as one structured rich message. Covers the flat digest layout and the preview + collapsed full version layout for long editions, media as evidence, and a preflight gate before publishing.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1267719513-tg-rich-messages",
     "name": "tg-rich-messages",
-    "description": "name: tg-rich-messages",
+    "description": "Use when composing, sending or editing a structured Telegram bot message with sendRichMessage (Rich HTML, Rich Markdown or outgoing blocks): tables, section headings, details blocks, expandable quotations, collages and slideshows, maps, math formulas, audio, media bindings, rich buttons and bot UI screens. Also use for rich message types and limits when plain sendMessage with parse_mode HTML/Markdown is not enough.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1267719513-tg-rich-streaming",
     "name": "tg-rich-streaming",
-    "description": "name: tg-rich-streaming",
+    "description": "Use when streaming LLM or AI-generated replies to Telegram in real time (ChatGPT-style progressive output in a bot), showing a model thinking indicator, or delivering token-by-token text as an animated rich message draft that finalizes into a permanent message.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1267719513-tg-stars-payments",
     "name": "tg-stars-payments",
-    "description": "name: tg-stars-payments",
+    "description": "Use when a Telegram bot or Mini App sells digital goods for Stars (XTR): invoices and invoice links, openInvoice, pre_checkout_query, crediting on successful_payment without double delivery, refunds and /paysupport, 30-day subscriptions, paid media, testing payments, Star payout figures.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1267719513-tg-sticker-pack",
     "name": "tg-sticker-pack",
-    "description": "name: tg-sticker-pack",
+    "description": "Use when making static Telegram stickers or a sticker pack from a meme frame, photo or video: cut the person out, put a caption on top (WordArt, Impact, label tags), check the 512 px PNG/WEBP format offline, and publish the set from a user account through @Stickers or from a bot through createNewStickerSet / addStickerToSet.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1267719513-tg-widgets",
     "name": "tg-widgets",
-    "description": "name: tg-widgets",
+    "description": "Use when building or sending a Telegram HTML message widget with `sendWidget` (HTML bubble, HTMLBubbles, `messageMediaWidget`, Bot API 10.4): an interactive HTML, CSS and JS program inside a chat bubble, such as a game, calculator, custom vote or live ticker. Covers size, bubble, input, sandbox rules, state and requests, sending, and which chats accept a widget in production. Not for Mini Apps, Rich Messages or native polls.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/telegram-skills",

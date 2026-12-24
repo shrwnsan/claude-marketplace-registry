@@ -22,7 +22,7 @@
   {
     "id": "1200344086-trace-mcp-codemod",
     "name": "trace-mcp-codemod",
-    "description": "name: trace-mcp-codemod",
+    "description": "Use trace-mcp apply_codemod for any bulk mechanical change instead of repeated Edit calls. Activate whenever the same edit pattern would be applied 2+ times, across one file or many.",
     "version": "1.0.0",
     "author": "Nikolai Vysotskyi",
     "repository": "https://github.com/nikolai-vysotskyi/trace-mcp",
@@ -40,7 +40,7 @@
   {
     "id": "1200344086-trace-mcp-pre-commit",
     "name": "trace-mcp-pre-commit",
-    "description": "name: trace-mcp-pre-commit",
+    "description": "Run trace-mcp security, quality-gate, and antipattern checks before committing or opening a PR. Activate when the agent is about to create a commit or pull request in a project indexed by trace-mcp.",
     "version": "1.0.0",
     "author": "Nikolai Vysotskyi",
     "repository": "https://github.com/nikolai-vysotskyi/trace-mcp",
@@ -58,7 +58,7 @@
   {
     "id": "1200344086-trace-mcp-refactoring",
     "name": "trace-mcp-refactoring",
-    "description": "name: trace-mcp-refactoring",
+    "description": "Safe refactoring workflow using trace-mcp — assess risk, find candidates, check impact, and rename symbols across all files without missing import sites or cross-file references.",
     "version": "1.0.0",
     "author": "Nikolai Vysotskyi",
     "repository": "https://github.com/nikolai-vysotskyi/trace-mcp",

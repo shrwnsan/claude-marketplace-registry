@@ -21,7 +21,7 @@
   {
     "id": "1111388970-condition-based-waiting",
     "name": "condition-based-waiting",
-    "description": "name: condition-based-waiting",
+    "description": "This skill should be used when the user mentions \"flaky tests\", \"race condition\", \"timing issues\", \"wait for\", \"test sometimes fails\", or when tests have inconsistent pass/fail behavior. Replaces arbitrary timeouts with condition polling.",
     "version": "1.0.0",
     "author": "Pedro Proenca",
     "repository": "https://github.com/pproenca/dev-workflow",
@@ -38,7 +38,7 @@
   {
     "id": "1111388970-defense-in-depth",
     "name": "defense-in-depth",
-    "description": "name: defense-in-depth",
+    "description": "This skill should be used when the user asks for \"defensive coding\", \"input validation\", \"prevent bugs\", \"multiple validation layers\", or when fixing bugs caused by invalid data reaching deep execution. Validates at every layer.",
     "version": "1.0.0",
     "author": "Pedro Proenca",
     "repository": "https://github.com/pproenca/dev-workflow",
@@ -55,7 +55,7 @@
   {
     "id": "1111388970-finishing-a-development-branch",
     "name": "finishing-a-development-branch",
-    "description": "name: finishing-a-development-branch",
+    "description": "Guide completion of development work by presenting merge/PR options. Use when \"I'm done\", \"merge this\", \"create PR\", \"finish up\", or when implementation is complete and tests pass.",
     "version": "1.0.0",
     "author": "Pedro Proenca",
     "repository": "https://github.com/pproenca/dev-workflow",

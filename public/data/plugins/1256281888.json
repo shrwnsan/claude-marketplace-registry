@@ -24,7 +24,7 @@
   {
     "id": "1256281888-audit-project",
     "name": "audit-project",
-    "description": "name: audit-project",
+    "description": "Audit an existing Quarkus + LangChain4j project against this stack's agentic conventions — a read-only conformance or gap-analysis review. Use when the user asks to audit, review, check, assess, or validate a Quarkus project against the LangChain4j agentic conventions, or wants to know whether an existing project conforms to (or is ready to adopt) this stack. User-invoked only.",
     "version": "1.0.0",
     "author": "eldermoraes",
     "repository": "https://github.com/eldermoraes/quarkus-agentic-scaffolding",
@@ -41,7 +41,7 @@
   {
     "id": "1256281888-scaffold-project",
     "name": "scaffold-project",
-    "description": "name: scaffold-project",
+    "description": "Scaffold Quarkus + LangChain4j projects end-to-end and add agentic components to existing ones — AI services, tools, agents and multi-agent workflows, RAG pipelines, MCP clients and servers (Model Context Protocol), guardrails, and embedding store setups. Use this whenever the user wants a new Quarkus + LangChain4j project or module created, or an agentic component added to an existing project in this stack, including a baseline pom.xml, application.properties, project layout, or starter classes.",
     "version": "1.0.0",
     "author": "eldermoraes",
     "repository": "https://github.com/eldermoraes/quarkus-agentic-scaffolding",
@@ -58,7 +58,7 @@
   {
     "id": "1256281888-setup-agentic-scaffolding",
     "name": "setup-agentic-scaffolding",
-    "description": "name: setup-agentic-scaffolding",
+    "description": "Set up the prerequisites for the Quarkus + LangChain4j agentic stack in the coding agent you are running — detect and (with approval) install the toolchain, register the Quarkus Agents MCP and context7 MCP servers, and write the conventions file into your project. User-invoked only, via /setup-agentic-scaffolding; it prepares the environment the /scaffold-project and /audit-project skills depend on.",
     "version": "1.0.0",
     "author": "eldermoraes",
     "repository": "https://github.com/eldermoraes/quarkus-agentic-scaffolding",

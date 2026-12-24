@@ -21,7 +21,7 @@
   {
     "id": "1423971166-build-review-loop",
     "name": "build-review-loop",
-    "description": "name: build-review-loop",
+    "description": "Run a project with two Claude Code sessions that check each other. A builder builds one step of the plan at a time, with tests and evidence; an independent reviewer checks the exact commit in its own copy, re-runs everything, and answers PASS, FIX or STOP against a short list of what blocks. An optional tester makes adversarial passes. Both sessions keep their state in files, so either can be restarted at any time. Use this when someone wants a writer and a reviewer, a second session to review the first one's work, AI code review that doesn't just trust the author, a step-by-step build with verdicts, or a \"builder/checker\" or \"maker/checker\" setup; when a project holds data that must not be lost; or when one session's own tests keep passing while bugs get through. Use it even if they only say they want their AI's work checked.",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1423971166-chief-of-staff",
     "name": "chief-of-staff",
-    "description": "name: chief-of-staff",
+    "description": "Set up and run a \"chief of staff\" session that stands between the owner (the human) and several other Claude Code sessions in the Claude desktop app. It relays the owner's words word for word, gathers every session's questions into one numbered round with recommended answers, keeps hand-offs between sessions moving, resends work that stalled, keeps a short status page, and says when a session needs a fresh restart (with a prompt the session writes for its own replacement). Use this whenever someone runs three or more Claude sessions on one project and wants one point of contact; when they say they're tired of copying messages between sessions, reading every chat, or losing track of who is waiting for whom; when they ask for a manager, coordinator, project-manager, lead or orchestrator session; or when they want long sessions restarted without losing what's in the chat. Use it even if they never say \"chief of staff\".",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1423971166-compress-prompt",
     "name": "compress-prompt",
-    "description": "name: compress-prompt",
+    "description": "Compress a prompt that will be given to an AI model (a system prompt, a CLAUDE.md, a session's restart or hand-over prompt, a skill's SKILL.md, an agent's instructions) so it is as short as possible while a model reading it behaves the same way. It inventories every load-bearing element first, compresses unevenly (rules lightly, background hard), verifies the result against the inventory, tests both versions where it can, and returns a diff for a human to read, never a silent replacement. Use this whenever someone asks to shorten, compress, tighten, slim, de-duplicate or \"make cheaper\" a prompt, instructions, a CLAUDE.md or a restart prompt, or asks why a prompt is so long; use it even if they only say \"this prompt is too long\". Do not use it on records of decisions or on text written in the owner's own words that a team relies on as a record: those are not prompts.",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1423971166-owner-desk",
     "name": "owner-desk",
-    "description": "name: owner-desk",
+    "description": "Give the human owner a live board, a Claude artifact with its own small database, for everything only they can decide or do. Each decision or task gets its own card, with a recommended answer, answer buttons, steps to tick, text to copy and files; the owner answers from their phone whenever they like, the answer wakes the agent through a comment, and the agent acts and archives the item. Use this whenever an agent has several open questions or owner-only tasks (approvals, uploads, sign-ins, purchases, account changes), when the owner says questions get lost or buried in chat, when they ask for a dashboard, inbox, to-do board, decision board or \"desk\" for what's waiting on them, or when a chief-of-staff or manager session needs a home for its \"waiting for the owner\" list.",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1423971166-restart-ready",
     "name": "restart-ready",
-    "description": "name: restart-ready",
+    "description": "Keep a Claude Code session ready to be thrown away and restarted fresh at any moment without losing anything. Everything it knows lives in short .md files in the repo; it reads only what each step needs; it ends each unit of work by saying whether now is a good moment to restart it; and on request it writes the full prompt for its own replacement. Use this for any long-running or repeated work in one project, whenever a chat is getting long, slow or forgetful, when the user asks to compact, reset, save context, hand over or \"restart fresh\", when a session is about to be replaced, or when several sessions share a project. Use it even when the user only says the conversation is getting long.",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1423971166-side-session",
     "name": "side-session",
-    "description": "name: side-session",
+    "description": "Fence off a side session, a Claude Code session that helps the owner with one topic next to a team of sessions (a builder, a reviewer, a tester, a chief of staff or manager) without adding work to that team. It reads the project freely, keeps no files of its own, never writes to the team's files or branches, never messages the team's sessions, and hands its results to the owner as a proposal in the chat that the owner can pass on by pasting it. Use this whenever someone wants a helper, side chat, research session, one-topic assistant, \"a session just for X\" (a store filing, a legal check, a design idea, a write-up, a résumé) beside an existing team or build loop; whenever a session that is not part of the loop is reading the same project; whenever the owner worries that an extra session will confuse the manager, collide with the builder, or drift into the team's work; or when a chief of staff asks what to do about a session it does not run. Use it even if they only say \"I want another session for this one thing\".",
     "version": "1.0.0",
     "author": "kl-autonomous",
     "repository": "https://github.com/kl-autonomous/agent-team-skills",

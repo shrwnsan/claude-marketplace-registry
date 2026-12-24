@@ -21,7 +21,7 @@
   {
     "id": "1426394292-accessibility-audit",
     "name": "accessibility-audit",
-    "description": "name: accessibility-audit",
+    "description": "A WCAG 2.2 AA audit of a file or URL with a code fix for every finding, and --fix to apply them. Use when a page or component needs to be checked for everyone, beyond what the contrast check sees.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -38,7 +38,7 @@
   {
     "id": "1426394292-brand-kit",
     "name": "brand-kit",
-    "description": "name: brand-kit",
+    "description": "Build a brand kit from one or two colours, a name or a URL: three directions rendered as real work, one picked, written to brand/ and .desk/DESIGN.md. Use when a project has no brand yet or needs a proper one.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -55,7 +55,7 @@
   {
     "id": "1426394292-chart-design",
     "name": "chart-design",
-    "description": "name: chart-design",
+    "description": "One chart that answers one question, as an HTML file with an inline SVG, colourblind-safe, directly labelled, with the takeaway as the title. Use when you have data and a point to make with it.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -72,7 +72,7 @@
   {
     "id": "1426394292-dashboard-layout",
     "name": "dashboard-layout",
-    "description": "name: dashboard-layout",
+    "description": "A dashboard screen laid out from the decisions it serves: KPI row, charts, filter bar, table, sidebar, every state, at phone, tablet and desktop. Use when a product or a team needs a screen of numbers that reads.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -89,7 +89,7 @@
   {
     "id": "1426394292-dashboard",
     "name": "dashboard",
-    "description": "name: dashboard",
+    "description": "The Desk Studio dashboard. See every desk, the job, the roughs and scores, and steer it: pause, change a model, write a desk a note, pick a rough, approve. setup, start, stop, status or disable.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -106,7 +106,7 @@
   {
     "id": "1426394292-design-critique",
     "name": "design-critique",
-    "description": "name: design-critique",
+    "description": "A heuristic critique of a screen or flow against the Nielsen ten usability heuristics plus the studio rubric, from a screenshot, a file or a URL. Use when you want a usability read, not a redesign.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -123,7 +123,7 @@
   {
     "id": "1426394292-design-handoff",
     "name": "design-handoff",
-    "description": "name: design-handoff",
+    "description": "Turn a finished job into what an engineer needs: tokens, redline specs, component API docs and the asset list. Use after a job is signed off and someone else will build it in the product.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -140,7 +140,7 @@
   {
     "id": "1426394292-design-qa",
     "name": "design-qa",
-    "description": "name: design-qa",
+    "description": "QA a built screen or component at three breakpoints for token compliance, every state and its motion, with a fix list. Use before a UI change ships, or when a page looks off and nobody can say why.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -157,7 +157,7 @@
   {
     "id": "1426394292-design-review",
     "name": "design-review",
-    "description": "name: design-review",
+    "description": "Audit an existing design (an HTML file, a URL or a screenshot) against the rubric and report exact fixes, with --fix to run polish rounds on the file. Use when something already exists and the question is how good it is and what to change.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -174,7 +174,7 @@
   {
     "id": "1426394292-design-system",
     "name": "design-system",
-    "description": "name: design-system",
+    "description": "Generate, extract or audit the project's design tokens: writes or lints .desk/DESIGN.md and exports CSS custom properties or a Tailwind theme. Use when a project needs its tokens made, pulled out of existing code, or checked for drift.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -191,7 +191,7 @@
   {
     "id": "1426394292-design-template",
     "name": "design-template",
-    "description": "name: design-template",
+    "description": "A finished page template from the standards: landing page, dashboard, pricing, auth, blog, docs or onboarding, in the project's brand with real copy. Use when a project needs a page type it does not have yet.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -208,7 +208,7 @@
   {
     "id": "1426394292-design",
     "name": "design",
-    "description": "name: design",
+    "description": "Design anything with the full studio loop. Pages, components, cards, carousels, emails, decks, charts, clips, brand assets. Staffs the desks, runs roughs, pick, polish, proof and sign-off, hands back files with scores.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -225,7 +225,7 @@
   {
     "id": "1426394292-email-campaign",
     "name": "email-campaign",
-    "description": "name: email-campaign",
+    "description": "A sequence of emails that share one template and one voice: the plan, the timing, every subject line, every message with its text part. Use for onboarding, a launch series, a nurture or a re-engagement run.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -242,7 +242,7 @@
   {
     "id": "1426394292-email-template",
     "name": "email-template",
-    "description": "name: email-template",
+    "description": "One HTML email with its plain-text part, built to render in real clients in light and dark mode. Use for a welcome, an announcement, a receipt, a digest or any single message.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -259,7 +259,7 @@
   {
     "id": "1426394292-help",
     "name": "help",
-    "description": "name: help",
+    "description": "What Desk Studio is and how to use it. The commands, the desks, the loop, the tiers, where files go.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -276,7 +276,7 @@
   {
     "id": "1426394292-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Set up Desk Studio in this project. Finds the brand in the project, writes .desk/DESIGN.md and .desk/project.json with the model tiers, and says what it found.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -293,7 +293,7 @@
   {
     "id": "1426394292-motion-design",
     "name": "motion-design",
-    "description": "name: motion-design",
+    "description": "A 6 to 10 second motion clip built in CSS and the Web Animations API and recorded in Chrome: a brand sting, a product beat, a site loop. Use when there is no script to speak, just one idea to move.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -310,7 +310,7 @@
   {
     "id": "1426394292-presentation-design",
     "name": "presentation-design",
-    "description": "name: presentation-design",
+    "description": "A slide deck on one slide system, one idea per slide, typed for a room, from an outline, a document or a one-line brief. Use for a pitch, a review, a talk or a report that will be presented.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -327,7 +327,7 @@
   {
     "id": "1426394292-social-campaign",
     "name": "social-campaign",
-    "description": "name: social-campaign",
+    "description": "A whole social campaign: the strategy, a posting calendar, every caption, and the visuals made as one batch in one system. Use when a launch or a theme needs a run of posts, not one.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -344,7 +344,7 @@
   {
     "id": "1426394292-social-content",
     "name": "social-content",
-    "description": "name: social-content",
+    "description": "One piece of social content with its copy: a post card, a story or a ten-slide carousel, for LinkedIn, X or Instagram. Use when you need one finished thing to post, visuals and caption together.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -361,7 +361,7 @@
   {
     "id": "1426394292-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Show every Desk Studio job in this project with its phase, round, scores and cost, from the state files, with no model calls. Use to see what is running, what finished and what is waiting on you.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -378,7 +378,7 @@
   {
     "id": "1426394292-taste",
     "name": "taste",
-    "description": "name: taste",
+    "description": "Record what you liked or rejected about a job, by rubric axis, into .desk/taste.md so every later job starts from it. Use right after looking at an output, with the job id and a sentence.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -395,7 +395,7 @@
   {
     "id": "1426394292-variants",
     "name": "variants",
-    "description": "name: variants",
+    "description": "Three directions side by side for any design ask, with the Art Director's notes on each and no polish. Use when you want to see the options before committing, or to pick a direction yourself.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",
@@ -412,7 +412,7 @@
   {
     "id": "1426394292-video",
     "name": "video",
-    "description": "name: video",
+    "description": "A short video from script to rendered file: beats, storyboard frames as HTML, a CSS and Web Animations timeline, burned-in captions, recorded in Chrome to WebM and MP4 at 16:9 and 9:16. Use for a launch clip, an explainer or a walk-through with words to say.",
     "version": "1.0.0",
     "author": "Aditya Reddy",
     "repository": "https://github.com/adityareddy-dev/deskstudio",

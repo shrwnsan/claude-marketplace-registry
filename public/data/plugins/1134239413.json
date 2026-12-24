@@ -21,7 +21,7 @@
   {
     "id": "1134239413-ccc-adr",
     "name": "ccc-adr",
-    "description": "name: ccc-adr",
+    "description": "Record a technical decision as an Architecture Decision Record. Use when weighing a framework, library, database, or schema-migration trade-off, or when asked for an ADR.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -38,7 +38,7 @@
   {
     "id": "1134239413-ccc-api-design",
     "name": "ccc-api-design",
-    "description": "name: ccc-api-design",
+    "description": "REST API conventions — resources, status codes, pagination, error shapes. Use when designing or reviewing routes, controllers, endpoints, serializers, or schemas.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -55,7 +55,7 @@
   {
     "id": "1134239413-ccc-commit",
     "name": "ccc-commit",
-    "description": "name: ccc-commit",
+    "description": "Analyze staged changes and write a conventional commit message. Use when staged changes are ready to commit or a message needs wording.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -72,7 +72,7 @@
   {
     "id": "1134239413-ccc-django-patterns",
     "name": "ccc-django-patterns",
-    "description": "name: ccc-django-patterns",
+    "description": "Django app-layer and ORM conventions. Use when editing models, views, serializers, admin, managers, signals, migrations, or querysets.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -89,7 +89,7 @@
   {
     "id": "1134239413-ccc-docker-patterns",
     "name": "ccc-docker-patterns",
-    "description": "name: ccc-docker-patterns",
+    "description": "Container build, security, and caching conventions. Use when editing Dockerfiles, Compose files, build contexts, or .dockerignore.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -106,7 +106,7 @@
   {
     "id": "1134239413-ccc-eow-review",
     "name": "ccc-eow-review",
-    "description": "name: ccc-eow-review",
+    "description": "Summarize the full week's work across Git, GitHub, and Jira into end-of-week review notes. Use when wrapping up the week.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -123,7 +123,7 @@
   {
     "id": "1134239413-ccc-git-workflow",
     "name": "ccc-git-workflow",
-    "description": "name: ccc-git-workflow",
+    "description": "Git branching, commits, PRs, and release workflows. Use for anything under .git, and for tricky operations — interactive rebase, cherry-picking, bisecting, reflog recovery. To resolve an in-progress merge or rebase conflict, use the resolving-merge-conflicts skill.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -140,7 +140,7 @@
   {
     "id": "1134239413-ccc-hotfix",
     "name": "ccc-hotfix",
-    "description": "name: ccc-hotfix",
+    "description": "Ship an urgent production fix — minimal change, targeted tests, PR. Use when the user says \"hotfix\" or describes a bug that has to reach main now.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -157,7 +157,7 @@
   {
     "id": "1134239413-ccc-infrastructure",
     "name": "ccc-infrastructure",
-    "description": "name: ccc-infrastructure",
+    "description": "Terraform, Kubernetes, and Helm conventions. Use when editing infrastructure modules, manifests, charts, or deployment config.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -174,7 +174,7 @@
   {
     "id": "1134239413-ccc-later",
     "name": "ccc-later",
-    "description": "name: ccc-later",
+    "description": "Create a \"Later\" backlog item (Learn / Research / Do / Read) from a configurable template.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -191,7 +191,7 @@
   {
     "id": "1134239413-ccc-mkdocs-style",
     "name": "ccc-mkdocs-style",
-    "description": "name: ccc-mkdocs-style",
+    "description": "Install or refresh the shared MkDocs Material style layer (Ink & Indigo on warm paper). Use when setting up or restyling a docs project.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -208,7 +208,7 @@
   {
     "id": "1134239413-ccc-pr",
     "name": "ccc-pr",
-    "description": "name: ccc-pr",
+    "description": "Open a pull request with a well-crafted description. Use when branch work is finished and ready for review.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -225,7 +225,7 @@
   {
     "id": "1134239413-ccc-project-setup",
     "name": "ccc-project-setup",
-    "description": "name: ccc-project-setup",
+    "description": "Bootstrap a new repository end-to-end, or install this config's tooling into an existing one. Use when starting a new repo, or when applying the quality gate, git hooks, CI, and branch protection to a project that already exists.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -242,7 +242,7 @@
   {
     "id": "1134239413-ccc-refinement",
     "name": "ccc-refinement",
-    "description": "name: ccc-refinement",
+    "description": "Prepare technical analysis for backlog refinement meetings.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -259,7 +259,7 @@
   {
     "id": "1134239413-ccc-security-patterns",
     "name": "ccc-security-patterns",
-    "description": "name: ccc-security-patterns",
+    "description": "Auth, input-validation, and secrets conventions. Use when writing or reviewing authentication, authorization, middleware, routes, JWT, CSRF, or CORS code; for a full audit of pending changes use /security-review.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -276,7 +276,7 @@
   {
     "id": "1134239413-ccc-standup",
     "name": "ccc-standup",
-    "description": "name: ccc-standup",
+    "description": "Summarize recent work across Git, GitHub, and Jira into a standup document. Use when asked what you worked on recently.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -293,7 +293,7 @@
   {
     "id": "1134239413-ccc-status",
     "name": "ccc-status",
-    "description": "name: ccc-status",
+    "description": "Capture a quick status update and append it to today's daily log.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -310,7 +310,7 @@
   {
     "id": "1134239413-ccc-testing-patterns",
     "name": "ccc-testing-patterns",
-    "description": "name: ccc-testing-patterns",
+    "description": "Test structure, fixtures, factories, and mocking conventions. Use when writing or reviewing tests, or files named test_*, *_test, *.test.*, or *.spec.*.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -327,7 +327,7 @@
   {
     "id": "1134239413-ccc-usage-review",
     "name": "ccc-usage-review",
-    "description": "name: ccc-usage-review",
+    "description": "Measure your Claude Code session history for where your config costs output quality or efficiency, and write a local report of ranked proposals. In a repo that has opted in, open the best of them as pull requests.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -344,7 +344,7 @@
   {
     "id": "1134239413-ccc-run",
     "name": "ccc-run",
-    "description": "name: ccc-run",
+    "description": "Run, launch, drive, smoke-test, or verify this claude-code-config repo — fire its hook scripts with real payloads, run the generator and validation gates, and test the global/project installers in a sandbox. Use when asked to run the app, check a change works for real, exercise a hook, or verify an install.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",
@@ -361,7 +361,7 @@
   {
     "id": "1134239413-ccc-upstream-watch",
     "name": "ccc-upstream-watch",
-    "description": "name: ccc-upstream-watch",
+    "description": "Review Claude Code's releases since the last run for what this config should adopt and what they have made stale, and open up to three proposal pull requests. Use when the weekly upstream-watch routine fires, or when asked to run the upstream watch.",
     "version": "1.0.0",
     "author": "edjchapman",
     "repository": "https://github.com/edjchapman/claude-code-config",

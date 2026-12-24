@@ -43,7 +43,7 @@
   {
     "id": "1192572634-block-creation",
     "name": "block-creation",
-    "description": "name: block-creation",
+    "description": "Scaffold a new SeldonFrame block from a natural-language intent. Use when the builder says \"build me a block that ...\", \"scaffold a block that ...\", or similar. Produces a real, validated block skeleton in packages/crm/src/blocks/ — BLOCK.md with composition contract, tools.ts with Zod schemas, subscription handler stubs (when reactive), and test.todo stubs per tool. Does NOT commit, does NOT install into any workspace. Builder owns review + git.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -60,7 +60,7 @@
   {
     "id": "1192572634-landing-page-creation",
     "name": "landing-page-creation",
-    "description": "name: landing-page-creation",
+    "description": "",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -77,7 +77,7 @@
   {
     "id": "1192572634-seldonframe-agent-business",
     "name": "seldonframe-agent-business",
-    "description": "name: seldonframe-agent-business",
+    "description": "Use when a builder working in an IDE agent (Claude Code, Cursor, Codex) wants to build, test, deploy, sell, or get paid for an AI agent on SeldonFrame — e.g. \"build me a receptionist agent and sell it\", \"deploy my agent to a real phone number\", \"list my agent on the marketplace\", \"run my agent's evals\", \"withdraw my agent earnings\" — or when the SeldonFrame MCP (@seldonframe/mcp) is connected and the user asks what to do next.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -94,7 +94,7 @@
   {
     "id": "1192572634-deploy-prod",
     "name": "deploy-prod",
-    "description": "name: deploy-prod",
+    "description": "Deploy main to Vercel production the safe way (clean worktree, env baked in) and smoke it with Reelier at Level 0 — zero tokens. Use after any merge to main; Vercel git integration does NOT reliably auto-deploy main.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -111,7 +111,7 @@
   {
     "id": "1192572634-dream",
     "name": "dream",
-    "description": "name: dream",
+    "description": "Daily out-of-band reflection — mine the last 24h of SeldonChat vision_check failures, cluster them, and PROPOSE (never auto-apply) lessons / tool-desc / schema-gap fixes, with a measured pass-rate delta. Run once/day via a schedule, or manually to reflect now. The Telescope→self-improvement loop, scoped to what we can verify honestly.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -128,7 +128,7 @@
   {
     "id": "1192572634-extract-approach",
     "name": "extract-approach",
-    "description": "name: extract-approach",
+    "description": "The recorder — after every non-trivial solved problem, write ONE learnings note capturing the approach, the judgment calls, and the reusable rule, written for a weaker model reading cold. A solution without its learnings note is unfinished work.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -145,7 +145,7 @@
   {
     "id": "1192572634-generate-and-grade",
     "name": "generate-and-grade",
-    "description": "name: generate-and-grade",
+    "description": "Run the agent-generator regression net. Use after ANY change under packages/crm/src/lib/agents/generate/** (parse-intent, agent-bundle, bind-tools, tool-catalog) to catch generator breakages — misclassification, lost/wrong tool bindings, wrong channel, wrong skill template — before a human does.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -162,7 +162,7 @@
   {
     "id": "1192572634-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Write a session handoff that lets a fresh agent (or you after compaction) resume cold with zero re-discovery. Use when ending or pausing a work session, before a likely compaction, or when passing work to another agent/worktree. Captures STATE (what is true now) over INSTRUCTIONS (what to do) — state survives when plans change; step-lists rot.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -179,7 +179,7 @@
   {
     "id": "1192572634-information-gain",
     "name": "information-gain",
-    "description": "name: information-gain",
+    "description": "The non-commodity sourcing step for any SEO/content loop — find niche YouTube videos, pull their transcripts, and mine ORIGINAL founder stories / real numbers / failures into cited source briefs that exist nowhere else in writing. Google's helpful-content system ranks information gain; this is how a loop produces it instead of commodity AI text. Invoke as a sub-step from x-post-engine, content-loop, or youtube-engine (or standalone with a topic).",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -196,7 +196,7 @@
   {
     "id": "1192572634-ship-feature",
     "name": "ship-feature",
-    "description": "name: ship-feature",
+    "description": "Run the full SeldonFrame feature loop — brainstorm → spec → plan → subagent build → verify-build → merge → memory — stopping only at the two human gates (spec approval + merge). Invoke with a one-sentence feature description.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -213,7 +213,7 @@
   {
     "id": "1192572634-verify-build",
     "name": "verify-build",
-    "description": "name: verify-build",
+    "description": "SeldonFrame merge gate — run unit tests + tsc + check-use-server + migration-journal + regression-grep and return ONE pass/fail verdict. Invoke before merging any branch; nothing merges without a green verdict.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -230,7 +230,7 @@
   {
     "id": "1192572634-vision-verify",
     "name": "vision-verify",
-    "description": "name: vision-verify",
+    "description": "Visually verify a rendered web page against a goal + rubric — screenshot it (reliable off-box render, NOT the flaky Chrome-MCP), then grade the pixels with an INDEPENDENT vision pass. Use for any UI/visual change before calling it done, or to confirm a fix landed on a live/preview page. Catches what verify-build + code review can't SEE: contrast, overlap, broken images, layout shift, duplicated elements.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -247,7 +247,7 @@
   {
     "id": "1192572634-x-post-engine",
     "name": "x-post-engine",
-    "description": "name: x-post-engine",
+    "description": "Mine the current work session (or a named event) into 2-3 draft X posts using the 6 founder-content formats, keyword-first. Drafts only — Max makes the angle call and posts. Invoke at the end of a build session or with a topic.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",
@@ -264,7 +264,7 @@
   {
     "id": "1192572634-youtube-video-kit",
     "name": "youtube-video-kit",
-    "description": "name: youtube-video-kit",
+    "description": "Produce the complete publishing kit for one keyword-targeted YouTube video (script, thumbnail, title/description/chapters/pinned comment) from its matching SEO page, and wire the videoId back into the page after publish. Invoke with a /best or /tools slug, or a keyword.",
     "version": "1.0.0",
     "author": "seldonframe",
     "repository": "https://github.com/seldonframe/seldonframe",

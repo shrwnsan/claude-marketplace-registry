@@ -21,7 +21,7 @@
   {
     "id": "1109103275-aggregates",
     "name": "aggregates",
-    "description": "name: aggregates",
+    "description": "Règle 05 : Aggregates et Aggregate Roots. Use when defining a consistency boundary and its root entity, transaction scope, or invariants spanning multiple entities.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -38,7 +38,7 @@
   {
     "id": "1109103275-api-gateway",
     "name": "api-gateway",
-    "description": "name: api-gateway",
+    "description": "API Gateway patterns (Kong, Traefik, AWS API Gateway) — rate limiting, auth, routing, versioning. Use when implementing API gateway, reverse proxy, or API management.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -55,7 +55,7 @@
   {
     "id": "1109103275-architect",
     "name": "architect",
-    "description": "name: architect",
+    "description": "Phase d'architecture systématique AVANT le code (TDD). Use when starting a new feature that touches multiple files, designing a new module, or making non-trivial architectural choices.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -72,7 +72,7 @@
   {
     "id": "1109103275-architecture-clean-ddd",
     "name": "architecture-clean-ddd",
-    "description": "name: architecture-clean-ddd",
+    "description": "Architecture Clean + DDD + Hexagonal - Atoll Tourisme. Use when designing architecture or reviewing code structure.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -89,7 +89,7 @@
   {
     "id": "1109103275-architecture",
     "name": "architecture",
-    "description": "name: architecture",
+    "description": "Architecture React Native - Principes et Organisation. Use when designing architecture or reviewing code structure.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -106,7 +106,7 @@
   {
     "id": "1109103275-async",
     "name": "async",
-    "description": "name: async",
+    "description": "Architecture async-first avec messaging et queues (Symfony Messenger, Laravel Queue, Ecotone). Use when working with async processing, queues, workers, background jobs.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -123,7 +123,7 @@
   {
     "id": "1109103275-atomic-tasks",
     "name": "atomic-tasks",
-    "description": "name: atomic-tasks",
+    "description": "Pattern GSD (Get Shit Done) - découper en tâches atomiques avec contextes subagent frais pour combattre le context rot. Use when planning complex work or working past 50% context usage.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -140,7 +140,7 @@
   {
     "id": "1109103275-coding-standards",
     "name": "coding-standards",
-    "description": "name: coding-standards",
+    "description": "Standards de Code. Use when reviewing code style or formatting.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -157,7 +157,7 @@
   {
     "id": "1109103275-cqrs",
     "name": "cqrs",
-    "description": "name: cqrs",
+    "description": "CQRS - Command Query Responsibility Segregation. Use when implementing DDD patterns, separating read/write models, event sourcing, or building scalable architectures with heterogeneous performance requirements.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -174,7 +174,7 @@
   {
     "id": "1109103275-ddd-patterns",
     "name": "ddd-patterns",
-    "description": "name: ddd-patterns",
+    "description": "Patterns DDD (vue d'ensemble). Use when structuring a domain layer end-to-end — entities, value objects, aggregates, repositories, domain services — or choosing between them.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -191,7 +191,7 @@
   {
     "id": "1109103275-debug-methodical",
     "name": "debug-methodical",
-    "description": "name: debug-methodical",
+    "description": "Debugging méthodique en 4 phases (reproduce → isolate → fix → verify). Use when investigating a bug, regression, flaky test, or unexpected behavior.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -208,7 +208,7 @@
   {
     "id": "1109103275-design-md-convention",
     "name": "design-md-convention",
-    "description": "name: design-md-convention",
+    "description": "Convention DESIGN.md pour design systems AI-friendly. Use when setting up a new project UI, documenting design tokens, or generating UI consistent with a design system.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -225,7 +225,7 @@
   {
     "id": "1109103275-docker-hadolint",
     "name": "docker-hadolint",
-    "description": "name: docker-hadolint",
+    "description": "Docker & Hadolint validation (2026). Use when working with Docker, containers, or validating Dockerfiles.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -242,7 +242,7 @@
   {
     "id": "1109103275-doctrine-extensions",
     "name": "doctrine-extensions",
-    "description": "name: doctrine-extensions",
+    "description": "Doctrine Extensions (Gedmo). Use when working with doctrine extensions.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -259,7 +259,7 @@
   {
     "id": "1109103275-documentation",
     "name": "documentation",
-    "description": "name: documentation",
+    "description": "Documentation. Use when writing docs or reviewing documentation.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -276,7 +276,7 @@
   {
     "id": "1109103275-domain-events",
     "name": "domain-events",
-    "description": "name: domain-events",
+    "description": "Règle 06 : Domain Events. Use when a state change must notify other parts of the domain or bounded contexts (event sourcing, side effects, decoupling).",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -293,7 +293,7 @@
   {
     "id": "1109103275-dynamic-workflows",
     "name": "dynamic-workflows",
-    "description": "name: dynamic-workflows",
+    "description": "Orchestrate dozens-to-hundreds of subagents from a script Claude writes (Claude Code Dynamic Workflows, trigger `ultracode`). Use when a task exceeds a single agent's context or needs more than ~4 concurrent workers — large audits, migrations, multi-source research, fan-out reviews. Distinct from Agent Teams (synchronous, ≤4 workers) and ralph-run (sequential single-context loop).",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -310,7 +310,7 @@
   {
     "id": "1109103275-ecosystem-tools",
     "name": "ecosystem-tools",
-    "description": "name: ecosystem-tools",
+    "description": "Third-party Claude Code token/context/code-review tools. Use when choosing or recommending an external tool to reduce token usage, manage context, or review large codebases (caveman, code-review-graph, token-savior, context-mode...).",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -327,7 +327,7 @@
   {
     "id": "1109103275-edge-computing",
     "name": "edge-computing",
-    "description": "name: edge-computing",
+    "description": "Cloudflare Workers, Deno Deploy, Vercel Edge Functions, edge patterns (geo-routing, caching). Use when implementing edge compute, CDN logic, or global low-latency APIs.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -344,7 +344,7 @@
   {
     "id": "1109103275-event-driven",
     "name": "event-driven",
-    "description": "name: event-driven",
+    "description": "Event Sourcing, CQRS, Saga patterns, event bus (Kafka, RabbitMQ, AWS EventBridge). Use when implementing event-driven architecture, distributed transactions, or event sourcing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -361,7 +361,7 @@
   {
     "id": "1109103275-git-workflow",
     "name": "git-workflow",
-    "description": "name: git-workflow",
+    "description": "Git workflow and conventional commits. Use when working with git, branches, commits, pull requests, code review, or version control strategy.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -378,7 +378,7 @@
   {
     "id": "1109103275-graphql",
     "name": "graphql",
-    "description": "name: graphql",
+    "description": "GraphQL API design, Apollo Federation, schema stitching, resolvers, N+1 query problem. Use when implementing GraphQL API, federation, or optimizing queries.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -395,7 +395,7 @@
   {
     "id": "1109103275-i18n",
     "name": "i18n",
-    "description": "name: i18n",
+    "description": "Règle 09 : Internationalisation (i18n). Use when implementing internationalization.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -412,7 +412,7 @@
   {
     "id": "1109103275-kiss-dry-yagni",
     "name": "kiss-dry-yagni",
-    "description": "name: kiss-dry-yagni",
+    "description": "Principes KISS, DRY, YAGNI. Use when reviewing code quality or refactoring.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -429,7 +429,7 @@
   {
     "id": "1109103275-monorepo",
     "name": "monorepo",
-    "description": "name: monorepo",
+    "description": "Monorepo management (Nx, Turborepo, pnpm workspaces) — task orchestration, caching, code sharing. Use when setting up monorepo, optimizing builds, or managing multi-package projects.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -446,7 +446,7 @@
   {
     "id": "1109103275-multitenant",
     "name": "multitenant",
-    "description": "name: multitenant",
+    "description": "Architecture multitenant avec approche tiered (Shared/Dedicated Schema/DB), RBAC/ABAC, field-level encryption. Use when working with multitenant applications, tenant isolation, data segregation.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -463,7 +463,7 @@
   {
     "id": "1109103275-navigation",
     "name": "navigation",
-    "description": "name: navigation",
+    "description": "Navigation - Expo Router. Use when implementing navigation.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -480,7 +480,7 @@
   {
     "id": "1109103275-observability",
     "name": "observability",
-    "description": "name: observability",
+    "description": "OpenTelemetry, distributed tracing, structured logging, metrics (Prometheus, Grafana, Datadog). Use when implementing monitoring, tracing, or debugging production issues.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -497,7 +497,7 @@
   {
     "id": "1109103275-parallel-worktrees",
     "name": "parallel-worktrees",
-    "description": "name: parallel-worktrees",
+    "description": "Parallel git worktrees for concurrent Claude Code sessions. Use when working on multiple features or writer/reviewer workflows.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -514,7 +514,7 @@
   {
     "id": "1109103275-performance",
     "name": "performance",
-    "description": "name: performance",
+    "description": "Performance & Optimisation - Atoll Tourisme. Use when optimizing performance or profiling code.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -531,7 +531,7 @@
   {
     "id": "1109103275-quality-tools",
     "name": "quality-tools",
-    "description": "name: quality-tools",
+    "description": "Outils de qualité - Atoll Tourisme. Use when setting up quality tools or CI.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -548,7 +548,7 @@
   {
     "id": "1109103275-remotion",
     "name": "remotion",
-    "description": "name: remotion",
+    "description": "Best practices for Remotion - video creation in React. Use when creating videos, animations, compositions, sequences, or any Remotion project.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -565,7 +565,7 @@
   {
     "id": "1109103275-security-flutter",
     "name": "security-flutter",
-    "description": "name: security-flutter",
+    "description": "Sécurité Flutter. Use when reviewing security, implementing auth, or hardening code.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -582,7 +582,7 @@
   {
     "id": "1109103275-security-react",
     "name": "security-react",
-    "description": "name: security-react",
+    "description": "Sécurité React. Use when reviewing security, implementing auth, or hardening code.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -599,7 +599,7 @@
   {
     "id": "1109103275-security-reactnative",
     "name": "security-reactnative",
-    "description": "name: security-reactnative",
+    "description": "Security - React Native 0.88 Best Practices. Use when reviewing security, implementing auth, or hardening code.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -616,7 +616,7 @@
   {
     "id": "1109103275-security-symfony",
     "name": "security-symfony",
-    "description": "name: security-symfony",
+    "description": "Sécurité & RGPD - Atoll Tourisme. Use when reviewing security, implementing auth, or hardening code.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -633,7 +633,7 @@
   {
     "id": "1109103275-security",
     "name": "security",
-    "description": "name: security",
+    "description": "Security guidelines and OWASP Top 10. Use when reviewing security, implementing authentication or authorization, hardening code, or discussing vulnerabilities.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -650,7 +650,7 @@
   {
     "id": "1109103275-socratic-brainstorm",
     "name": "socratic-brainstorm",
-    "description": "name: socratic-brainstorm",
+    "description": "Brainstorming socratique AVANT de coder - clarifier le problème par questions ciblées plutôt que sauter à la solution. Use when requirements are ambiguous or before starting a non-trivial feature.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -667,7 +667,7 @@
   {
     "id": "1109103275-solid-principles",
     "name": "solid-principles",
-    "description": "name: solid-principles",
+    "description": "SOLID principles for object-oriented design. Use when reviewing code quality, refactoring, designing classes or interfaces, or discussing architecture patterns.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -684,7 +684,7 @@
   {
     "id": "1109103275-state-management",
     "name": "state-management",
-    "description": "name: state-management",
+    "description": "State Management - React Query, Zustand, MMKV. Use when managing application state.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -701,7 +701,7 @@
   {
     "id": "1109103275-sub-agents-patterns",
     "name": "sub-agents-patterns",
-    "description": "name: sub-agents-patterns",
+    "description": "",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -718,7 +718,7 @@
   {
     "id": "1109103275-testing-flutter",
     "name": "testing-flutter",
-    "description": "name: testing-flutter",
+    "description": "Testing Flutter 3.50 / BLoC v9 / Riverpod 3 - Stratégie Complète. Use when writing tests, reviewing test coverage, or setting up testing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -735,7 +735,7 @@
   {
     "id": "1109103275-testing-python",
     "name": "testing-python",
-    "description": "name: testing-python",
+    "description": "Stratégie de Tests Python 3.14+. Use when writing tests, reviewing test coverage, or setting up testing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -752,7 +752,7 @@
   {
     "id": "1109103275-testing-react",
     "name": "testing-react",
-    "description": "name: testing-react",
+    "description": "Stratégie de Tests React 19.3 + Compiler 1.0. Use when writing tests, reviewing test coverage, or setting up testing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -769,7 +769,7 @@
   {
     "id": "1109103275-testing-reactnative",
     "name": "testing-reactnative",
-    "description": "name: testing-reactnative",
+    "description": "Testing React Native 0.88+. Use when writing tests, reviewing test coverage, or setting up testing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -786,7 +786,7 @@
   {
     "id": "1109103275-testing-symfony",
     "name": "testing-symfony",
-    "description": "name: testing-symfony",
+    "description": "Stratégie de Tests Symfony 8.2 / PHP 8.5. Use when writing tests, reviewing test coverage, or setting up testing.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -803,7 +803,7 @@
   {
     "id": "1109103275-testing",
     "name": "testing",
-    "description": "name: testing",
+    "description": "TDD/BDD testing principles. Use when writing tests, reviewing test coverage, setting up testing, or discussing test strategy and test architecture.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -820,7 +820,7 @@
   {
     "id": "1109103275-tooling",
     "name": "tooling",
-    "description": "name: tooling",
+    "description": "Tooling React Native - Expo & EAS. Use when configuring the React Native build/dev toolchain (Expo, EAS Build, Metro, native dependencies).",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -837,7 +837,7 @@
   {
     "id": "1109103275-value-objects",
     "name": "value-objects",
-    "description": "name: value-objects",
+    "description": "Règle 04 : Value Objects. Use when modeling an immutable domain concept validated at construction (Money, Email, DateRange) to replace primitive obsession.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -854,7 +854,7 @@
   {
     "id": "1109103275-wasm",
     "name": "wasm",
-    "description": "name: wasm",
+    "description": "WebAssembly (WASM) integration, WASI, component model, Rust/Go to WASM compilation. Use when implementing WASM modules, browser/edge compute, or polyglot runtime.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
@@ -871,7 +871,7 @@
   {
     "id": "1109103275-workflow-analysis",
     "name": "workflow-analysis",
-    "description": "name: workflow-analysis",
+    "description": "Analyse obligatoire en 4 étapes (comprendre, analyser, documenter, valider) avant toute modification de code, puis implémentation TDD. Use when starting a feature, bugfix or refactoring, or before touching existing code with unclear impact.",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
     "repository": "https://github.com/TheBeardedBearSAS/claude-craft",

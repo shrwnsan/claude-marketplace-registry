@@ -2,7 +2,7 @@
   {
     "id": "1292039354-craft-prompt",
     "name": "craft-prompt",
-    "description": "name: craft-prompt",
+    "description": "Advanced surface, separate from Foreman's core roadmap job: builds or refines a self-contained prompt for a fresh session, in Foreman's template, for work with no roadmap entry behind it. Use on an explicit prompt-crafting request.",
     "version": "1.0.0",
     "author": "V-Songbird",
     "repository": "https://github.com/V-Songbird/foreman",
@@ -19,7 +19,7 @@
   {
     "id": "1292039354-foreman",
     "name": "foreman",
-    "description": "name: foreman",
+    "description": "The one entrance to Foreman, which keeps a project's plan and task history. Routes a plain-language request to add work, show status, correct work, check the roadmap, pick work, or reconcile and pick. Use for Foreman or roadmap requests, not ordinary implementation work.",
     "version": "1.0.0",
     "author": "V-Songbird",
     "repository": "https://github.com/V-Songbird/foreman",
@@ -36,7 +36,7 @@
   {
     "id": "1292039354-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Bootstraps a project's ROADMAP.jsonl and .foreman/config.json from the user's goals and the repository, or appends to an existing roadmap. Use for Foreman setup or an explicitly requested reinitialization; existing history and settings are preserved unless replacement was authorized.",
     "version": "1.0.0",
     "author": "V-Songbird",
     "repository": "https://github.com/V-Songbird/foreman",
@@ -53,7 +53,7 @@
   {
     "id": "1292039354-roadmap",
     "name": "roadmap",
-    "description": "name: roadmap",
+    "description": "Picks the next task from a project's ROADMAP.jsonl and crafts its handoff prompt, or adds, corrects, accepts, resumes, defers, archives or restores entries, reviews status, and checks the file's health. Use when the user asks what to work on next, wants to add or fix an entry, or wants roadmap status. Not for first-time setup (init), checking entries against the code (survey), or a prompt with no roadmap entry (craft-prompt).",
     "version": "1.0.0",
     "author": "V-Songbird",
     "repository": "https://github.com/V-Songbird/foreman",
@@ -70,7 +70,7 @@
   {
     "id": "1292039354-survey",
     "name": "survey",
-    "description": "name: survey",
+    "description": "Advanced surface, normally reached through the `foreman` entrance's Reconcile and pick mode. Checks near-term roadmap entries against the code, proposes evidence-backed repairs, and saves only the approved ones to ROADMAP.jsonl. It costs more than a plain pick, so a fast pick or old roadmap alone does not trigger it.",
     "version": "1.0.0",
     "author": "V-Songbird",
     "repository": "https://github.com/V-Songbird/foreman",

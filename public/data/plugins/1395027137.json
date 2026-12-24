@@ -21,7 +21,7 @@
   {
     "id": "1395027137-git-analyze",
     "name": "git-analyze",
-    "description": "name: git-analyze",
+    "description": "深入分析指定分支或 worktree，评估 merge / rebase / cherry-pick / delete 是否安全",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -38,7 +38,7 @@
   {
     "id": "1395027137-git-cleanup",
     "name": "git-cleanup",
-    "description": "name: git-cleanup",
+    "description": "调查可安全清理的 branch / worktree；默认仅预览，--apply 才执行",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -55,7 +55,7 @@
   {
     "id": "1395027137-git-converge",
     "name": "git-converge",
-    "description": "name: git-converge",
+    "description": "把所有本地分支的领先内容合并进指定分支，只保留 main 和该分支；默认仅预览，--apply 才执行",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -72,7 +72,7 @@
   {
     "id": "1395027137-git-integrate",
     "name": "git-integrate",
-    "description": "name: git-integrate",
+    "description": "安全集成指定 Agent Lane 或分支（先过 review / dependency / freshness 门禁）",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -89,7 +89,7 @@
   {
     "id": "1395027137-git-orchestrator",
     "name": "git-orchestrator",
-    "description": "name: git-orchestrator",
+    "description": "",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -106,7 +106,7 @@
   {
     "id": "1395027137-git-recommend",
     "name": "git-recommend",
-    "description": "name: git-recommend",
+    "description": "基于当前仓库真实状态给出下一步 Git / 多 Agent 编排建议",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -123,7 +123,7 @@
   {
     "id": "1395027137-git-recon",
     "name": "git-recon",
-    "description": "name: git-recon",
+    "description": "调查当前 Git 仓库整体状态（branch / worktree / HEAD / ahead-behind / dirty / 风险）",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -140,7 +140,7 @@
   {
     "id": "1395027137-git-sweep",
     "name": "git-sweep",
-    "description": "name: git-sweep",
+    "description": "先执行 GitConverge 把所有本地分支收敛进指定分支，再一并清除远端已合并分支；默认仅预览，--apply 才执行",
     "version": "1.0.0",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",

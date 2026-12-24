@@ -286,7 +286,7 @@
   {
     "id": "1160323352-activator-cli",
     "name": "activator-cli",
-    "description": "name: activator-cli",
+    "description": "Creates and inspects Fabric Activator (Reflex) alerts: rules, data sources, conditions, Teams or email actions, decoding ReflexEntities definitions, and activation history of when rules fired. Choose it whenever someone wants to be told, or something done, when values cross a threshold. The pipeline delivering those values is eventstream-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -303,7 +303,7 @@
   {
     "id": "1160323352-azmon-mirroredcatalogs-operations-cli",
     "name": "azmon-mirroredcatalogs-operations-cli",
-    "description": "name: azmon-mirroredcatalogs-operations-cli",
+    "description": "Brings Azure Monitor, Application Insights, and Log Analytics telemetry into Fabric as Eventhouse external delta tables and correlates it with business data. Use to onboard observability data, judge whether latency or availability affected revenue, or build a Real-Time dashboard and Operations Agent over it.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -320,7 +320,7 @@
   {
     "id": "1160323352-context-authoring-cli",
     "name": "context-authoring-cli",
-    "description": "name: context-authoring-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -337,7 +337,7 @@
   {
     "id": "1160323352-databasehub-cli",
     "name": "databasehub-cli",
-    "description": "name: databasehub-cli",
+    "description": "Analyzes Database Hub data estate inventory, health, performance, and database security posture. Use for estate counts; SQL/PostgreSQL CPU, storage, memory; Cosmos DB availability/RU; authentication/auditing/CMK warnings; Fabric SQL inventory. Fabric SQL tuning routes to sqldb-cli; Warehouse/Lakehouse/Mirrored Database SQL to sqldw-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -354,7 +354,7 @@
   {
     "id": "1160323352-databricks-migration",
     "name": "databricks-migration",
-    "description": "name: databricks-migration",
+    "description": "Ports Databricks notebooks and jobs to Fabric: dbutils to notebookutils, secret scopes to Key Vault, DBFS to OneLake, Unity Catalog to schema-enabled Lakehouses, Jobs/Delta Live Tables to Spark Job Definitions and Pipelines, Photon to Native Execution Engine. Use to convert Databricks code; non-migration Fabric notebook code belongs to spark-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -371,7 +371,7 @@
   {
     "id": "1160323352-dataflows-cli",
     "name": "dataflows-cli",
-    "description": "name: dataflows-cli",
+    "description": "Manages Fabric Dataflow Gen2 and Power Query M: create, getDefinition/updateDefinition, connections, destinations, executeQuery, refresh history, and Gen1 saveAsNativeArtifact upgrades. Use pipeline-migration for pipeline JSON.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -388,7 +388,7 @@
   {
     "id": "1160323352-deployment-pipelines-authoring-cli",
     "name": "deployment-pipelines-authoring-cli",
-    "description": "name: deployment-pipelines-authoring-cli",
+    "description": "Manages Fabric deployment pipelines for ALM promotion across dev, test, and prod stages, including stage creation, workspace assignment, selective forward or backward deploys, operation polling, stage role assignments, and the pipeline and workspace permissions each action requires. For Git sync use git-integration-operations-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -405,7 +405,7 @@
   {
     "id": "1160323352-e2e-fabric-cost-estimation",
     "name": "e2e-fabric-cost-estimation",
-    "description": "name: e2e-fabric-cost-estimation",
+    "description": "Estimates Fabric capacity cost before a migration by profiling Spark, SQL, Power BI, and Real-Time workloads, then recommending SKU size and comparing Reserved, Pay-As-You-Go, and Autoscale billing. Use only for capacity sizing and pricing questions, not for general migration or connectivity work.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -422,7 +422,7 @@
   {
     "id": "1160323352-e2e-medallion-architecture",
     "name": "e2e-medallion-architecture",
-    "description": "name: e2e-medallion-architecture",
+    "description": "Plans and builds end-to-end Fabric medallion (Bronze, Silver, Gold) platforms: ingestion to analytics, PySpark/Delta layers, pipeline orchestration, per-layer Spark tuning, Materialized Lake View vs notebook for Silver/Gold, Direct Lake handoff. Use for layered architecture design. Questions over existing Power BI reports go to fabriciq.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -439,7 +439,7 @@
   {
     "id": "1160323352-eventhouse-cli",
     "name": "eventhouse-cli",
-    "description": "name: eventhouse-cli",
+    "description": "Manages Fabric Eventhouse and KQL databases: tables, functions, policies, materialized views, ingestion, OneLake shortcuts, and read-only KQL. Use eventstream-cli for Eventstreams and eventschemaset-cli for Event Schema Sets.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -456,7 +456,7 @@
   {
     "id": "1160323352-eventschemaset-cli",
     "name": "eventschemaset-cli",
-    "description": "name: eventschemaset-cli",
+    "description": "Manages Fabric Event Schema Sets: create, rename, update, delete, list, inspect properties, and decode event type and payload schema definitions. Use eventstream-cli for ingestion pipelines, not schema registries.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -473,7 +473,7 @@
   {
     "id": "1160323352-eventstream-cli",
     "name": "eventstream-cli",
-    "description": "name: eventstream-cli",
+    "description": "Manages Fabric Eventstream sources, operators, destinations, routing, retention, throughput, and connections. Use for creating or inspecting Eventstreams. The Eventhouse where data lands is owned by eventhouse-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -490,7 +490,7 @@
   {
     "id": "1160323352-fabric-map-cli",
     "name": "fabric-map-cli",
-    "description": "name: fabric-map-cli",
+    "description": "Manage Fabric Map items: create, style, inspect or delete. Add or remove map data from Lakehouse, KQL or Fabric connections. Suggest a Fabric Map for spatial data such as locations or boundaries.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -507,7 +507,7 @@
   {
     "id": "1160323352-fabric-policies-cli",
     "name": "fabric-policies-cli",
-    "description": "name: fabric-policies-cli",
+    "description": "Author, review and manage Microsoft Fabric governance policies, rules and PolicySet items. Invoke before clarifying underspecified lockdown requests or missing intent, identities or scope. Discover the latest policy contracts and roles, map scenarios to rules, and execute one approved API lifecycle. Not catalog audits or KQL policies.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -524,7 +524,7 @@
   {
     "id": "1160323352-fabriciq",
     "name": "fabriciq",
-    "description": "name: fabriciq",
+    "description": "Answers natural-language business questions over existing Power BI reports and semantic models via FabricIQ MCP: discovers artifacts, resolves entities, writes its own DAX, and answers in plain language. Use for any data question, even one asking to query the model directly. For user-supplied DAX or measures to save, use semantic-model-authoring.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -541,7 +541,7 @@
   {
     "id": "1160323352-git-integration-operations-cli",
     "name": "git-integration-operations-cli",
-    "description": "name: git-integration-operations-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -558,7 +558,7 @@
   {
     "id": "1160323352-hdinsight-migration",
     "name": "hdinsight-migration",
-    "description": "name: hdinsight-migration",
+    "description": "Ports HDInsight Spark and Hive workloads to Fabric, converting HiveContext and SparkContext to SparkSession, WASB and ABFS paths to OneLake shortcuts, Hive DDL to Delta tables in a Lakehouse, and Oozie coordinators and actions to pipeline activities and triggers. Use when the source workload is HDInsight.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -575,7 +575,7 @@
   {
     "id": "1160323352-onelake-catalog-cli",
     "name": "onelake-catalog-cli",
-    "description": "name: onelake-catalog-cli",
+    "description": "Governs and curates Fabric OneLake catalog via Admin, Core and Power BI APIs: tenant or data-owner governance audits and guarded remediation of domains, workspace assignment, capacity, labels, tags, certification, refresh and item identity; owner curation of item names, tags and descriptions and of table/column descriptions. Item discovery belongs to search-consumption-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -592,7 +592,7 @@
   {
     "id": "1160323352-ontology-cli",
     "name": "ontology-cli",
-    "description": "name: ontology-cli",
+    "description": "Manages Fabric Ontologies: author V1 items, resolve Ontology GUIDs via paged Catalog Search, or query V2 via ask_ontology. No V2 writes or V1 queries. Power BI data questions use fabriciq, reports powerbi-report-cli, DAX semantic-model-authoring.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -609,7 +609,7 @@
   {
     "id": "1160323352-pipeline-migration",
     "name": "pipeline-migration",
-    "description": "name: pipeline-migration",
+    "description": "Migrates Synapse Data Factory pipelines to Fabric Data Factory, turning linked services into Fabric connections, inlining datasets into activities, converting global parameters to Variable Libraries, and mapping SynapseNotebook to TridentNotebook. Use for pipeline JSON. For Synapse Spark notebook code use synapse-migration.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -626,7 +626,7 @@
   {
     "id": "1160323352-plan-cli",
     "name": "plan-cli",
-    "description": "name: plan-cli",
+    "description": "Creates, renames and deletes Microsoft Fabric Plan items. Reads and validates saved Microsoft Fabric Plan definitions. Summarizes or narrates Plan visuals from supplied values or a host visual-read tool, as prose or raw JSON. Load before calling any Plan visual-read tool, even for partial or failed reads. Never writes a narrative back. For Power BI report or semantic-model data use fabriciq; for report visuals use powerbi-report-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -643,7 +643,7 @@
   {
     "id": "1160323352-powerbi-report-cli",
     "name": "powerbi-report-cli",
-    "description": "name: powerbi-report-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -660,7 +660,7 @@
   {
     "id": "1160323352-project-osmos",
     "name": "project-osmos",
-    "description": "name: project-osmos",
+    "description": "Orchestrates Project Osmos Fabric/OneLake outcomes as one task, with medallion builds and task-splitting advice: status, messages, cancel, Resume, delete, offline request plans. Select for explicit Osmos requests and every saved-task control turn, even bare Resume. Completed Resume requires /run after checks. Not local agents or non-Osmos design.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -677,7 +677,7 @@
   {
     "id": "1160323352-search-consumption-cli",
     "name": "search-consumption-cli",
-    "description": "name: search-consumption-cli",
+    "description": "Finds Fabric items in any workspace with the Catalog Search API when the workspace is unknown: locate an item by display name, inventory one item type tenant-wide, return workspace and item IDs. Dataflow Gen1/Gen2 unsupported. Use only to locate items; then query them with the owning skill such as sqldw-cli, spark-cli, eventhouse-cli or fabriciq.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -694,7 +694,7 @@
   {
     "id": "1160323352-semantic-model-authoring",
     "name": "semantic-model-authoring",
-    "description": "name: semantic-model-authoring",
+    "description": "Creates, inspects, modifies Power BI semantic models in Fabric, Desktop or PBIP/TMDL: DAX, metadata, AI readiness, best-practice reviews, connections, refresh, permissions, deployment. Load before any semantic-model operation, even read-only. Report authoring and PBIP reload/preview belong to powerbi-report-cli; business-data questions to fabriciq.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -711,7 +711,7 @@
   {
     "id": "1160323352-spark-cli",
     "name": "spark-cli",
-    "description": "name: spark-cli",
+    "description": "Manages Fabric Spark notebooks (PySpark, %%configure, %%sql, notebookutils, pandas/PySpark AI Functions), runs, Livy/OOM and pipeline triage, and Materialized Lake Views (CREATE MATERIALIZED LAKE VIEW). Use eventhouse-cli for KQL materialized views.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -728,7 +728,7 @@
   {
     "id": "1160323352-sqldb-cli",
     "name": "sqldb-cli",
-    "description": "name: sqldb-cli",
+    "description": "Explains and operates Fabric SQL databases (OLTP): T-SQL/sqlcmd, AI_GENERATE_CHUNKS, AI_GENERATE_EMBEDDINGS, temporal/vector queries, dacpac, and Query Store/blocking. For Warehouse, Lakehouse SQL endpoints, or mirrored databases use sqldw-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -745,7 +745,7 @@
   {
     "id": "1160323352-sqldw-cli",
     "name": "sqldw-cli",
-    "description": "name: sqldw-cli",
+    "description": "Manages Fabric Warehouse, Lakehouse SQL endpoints, and Mirrored Databases: DDL/DML, COPY INTO, AI Functions, read-only T-SQL, custom SQL pools, Lakehouse table health, Query Insights on failed/canceled queries, Capacity Metrics CU-spike correlation. Synapse migration target SQL belongs to synapse-migration; Fabric SQL database belongs to sqldb-cli.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -762,7 +762,7 @@
   {
     "id": "1160323352-synapse-migration",
     "name": "synapse-migration",
-    "description": "name: synapse-migration",
+    "description": "Converts Synapse workspaces to Fabric: Spark items, Lake Databases, Linked Services, and Dedicated SQL Pool to Lakehouse or Warehouse (schema/procedures). During Pool-to-Lakehouse migration only, can migrate approved dependent procedure callers after notebook readiness. Excludes standalone pipelines and Warehouse administration.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",
@@ -779,7 +779,7 @@
   {
     "id": "1160323352-variable-library-cli",
     "name": "variable-library-cli",
-    "description": "name: variable-library-cli",
+    "description": "Manages Fabric Variable Library items: definitions, libraryVariables and valueSets overrides; which consumers can reference a variable and with what syntax (pipelines, notebooks via notebookutils variableLibrary, Dataflow Gen2, Copy Jobs, shortcuts, UDFs, Plan items); active value sets per workspace or deployment stage; Git serialization for CI/CD.",
     "version": "1.0.0",
     "author": "microsoft",
     "repository": "https://github.com/microsoft/skills-for-fabric",

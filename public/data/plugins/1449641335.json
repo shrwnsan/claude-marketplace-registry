@@ -21,7 +21,7 @@
   {
     "id": "1449641335-trading-backtest",
     "name": "trading-backtest",
-    "description": "name: trading-backtest",
+    "description": "Backtest and walk-forward test trading strategies honestly with fees, slippage, funding and leverage, then apply the promotion gate. Use when the user says \"backtest this\", \"run the tournament\", \"which strategy is best\", \"is this profitable\", \"test my strategy\", or \"what are the odds\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -38,7 +38,7 @@
   {
     "id": "1449641335-trading-desk",
     "name": "trading-desk",
-    "description": "name: trading-desk",
+    "description": "Start here for the Ultimate Claude Trading Skill. Explains the whole desk (backtest, forward test, paper, live with guardrails, self-learning, phone dashboard), checks the setup and routes to the right skill. Use when the user says \"set up the trading desk\", \"how does this work\", \"what's the status of my strategies\", \"trading bot\", or \"where do I start\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -55,7 +55,7 @@
   {
     "id": "1449641335-trading-go-live",
     "name": "trading-go-live",
-    "description": "name: trading-go-live",
+    "description": "The checklist for moving a strategy from paper to real money on Coinbase US perp-style futures, with the read-only connection check. Use when the user says \"go live\", \"trade real money\", \"connect my Coinbase\", \"automate it for real\", or \"scale up\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -72,7 +72,7 @@
   {
     "id": "1449641335-trading-learn",
     "name": "trading-learn",
-    "description": "name: trading-learn",
+    "description": "The self-learning loop. Analyze the trade journal and out-of-sample trades by context (hour, weekday, volatility, trend, volume, signal age), propose filters, and test each proposal on unseen data before it can be used. Use when the user says \"learn from the trades\", \"what's not working\", \"improve the strategy\", \"self-improve\", or on a weekly schedule.",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -89,7 +89,7 @@
   {
     "id": "1449641335-trading-paper-desk",
     "name": "trading-paper-desk",
-    "description": "name: trading-paper-desk",
+    "description": "Run the forward-test and paper-trading desk on the user's PC and connect the phone dashboard over Tailscale. Use when the user says \"start paper trading\", \"run the bot\", \"keep it running\", \"connect my phone\", \"the app shows demo data\", or \"set it up on my old PC\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -106,7 +106,7 @@
   {
     "id": "1449641335-trading-risk-rules",
     "name": "trading-risk-rules",
-    "description": "name: trading-risk-rules",
+    "description": "Read and change the desk's risk rules and use the kill switch. Explains what each guardrail does and which ones can never be switched off. Use when the user says \"change my max loss\", \"set a daily limit\", \"more leverage\", \"stop everything\", \"kill switch\", or \"what are my rules\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -123,7 +123,7 @@
   {
     "id": "1449641335-trading-rotation",
     "name": "trading-rotation",
-    "description": "name: trading-rotation",
+    "description": "The weekly paper shake-up and the study loop. Every day the paper accounts are studied (where each one makes and loses money, and improved versions of the winners). Every week losing accounts are retired and three new strategies, picked by testing candidates on recent data plus what earlier paper accounts taught, start as fresh paper accounts. Use when the user says \"knock out the worst strategies\", \"replace the losers\", \"rotate strategies\", \"shake up the accounts\", \"which strategies got cut\", \"what did it learn this week\", \"why is this strategy winning\", \"improve the winners\", \"add these strategies\", or asks why an account disappeared.",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -140,7 +140,7 @@
   {
     "id": "1449641335-trading-strategy-lab",
     "name": "trading-strategy-lab",
-    "description": "name: trading-strategy-lab",
+    "description": "Add or change a trading strategy in tradedesk, including porting a TradingView indicator, without look-ahead bias. Use when the user says \"add my strategy\", \"I use this TradingView indicator\", \"code this setup\", \"change the stop\", or \"try a new idea\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",
@@ -157,7 +157,7 @@
   {
     "id": "1449641335-trading-venues",
     "name": "trading-venues",
-    "description": "name: trading-venues",
+    "description": "Which exchanges a US trader can automate perpetual futures on, with verified API features and leverage limits. Use when the user asks \"which exchange\", \"can I use BloFin / Hyperliquid\", \"how much leverage can I get\", \"does it have an API\", or \"add another exchange\".",
     "version": "1.0.0",
     "author": "F0rger123",
     "repository": "https://github.com/F0rger123/ultimate-claude-trading-skill",

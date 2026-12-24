@@ -21,7 +21,7 @@
   {
     "id": "1152667254-pulseline-troubleshoot",
     "name": "pulseline-troubleshoot",
-    "description": "name: pulseline-troubleshoot",
+    "description": "Diagnose and fix cc-pulseline statusline issues. Use when the user mentions their statusline is blank, broken, not updating, showing wrong data, or displaying rendering problems. Also use when users report missing segments, broken icons, or color issues.",
     "version": "1.0.0",
     "author": "GregoryHo",
     "repository": "https://github.com/GregoryHo/cc-pulseline",
@@ -38,7 +38,7 @@
   {
     "id": "1152667254-preview-layouts",
     "name": "preview-layouts",
-    "description": "name: preview-layouts",
+    "description": "",
     "version": "1.0.0",
     "author": "GregoryHo",
     "repository": "https://github.com/GregoryHo/cc-pulseline",
@@ -55,7 +55,7 @@
   {
     "id": "1152667254-preview-theme",
     "name": "preview-theme",
-    "description": "name: preview-theme",
+    "description": "",
     "version": "1.0.0",
     "author": "GregoryHo",
     "repository": "https://github.com/GregoryHo/cc-pulseline",
@@ -72,7 +72,7 @@
   {
     "id": "1152667254-release-bump",
     "name": "release-bump",
-    "description": "name: release-bump",
+    "description": "Use this skill when the user wants to bump the cc-pulseline crate version — triggers on \"bump version\", \"release X.Y.Z\", \"prepare release\", \"ship 1.X\", \"tag a release\", or any phrasing that signals a version is about to be cut. Always invoke this skill before touching Cargo.toml or CHANGELOG.md, even if the user names a specific file directly. Do NOT use for npm-package version bumps in `npm/*/package.json` (CI-driven `0.0.0` placeholders) or unrelated dependency upgrades.",
     "version": "1.0.0",
     "author": "GregoryHo",
     "repository": "https://github.com/GregoryHo/cc-pulseline",
@@ -89,7 +89,7 @@
   {
     "id": "1152667254-release-ship",
     "name": "release-ship",
-    "description": "name: release-ship",
+    "description": "Use this skill to LAND a cc-pulseline release that is already prepared — triggers on \"merge and tag\", \"ship it\", \"cut the release\", \"push the tag\", \"publish 1.X\", \"merge the release PR\", or any phrasing that moves a prepared version onto main and out to npm/crates.io. This is the counterpart to release-bump, which prepares the version and deliberately stops before shipping. Do NOT use to decide or write a version — that is release-bump. Pushing the tag is irreversible and publishes publicly, so the user must say go.",
     "version": "1.0.0",
     "author": "GregoryHo",
     "repository": "https://github.com/GregoryHo/cc-pulseline",

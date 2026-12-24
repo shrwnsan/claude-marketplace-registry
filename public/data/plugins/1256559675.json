@@ -24,7 +24,7 @@
   {
     "id": "1256559675-release-caret",
     "name": "release-caret",
-    "description": "name: release-caret",
+    "description": "Cut a caret release. Computes the next version with the deterministic release script, confirms it once, composes the GitHub Release notes, then drives the flow end-to-end — phase 1 opens a PR with the version bump, merges it, then phase 2 tags main, drafts the GitHub Release, and waits while CI stages the npm version; once the operator approves it with npm 2FA and npm serves it, the Release is published. Triggers on \"/release-caret\", \"release caret\", \"cut a caret release\", \"ship a caret version\".",
     "version": "1.0.0",
     "author": "macintacos",
     "repository": "https://github.com/macintacos/caret",
@@ -41,7 +41,7 @@
   {
     "id": "1256559675-run-caret",
     "name": "run-caret",
-    "description": "name: run-caret",
+    "description": "Launch a local caret dev instance and open its review UI in the browser. Starts `mise run dev` in the background, waits until Vite reports the dev UI is ready, resolves the dev URL (the Vite dev origin on localhost — not the installed build's caret.localhost:42718 vanity origin), opens the browser, and leaves dev running. Triggers on \"/run-caret\", \"run caret\", \"launch caret\", \"open the caret UI\", \"boot caret dev\", \"start a caret dev instance\".",
     "version": "1.0.0",
     "author": "macintacos",
     "repository": "https://github.com/macintacos/caret",

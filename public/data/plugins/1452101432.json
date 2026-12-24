@@ -21,7 +21,7 @@
   {
     "id": "1452101432-magicpod-appium-migration",
     "name": "magicpod-appium-migration",
-    "description": "name: magicpod-appium-migration",
+    "description": "Converts Appium test code (Python / Java / WebdriverIO) into MagicPod test cases with the MagicPod MCP Server, for both mobile app tests and mobile web tests. It reads the code, shows a conversion plan with the points that need your decision, and after you approve, creates the steps in MagicPod and runs them to check. Use when asked, for example, \"convert my Appium tests to MagicPod\", \"migrate these Appium tests to MagicPod\", or \"recreate these Appium tests in MagicPod\". / Appium のテストコード（Python / Java / WebdriverIO）を、MagicPod MCP Server を使って MagicPod のテストケースに変換する。スマホアプリとモバイルWeb（スマホのブラウザで開くサイト）のテストに対応する。コードを読んで変換計画と確認したい点を示し、承認を得てから MagicPod でステップを作り、実行して確かめる。「Appium のテストを MagicPod に変換して」「この Appium テストを MagicPod に移行して」「Appium のテストを MagicPod で作り直して」などで使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1452101432-magicpod-batch-run-excel",
     "name": "magicpod-batch-run-excel",
-    "description": "name: magicpod-batch-run-excel",
+    "description": "Puts the results of a MagicPod batch run into one Excel file and PDF, with a list of all test cases and, for each test case, the result, the steps as run, screenshots, and failures. It gets the data from the MagicPod MCP Server (steps come from the run log, so they match what was run even if the test case changed later), or reads the test report PDFs exported from the MagicPod screen (Enterprise plan, needs Python 3). Japanese or English. Mac only. An auto mode reports new batch runs once a day. Use when asked, for example, \"export this batch run to Excel\", \"turn these test report PDFs into Excel\", or \"make a report of our batch runs every day\". / MagicPod の一括実行の結果を、1つの Excel と PDF にまとめる（全テストケースの一覧と、テストケースごとの結果・実行したときの手順・画面キャプチャ・失敗の内容）。データは MagicPod MCP サーバーから取る（手順はテスト実行ログから作るため、実行後にテストケースを編集しても実行したときの手順が残る）か、MagicPod の画面から出力したテストレポートの PDF（エンタープライズプラン。Python 3 が必要）を読む。日本語・英語を選べる。Mac 専用。新しく終わった一括実行を毎日1回レポートにする「自動モード」もある。「一括実行の結果を Excel にして」「テストレポートの PDF を Excel にして」「一括実行の結果を毎日レポートにして」などで使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1452101432-magicpod-failure-investigation",
     "name": "magicpod-failure-investigation",
-    "description": "name: magicpod-failure-investigation",
+    "description": "Investigates why tests failed in a MagicPod batch run and classifies each failure as an app bug, a spec change (test needs updating), Flaky, or an environment issue, with evidence from results, logs, screenshots, and run history. If GitHub is available, it also checks commits and pull requests merged just before the failure. It is read only and does not fix or rerun test cases. Use when asked, for example, \"why did this batch run fail?\", \"analyze the failures in this batch-run URL\", \"is this an app bug or a test problem?\", or \"which commit broke the test?\", or when a MagicPod batch run URL is shared. / MagicPodの一括実行で失敗したテストの原因を調べ、「アプリの不具合」「仕様変更（テストの更新が必要）」「Flaky」「環境」などに分類して報告する。実行結果・ログ・スクリーンショット・実行履歴に加え、GitHubが読めれば失敗の直前に入ったコミットやPRも調べて根拠にする。読み取り専用で、テストケースの修正や再実行はしない。「一括実行が失敗した原因を調べて」「このbatch-runのURLの失敗を分析して」「昨夜の定期実行で落ちたテストは何が原因？」「テストが落ちたのはアプリのバグ？テストの問題？」「どのコミットのせいで失敗した？」のような依頼や、MagicPodの一括実行URL（app.magicpod.com/.../batch-run/N/）が貼られて失敗の理由を知りたそうなときは、必ずこのスキルを使うこと。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1452101432-magicpod-flaky-test-fix",
     "name": "magicpod-flaky-test-fix",
-    "description": "name: magicpod-flaky-test-fix",
+    "description": "Finds Flaky tests (tests that sometimes pass and sometimes fail) in MagicPod run history (scheduled and batch runs), identifies the cause (waiting for display, dates or test data, test order, etc.), and suggests fixes. Only if the user agrees, it fixes the test cases in a MagicPod branch and reruns them to check they are stable. Use when asked, for example, \"find Flaky tests\", \"fix tests that sometimes fail\", \"which scheduled tests are unstable?\", or \"this test fails only on weekends\". To find the cause of failures in a single batch run, use magicpod-failure-investigation instead. / MagicPodの実行履歴（定期実行・一括実行）から、成功したり失敗したりする不安定なテスト（Flakyテスト）を見つけ、原因（表示の待ち時間、日付・テストデータ、テストの順序など）を特定して、テストケースの修正案を出す。ユーザーが了承した場合だけ、MagicPodのブランチ上でテストケースを直し、再実行して安定したかを確かめる。「Flakyなテストを探して」「たまに落ちるテストを直して」「定期実行で不安定なテストは？」「このテストが時々失敗する原因と直し方を教えて」「週末だけ落ちる」のような依頼や、実行履歴を見てテストの安定性を改善したそうなときは、必ずこのスキルを使うこと。1回の一括実行の失敗原因だけを知りたい場合は magicpod-failure-investigation スキルの方が向いている。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1452101432-magicpod-health-score",
     "name": "magicpod-health-score",
-    "description": "name: magicpod-health-score",
+    "description": "Checks the health score of a MagicPod project (the score in the Analytics tab) and suggests improvements, with priorities and expected points, to reach green (80 or higher) or stay green. For a project that just started with MagicPod, it also plans a 3-month goal and monthly steps to reach green. Use when asked, for example, \"raise our health score\", \"check the health score\", \"why did the score drop?\", \"what should we do to get to green?\", \"plan our MagicPod rollout\", or \"set goals for the first 3 months\". Not for investigating test failures or fixing test cases. / MagicPod のプロジェクトのヘルススコア（アナリティクスタブのスコア）を確認し、グリーン（80点以上）に上げる・グリーンを維持するための改善策を、優先順位と見込みの点数つきで提案する。導入したばかりのプロジェクトでは、3か月でグリーンに届くための目標と月ごとの進め方も一緒に設計する。「ヘルススコアを上げたい」「ヘルススコアを見て」「スコアが下がった理由は？」「グリーンにするには何をすればいい？」「MagicPod の導入計画を立てたい」「3か月の目標を決めたい」「自動テストの運用がうまくいっているか確認して」などで使う。テストの失敗原因の調査や、テストケースの修正そのものはこのスキルでは行わない。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1452101432-magicpod-playwright-migration",
     "name": "magicpod-playwright-migration",
-    "description": "name: magicpod-playwright-migration",
+    "description": "Converts Playwright test code (*.spec.ts / *.spec.js) into MagicPod browser test cases with the MagicPod MCP Server. It reads the code, shows a conversion plan with the points that need your decision, and after you approve, creates the steps in MagicPod and runs them to check. Use when asked, for example, \"convert my Playwright tests to MagicPod\", \"migrate this spec file to MagicPod\", or \"recreate these Playwright tests in MagicPod\". / Playwright のテストコード（*.spec.ts / *.spec.js）を、MagicPod MCP Server を使って MagicPod のブラウザテストケースに変換する。コードを読んで変換計画と確認したい点を示し、承認を得てから MagicPod でステップを作り、実行して確かめる。「Playwright のテストを MagicPod に変換して」「この spec ファイルを MagicPod に移行して」「Playwright のテストを MagicPod で作り直して」などで使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1452101432-magicpod-smoke",
     "name": "magicpod-smoke",
-    "description": "name: magicpod-smoke",
+    "description": "Uses the MagicPod MCP Server to design smoke tests for web and mobile apps through a short conversation, creates them as test cases in MagicPod, and checks that they run. Use when asked to set up a few basic tests with MagicPod, for example \"create smoke tests\", \"add a test to MagicPod\", or \"test the key screens with MagicPod\". Not for writing individual test cases from a test spec or fixing existing tests. / MagicPod MCP Server を使って、Web アプリ・モバイルアプリのスモークテストを対話的に設計し、MagicPod にテストケースとして作成して動作確認する。「スモークテストを作って」「MagicPod にテストを追加して」「重要な画面のテストを MagicPod で作りたい」など、MagicPod で最低限のテストを立ち上げたいときに使う。手順書や仕様書に沿った個別のテストケース作成・既存テストの修正には使わない。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1452101432-magicpod-test-design",
     "name": "magicpod-test-design",
-    "description": "name: magicpod-test-design",
+    "description": "Extracts E2E test scenarios from a development specification, selects the high-priority ones based on risk and whether MagicPod can automate them, creates them as test cases through the MagicPod MCP server, and runs them to check. Afterward, it compiles a test case list, a shared step list, and a list of scenarios excluded from automation, and can also export them as a file such as Excel. Use when asked, for example, \"create MagicPod tests from this specification\", \"I want to automate E2E tests based on this spec\", or \"help me decide which test cases to create first in MagicPod\". To set up a few basic tests without a specification, use magicpod-smoke instead. / 開発仕様書からE2Eテストのシナリオを抽出し、リスクとMagicPodでの実現可否を踏まえて重要度の高いシナリオを選び、MagicPod MCPサーバーでテストケースを作成して動作を確かめるスキル。作成後は、テストケース一覧・共有ステップ一覧・自動化対象外一覧をまとめ、Excelなどのファイルとしても出力できる。「この仕様書からMagicPodのテストを作って」「仕様書をもとにE2Eテストを自動化したい」「MagicPodで最初に作るテストケースを決めたい」などで使う。仕様書なしで最低限のテストを立ち上げたいときは magicpod-smoke を使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1452101432-magicpod-test-organization",
     "name": "magicpod-test-organization",
-    "description": "name: magicpod-test-organization",
+    "description": "Organizes MagicPod test cases so they are easy to manage and run. It combines duplicated steps into shared steps, cleans up unused shared steps, aligns test case names with a naming rule, sorts tests into folders, adds labels (smoke, daily, Flaky, etc.) for batch runs, and fills in descriptions. It changes things only after approval and writes the rules to MAGICPOD_CONVENTIONS.md. Use when asked, for example, \"organize our test cases\", \"make shared steps from duplicated steps\", \"align test case names\", or \"add labels\". Not for updating tests for app changes, investigating failures, or deleting tests. / MagicPod のテストケースを、管理しやすく実行しやすい形に整理する。重複したステップを共有ステップにまとめる、使われていない共有ステップを片付ける、テストケース名を命名規則にそろえる、フォルダに分ける、ラベル（スモーク・毎日実行・Flaky など）で一括実行の対象を管理する、説明欄を書き足す、といった整理を、診断 → ルールの決定 → 承認後の変更の順に行う。決めたルールは MAGICPOD_CONVENTIONS.md に書き出す。「テストケースを整理したい」「共有ステップにまとめて」「テストケース名をそろえたい」「フォルダ分けを提案して」「Flaky ラベルを付けたい」などで使う。アプリの変更に合わせた修正、失敗原因の調査、テストケースの削除には使わない。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1452101432-magicpod-test-report",
     "name": "magicpod-test-report",
-    "description": "name: magicpod-test-report",
+    "description": "Turns MagicPod test results into daily and weekly reports. It saves batch run results, test cases, health scores, and AI failure analysis from the MagicPod MCP Server as a record on your computer, then makes a summary image to post to Slack each business day, and a weekly summary image and dashboard (success rate, failed, flaky, and unresolved tests, health score breakdown). Mac only, needs Chrome or Edge. Use when asked, for example, \"make a daily MagicPod report\", \"send last week's test status to Slack\", or \"make a test dashboard\". To put one batch run into Excel or PDF, use magicpod-batch-run-excel instead. / MagicPod のテスト結果を、デイリーと週次のレポートにまとめる。MagicPod MCP サーバーから一括実行の結果・テストケース一覧・ヘルススコア・AI 失敗分析を取ってパソコンに記録としてため、そこから営業日ごとに Slack に送るサマリー画像と、週次のサマリー画像・ダッシュボード（成功率・失敗・不安定・要確認のテスト・ヘルススコアの内訳）を作る。Mac 専用（Chrome か Edge が必要）。「MagicPod のデイリーレポートを作って」「先週のテスト状況を Slack に送って」「テストのダッシュボードを作って」などで使う。一括実行1回分を Excel・PDF にするときは magicpod-batch-run-excel を使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1452101432-magicpod-test-review",
     "name": "magicpod-test-review",
-    "description": "name: magicpod-test-review",
+    "description": "Uses the MagicPod MCP Server to review MagicPod test cases against 10 criteria (purpose, stability, readability, and maintainability) and writes a report. You can narrow the criteria, and team guidelines are supported. If the user wants, it fixes the findings in a new branch. Works for one test at a time while creating tests, or for many tests at once. Targets can be a time period (yesterday, last N days, all), test case numbers, or MagicPod URLs. Use when asked, for example, \"review my MagicPod tests\", \"check the test I just made\", \"check the tests created yesterday\", \"check test stability before delivery\", or \"fix the review findings\". / MagicPodのテストケースを10の観点（目的達成・安定性・可読性・メンテナンス性）でレビューし、レポートにまとめる。見る観点を絞ることもでき、チームのガイドラインにも対応する。ユーザーが希望すれば、指摘の修正を新しいブランチ上で行う。テストを作りながら1件ずつ見ることも、まとめて見ることもできる。「MagicPodのテストをレビューして」「今作ったテストを見て」「昨日作ったテストを点検して」「納品前にテストの安定性を見て」「レビューの指摘を直して」などで使う。期間（前日／直近N日／全件）、テストケース番号、MagicPodのURLでの対象指定に対応する。MagicPod MCPサーバーが必要。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1452101432-magicpod-test-speedup",
     "name": "magicpod-test-speedup",
-    "description": "name: magicpod-test-speedup",
+    "description": "Analyzes and shortens MagicPod test run time. It reads test run logs, finds slow steps and bottlenecks, and, while keeping each test's purpose and stability, proposes improvements in a table using the official names from the MagicPod command list. Changes are applied and verified through the MagicPod MCP server only after the user approves. Use when the user points out long run times or asks to analyze or improve them, for example, \"shorten this test's run time\", \"why is this run so slow?\", \"which steps take time?\", \"check for unnecessary waits\", or \"optimize this test\". To find tests that sometimes pass and sometimes fail, use magicpod-flaky-test-fix instead. / MagicPod のテスト実行時間の分析・短縮を行うスキル。テスト実行結果（実行ログ）から、時間がかかっているステップやボトルネックを特定し、テストの目的や安定性を保ちながら、MagicPod のコマンド一覧の正式名称で改善案を表にまとめる。修正はユーザーの承認を得てから MagicPod MCP サーバーで適用し、効果を確かめる。「テスト／一括実行の実行時間を短縮したい」「実行時間が長い原因を分析して」「時間がかかっているステップは？」「無駄な待機処理がないか確認して」「テストを最適化して」などで使う。成功したり失敗したりする不安定なテストを探すときは magicpod-flaky-test-fix を使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -225,7 +225,7 @@
   {
     "id": "1452101432-magicpod-to-redmine",
     "name": "magicpod-to-redmine",
-    "description": "name: magicpod-to-redmine",
+    "description": "Files the failed tests of a MagicPod batch run as Redmine issues, adding a note instead of a duplicate when an open issue for the same test case exists, and showing a dry run before writing. Also changes the issue subject, body, tracker, and custom fields via templates. Needs the Redmine REST API and connection environment variables. Use when asked to file MagicPod failures in Redmine (e.g., \"send this batch run's failures to Redmine\"), when a MagicPod batch run and Redmine come up together, or to change the Redmine issue format. To find the cause of failures, use magicpod-failure-investigation instead. / MagicPodの一括実行で失敗したテストをRedmineのチケットとして起票する。同じテストケースの未完了チケットがあれば注記で追記し、書き込む前にdry-runを見せる。件名・本文・トラッカー・カスタムフィールドはテンプレートで変更できる。RedmineのREST APIと接続情報（環境変数）が必要。「失敗をRedmineに起票」「この一括実行の失敗を Redmine へ」などの依頼や、一括実行とRedmineが同時に話題に出たとき、チケットの書式を変えたいときに使う。失敗の原因を調べたいだけなら magicpod-failure-investigation を使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",
@@ -242,7 +242,7 @@
   {
     "id": "1452101432-magicpod-trial",
     "name": "magicpod-trial",
-    "description": "name: magicpod-trial",
+    "description": "A guide for a MagicPod free trial (about 2 weeks), based on the MagicPod Trial Guide. It can be used before the trial starts to prepare, and during the trial to see what to check next. It works for browser and mobile apps, suggests checks that help the team evaluate MagicPod and adopt it smoothly, points out checks that may be missed, and writes a summary for the internal report. Notes are kept in MAGICPOD_TRIAL.md, so the team can share them and continue with any AI agent. Use when asked, for example, \"help with our MagicPod trial\", \"prepare for the MagicPod trial\", \"what should we check in the trial today?\", or \"summarize the trial for our report\". / MagicPod の無料トライアル（約2週間）のガイド。「MagicPodトライアルガイド」に沿って、トライアル前の準備から、トライアル中に次に確かめるとよいことまでを案内する。ブラウザとモバイルアプリのどちらにも対応し、評価に役立ち導入がスムーズになる確認を提案し、抜けていそうな確認を知らせ、社内報告用のまとめを作る。メモは MAGICPOD_TRIAL.md に残すので、チームで共有でき、どの AI エージェントからでも続けられる。「MagicPod のトライアルを手伝って」「トライアルの準備をしたい」「トライアルで今日は何を確かめればいい？」「トライアルの結果を社内報告用にまとめて」などで使う。",
     "version": "1.0.0",
     "author": "Magic-Pod",
     "repository": "https://github.com/Magic-Pod/skills",

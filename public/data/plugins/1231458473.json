@@ -21,7 +21,7 @@
   {
     "id": "1231458473-appstore-review",
     "name": "appstore-review",
-    "description": "name: appstore-review",
+    "description": "(alamops) Use whenever the user wants their iOS app checked against Apple's App Store Review Guidelines and submission requirements, or asks if Apple will reject something. Triggers — \"will Apple reject this?\", pre-submission audit, App Store readiness, pre-flight before TestFlight or App Store Connect upload, ITMS upload errors, rule compliance (3.1.1, 4.8, 5.1.1, 2.5.19…), iPhone Duo / foldable readiness, Xcode/SDK minimums and deadlines, or whether a change is allowed (subs moved off IAP to Stripe or a web link, tracking SDKs, sending user data to an AI API, remote feature flags, social login, permissions, privacy manifest, ATT, account deletion, age rating). Native Swift, React Native, Expo, Flutter, Capacitor, Unity. Fetches the live guidelines and Apple Developer News as exact text, then returns findings keyed by guideline number with severity, file:line evidence and fixes, plus upcoming deadlines. Read-only. Not for general code review, implementing features, or store-listing ASO (use appstore-seo).",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1231458473-appstore-seo",
     "name": "appstore-seo",
-    "description": "name: appstore-seo",
+    "description": "(alamops) App Store Optimization (ASO) for the iOS App Store and Google Play — audit, write and rewrite store listings to rank and convert. Triggers — \"/appstore-seo\", app store SEO/ASO, \"improve my app store ranking\", \"nobody finds my app\", keyword research, writing app name / subtitle / keyword field / short & full description / promotional text / release notes / screenshot captions, auditing a listing from an App Store ID or store link, competitor teardowns, localizing a listing, store A/B tests (PPO, Play experiments), custom product pages and their keywords, creative briefs for screenshots, iPhone Duo sets and the new product page header / search result assets, pre-launch metadata, and **Apple Ads keyword and campaign planning** (Brand/Generic/Competitor/Discovery, negatives, Search Terms). Pulls live listings and competitors from Apple's public endpoints, then emits character-validated fields saved under `docs/appstore/`. Not for App Review compliance (use `appstore-review`) and not for website SEO.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1231458473-break-fix",
     "name": "break-fix",
-    "description": "name: break-fix",
+    "description": "(alamops) Adversarial end-to-end bug hunt on a running app. Drives the real app like a hostile, confused, or impatient user — junk and boundary input, double-submits, out-of-order steps, back-button and refresh mid-flow, expired sessions, two tabs on one record, flaky network, tampered URL params — to make it throw, corrupt state, lose data, or strand the UI. Watches console, network and server logs. Then reproduces each finding deterministically, traces the root cause in code, writes a *failing* e2e regression test, fixes the defect, and proves the suite goes green. Use whenever the user says break my app, try to break it, bug hunt, bug bash, QA sweep, exploratory / adversarial / chaos / monkey / fuzz testing, \"find bugs by actually using it\", \"click around and see what explodes\", or asks for an e2e test so a bug can't come back. Runs only against local/dev/staging targets the user controls. Not for reviewing a diff (code-review), building a feature (implement), or triaging production errors from Sentry.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1231458473-business-review",
     "name": "business-review",
-    "description": "name: business-review",
+    "description": "(alamops) Analyzes a product/business from its public-facing materials (landing, pricing, onboarding, docs, app/UI, screenshots), separates real value from claimed value, generates 5–8 concrete buyer personas, ranks them across abundance / pain / urgency / WTP / retention / strategic leverage, recommends a primary ICP plus secondary and weak-fit segments, pressure-tests positioning and pricing against alternatives, and proposes messaging, landing-page, onboarding, demo, and product-experience improvements. Saves Markdown artifacts under `docs/` (personas, ICP analysis, positioning, product-experience). Read-only on source; prefers strategic clarity over flattery. Use when asked to analyze a business/product, generate personas, find or rank an ICP, pressure-test positioning or pricing, review a landing page or onboarding, or get a buyer-side strategic critique.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1231458473-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "(alamops) Performs a thorough, read-only code review of any change source — a pull request, a git diff, uncommitted edits, recent commits, or code just produced in the conversation — and re-reviews a fix round, scoring each earlier finding fixed / partial / not fixed. Flags bugs; security and trust-boundary gaps (tenant isolation, authz, approvals bound to the wrong version, untrusted input driving privileged state, atomicity, retry safety, RLS self-recursion); reliability under the real deployment (two instances, crashes mid-step, network calls inside transactions, unbounded retries); code that is written and tested but never wired into production; PR-body and doc claims the code doesn't back; tests that cannot fail; performance, config and schema drift; and blast-radius gaps — checked against the repo's own rules and specs. Returns findings with severity, file:line, a failure scenario and a fix; never edits code. Use for any code review, PR review, re-review, diff review, or critique of recent changes.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1231458473-create-tasks",
     "name": "create-tasks",
-    "description": "name: create-tasks",
+    "description": "(alamops) Senior Technical PM that turns a PRD, brief, ticket, or conversation into a small set of deep, end-to-end dev/QA tasks. Performs mandatory deep repo-context analysis (entry points, data models, utilities, API patterns, sibling code paths) before drafting, asks one structured pass of clarifying questions, then writes each task with problem, business rules, technical goals, dependencies, file paths, related existing code, data model, API specs, non-functional requirements, implementation guide, error handling, blast radius, testing, acceptance criteria, QA steps, and design specs. Layer-prefixed titles (`[Full-Stack]`, `[Backend+DB+Tests]`, `[Frontend+Backend+Tests]`, `[DevOps]`). No time, effort, or staffing estimates. Saves an INDEX plus one task file under `docs/tasks/{feature-slug}/`; read-only on source code. Use when asked to create, draft, scaffold, or break down dev/QA tasks, engineering tickets, sprint tasks, or implementation tickets from a PRD, spec, or feature description.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1231458473-execute-plan",
     "name": "execute-plan",
-    "description": "name: execute-plan",
+    "description": "(alamops) Executes only the coding work of an approved implementation plan, with parallel sub-agents that never collide. Cuts a branch and records the base SHA, checks no two tasks in a wave own the same file, gives each task's agent a self-contained brief with a no-TODO completeness clause, holds wave barriers, isolates unavoidable shared files in worktrees, routes reported remainder into the next wave, and commits a checkpoint per wave. Use when the user hands over a plan (`docs/plans/{slug}.md`, a `write-plan` output, or a task breakdown with file ownership) and limits the job to writing code — just the code and I'll review and test it myself, only run the coding waves, fan these tasks out with no tests — or asks for this skill by name. A plain \"execute this plan\" with no such limit belongs to `implement`, which carries the plan through review and tests to green. Phase 4 of `implement`, runnable alone. Not for writing the plan (write-plan) or a single pinpointed edit.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1231458473-grill",
     "name": "grill",
-    "description": "name: grill",
+    "description": "(alamops) Hard, respectful interrogation of the owner about a feature or code change before it's planned or built, so no load-bearing unknown reaches the plan. Never re-asks what the spec, conversation, earlier grills or code already settle, and presses in one or two structured passes on what's left — scope, business rules, edge and error states, data and contract changes, migrations, budgets, rollout, the acceptance bar, and every remainder that would become a follow-up. Pushes back on vague answers and records each decision with its source and disposition in `docs/plans/{slug}-grill.md`, kept out of git. `--auto` self-grills unattended and escalates one-way doors. Use when the user says grill me, poke holes in this before I build it, what am I missing, or wants the hard questions about a feature, spec or plan settled before planning. Phase 2 of `implement`, runnable alone. Not for writing a PRD (to-prd), a sales or pitch roleplay (rpg-persona), reviewing a diff (code-review), or building it (implement).",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1231458473-implement",
     "name": "implement",
-    "description": "name: implement",
+    "description": "(alamops) Builds and ships a whole feature end to end, not just plans or reviews it. Fire it on any `/implement` invocation — bare, with a task, with combinable modifier flags (`--auto` for unattended remote/CI runs, `--no-e2e`, `--no-spikes`, `--no-follow-ups` in any spelling), or as `--config`/`--update` — and whenever the user asks in plain words to actually build, ship, or deliver a feature — investigate, grill on unknowns, plan, code, review, and test until green. Same skill for driving a handed-over plan or PRD, builds that fan out across parallel background agents or span several surfaces (API, web, mobile), and anything about `AGENTS_CONFIG.yml` — per-phase model routing, per-harness routing (Claude Code, Codex, Cursor, Gemini CLI, Kimi, Grok), or migrating a config to the current schema, even with no task attached. Skip it for a pinpointed edit, a lone code/diff review, explaining code, turning a PRD into tickets, git chores, or a time-boxed spike whose output is an answer, not shipped code.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1231458473-investigate",
     "name": "investigate",
-    "description": "name: investigate",
+    "description": "(alamops) Grounded investigation of a feature or change before anyone plans or codes it. Fans out parallel read-only research agents over the codebase (entry points, sibling paths, test conventions, how the app runs), git history, and live library docs, then runs tiny scratchpad spikes to prove what reading can't settle. Saves what we know / proved / assume / must ask, plus a completeness inventory of every caller, propagation point and existing-data surface, to `docs/plans/{slug}-investigation.md`. Use when the user wants to investigate or research a change before building it, map its blast radius, find every call site a migration must touch, or answer a feasibility question — will this library, version or approach actually work here — before committing to it. Phase 1 of `implement`, runnable alone; accepts `--no-spikes`. Read-only on source. Not for debugging a live bug or slow page, explaining existing code, a standalone prototype whose number is the deliverable, or building the feature (implement).",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1231458473-rpg-persona",
     "name": "rpg-persona",
-    "description": "name: rpg-persona",
+    "description": "(alamops) Runs a hard buyer-persona roleplay to pressure-test a sales pitch, message, or positioning. Impersonates a skeptical buyer (provided by the user, or chosen as the strongest skeptic from a prior business-review / personas doc) and forces the seller to earn every step — demanding numbers, proof, differentiation, and pricing logic. After every in-character reply, returns a coaching block covering what landed, what missed, which objection was triggered, hidden buying signals, and what to do next. Saves the full transcript and lessons to `docs/ROLEPLAY_NOTES.md` when the session ends. Use whenever the user asks to roleplay a buyer, simulate a sales call, practice a pitch, pressure-test their messaging, or run a \"tough customer\" / \"skeptical investor\" / \"objection drill\" exercise.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1231458473-test-loop",
     "name": "test-loop",
-    "description": "name: test-loop",
+    "description": "(alamops) Runs a project's whole test suite — unit, integration and e2e — by itself, then drives it to green. Use it for any request to run the tests or the e2e suite, get a red suite or red CI green, or fix failing, broken or flaky tests (after a rebase or dependency bump), or to apply review must-fixes and re-run — even a plain \"run the tests\", and even when a database or other services must be brought up first. Owns the e2e lifecycle itself — starts services and the app, waits for real readiness, runs headless, tears down. Reports pass/fail by layer; on failures re-runs e2e once to separate flakes from defects, decides whether product or test is wrong, fixes each root-cause cluster with file-disjoint agents and re-runs everything until it's green. Never reaches green by skipping, deleting or loosening tests. Phases 7–8 of `implement`, runnable alone; accepts `--no-e2e`. Not for writing new coverage (write-tests), exploratory bug hunting (break-fix), or production incidents.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -225,7 +225,7 @@
   {
     "id": "1231458473-to-prd",
     "name": "to-prd",
-    "description": "name: to-prd",
+    "description": "(alamops) Drafts a Product Requirements Document (PRD) from any combination of inputs — a written description, the conversation, supporting media, a few provided files, linked docs/tickets, or a whole repository (either as enrichment or as the primary source when reverse-engineering existing code). Acts as a senior CPO collaborator who surfaces unknowns as clarifying questions before writing, then produces a Markdown PRD covering problem, goals, personas, functional and non-functional requirements, timeline, success metrics, risks, blast radius, stakeholders, appendices, and glossary. Saves to `docs/{unique-name}.md` without modifying code. Use whenever the user asks to create, write, draft, generate, or reverse-engineer a PRD, product spec, product requirements doc, or feature brief.",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -242,7 +242,7 @@
   {
     "id": "1231458473-write-plan",
     "name": "write-plan",
-    "description": "name: write-plan",
+    "description": "(alamops) Writes a decomposition-ready implementation plan to `docs/plans/{slug}.md` — objective, grounded context with file:line anchors, approach and rejected alternatives, a work breakdown where each task owns files disjoint from its wave-siblings, test tasks by layer with an explicit e2e decision and run recipe, execution waves, blast radius, open assumptions, and a completeness ledger dispositioning every would-be follow-up. Builds on `investigate`/`grill` output when present, else grounds itself read-only and asks the load-bearing questions first. Presents the plan for approval and changes no code; `implement` and `execute-plan` can run it as-is. Use when the user asks to write or draft an implementation plan, plan how to build something before coding, break a change into parallelizable work, or turn a spec into an execution plan. Phase 3 of `implement`, runnable alone. Not for product PRDs (to-prd), human-facing engineering tickets (create-tasks), or building the thing (implement).",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",
@@ -259,7 +259,7 @@
   {
     "id": "1231458473-write-tests",
     "name": "write-tests",
-    "description": "name: write-tests",
+    "description": "(alamops) Writes the tests a change needs — unit, integration, and e2e whenever it has a user-visible flow or crosses a process boundary. Use it whenever the user asks for tests to be written, added or backfilled — for the changes on their branch vs main, a new endpoint, an under-tested module, or an e2e flow — in any framework (jest, vitest, pytest, Playwright, Cypress…). Works from a plan's test breakdown, a branch diff, or a named module or flow; fans out agents partitioned by module under test; extends the existing harness and fixtures; covers acceptance criteria plus negative paths and failure states; keeps e2e deterministic; records 'e2e not applicable' as an explicit decision; and proves each new test runs and can fail, reporting real product defects instead of bending tests to pass. Phase 6 of `implement`, runnable alone; accepts `--no-e2e`. Not for running or fixing a failing suite (test-loop), bug hunting on a running app (break-fix), or building the feature (implement).",
     "version": "1.0.0",
     "author": "alamops",
     "repository": "https://github.com/alamops/skills",

@@ -21,7 +21,7 @@
   {
     "id": "1176040792-autoresearch-protocol",
     "name": "autoresearch-protocol",
-    "description": "name: autoresearch-protocol",
+    "description": "Open-ended improvement loop for any research artifact in any phase — a single managing agent makes one focused change per iteration, judges it against the previous best, keeps or reverts. Its memory is a per-loop wiki it reads before every move and writes after every move. The loop never stops on its own judgement — only at the caps set at setup (iterations, wall-clock time, cost where measurable), when the human stops it, or after repeated tool errors. Inspired by Andrej Karpathy's autoresearch (MIT).",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -38,7 +38,7 @@
   {
     "id": "1176040792-bids",
     "name": "bids",
-    "description": "name: bids",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -55,7 +55,7 @@
   {
     "id": "1176040792-humanizer",
     "name": "humanizer",
-    "description": "name: humanizer",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -72,7 +72,7 @@
   {
     "id": "1176040792-neuroflow-core",
     "name": "neuroflow-core",
-    "description": "name: neuroflow-core",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -89,7 +89,7 @@
   {
     "id": "1176040792-neuroflow-develop",
     "name": "neuroflow-develop",
-    "description": "name: neuroflow-develop",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -106,7 +106,7 @@
   {
     "id": "1176040792-notebooklm",
     "name": "notebooklm",
-    "description": "name: notebooklm",
+    "description": "Google NotebookLM through the notebooklm-py CLI — create notebooks, add sources (each upload confirmed first), generate podcasts, videos, slide decks, infographics, reports, quizzes, flashcards and mind maps, and download them. Activates on /notebooklm or requests like \"turn this into an audio overview\", \"make a quiz from my research\" or \"make an infographic\".",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -123,7 +123,7 @@
   {
     "id": "1176040792-phase-brain-build",
     "name": "phase-brain-build",
-    "description": "name: phase-brain-build",
+    "description": "Phase guidance for the neuroflow /brain-build command. Loaded automatically when /brain-build is invoked to orient agent behavior, relevant skills, and workflow hints for assembling computational brain models.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -140,7 +140,7 @@
   {
     "id": "1176040792-phase-brain-optimize",
     "name": "phase-brain-optimize",
-    "description": "name: phase-brain-optimize",
+    "description": "Phase guidance for the neuroflow /brain-optimize command. Loaded automatically when /brain-optimize is invoked to orient agent behavior, relevant skills, and workflow hints for parameter search and model fitting.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -157,7 +157,7 @@
   {
     "id": "1176040792-phase-brain-run",
     "name": "phase-brain-run",
-    "description": "name: phase-brain-run",
+    "description": "Phase guidance for the neuroflow /brain-run command. Loaded automatically when /brain-run is invoked to orient agent behavior, relevant skills, and workflow hints for running brain model simulations.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -174,7 +174,7 @@
   {
     "id": "1176040792-phase-data-analyze",
     "name": "phase-data-analyze",
-    "description": "name: phase-data-analyze",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -191,7 +191,7 @@
   {
     "id": "1176040792-phase-data-preprocess",
     "name": "phase-data-preprocess",
-    "description": "name: phase-data-preprocess",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -208,7 +208,7 @@
   {
     "id": "1176040792-phase-data",
     "name": "phase-data",
-    "description": "name: phase-data",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -225,7 +225,7 @@
   {
     "id": "1176040792-phase-experiment",
     "name": "phase-experiment",
-    "description": "name: phase-experiment",
+    "description": "Phase guidance for the neuroflow /experiment command. Loaded automatically when /experiment is invoked to orient agent behavior, relevant skills, and workflow hints for the experiment phase.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -242,7 +242,7 @@
   {
     "id": "1176040792-phase-fails",
     "name": "phase-fails",
-    "description": "name: phase-fails",
+    "description": "Phase guidance for the neuroflow /fails command. Orients agent approach for logging user dissatisfaction, categorising complaints accurately, and preparing GitHub issue reports.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -259,7 +259,7 @@
   {
     "id": "1176040792-phase-finance",
     "name": "phase-finance",
-    "description": "name: phase-finance",
+    "description": "Phase guidance for the neuroflow /finance command. Loaded automatically when /finance is invoked to orient agent behavior, relevant skills, and workflow hints for grant document management and expense tracking.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -276,7 +276,7 @@
   {
     "id": "1176040792-phase-flowie",
     "name": "phase-flowie",
-    "description": "name: phase-flowie",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -293,7 +293,7 @@
   {
     "id": "1176040792-phase-git",
     "name": "phase-git",
-    "description": "name: phase-git",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -310,7 +310,7 @@
   {
     "id": "1176040792-phase-grant-proposal",
     "name": "phase-grant-proposal",
-    "description": "name: phase-grant-proposal",
+    "description": "Phase guidance for /grant-proposal with deep funder knowledge, neuroscience-specific grant tactics, review criteria alignment, and workflow orchestration.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -327,7 +327,7 @@
   {
     "id": "1176040792-phase-hive",
     "name": "phase-hive",
-    "description": "name: phase-hive",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -344,7 +344,7 @@
   {
     "id": "1176040792-phase-ideation",
     "name": "phase-ideation",
-    "description": "name: phase-ideation",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -361,7 +361,7 @@
   {
     "id": "1176040792-phase-meeting",
     "name": "phase-meeting",
-    "description": "name: phase-meeting",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -378,7 +378,7 @@
   {
     "id": "1176040792-phase-notes",
     "name": "phase-notes",
-    "description": "name: phase-notes",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -395,7 +395,7 @@
   {
     "id": "1176040792-phase-output",
     "name": "phase-output",
-    "description": "name: phase-output",
+    "description": "Phase guidance for the neuroflow /output command. Orients agent approach for outputting project memory or the whole project safely and with correct exclusions.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -412,7 +412,7 @@
   {
     "id": "1176040792-phase-paper",
     "name": "phase-paper",
-    "description": "name: phase-paper",
+    "description": "Phase guidance for the neuroflow /paper command. Loaded automatically when /paper is invoked to orient agent behavior, relevant skills, and workflow for the unified paper phase — covering manuscript drafting and rigorous internal peer review in a single write→critique loop.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -429,7 +429,7 @@
   {
     "id": "1176040792-phase-pipeline",
     "name": "phase-pipeline",
-    "description": "name: phase-pipeline",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -446,7 +446,7 @@
   {
     "id": "1176040792-phase-poster",
     "name": "phase-poster",
-    "description": "name: phase-poster",
+    "description": "Phase guidance for the neuroflow /poster command. LaTeX academic conference poster generation — template selection (A0 portrait or landscape, A1 portrait, 90×120 cm, 48×36 in), QR code integration, content extraction from project memory, and iterative poster-critic review loop.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -463,7 +463,7 @@
   {
     "id": "1176040792-phase-preregistration",
     "name": "phase-preregistration",
-    "description": "name: phase-preregistration",
+    "description": "Phase guidance for the neuroflow /preregistration command. Loaded automatically when /preregistration is invoked to orient agent behavior, relevant skills, and workflow hints for creating and managing pre-registration documents.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -480,7 +480,7 @@
   {
     "id": "1176040792-phase-quiz",
     "name": "phase-quiz",
-    "description": "name: phase-quiz",
+    "description": "Phase guidance for the neuroflow /quiz command. Loaded automatically when /quiz is invoked to orient behaviour, question quality, and mode-specific workflow for neuroscience quiz sessions.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -497,7 +497,7 @@
   {
     "id": "1176040792-phase-review",
     "name": "phase-review",
-    "description": "name: phase-review",
+    "description": "Phase guidance for the neuroflow /review command. Loaded automatically when /review is invoked. Orients Claude for acting as a formal peer reviewer of a colleague's neuroscience paper.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -514,7 +514,7 @@
   {
     "id": "1176040792-phase-search",
     "name": "phase-search",
-    "description": "name: phase-search",
+    "description": "Lightweight search skill for the /search command. Instructs the agent to ask the recall index first for memory searches, fall back to flow.md files as a fast index, scope the search by tag (project or memory), and return a concise summary to the main agent.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -531,7 +531,7 @@
   {
     "id": "1176040792-phase-slideshow",
     "name": "phase-slideshow",
-    "description": "name: phase-slideshow",
+    "description": "Phase guidance for the neuroflow /slideshow command. Loaded automatically when /slideshow is invoked to orient agent behavior, slide structure decisions, format selection, and audience calibration for presentation generation.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -548,7 +548,7 @@
   {
     "id": "1176040792-phase-tool-build",
     "name": "phase-tool-build",
-    "description": "name: phase-tool-build",
+    "description": "Phase guidance for the neuroflow /tool-build command. Loaded automatically when /tool-build is invoked to orient agent behavior, relevant skills, and workflow hints for the tool-build phase.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -565,7 +565,7 @@
   {
     "id": "1176040792-phase-tool-validate",
     "name": "phase-tool-validate",
-    "description": "name: phase-tool-validate",
+    "description": "Phase guidance for the neuroflow /tool-validate command. Loaded automatically when /tool-validate is invoked to orient agent behavior, relevant skills, and workflow hints for the tool-validate phase.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -582,7 +582,7 @@
   {
     "id": "1176040792-phase-write-report",
     "name": "phase-write-report",
-    "description": "name: phase-write-report",
+    "description": "Phase guidance for the neuroflow /write-report command. Loaded automatically when /write-report is invoked to orient agent behavior, relevant skills, and workflow hints for the write-report phase.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -599,7 +599,7 @@
   {
     "id": "1176040792-pupil-labs-neon-realtime",
     "name": "pupil-labs-neon-realtime",
-    "description": "name: pupil-labs-neon-realtime",
+    "description": "Connect to Pupil Labs Neon eye-tracking glasses and collect real-time data streams (video, gaze, IMU, events). Use when working with Neon hardware via the Real-time API for live data visualization, data collection, or eye-tracking applications requiring device discovery, multi-threaded streaming, or hardware troubleshooting.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -616,7 +616,7 @@
   {
     "id": "1176040792-review-neuro",
     "name": "review-neuro",
-    "description": "name: review-neuro",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -633,7 +633,7 @@
   {
     "id": "1176040792-setup-guide",
     "name": "setup-guide",
-    "description": "name: setup-guide",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -650,7 +650,7 @@
   {
     "id": "1176040792-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -667,7 +667,7 @@
   {
     "id": "1176040792-wiki-protocol",
     "name": "wiki-protocol",
-    "description": "name: wiki-protocol",
+    "description": "",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",
@@ -684,7 +684,7 @@
   {
     "id": "1176040792-worker-critic",
     "name": "worker-critic",
-    "description": "name: worker-critic",
+    "description": "Worker-critic agentic loop protocol — orchestrator coordinates a worker agent and a critic agent across up to 3 revision cycles to produce a vetted output for any phase.",
     "version": "1.0.0",
     "author": "Stanislav Jiricek",
     "repository": "https://github.com/stanislavjiricek/neuroflow",

@@ -21,7 +21,7 @@
   {
     "id": "1365789470-ai-readiness",
     "name": "ai-readiness",
-    "description": "name: ai-readiness",
+    "description": "Use when assessing or improving how well AI agents can discover, call, and recover from errors with an API. Scores an existing Postman collection or OpenAPI spec and turns measured gaps into contract improvements; supports a separate CI readiness threshold. Use for requests such as \"is this API ready for agents\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1365789470-api-discovery",
     "name": "api-discovery",
-    "description": "name: api-discovery",
+    "description": "Use when finding an API, its owner or its consumers, integrating a public provider, locating existing Postman resources, or before changing or removing an HTTP endpoint or field that other services may call, whether you own it or call it. Searching the checked-out repositories misses callers and contracts outside them; this asks organization-wide dependency context and published contracts, and adds the contracts and mocks it finds as dependencies the repository keeps for the next session and CI. Use for requests such as \"who consumes this endpoint\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -55,7 +55,7 @@
   {
     "id": "1365789470-api-documentation",
     "name": "api-documentation",
-    "description": "name: api-documentation",
+    "description": "Use when defining or improving an API contract, generating documentation from a collection or OpenAPI spec, publishing API docs, or sharing a documentation link. Makes auth, inputs, responses, and examples reusable by callers, tests, and mocks. Use for requests such as \"publish API docs\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -72,7 +72,7 @@
   {
     "id": "1365789470-api-engineer",
     "name": "api-engineer",
-    "description": "name: api-engineer",
+    "description": "Use when adding or changing the behavior of an HTTP API your service exposes, such as an endpoint, its request or response shape, status codes, auth or limits, however small the code edit. Settles the contract before the code and keeps contract, implementation and saved requests in one reviewable record, so the change ends with checks a reviewer can rerun instead of a summary to trust. If a narrower Postman skill matches the request, load that one first. Not for UI-only changes, refactors that keep behavior, library or CLI code, or questions about what existing code does. Use for requests such as \"implement this endpoint\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -89,7 +89,7 @@
   {
     "id": "1365789470-api-mocking",
     "name": "api-mocking",
-    "description": "name: api-mocking",
+    "description": "Use when something needs an API that isn't built or reachable yet (a frontend, client or demo), when other teams should build against your API before it ships, or when asked to mock an API or fake a backend. Finds, builds, runs and publishes a stand-in for one API — a published mock when its owner or a verified publisher has one, otherwise one built from its spec or collection, stateful when callers write then read, answering with real records from a sheet or database. To run your own code against the services it calls, use postman:api-simulation. Covers `postman mock` and `postman dependency add mock`.",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -106,7 +106,7 @@
   {
     "id": "1365789470-api-monitoring",
     "name": "api-monitoring",
-    "description": "name: api-monitoring",
+    "description": "Use when setting up recurring API checks, running or diagnosing a Postman Monitor, changing its schedule, or reaching private APIs through a self-hosted runner. Reuses collection assertions and their test rows to detect live regressions and traces failures to individual run evidence. Use for requests such as \"check this API every minute\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -123,7 +123,7 @@
   {
     "id": "1365789470-api-simulation",
     "name": "api-simulation",
-    "description": "name: api-simulation",
+    "description": "Use when you add or change code that calls other services and need to run it, test it, prove a fix or reproduce an upstream failure (timeouts, 5xx, 409, 429) end to end, locally or in CI, without the real services because they're unreachable, need credentials, cost money, have side effects or don't exist yet. Also use it to answer what happens to a request, or the data it writes, when a service it calls is down, slow or erroring (\"what happens to a booking if the email service is down?\"). Runs services, frontends, tests or demos against stand-ins for their HTTP dependencies, optionally backed by file or database records, served locally or at a deployed URL. A `postman/simulations/` directory is itself a reason to load it, even if nobody says mock or simulation. To give a frontend or another team a stand-in for an API, use postman:api-mocking. Covers `postman simulation`.",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -140,7 +140,7 @@
   {
     "id": "1365789470-api-testing",
     "name": "api-testing",
-    "description": "name: api-testing",
+    "description": "Use when you need to know how an HTTP API actually behaves, such as testing an endpoint with real requests, reproducing or confirming a fix for a reported endpoint behavior, running collection assertions, or checking real calls against a contract. Code shows intent and a one-off curl leaves nothing to rerun; saved requests with assertions, also over every case in a CSV, sheet or database, record what happened in a run a reviewer can open and repeat, and say whether it came from the live service, a mock or captured traffic. Not for unit tests of internal functions. Use for requests such as \"test this endpoint\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -157,7 +157,7 @@
   {
     "id": "1365789470-application-testing",
     "name": "application-testing",
-    "description": "name: application-testing",
+    "description": "Use when connecting Playwright end-to-end tests to Postman — capturing their network traffic, generating a collection from that traffic, matching it against a collection contract, measuring which APIs the tests cover, setting it up in CI, or debugging why capture shows nothing. Runs `postman application test`, which wraps Playwright, runs pm.test assertions on captured traffic and publishes results to Application Inventory. Covers the Postman side only, not Playwright test authoring or Playwright failures unrelated to capture. Use for requests such as \"connect my Playwright tests to Postman\" or \"which APIs are my e2e tests not hitting\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -174,7 +174,7 @@
   {
     "id": "1365789470-bootstrap",
     "name": "bootstrap",
-    "description": "name: bootstrap",
+    "description": "",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -191,7 +191,7 @@
   {
     "id": "1365789470-ci-integration",
     "name": "ci-integration",
-    "description": "name: ci-integration",
+    "description": "Use when adding API tests, structural or governance lint, or AI-readiness gates to CI, or publishing reviewed API artifacts to a Postman workspace after merge. Makes contract checks repeatable, over the committed rows developers run, and separates validation from shared workspace changes. Use for requests such as \"run this collection on every PR\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -208,7 +208,7 @@
   {
     "id": "1365789470-collection-schema-v3",
     "name": "collection-schema-v3",
-    "description": "name: collection-schema-v3",
+    "description": "Use when writing or debugging local Postman v3 collection, environment or globals files, including collection lint failures, or when changing a v2.1 collection export (`*.postman_collection.json`), which is migrated to v3 first. Preserves the per-entity files, inherited context, and schema shapes that make API changes reusable and reviewable in Git. Use for requests such as \"fix this request YAML\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -225,7 +225,7 @@
   {
     "id": "1365789470-datasets",
     "name": "datasets",
-    "description": "name: datasets",
+    "description": "Use when a collection run, mock, simulation, monitor or load test needs many rows from CSV, JSON or spreadsheet files or a Postgres, MySQL, SQL Server or JDBC database, or for `.dataset.yaml` manifests, SQL views or pm.datasets() in scripts. One live source of rows for tests, CI, mocks and load tests, no export scripts or credentials in Git. Use for requests such as \"run this collection over database rows\", \"seed this mock with test data\" or \"query our test database\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -242,7 +242,7 @@
   {
     "id": "1365789470-flows",
     "name": "flows",
-    "description": "name: flows",
+    "description": "Use when running, deploying, or debugging an existing Postman Flow. Distinguishes local graph execution from a deployed webhook, reuses named input scenarios, and follows a run to the failing block rather than treating an HTTP response as whole-flow success. Use for requests such as \"why did this flow fail\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -259,7 +259,7 @@
   {
     "id": "1365789470-performance-testing",
     "name": "performance-testing",
-    "description": "name: performance-testing",
+    "description": "Use when load-testing or benchmarking an API with concurrent virtual users (each with its own account from a dataset, if they'd collide) and latency or error thresholds, or when importing a JMeter `.jmx` plan or a Gatling simulation into a Postman collection and `postman performance run` config. Reuses a collection to probe a chosen failure mode, separating target from load-generator limits. Use for requests such as \"load test this API\", \"import my JMeter plan\", or \"convert my Gatling project to Postman\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -276,7 +276,7 @@
   {
     "id": "1365789470-postman-mcp-server",
     "name": "postman-mcp-server",
-    "description": "name: postman-mcp-server",
+    "description": "Use when working through Postman MCP tools to inspect or change workspace resources, choose a targeted operation, or handle MCP limitations. Supports hosted workflows when the CLI is unavailable and distinguishes tool completion from a usable result. Not for testing an MCP server itself; that is postman:mcp-testing. Use for requests such as \"use Postman MCP to inspect this collection\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -293,7 +293,7 @@
   {
     "id": "1365789470-variables",
     "name": "variables",
-    "description": "name: variables",
+    "description": "Use when parameterizing requests across environments, choosing variable scopes, chaining values in scripts, or referencing credentials without committing or exposing them. Keeps one reusable collection while separating target configuration from secret values. Use for requests such as \"where should I put this API key\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -310,7 +310,7 @@
   {
     "id": "1365789470-webhook-testing",
     "name": "webhook-testing",
-    "description": "name: webhook-testing",
+    "description": "Use when writing, debugging or testing code that receives HTTP callbacks (webhooks) from another system, or testing webhooks your API sends, whether or not Postman is mentioned. Gives a reusable public URL that captures deliveries, forwards them to localhost and replays them, keeps sender configuration across sessions, and records arrivals even while forwarding is stopped, so delivery failures can be told apart from local connectivity problems. Use for requests such as \"get payment events to localhost\" or \"replay an event after a fix\".",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -327,7 +327,7 @@
   {
     "id": "1365789470-add-marketplace",
     "name": "add-marketplace",
-    "description": "name: add-marketplace",
+    "description": "Add a new vendor plugin route (marketplace) to this repo - Windsurf, Zed, Gemini CLI, or any other agent that can be pointed at a skills directory, whether it loads a plugin manifest, only a project config, or a package from a registry. Use when asked to add, wire up, or onboard a new marketplace, vendor, plugin route, or agent target. Covers the manifest or config, the MCP config, the session-start hook, the CI schema check, the installer adapter, and the README and CONTRIBUTING sections that do not update themselves.",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",
@@ -344,7 +344,7 @@
   {
     "id": "1365789470-release-installer",
     "name": "release-installer",
-    "description": "name: release-installer",
+    "description": "Release @postman/postman-plugin, the npx installer and Pi package, to npm - a release candidate on the `next` dist-tag or a plain version on `latest`, plus the plugin route version bumps a `latest` release carries. Use when asked to cut, publish, tag or ship an installer release or rc, promote an rc to latest, resume a release in progress, or retry one that failed.",
     "version": "1.0.0",
     "author": "postmanlabs",
     "repository": "https://github.com/postmanlabs/postman-plugin",

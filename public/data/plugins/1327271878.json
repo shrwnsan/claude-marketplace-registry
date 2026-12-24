@@ -21,7 +21,7 @@
   {
     "id": "1327271878-adversarial-review",
     "name": "adversarial-review",
-    "description": "name: adversarial-review",
+    "description": "Run a seven-agent adversarial pipeline against a resume and cover letter before submission. Produces channel-conditional verdicts anchored to the realistic applicant pool, separates materials quality from submission expected value, and ends with a contrarian pass that can overturn the verdict.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -38,7 +38,7 @@
   {
     "id": "1327271878-application-builder",
     "name": "application-builder",
-    "description": "name: application-builder",
+    "description": "Build a targeted resume and cover letter for a role folder that already has a job description and role analysis. Runs iterative adversarial review rounds until the materials stabilize, then hands off for human review before submission.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -55,7 +55,7 @@
   {
     "id": "1327271878-explore-experience",
     "name": "explore-experience",
-    "description": "name: explore-experience",
+    "description": "Interview the user to surface experience that is real but undocumented, mapped against a specific role's requirements, then update the profile. Use when a fit assessment or an adversarial review flags a section as thin.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -72,7 +72,7 @@
   {
     "id": "1327271878-help",
     "name": "help",
-    "description": "name: help",
+    "description": "Explain what slushpile is, what each skill does, what order to run them in, where the workspace files live, and how to set up a voice agent. Use when the user asks how slushpile works, what to run next, or how to fix a workspace problem.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -89,7 +89,7 @@
   {
     "id": "1327271878-job-board-search",
     "name": "job-board-search",
-    "description": "name: job-board-search",
+    "description": "Search a named company's careers board, or resolve a natural-language query into a company list and search each. Extract job descriptions, score pool-anchored and channel-conditional fit against the user's profile, run a contrarian gate before tiers are finalized, and create role folders with assessments. Updates the job search tracker.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -106,7 +106,7 @@
   {
     "id": "1327271878-onboard",
     "name": "onboard",
-    "description": "name: onboard",
+    "description": "Set up a slushpile workspace. Ingests an existing resume or LinkedIn export, interviews the user to fill the gaps, then writes profile.md, preferences.yaml, and stories.md. Run once per workspace, before any other slushpile skill.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -123,7 +123,7 @@
   {
     "id": "1327271878-outreach",
     "name": "outreach",
-    "description": "name: outreach",
+    "description": "Open the warm channel for a role the pipeline already assessed. Finds who the user already knows at the company, researches named targets from public professional presence when they know nobody, grades each path honestly, drafts the ask through the voice agent, and writes the contacts into the Referrals table in job_search.md.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -140,7 +140,7 @@
   {
     "id": "1327271878-redesign-templates",
     "name": "redesign-templates",
-    "description": "name: redesign-templates",
+    "description": "Redesign the resume and cover letter templates into your own house style. Changes typography, palette, and layout while holding the ATS constraints fixed, then proves the result still compiles and still extracts. Run any time; not a pipeline stage.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -157,7 +157,7 @@
   {
     "id": "1327271878-removing-ai-tells",
     "name": "removing-ai-tells",
-    "description": "name: removing-ai-tells",
+    "description": "Identify and remove phrasing, structure, and word choices that signal AI authorship. Runs iterative passes through fresh voice-agent instances with the orchestrator acting as gatekeeper on every change. Use on a cover letter before submission, or on any prose that has to read as human-written.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",
@@ -174,7 +174,7 @@
   {
     "id": "1327271878-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Read every application.yaml in the workspace and report the state of the search — the ranked queue, what is waiting on you, what has gone quiet, and the regression of the pipeline's own predictions against actual outcomes. Writes the calibration findings back into job_search.md and preferences.yaml.",
     "version": "1.0.0",
     "author": "VonTerraProject501c3",
     "repository": "https://github.com/VonTerraProject501c3/slushpile",

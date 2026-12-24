@@ -21,7 +21,7 @@
   {
     "id": "1440658883-companies-hiring-now",
     "name": "companies-hiring-now",
-    "description": "name: companies-hiring-now",
+    "description": "List the companies hiring for a role in a country right now with `b2bsearch--hiring-companies-finder`. One row per employer, most matching postings first, with the company card (domain, industry, headcount, HQ, funding), the hiring signal (open postings, postings in the last 7, 30 and 90 days, levels and top titles) and, on request, its founders, C-level, VPs and directors. Hand the employer domains to `b2bsearch--domain-to-decision-makers` when the user needs the email of the people to contact. Use for \"who is hiring SDRs in the US\", \"companies hiring data engineers in Germany this month\", \"which employers are growing a sales team\", \"top companies hiring nurses in the UK and who runs them\", \"decision makers at companies hiring account executives\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/hiring-signals",
@@ -38,7 +38,7 @@
   {
     "id": "1440658883-hiring-playbook",
     "name": "hiring-playbook",
-    "description": "name: hiring-playbook",
+    "description": "Start here for any hiring-signal request made with the hiring-signals tools (\"who is hiring for X in Y\", \"companies hiring SDRs this month\", \"job postings that mention Snowflake\", \"how many open roles does this employer have\", \"decision makers at companies that are hiring\", \"set up a weekly hiring watch\"). Sets the scope (B2B research and sales only), insists on the free preview before any paid rows, routes the ask to the right tool, sets the spend cap, explains how runs and datasets come back, and names the Actor ids reachable through call-actor. Read it before the first hiring-signals tool call in a conversation.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/hiring-signals",
@@ -55,7 +55,7 @@
   {
     "id": "1440658883-hiring-watch",
     "name": "hiring-watch",
-    "description": "name: hiring-watch",
+    "description": "Run a weekly hiring watch as a sales trigger. Each week find the employers that are hiring for the roles or technologies the user sells into, drop the ones already reported in earlier runs and the user's exclusions, flag the ones whose hiring pace jumped, list the roles that closed, and turn the new employers into decision makers with emails. Uses `b2bsearch--hiring-companies-finder` (postedLimit week or postedLimitDate), `b2bsearch--linkedin-job-search-api` (timeRange 7d or datePostedAfter, descriptionSearch for a technology, status expired) and `b2bsearch--domain-to-decision-makers`. Use for \"set up a weekly hiring watch\", \"every Monday tell me which new companies are hiring SDRs\", \"alert me when target accounts post DevOps roles\", \"new companies hiring this week that we have not seen yet\", \"rerun last week's hiring search\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/hiring-signals",
@@ -72,7 +72,7 @@
   {
     "id": "1440658883-job-postings-search",
     "name": "job-postings-search",
-    "description": "name: job-postings-search",
+    "description": "Search job postings with `b2bsearch--linkedin-job-search-api`. Boolean title search, the technologies and tools mentioned in the description, exclusions, exact employers and employer size, industry, seniority, salary floor, applicant ceiling, years of experience, recruiter-only and expired postings, plus the employer's hiring pace and decision makers on request. previewOnly returns a free count with a breakdown by country, seniority, employment type, industry, top employers, titles and cities. `b2bsearch--linkedin-jobs-scraper` returns the same job rows by title, location and company for less when no description search or exclusions are needed. Use for \"how many React jobs in Berlin\", \"postings that mention Snowflake\", \"which companies ask for HubSpot experience\", \"senior roles paying over 150k with few applicants\", \"what roles did this competitor close this month\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/hiring-signals",
@@ -89,7 +89,7 @@
   {
     "id": "1440658883-ready-made-tasks",
     "name": "ready-made-tasks",
-    "description": "name: ready-made-tasks",
+    "description": "Tested inputs for two hiring-signal jobs, each a public Apify task page: companies hiring account executives right now with the sales leaders behind the hire, and employers whose job postings mention a technology in a city (Kubernetes in Berlin). Start from the closest job's input, run the free preview first, state the most the run can cost and run with a spend cap. Use for \\\"who is hiring X\\\", \\\"companies hiring SDRs\\\", \\\"which companies use Snowflake / Kubernetes\\\", \\\"hiring signal for outbound\\\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/hiring-signals",

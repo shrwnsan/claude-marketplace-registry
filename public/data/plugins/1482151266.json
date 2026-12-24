@@ -2,7 +2,7 @@
   {
     "id": "1482151266--template",
     "name": "_template",
-    "description": "name: crm-role-template",
+    "description": "Starting template for an owner-configured CRM agent role; customize before installing.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -19,7 +19,7 @@
   {
     "id": "1482151266-backup-operator",
     "name": "backup-operator",
-    "description": "name: backup-operator",
+    "description": "Ship Agentic CRM encrypted backups to the customer's preferred storage (Dropbox, OneDrive, Google Drive) with the host agent's own connectors, verify each upload and record the receipt. Use on the backup heartbeat or when crm_backups with op=status shows pending uploads.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -36,7 +36,7 @@
   {
     "id": "1482151266-crm-ingest",
     "name": "crm-ingest",
-    "description": "name: crm-ingest",
+    "description": "Ingest new or changed authorized connector records into Agentic CRM with stable identities, replay-safe writes and committed checkpoints. Use for inbound leads, messages, meetings and approved source sync jobs.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -53,7 +53,7 @@
   {
     "id": "1482151266-crm-meeting-follow-through",
     "name": "crm-meeting-follow-through",
-    "description": "name: crm-meeting-follow-through",
+    "description": "Turn a meeting or message into exact-quote commitments, scheduled follow-up and reconciled delivery receipts.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -70,7 +70,7 @@
   {
     "id": "1482151266-crm-pipeline-review",
     "name": "crm-pipeline-review",
-    "description": "name: crm-pipeline-review",
+    "description": "Analyze pipeline health, prioritize evidence-backed interventions and review outcomes without mixing currencies or overstating forecasts.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -87,7 +87,7 @@
   {
     "id": "1482151266-crm-qualify",
     "name": "crm-qualify",
-    "description": "name: crm-qualify",
+    "description": "Qualify opportunities from source-backed context and prepare evidence-based handoffs without inventing missing buying information.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -104,7 +104,7 @@
   {
     "id": "1482151266-grokbot",
     "name": "grokbot",
-    "description": "name: grokbot-crm",
+    "description": "Operate Agentic CRM headlessly using the capability-discovered MCP contract, event-driven wake-ups, owner approval (or autonomous mode) and verified receipts.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -121,7 +121,7 @@
   {
     "id": "1482151266-marketing-revenue-operator",
     "name": "marketing-revenue-operator",
-    "description": "name: marketing-revenue-operator",
+    "description": "Run lead capture, attribution, journeys, quotes and the revenue forecast in Agentic CRM. Use when a site form arrives, when reading Google Analytics, Amplitude or ad platforms for a lead, when building a quote, or for the weekly forecast.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -138,7 +138,7 @@
   {
     "id": "1482151266-outbound-operator",
     "name": "outbound-operator",
-    "description": "name: outbound-operator",
+    "description": "Run prospecting and outbound with Agentic CRM as the learning brain while using your own tools (Apollo, Clay, LinkedIn, WhatsApp, email) for data and delivery. Use for list building, first-touch sequences, follow-ups, A/B tests and the weekly review.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -155,7 +155,7 @@
   {
     "id": "1482151266-playbook-author",
     "name": "playbook-author",
-    "description": "name: playbook-author",
+    "description": "Create or revise a company's sales playbook, guardrails and voice for agents operating Agentic CRM. Use when an agent is set up for a new company, segment or role, or when results show the current playbook is not working.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -172,7 +172,7 @@
   {
     "id": "1482151266-review-crm",
     "name": "review-crm",
-    "description": "name: review-crm",
+    "description": "Audit and fix a batch of Agentic CRM pull requests, preserving stacked dependencies and validating exact commits with E2E and CI.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -189,7 +189,7 @@
   {
     "id": "1482151266-verify-crm",
     "name": "verify-crm",
-    "description": "name: verify-crm",
+    "description": "Verify changes to Agentic CRM across native and external Markdown modes using isolated fixtures.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",
@@ -206,7 +206,7 @@
   {
     "id": "1482151266-verify-integration",
     "name": "verify-integration",
-    "description": "name: verify-integration",
+    "description": "Validate a reviewed external-brain import and canonical task adapter without duplicating records or modifying source notes.",
     "version": "1.0.0",
     "author": "criptogus",
     "repository": "https://github.com/criptogus/agentic-crm",

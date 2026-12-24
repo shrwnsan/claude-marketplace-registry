@@ -2,7 +2,7 @@
   {
     "id": "1327775194-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "在任何創意工作之前你必須使用此技能——建立功能、建構元件、新增功能、或修改行為。在實作之前探索使用者的意圖、需求與設計。",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -19,7 +19,7 @@
   {
     "id": "1327775194-dispatching-parallel-agents",
     "name": "dispatching-parallel-agents",
-    "description": "name: dispatching-parallel-agents",
+    "description": "當面對 2 個以上彼此獨立、無需共享狀態或循序依賴即可並行處理的任務時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -36,7 +36,7 @@
   {
     "id": "1327775194-executing-plans",
     "name": "executing-plans",
-    "description": "name: executing-plans",
+    "description": "當你有一份書面的實作計畫，需要在另一個 session 中執行並設有審查檢查點時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -53,7 +53,7 @@
   {
     "id": "1327775194-finishing-a-development-branch",
     "name": "finishing-a-development-branch",
-    "description": "name: finishing-a-development-branch",
+    "description": "當實作完成、所有測試通過，且你需要決定如何整合這份工作成果時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -70,7 +70,7 @@
   {
     "id": "1327775194-receiving-code-review",
     "name": "receiving-code-review",
-    "description": "name: receiving-code-review",
+    "description": "當收到程式碼審查回饋、在實作建議之前使用，尤其是當回饋看起來不清楚或技術上有疑慮時 —— 需要技術嚴謹與驗證，而不是做作地附和或盲目實作",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -87,7 +87,7 @@
   {
     "id": "1327775194-requesting-code-review",
     "name": "requesting-code-review",
-    "description": "name: requesting-code-review",
+    "description": "當完成任務、實作主要功能，或在合併之前，用於驗證工作成果符合需求時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -104,7 +104,7 @@
   {
     "id": "1327775194-subagent-driven-development",
     "name": "subagent-driven-development",
-    "description": "name: subagent-driven-development",
+    "description": "在目前 session 中執行含有獨立任務的實作計畫時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -121,7 +121,7 @@
   {
     "id": "1327775194-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "在遇到任何 bug、測試失敗或非預期行為、尚未提出修復方案之前使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -138,7 +138,7 @@
   {
     "id": "1327775194-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "使用時機：實作任何功能或修 bug 時，在寫實作程式碼之前",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -155,7 +155,7 @@
   {
     "id": "1327775194-using-git-worktrees",
     "name": "using-git-worktrees",
-    "description": "name: using-git-worktrees",
+    "description": "當開始需要與目前工作區隔離的功能工作，或在執行實作計畫之前使用 —— 透過原生工具或 git worktree 備援方式確保有隔離的工作區",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -172,7 +172,7 @@
   {
     "id": "1327775194-using-superpowers",
     "name": "using-superpowers",
-    "description": "name: using-superpowers",
+    "description": "使用時機：任何對話開始時——確立如何尋找與使用技能，要求在「任何回應（包括澄清問題）」之前先呼叫技能",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -189,7 +189,7 @@
   {
     "id": "1327775194-verification-before-completion",
     "name": "verification-before-completion",
-    "description": "name: verification-before-completion",
+    "description": "當你正要宣稱工作已完成、已修正或通過，在 commit 或建立 PR 之前使用 —— 要求執行驗證指令並確認輸出，之後才能作出任何成功的宣稱；永遠先有證據再有斷言",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -206,7 +206,7 @@
   {
     "id": "1327775194-writing-plans",
     "name": "writing-plans",
-    "description": "name: writing-plans",
+    "description": "當你有一份多步驟任務的規格或需求，在動任何程式碼之前使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",
@@ -223,7 +223,7 @@
   {
     "id": "1327775194-writing-skills",
     "name": "writing-skills",
-    "description": "name: writing-skills",
+    "description": "在建立新技能、編輯既有技能，或於部署前驗證技能是否正常運作時使用",
     "version": "1.0.0",
     "author": "shumingyang-opencode",
     "repository": "https://github.com/shumingyang-opencode/superpowers-zh-tw",

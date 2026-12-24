@@ -21,7 +21,7 @@
   {
     "id": "1429012761-auditoria-legal",
     "name": "auditoria-legal",
-    "description": "name: auditoria-legal",
+    "description": "Audita os riscos jurídicos de um site ou aplicativo no Brasil pra não ser processado nem multado: LGPD (base legal, só dados necessários, direitos do titular, encarregado, incidente), aviso e preferência de cookies, scripts de rastreamento e Google Analytics, política de privacidade, termos de uso, política de troca e reembolso e direito de arrependimento (CDC), dados legais da empresa no rodapé (Decreto 7.962), Marco Civil (guarda de logs), ECA Digital (público infantil), acessibilidade (LBI e WCAG: alt nas imagens, contraste, teclado), direitos autorais de imagem e fonte, marca, promessa ou depoimento falso, e-mail marketing, Pix e gateway, GDPR e jogo com ranking online. Diz o que se aplica ao tipo de projeto e o que não. Use quando o usuário pedir \"o site pode ser processado?\", \"tá dentro da LGPD?\", \"precisa de política de privacidade / termos / aviso de cookies?\", \"auditoria jurídica\", \"conformidade\", \"acessibilidade do site\", \"preciso do GDPR?\", ou antes de lançar algo que coleta dado ou vende.",
     "version": "1.0.0",
     "author": "guavovic",
     "repository": "https://github.com/guavovic/launch-audit-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1429012761-auditoria-seguranca",
     "name": "auditoria-seguranca",
-    "description": "name: auditoria-seguranca",
+    "description": "Audita a segurança real de um site, API ou aplicativo do usuário: descobre o perfil do projeto, decide quais proteções fazem sentido (e quais seriam exagero), varre o código e a configuração atrás de segredo exposto, falha de controle de acesso (IDOR/BOLA), injeção (SQL, XSS, prompt), SSRF, CSRF, CORS, autenticação e sessão fracas, upload sem validação, erro que vaza código, rota de debug, falta de rate limit e anti-bot, dependência vulnerável ou inventada, e operação (logs, backup, rollback, alerta). Testa de forma ativa só no local, e em produção só de forma passiva. Use quando o usuário pedir \"o projeto tá seguro?\", \"auditoria de segurança\", \"valida a segurança\", \"pentest\", \"tem brecha?\", \"checa se vaza env\", \"precisa de WAF / rate limit / 2FA?\", \"antes de lançar\", ou mandar um repo/URL pra revisar a segurança.",
     "version": "1.0.0",
     "author": "guavovic",
     "repository": "https://github.com/guavovic/launch-audit-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1429012761-auditoria-site",
     "name": "auditoria-site",
-    "description": "name: auditoria-site",
+    "description": "Audita se um site está pronto pra lançar e se mantém saudável: formulários que funcionam de ponta a ponta (validação, confirmação, página de obrigado, bloqueio de envio duplo), página 404, links quebrados, domínio próprio com HTTPS e e-mail configurado (SPF, DKIM, DMARC), velocidade (PageSpeed, Core Web Vitals, imagens comprimidas, teste em rede móvel), SEO (title e meta description únicos, sitemap.xml, robots.txt, canonical, dados estruturados, Search Console, palavras-chave), prévia social (favicon, og:image), analytics com eventos e funil de desistência, monitor de uptime, rastreamento de erro, rodapé com dados, e itens de conversão (CTA fixo no mobile, FAQ, avaliações e cases reais, Google Meu Negócio e mapa quando for negócio local). Diz o que se aplica ao tipo de site. Use quando o usuário pedir \"o site tá pronto?\", \"checklist de lançamento\", \"auditoria do site\", \"SEO do site\", \"por que o site tá lento?\", \"revisão do site\", ou a revisão periódica de 3 a 6 meses.",
     "version": "1.0.0",
     "author": "guavovic",
     "repository": "https://github.com/guavovic/launch-audit-skills",

@@ -25,7 +25,7 @@
   {
     "id": "1435812636-growth",
     "name": "growth",
-    "description": "name: growth",
+    "description": "The weekly growth routine for AutoMode: take a metrics snapshot, check every submission in marketing/registry.json, find new lists and directories, and draft the week's posts in one PR. Use it when asked to promote AutoMode, draft social posts, submit to awesome lists or mod catalogues, or report stars and traffic.",
     "version": "1.0.0",
     "author": "mralexivy",
     "repository": "https://github.com/mralexivy/AutoMode",
@@ -42,7 +42,7 @@
   {
     "id": "1435812636-publish-results",
     "name": "publish-results",
-    "description": "name: publish-results",
+    "description": "Required after any benchmark run that changes a public number, before any release PR merges, and for any edit to the README benchmark section, docs/compare.md or the website. It carries one result to every place a reader sees it, the README, docs, comparison, website, FAQ data and report, so no page is left stale. CI enforces it through tests/claims.test.mts.",
     "version": "1.0.0",
     "author": "mralexivy",
     "repository": "https://github.com/mralexivy/AutoMode",
@@ -59,7 +59,7 @@
   {
     "id": "1435812636-ship-change",
     "name": "ship-change",
-    "description": "name: ship-change",
+    "description": "The required workflow for any change to this repository, from issue to merged PR. Use it before you start a fix, feature, docs change or refactor here, and when asked to create an issue, a branch, a PR or a release. It keeps the release flow correct.",
     "version": "1.0.0",
     "author": "mralexivy",
     "repository": "https://github.com/mralexivy/AutoMode",

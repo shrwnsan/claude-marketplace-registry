@@ -48,7 +48,7 @@
   {
     "id": "1223161782-agent-acceptance-gate",
     "name": "agent-acceptance-gate",
-    "description": "name: agent-acceptance-gate",
+    "description": "Use when combining findings from independent reviewers, merging subagent or delegate results, or about to commit or push a diff that touches two or more locale variants of one file stem, adds catalog or listing entries, or states benchmark numbers, release dates, or licenses for named frontier models. Reconciles the lane results, runs the matching preset, and returns PASS, CONDITIONAL PASS, or FAIL with evidence.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -65,7 +65,7 @@
   {
     "id": "1223161782-agent-context-budget",
     "name": "agent-context-budget",
-    "description": "name: agent-context-budget",
+    "description": "Use when launching parallel or background subagents, or when a handoff, log, or result would be more than a short summary (roughly 2 KB). Caps return sizes (summary in the reply, detail by path), picks a cheap model tier for mechanical lanes, records durable decisions as proposals, and checkpoints or primes a fresh session before context runs out.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -82,7 +82,7 @@
   {
     "id": "1223161782-agent-debate",
     "name": "agent-debate",
-    "description": "name: agent-debate",
+    "description": "Use when a consequential decision has two plausible, materially different options and you are about to pick one. Runs two opposed reviewers on the same evidence with a stated round cap, then hands the human a synthesis that names the deciding evidence.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -99,7 +99,7 @@
   {
     "id": "1223161782-agent-output-reconciler",
     "name": "agent-output-reconciler",
-    "description": "name: agent-output-reconciler",
+    "description": "Use when a plan, prompt, or doc still names agent-output-reconciler. Since 0.6.0 reconciliation is step 1 of agent-acceptance-gate; this redirect stub is removed in 0.7.0.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -116,7 +116,7 @@
   {
     "id": "1223161782-agent-plan-act-reflect",
     "name": "agent-plan-act-reflect",
-    "description": "name: agent-plan-act-reflect",
+    "description": "Use when a plan, prompt, or doc still names agent-plan-act-reflect. Deprecated in 0.6.0; ordinary iterate-until-it-passes work needs no skill, and an unattended policy-driven loop follows agent-context-budget's harness loop reference. This stub is removed in 0.7.0.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -133,7 +133,7 @@
   {
     "id": "1223161782-agent-shared-memory",
     "name": "agent-shared-memory",
-    "description": "name: agent-shared-memory",
+    "description": "Use when a plan, prompt, or doc still names agent-shared-memory. Since 0.6.0 proposal-only coordination memory is the Durable decisions section of agent-context-budget; this redirect stub is removed in 0.7.0.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",
@@ -150,7 +150,7 @@
   {
     "id": "1223161782-agent-task-splitter",
     "name": "agent-task-splitter",
-    "description": "name: agent-task-splitter",
+    "description": "Use when about to run two or more subagents, workflow lanes, or delegated CLI executors on one goal. Gives each lane a role, a pinned model tier, a disjoint file scope, a bounded brief, and a capped return, and fixes the merge and verification step before launch. Not for research-domain routing that owns .research, .paper, Zotero, Obsidian, or NotebookLM workflows; use research-hub-multi-ai for those.",
     "version": "1.0.0",
     "author": "WenyuChiou",
     "repository": "https://github.com/WenyuChiou/agent-collab-skills",

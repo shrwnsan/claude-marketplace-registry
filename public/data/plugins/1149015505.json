@@ -24,7 +24,7 @@
   {
     "id": "1149015505-babysit-prs",
     "name": "babysit-prs",
-    "description": "name: babysit-prs",
+    "description": "Drive every open PR to merge-ready without polling by hand. Follows the transitions the shared pr-dash Scan service writes, through a persistent Monitor, and hands each PR that has bot feedback or a red check to its own subagent, which fixes, answers and pushes on its own. Human reviews are counted, never touched. Use when asked to babysit, watch, or surveiller open PRs, or to keep them moving until they can merge.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -41,7 +41,7 @@
   {
     "id": "1149015505-backend-developer",
     "name": "backend-developer",
-    "description": "name: backend-developer",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -58,7 +58,7 @@
   {
     "id": "1149015505-code-slop",
     "name": "code-slop",
-    "description": "name: code-slop",
+    "description": "This skill should be used when the user wants to find AI-generated code slop — unnecessary comments, defensive checks, `any` casts, and style inconsistencies — in a branch's changes. Produces suggestions only; does not apply edits.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -75,7 +75,7 @@
   {
     "id": "1149015505-codex-cli",
     "name": "codex-cli",
-    "description": "name: codex-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -92,7 +92,7 @@
   {
     "id": "1149015505-commit",
     "name": "commit",
-    "description": "name: commit",
+    "description": "Stage and commit pending changes with an automatically generated concise message. This skill should be used when the user asks to \"commit\", \"stage and commit\", \"make a commit\", or \"save changes to git\". Does not push or create PRs.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -109,7 +109,7 @@
   {
     "id": "1149015505-create-verification-skill",
     "name": "create-verification-skill",
-    "description": "name: create-verification-skill",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -126,7 +126,7 @@
   {
     "id": "1149015505-daily-update",
     "name": "daily-update",
-    "description": "name: daily-update",
+    "description": "Draft Benjamin's daily Slack update for the Naboo team from Linear. Pulls his issues closed since the previous work day (DONE), currently started (IN PROGRESS), and optionally blocked (BLOCKERS), formats them in the team's Slack style, and iterates in chat until approved. Triggers on \"daily update\", \"daily post\", \"write my daily\", \"standup post\", or \"what did I do yesterday\".",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -143,7 +143,7 @@
   {
     "id": "1149015505-dream",
     "name": "dream",
-    "description": "name: dream",
+    "description": "This skill should be used to run a reflective consolidation pass over persistent memory files — orienting on what already exists, gathering recent signal from session logs and transcripts, merging new facts into topic files rather than creating near-duplicates, and pruning the index of stale or contradicted entries. Triggers on \"dream\", \"consolidate my memories\", \"clean up memory\", \"prune the memory index\", or a scheduled memory upkeep run.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -160,7 +160,7 @@
   {
     "id": "1149015505-elevate",
     "name": "elevate",
-    "description": "name: elevate",
+    "description": "This skill should be used when the user wants the highest-leverage technical or architectural changes for their project, ranked from what breaks in production (recurring bugs, incidents, slow paths, frictions reported in Slack, Linear or Datadog) and from the code itself, ending on two recommended changes, a quick win and a structural bet, each written as a project brief. The technical counterpart to `innovate`. Triggers on \"elevate\", \"biggest tech wins\", \"what keeps breaking\", \"tech audit\", \"improvement opportunities\", or \"what should we re-architect\". Accepts an optional focus (e.g., \"feedback-loop\", \"dx\", \"build speed\", \"observability\", \"invoicing\") and a window (`--since 30d`, default 90 days). `--until <date>` replays the run as of a past date, to test whether elevate would have proposed a change the team later made. Each run is kept and the next one reuses its ledger, unchanged causal chains and checks; `--fresh` starts from zero.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -177,7 +177,7 @@
   {
     "id": "1149015505-explain-plainly",
     "name": "explain-plainly",
-    "description": "name: explain-plainly",
+    "description": "Re-explain a technical concept, code path, or review finding you just produced in plain language, for a reader who is not in that domain. Use when the user says it's \"charabia\"/gibberish, asks you to \"explique simplement\", \"traduis en clair\", \"je comprends pas\", \"explain like I'm not a specialist\", or otherwise signals the previous explanation was too jargon-dense.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -194,7 +194,7 @@
   {
     "id": "1149015505-fixup",
     "name": "fixup",
-    "description": "name: fixup",
+    "description": "Fold an uncommitted fix into the commit that introduced the code, so the branch reads as if the bug never existed. Finds the introducing commit, runs `--fixup` plus `--autosquash` (or `--amend` at the tip), then force-pushes with lease. Use only when asked by name to amend, fold, squash into, or fixup a commit. Any other fix on a branch gets a new commit.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -211,7 +211,7 @@
   {
     "id": "1149015505-frontend-developer",
     "name": "frontend-developer",
-    "description": "name: frontend-developer",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -228,7 +228,7 @@
   {
     "id": "1149015505-gate-wf",
     "name": "gate-wf",
-    "description": "name: gate-wf",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -245,7 +245,7 @@
   {
     "id": "1149015505-gate",
     "name": "gate",
-    "description": "name: gate",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -262,7 +262,7 @@
   {
     "id": "1149015505-harness-review",
     "name": "harness-review",
-    "description": "name: harness-review",
+    "description": "Turn one PR's review comments into harness fixes — classify each cause by the most solid place it can live (codebase, lint, rules, skill), then draft the fixes in a separate PR.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -279,7 +279,7 @@
   {
     "id": "1149015505-humanizer",
     "name": "humanizer",
-    "description": "name: humanizer",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -296,7 +296,7 @@
   {
     "id": "1149015505-innovate",
     "name": "innovate",
-    "description": "name: innovate",
+    "description": "This skill should be used to rank evidence-backed product additions or capability changes and recommend one winner, across either the full product or an optional focus such as activation, retention, differentiation, AI, onboarding, or power users. Use `elevate` for architecture, tooling, or DX.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -313,7 +313,7 @@
   {
     "id": "1149015505-interview",
     "name": "interview",
-    "description": "name: interview",
+    "description": "Interview user to clarify any topic - exploring codebase, investigating issues, planning features, understanding requirements, or drilling into plans. Socratic questioning to uncover details.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -330,7 +330,7 @@
   {
     "id": "1149015505-investigate",
     "name": "investigate",
-    "description": "name: investigate",
+    "description": "Pull the full context of a Linear/Jira issue or Slack thread — ticket, thread, prior work, code — then plan next steps.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -347,7 +347,7 @@
   {
     "id": "1149015505-jev-verify",
     "name": "jev-verify",
-    "description": "name: jev-verify",
+    "description": "This skill should be used to measure whether TypeSafe's Jev model can replace quality-gate's sonnet skeptics in the Verify phase. Replays findings from quality-gate state files against Jev — one request per finding, four typed questions — and reports where the two disagree, plus cost and latency for both paths. Read-only; never modifies quality-gate or its state. Triggers on \"/jev-verify\", \"compare jev against the gate\", \"can jev replace the skeptics\", \"calibrate jev thresholds\".",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -364,7 +364,7 @@
   {
     "id": "1149015505-maintain-verification-skill",
     "name": "maintain-verification-skill",
-    "description": "name: maintain-verification-skill",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -381,7 +381,7 @@
   {
     "id": "1149015505-orchestrate",
     "name": "orchestrate",
-    "description": "name: orchestrate",
+    "description": "Run a skill over a batch of Linear tickets or pull requests through Herdr, one tab, one worktree and one agent per item, and report each outcome in one table. `implement` builds tickets, in parallel or as a stack ordered by blocks relations; `quality-gate` or any other skill runs once per item. Use when asked to orchestrate, run, or dérouler a skill over several tickets or PRs, or given a parent ticket whose sub-issues carry a build order.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -398,7 +398,7 @@
   {
     "id": "1149015505-pr-challenge",
     "name": "pr-challenge",
-    "description": "name: pr-challenge",
+    "description": "This skill should be used when reviewing someone else's pull request the way a colleague would — a few questions that challenge the approach, the reuse, the shape, the intent or the naming — or an LGTM when the PR reads clean. Drafts the comments and hands them to pr-comment to post. Triggers on \"review this PR\", \"challenge this PR\", \"leave a human review\", \"review @someone's PR\", \"what would I ask on this PR\".",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -415,7 +415,7 @@
   {
     "id": "1149015505-pr-comment",
     "name": "pr-comment",
-    "description": "name: pr-comment",
+    "description": "This skill should be used when reviewing someone else's pull request and you want drafted review comments posted to GitHub — either quality-gate findings (tier-marked) or pr-challenge's reviewer questions (unmarked) — each drafted through humanizer and posted as a standalone inline comment at its file:line, after one confirmation. Triggers on \"post these as review comments\", \"comment the gate findings on the PR\", \"draft and post my review\", \"leave review comments\", after a quality-gate run or a pr-challenge pass on a PR you're reviewing.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -432,7 +432,7 @@
   {
     "id": "1149015505-pr-create",
     "name": "pr-create",
-    "description": "name: pr-create",
+    "description": "Publish a pull request with automated type detection, Linear/Jira linking, PR templates, and Slack review message.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -449,7 +449,7 @@
   {
     "id": "1149015505-pr-demo",
     "name": "pr-demo",
-    "description": "name: pr-demo",
+    "description": "Records a short demo video of a pull request's feature in the local app through Playwright MCP, then attaches it to the PR description. This skill should be used when asked for a demo video of a PR or feature (\"vidéo de démo\", \"parcours le flow… donne-moi la vidéo\"), to re-record or update the video on a PR, or to attach a video to a PR.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -466,7 +466,7 @@
   {
     "id": "1149015505-pr-explain",
     "name": "pr-explain",
-    "description": "name: pr-explain",
+    "description": "Open a herdr tab where a fresh Claude session triages a PR and explains its held thread in plain words.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -483,7 +483,7 @@
   {
     "id": "1149015505-pr-feedback",
     "name": "pr-feedback",
-    "description": "name: pr-feedback",
+    "description": "Triage a pull request — sort every unresolved review item and failing check into P1 / P2 / Nit with a disposition, for `pr-respond` to act on. Use when triaging a PR, asking what is blocking a PR, or given a bare PR number or URL.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -500,7 +500,7 @@
   {
     "id": "1149015505-pr-respond",
     "name": "pr-respond",
-    "description": "name: pr-respond",
+    "description": "This skill should be used after pr-feedback triage, when the user has picked which review items to act on and wants them applied and answered — apply the agreed code change per item, then post the reply, reaction, and (for inline threads) thread resolution in one confirmed batch. Triggers on \"apply the PR feedback\", \"respond to the reviewers\", \"resolve the threads\", \"post my replies\", or selecting items after a pr-feedback report.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -517,7 +517,7 @@
   {
     "id": "1149015505-pr-risk-score",
     "name": "pr-risk-score",
-    "description": "name: pr-risk-score",
+    "description": "Score one Naboo pull request and render a risk report (score, auto-approval eligibility, confidence, findings), posted as a single PR comment only after explicit confirmation.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -534,7 +534,7 @@
   {
     "id": "1149015505-pr-shots",
     "name": "pr-shots",
-    "description": "name: pr-shots",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -551,7 +551,7 @@
   {
     "id": "1149015505-product-qa",
     "name": "product-qa",
-    "description": "name: product-qa",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -568,7 +568,7 @@
   {
     "id": "1149015505-qa-plan",
     "name": "qa-plan",
-    "description": "name: qa-plan",
+    "description": "",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -585,7 +585,7 @@
   {
     "id": "1149015505-retrospective",
     "name": "retrospective",
-    "description": "name: retrospective",
+    "description": "Reflect on the work done on the current branch vs main — mine devsql history, git log, and session transcripts for back-and-forths, rollbacks, and wasted time, then interview the user to distill durable lessons into a local-ignored CLAUDE.local.md.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -602,7 +602,7 @@
   {
     "id": "1149015505-review-mining",
     "name": "review-mining",
-    "description": "name: review-mining",
+    "description": "Mine human review comments from merged PRs into recurring themes and propose where each rule should live (lefthook/Danger, CLAUDE.md, quality-gate reviewer). Report only, no edits.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",
@@ -619,7 +619,7 @@
   {
     "id": "1149015505-triage-findings",
     "name": "triage-findings",
-    "description": "name: triage-findings",
+    "description": "This skill should be used to act on the findings of a previous quality-gate run — select a subset by tier, by rule family, by id, by file, or by a free-text intent (\"only the ones that shrink the code\"), then fix them after one confirmation. Triggers on \"/triage-findings\", \"fix the blockers\", \"clean up the nits\", \"apply the gate findings\", \"take the findings that simplify the code\". Requires a prior quality-gate run on the branch; it never launches one.",
     "version": "1.0.0",
     "author": "BenjaminG",
     "repository": "https://github.com/BenjaminG/ai-skills",

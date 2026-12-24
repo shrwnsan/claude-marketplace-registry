@@ -37,7 +37,7 @@
   {
     "id": "1248751622-aer-consistency",
     "name": "aer-consistency",
-    "description": "name: aer-consistency",
+    "description": "Use when auditing a finished or near-finished AER, AER:Insights, or AEJ manuscript for internal consistency: headline numbers across abstract, introduction, results, and tables; sample sizes; log-point and percentage-point conversions; cross-references; and in-text-citation/bibliography matching. Apply after the body and exhibits exist, before aer-referee-sim and aer-submission.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -54,7 +54,7 @@
   {
     "id": "1248751622-aer-identification",
     "name": "aer-identification",
-    "description": "name: aer-identification",
+    "description": "Use when selecting, implementing, or stress-testing the causal identification strategy for an empirical economics manuscript — difference-in-differences (including staggered designs), instrumental variables (including weak-IV-robust inference), regression discontinuity, synthetic control, or shift-share / Bartik. Apply before writing the introduction or results.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -71,7 +71,7 @@
   {
     "id": "1248751622-aer-introduction",
     "name": "aer-introduction",
-    "description": "name: aer-introduction",
+    "description": "Use when drafting or rewriting the introduction of an economics manuscript targeted at AER, AER:Insights, or an AEJ, or when compressing an abstract to the mandatory 100-word limit. Implements the Keith Head / Bellemare five-paragraph formula and AER-specific formatting conventions. Apply after the body sections exist.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -88,7 +88,7 @@
   {
     "id": "1248751622-aer-literature",
     "name": "aer-literature",
-    "description": "name: aer-literature",
+    "description": "Use when positioning a manuscript against the existing economics literature, building the antecedents map for the introduction, deciding what to cite, or verifying that every reference in the bibliography is real, correctly attributed, and cited to the published version. Apply at topic selection for the novelty scan and again before drafting the introduction.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -105,7 +105,7 @@
   {
     "id": "1248751622-aer-paper-body",
     "name": "aer-paper-body",
-    "description": "name: aer-paper-body",
+    "description": "Use when drafting or revising the body sections of an AER, AER:Insights, or AEJ manuscript — institutional background, data, empirical strategy, results, mechanisms, and conclusion. Covers equation conventions, results-paragraph narration, magnitude interpretation, and back-of-envelope policy calculations. Apply after the empirics are stable and before or alongside aer-introduction.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -122,7 +122,7 @@
   {
     "id": "1248751622-aer-preregistration",
     "name": "aer-preregistration",
-    "description": "name: aer-preregistration",
+    "description": "Use when the project collects primary data or runs a field, lab, or survey experiment, before the intervention begins — write the pre-analysis plan, size the sample from a power calculation, and register with the AEA RCT Registry. Apply after the design is chosen in aer-identification and before any outcome data are seen.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -139,7 +139,7 @@
   {
     "id": "1248751622-aer-rebuttal",
     "name": "aer-rebuttal",
-    "description": "name: aer-rebuttal",
+    "description": "Use when responding to a Revise & Resubmit decision from AER, AER:Insights, or an AEJ, and a point-by-point response letter plus aligned manuscript revisions are needed. Handles triage, the concede / clarify / push-back decision, and the response-letter format that editors actually read.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -156,7 +156,7 @@
   {
     "id": "1248751622-aer-referee-sim",
     "name": "aer-referee-sim",
-    "description": "name: aer-referee-sim",
+    "description": "Use when a complete draft exists and needs an adversarial internal review before submission — simulating the AER desk screen and three referee reports with calibrated severity, scoring the paper against the editorial rubric, and producing a prioritized revise list. Apply after aer-consistency passes and before aer-submission; rerun until the simulated verdict is at least major R&R.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -173,7 +173,7 @@
   {
     "id": "1248751622-aer-replication",
     "name": "aer-replication",
-    "description": "name: aer-replication",
+    "description": "Use when assembling the AEA Data and Code Availability deposit for an AER, AER:Insights, or AEJ acceptance, writing the README, or auditing a replication package before the AEA Data Editor review. Implements the current AEA policy, including the February 2026 Data and Code Availability Policy.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -190,7 +190,7 @@
   {
     "id": "1248751622-aer-robustness",
     "name": "aer-robustness",
-    "description": "name: aer-robustness",
+    "description": "Use when the main empirical results exist but the manuscript lacks the robustness, heterogeneity, mechanism, and placebo checks that AER referees will demand. Apply after aer-identification and before aer-introduction so that the value-added paragraph can reference these tests.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -207,7 +207,7 @@
   {
     "id": "1248751622-aer-statspai",
     "name": "aer-statspai",
-    "description": "name: aer-statspai",
+    "description": "Use when aer-identification has fixed the design, after methodology choice and before aer-robustness or aer-tables-figures, to run an AER-track analysis with StatsPAI — the agent-native Python engine and MCP server for causal inference, robustness, sensitivity, and publication-ready table export.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -224,7 +224,7 @@
   {
     "id": "1248751622-aer-submission",
     "name": "aer-submission",
-    "description": "name: aer-submission",
+    "description": "Use when running the final pre-submission audit for an AER, AER:Insights, or AEJ manuscript — length, format, cover letter, per-author disclosure statements, file packaging, and routing among the AEA journal family. Apply immediately before clicking submit.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -241,7 +241,7 @@
   {
     "id": "1248751622-aer-tables-figures",
     "name": "aer-tables-figures",
-    "description": "name: aer-tables-figures",
+    "description": "Use when constructing or revising regression tables, descriptive statistics tables, or figures after results are estimated and before submission for an AER, AER:Insights, or AEJ manuscript. Implements AER booktabs house style, regression-table layout, and figure-note conventions.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -258,7 +258,7 @@
   {
     "id": "1248751622-aer-topic-selection",
     "name": "aer-topic-selection",
-    "description": "name: aer-topic-selection",
+    "description": "Use when evaluating whether a research idea clears the AER top-5 bar, when routing between AER, AER:Insights, and the AEJ family, or when sharpening a fuzzy contribution sentence into one publishable claim. Apply before any writing begins.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",
@@ -275,7 +275,7 @@
   {
     "id": "1248751622-aer-workflow",
     "name": "aer-workflow",
-    "description": "name: aer-workflow",
+    "description": "Use when deciding which AER-skills sub-skill to use next, before choosing a specialized skill or after a user asks how to sequence manuscript work from topic selection through rebuttal for AER, AER:Insights, or AEJ journals. Routes — does not replace — the specialized skills.",
     "version": "1.0.0",
     "author": "Bryce Wang",
     "repository": "https://github.com/brycewang-stanford/AER-Skills",

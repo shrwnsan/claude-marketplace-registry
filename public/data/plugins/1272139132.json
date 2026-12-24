@@ -21,7 +21,7 @@
   {
     "id": "1272139132-create",
     "name": "create",
-    "description": "name: create",
+    "description": "Design and build a finished motion piece (default vertical 1080×1920; landscape/square also supported) from a brief through the 甲乙环 (critic-loop) pipeline — a unified design+build agent (乙) drafts a design and writes the Remotion code in one continuous context; a fresh-context concept step first lists N directions that differ at the idea level and each of N independent draws is dealt one; each draw renders a first full cut (the r1 preview) and the most promising base is picked from those previews — by the user by default, or by a blind selector when the user hands the pick to AI; only the picked draw self-checks; by default a design-blind aesthetic critic (甲) then judges only the rendered pixels — a time overview of the whole piece, its settle frames and the video — round after round until it converges, or, when the user chooses to polish it themselves, the user's own comments are ferried verbatim to the builder; the user's own eyes are the final gate. Use when the user wants to generate, design, or build a short motion piece, text animation, or social video from a brief.",
     "version": "1.0.0",
     "author": "Zane",
     "repository": "https://github.com/Zane-0x5a/remotion-director",
@@ -38,7 +38,7 @@
   {
     "id": "1272139132-critic-loop",
     "name": "critic-loop",
-    "description": "name: critic-loop",
+    "description": "The blind-select + critic-loop (盲选 + 甲乙环) stage of the remotion-director pipeline — how the blind selector picks the most promising base among N draws' r1 previews (when the user hands the pick to AI), then, once the picked draw has self-checked and settled, run the design-blind aesthetic critic (甲) against the builder (乙), round after round until it converges, with the orchestrator ferrying verdicts verbatim. Loads the two authoritative protocol files (BLIND-SELECT-PROTOCOL.md, CRITIC-PROTOCOL.md). Use when N draws of a piece exist and need selecting + refining; invoked by the create skill.",
     "version": "1.0.0",
     "author": "Zane",
     "repository": "https://github.com/Zane-0x5a/remotion-director",
@@ -55,7 +55,7 @@
   {
     "id": "1272139132-design-brain",
     "name": "design-brain",
-    "description": "name: design-brain",
+    "description": "",
     "version": "1.0.0",
     "author": "Zane",
     "repository": "https://github.com/Zane-0x5a/remotion-director",

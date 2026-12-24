@@ -21,7 +21,7 @@
   {
     "id": "1294830436-artwork",
     "name": "artwork",
-    "description": "name: artwork",
+    "description": "Show the album artwork (cover art) of the currently playing track. Use when the user asks to see the album art, cover image, or artwork of what's playing.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -38,7 +38,7 @@
   {
     "id": "1294830436-config",
     "name": "config",
-    "description": "name: config",
+    "description": "Quick media settings — turn the now-playing statusline, the /media:now progress bar, or the playback history on/off, or reset the statusline to its default look. `config <key> [on|off|value]` changes any key directly. Use when the user wants to enable, disable, or reset a media display feature. (Arranging and styling the statusline lives in /media:statusline.)",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -55,7 +55,7 @@
   {
     "id": "1294830436-doctor",
     "name": "doctor",
-    "description": "name: doctor",
+    "description": "Diagnose the media plugin — native build, read/control paths, fallbacks, permissions — and suggest fixes. Use when media commands fail, return nothing, or the user asks to troubleshoot media control.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -72,7 +72,7 @@
   {
     "id": "1294830436-history",
     "name": "history",
-    "description": "name: history",
+    "description": "Show recently played tracks (a passive local playback log). Use when the user asks what played earlier, what song was on before, recently played music, or to clear the playback history.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -89,7 +89,7 @@
   {
     "id": "1294830436-menu",
     "name": "menu",
-    "description": "name: menu",
+    "description": "Interactive media remote — control playback via a selectable menu (toggle, next, previous, seek, volume, artwork). Use when the user asks for a media remote, controller, or an interactive way to control music.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -106,7 +106,7 @@
   {
     "id": "1294830436-next",
     "name": "next",
-    "description": "name: next",
+    "description": "Skip to the next track in whatever app is playing on this Mac. Use when the user says next song, skip this track, or change the song.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -123,7 +123,7 @@
   {
     "id": "1294830436-now",
     "name": "now",
-    "description": "name: now",
+    "description": "Show what's currently playing on this Mac (any app — Spotify, Apple Music, browsers). Use when the user asks what song/track/music is playing, who the artist is, or wants playback status.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -140,7 +140,7 @@
   {
     "id": "1294830436-output",
     "name": "output",
-    "description": "name: output",
+    "description": "Show or switch the Mac's audio output device (built-in speakers, AirPods, external displays, DACs). Use when the user asks where sound is playing, which output device is active, or wants audio routed to a different device.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -157,7 +157,7 @@
   {
     "id": "1294830436-pause",
     "name": "pause",
-    "description": "name: pause",
+    "description": "Pause system-wide media playback on this Mac. Use when the user says pause, mute the song for a moment, or hold the music.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -174,7 +174,7 @@
   {
     "id": "1294830436-play",
     "name": "play",
-    "description": "name: play",
+    "description": "Start or resume system-wide media playback on this Mac. Use when the user says play the music, resume playback, or continue the song.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -191,7 +191,7 @@
   {
     "id": "1294830436-prev",
     "name": "prev",
-    "description": "name: prev",
+    "description": "Go back to the previous track in whatever app is playing on this Mac. Use when the user says previous song, go back a track, or replay the last song.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -208,7 +208,7 @@
   {
     "id": "1294830436-seek",
     "name": "seek",
-    "description": "name: seek",
+    "description": "Jump to a specific time position in the currently playing track. Use when the user wants to seek, jump to a timestamp, rewind, fast-forward, or go to a position like 1:30 or 90 seconds.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -225,7 +225,7 @@
   {
     "id": "1294830436-statusline",
     "name": "statusline",
-    "description": "name: statusline",
+    "description": "Configure the now-playing statusline in one place — toggle items (volume, progress bar, time, output device), arrange which item sits on which line as a numeric pattern like 123/456, and style every part; bold/italic/color for the track title, artist, app, time, volume bar & percent, and output device name; playing/paused colors, bar characters, and bar length (cells) for the progress bar; the volume icon and bar shape; the output device icon; the value off hides any part. Use when the user wants to lay out, reorder, restyle, recolor, resize, hide, or redesign anything in the statusline — e.g. \"make the title cyan\", \"title color",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -242,7 +242,7 @@
   {
     "id": "1294830436-toggle",
     "name": "toggle",
-    "description": "name: toggle",
+    "description": "Toggle play/pause for whatever media is playing system-wide on this Mac. Use when the user says pause the music, stop the song, resume, unpause, or toggle playback.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -259,7 +259,7 @@
   {
     "id": "1294830436-volume",
     "name": "volume",
-    "description": "name: volume",
+    "description": "Show or set the Mac's system output volume (0-100). Use when the user asks how loud the volume is, wants it louder/quieter, sets a specific level, or asks to mute.",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",
@@ -276,7 +276,7 @@
   {
     "id": "1294830436-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "How to verify media.sh changes end-to-end on a real Mac — isolated data dir, real native build, and a controllable fake now-playing app (no dependency on the user's music apps).",
     "version": "1.0.0",
     "author": "Bangs00",
     "repository": "https://github.com/Bangs00/claude-media-control",

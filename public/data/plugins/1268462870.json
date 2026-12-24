@@ -21,7 +21,7 @@
   {
     "id": "1268462870-goals-architecture-diagram",
     "name": "goals-architecture-diagram",
-    "description": "name: goals-architecture-diagram",
+    "description": "Generate a clean architecture or loop diagram for the active Goals goal as Mermaid or a valid .excalidraw file. Use when the user asks to visualize, diagram, or draw the goal's architecture map or the designed loop.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -38,7 +38,7 @@
   {
     "id": "1268462870-goals-architecture-map",
     "name": "goals-architecture-map",
-    "description": "name: goals-architecture-map",
+    "description": "Show the architecture map of the active Goals goal — what is built, planned, blocked, deferred, or missing. Use inside a Goals project when you need the system shape, a diagram-style overview, or to check recorded changes against the goal's architecture.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -55,7 +55,7 @@
   {
     "id": "1268462870-goals-build",
     "name": "goals-build",
-    "description": "name: goals-build",
+    "description": "Goals phase P3 (Execute): make the smallest complete change and back every P3 criterion with checks Goals runs itself. Use when `goals next` shows P3 or a fix is needed inside an active goal. Not for finding what the user wants (P1), choosing the approach (P2) or reviewing the result (P4).",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -72,7 +72,7 @@
   {
     "id": "1268462870-goals-decision-explainer",
     "name": "goals-decision-explainer",
-    "description": "name: goals-decision-explainer",
+    "description": "Explain a project decision from the active Goals goal in plain language — what needs the user, the recommended reply, and what happens next. Use inside a Goals project when a technical decision, risk, or tradeoff needs a non-technical explanation, or when deciding whether a choice should interrupt the user.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -89,7 +89,7 @@
   {
     "id": "1268462870-goals-discovery",
     "name": "goals-discovery",
-    "description": "name: goals-discovery",
+    "description": "Phase one of a goal. Find out what the user really wants, starting from their pain, and get an explicit \"yes\" before anything is built. Use right after `goals start` and before `goals-plan`, when the goal is open-ended or vague. Skip it when the goal already says what to change and what the result should do, or when no Goals goal is active.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -106,7 +106,7 @@
   {
     "id": "1268462870-goals-plan",
     "name": "goals-plan",
-    "description": "name: goals-plan",
+    "description": "Goals phase P2 (Inspect): turn what the user agreed to into a brief, tested plan via PACERS and an assumption hunt. Use when `goals next` shows P2 or a goal needs splitting before code; also answers to the old name `goals-problem-solving`. Not for finding the want (P1), building (P3), reviewing (P4) or a one-line fix.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -123,7 +123,7 @@
   {
     "id": "1268462870-goals-reflect",
     "name": "goals-reflect",
-    "description": "name: goals-reflect",
+    "description": "Look back after a goal finishes, stalls or breaks: record 1 to 5 lessons in Goals memory and offer sanitized engine findings upstream. Use once `goals check` reports the goal complete, or after a painful, stalled or broken goal. Not for a clean goal with nothing to learn, judging the change itself (P4), or planning the next goal.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -140,7 +140,7 @@
   {
     "id": "1268462870-goals-review",
     "name": "goals-review",
-    "description": "name: goals-review",
+    "description": "Goals phase P4 (Review): a fresh-context helper tries to break the finished change; grade it against the agreed criteria and fix serious findings in a capped loop. Use when `goals next` shows P4. Not for building (P3), writing checks (goals-test) or shipping (goals-ship).",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -157,7 +157,7 @@
   {
     "id": "1268462870-goals-ship",
     "name": "goals-ship",
-    "description": "name: goals-ship",
+    "description": "Goals closeout: turn a finished goal into a pull request. Use after P4 is accepted and the user wants the work published. Stops at the pull request and never merges. Not for building (P3), review (P4), or merging, which only the user does.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",
@@ -174,7 +174,7 @@
   {
     "id": "1268462870-goals-test",
     "name": "goals-test",
-    "description": "name: goals-test",
+    "description": "Goals checks: write criteria a check could fail, make them `auto` checks the engine runs, and strengthen weak tests until a wrong answer fails. Use when writing criteria (P1), proving a change (P3) or testing whether checks catch bugs (P4). Not for making the change (goals-build) or a full review.",
     "version": "1.0.0",
     "author": "ShivamGupta42",
     "repository": "https://github.com/ShivamGupta42/goals",

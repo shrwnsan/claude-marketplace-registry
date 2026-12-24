@@ -2,7 +2,7 @@
   {
     "id": "1295622661-bank-map",
     "name": "bank-map",
-    "description": "name: bank-map",
+    "description": "Regenerate bank/evidence_map.md, the drafter's derived index of the experience bank. Run after any edit to bank/experience_bank.md (new role, new contribution, updated facts). Reads the full bank, rebuilds the map from scratch.",
     "version": "1.0.0",
     "author": "ledq",
     "repository": "https://github.com/ledq/resumery",
@@ -19,7 +19,7 @@
   {
     "id": "1295622661-onboard",
     "name": "onboard",
-    "description": "name: onboard",
+    "description": "Build the evidence bank from the user's raw career material (resumes, CVs, notes; pdf/md/txt/tex or pasted text). Ingests everything in bank/sources/ (or given paths / a paste), structures it into experience_bank.md + profile.json, interviews the user with a few high-value questions, and finishes with the evidence map. Cold-start only; it builds a bank where none exists.",
     "version": "1.0.0",
     "author": "ledq",
     "repository": "https://github.com/ledq/resumery",
@@ -36,7 +36,7 @@
   {
     "id": "1295622661-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Check that this machine has everything the pipeline needs (pdflatex, poppler's pdfinfo/pdftotext, Python 3.10+). Run once after cloning, or whenever a compile or PDF read fails; when something is missing it prints the exact install command for this OS.",
     "version": "1.0.0",
     "author": "ledq",
     "repository": "https://github.com/ledq/resumery",
@@ -53,7 +53,7 @@
   {
     "id": "1295622661-tailor",
     "name": "tailor",
-    "description": "name: tailor",
+    "description": "Tailor the resume to one job posting. Give it a URL, paste the posting (or refer to one pasted earlier in this chat), or point at a saved application folder; it resolves the JD and runs the tailor-pipeline workflow end to end.",
     "version": "1.0.0",
     "author": "ledq",
     "repository": "https://github.com/ledq/resumery",

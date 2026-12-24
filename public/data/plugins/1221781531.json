@@ -21,7 +21,7 @@
   {
     "id": "1221781531-agentic-actions-auditor",
     "name": "agentic-actions-auditor",
-    "description": "name: agentic-actions-auditor",
+    "description": "Audit GitHub Actions that run AI agents for prompt injection, unsafe interpolation, sandbox gaps, and permissive actor rules. Use for agentic CI workflows, not general application code review.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -38,7 +38,7 @@
   {
     "id": "1221781531-agents-md-improver",
     "name": "agents-md-improver",
-    "description": "name: agents-md-improver",
+    "description": "Audit and improve project-rules files (AGENTS.md, CLAUDE.md, .agents/instructions, local overrides) so the agent keeps accurate project context. Use when the user asks to check, audit, review, update, improve, or fix their AGENTS.md or CLAUDE.md, mentions \"project rules maintenance\" or \"agent context optimization\", or when the codebase has changed enough that the rules file may be stale. Scans the repository for every rules file, grades each against a quality rubric, outputs a quality report, and applies targeted edits only after user approval.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -55,7 +55,7 @@
   {
     "id": "1221781531-agents-md-revise",
     "name": "agents-md-revise",
-    "description": "name: agents-md-revise",
+    "description": "Capture learnings from the current session into the project-rules file (AGENTS.md, CLAUDE.md, or local override) so future sessions benefit. Use when the user says \"revise the rules\", \"update AGENTS.md / CLAUDE.md with what we just learned\", \"save this to project memory\", \"remember this for next time\", or at the end of a productive session when valuable context has emerged that is not yet documented. This complements agents-md-improver — improver audits, while this one captures.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -72,7 +72,7 @@
   {
     "id": "1221781531-ai-slop",
     "name": "ai-slop",
-    "description": "name: ai-slop",
+    "description": "Operational rubric that turns \"don't make AI slop\" into observable properties, severity levels, evidence requirements, and repair actions for interface design. Use as the reference rubric when building or reviewing marketing sites, product interfaces, dashboards, portfolios, or e-commerce pages, especially alongside frontend-design.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -89,7 +89,7 @@
   {
     "id": "1221781531-code-architect",
     "name": "code-architect",
-    "description": "name: code-architect",
+    "description": "Design a feature architecture by analyzing existing codebase patterns and conventions, then provide a comprehensive implementation blueprint with specific files to create or modify, component designs, data flows, and a build sequence. Use this skill when the user asks for an architecture design, an implementation plan for a non-trivial feature, or when dispatched as a sub-task during feature-dev architecture phase.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -106,7 +106,7 @@
   {
     "id": "1221781531-code-explorer",
     "name": "code-explorer",
-    "description": "name: code-explorer",
+    "description": "Deeply analyze an existing codebase feature by tracing execution paths, mapping architecture layers, understanding patterns and abstractions, and documenting dependencies. Use this skill when you need to understand how a feature works before modifying or extending it, when dispatched as a sub-task during feature-dev exploration, or when the user asks \"how does X work in this codebase\".",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -123,7 +123,7 @@
   {
     "id": "1221781531-code-quality",
     "name": "code-quality",
-    "description": "name: code-quality",
+    "description": "Agents should invoke this skill for code reviews, linting/formatting setup, maintainability checks, complexity concerns, warning cleanup, coding standards, or quality gates in Rust, TypeScript, Python, shell, and mixed repos.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -140,7 +140,7 @@
   {
     "id": "1221781531-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "Review a pull request or a set of code changes for bugs, logic errors, and project-convention violations using a confidence-filtered, multi-agent process. Use this skill when the user asks to review a PR, audit pending changes, or inspect a diff for problems before merging.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -157,7 +157,7 @@
   {
     "id": "1221781531-code-reviewer",
     "name": "code-reviewer",
-    "description": "name: code-reviewer",
+    "description": "Review code for bugs, logic errors, security vulnerabilities, code quality issues, and adherence to project conventions, using confidence-based filtering to report only high-priority issues that truly matter. Use this skill when reviewing a small set of changes locally (such as unstaged diff), when dispatched as a sub-task during feature-dev quality review, or when the user wants a critique of a specific file or function.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -174,7 +174,7 @@
   {
     "id": "1221781531-codeql",
     "name": "codeql",
-    "description": "name: codeql",
+    "description": "Run CodeQL database creation and security queries, add data-extension models, or process CodeQL SARIF. Use when CodeQL is explicitly requested; use security-review for a broader manual security review.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -191,7 +191,7 @@
   {
     "id": "1221781531-design-patterns",
     "name": "design-patterns",
-    "description": "name: design-patterns",
+    "description": "Agents should invoke this skill when choosing patterns, designing traits/interfaces/components, deciding abstraction boundaries, evaluating dependency injection/callbacks, or comparing implementation approaches in Rust, TypeScript/React, or Django/Python.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -208,7 +208,7 @@
   {
     "id": "1221781531-differential-review",
     "name": "differential-review",
-    "description": "name: differential-review",
+    "description": "Performs security-focused differential review of code changes (PRs, commits, diffs). Adapts analysis depth to codebase size, uses git history for context, calculates blast radius, checks test coverage, and generates comprehensive markdown reports. Automatically detects and prevents security regressions.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -225,7 +225,7 @@
   {
     "id": "1221781531-feature-dev",
     "name": "feature-dev",
-    "description": "name: feature-dev",
+    "description": "Guide a feature implementation through a structured seven-phase workflow with deep codebase understanding, clarifying questions, parallel architecture design, and quality review. Use this skill when the user asks to build a new feature, add functionality, or wants a methodical approach to implementation rather than diving straight to code.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -242,7 +242,7 @@
   {
     "id": "1221781531-fp-check",
     "name": "fp-check",
-    "description": "name: fp-check",
+    "description": "Systematically verifies suspected security bugs to eliminate false positives. Produces TRUE POSITIVE or FALSE POSITIVE verdicts with documented evidence for each bug.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -259,7 +259,7 @@
   {
     "id": "1221781531-frontend-design",
     "name": "frontend-design",
-    "description": "name: frontend-design",
+    "description": "Create distinctive, production-grade frontend interfaces with high design quality and accessible markup. Use this skill when the user asks to build or beautify web components, pages, applications, landing pages, dashboards, artifacts, or React/HTML/CSS UI. Generates creative, polished code that avoids generic AI aesthetics, then self-checks it against an objective accessibility and quality rubric.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -276,7 +276,7 @@
   {
     "id": "1221781531-hf-cli",
     "name": "hf-cli",
-    "description": "name: hf-cli",
+    "description": "Use the `hf` CLI for Hub authentication, downloads, uploads, repositories, cache, jobs, buckets, webhooks, and endpoint administration. Use for CLI operations, not model recommendations, paper analysis, training design, or building a Space.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -293,7 +293,7 @@
   {
     "id": "1221781531-hf-cloud-aws-context-discovery",
     "name": "hf-cloud-aws-context-discovery",
-    "description": "name: hf-cloud-aws-context-discovery",
+    "description": "Discover the active AWS profile, region, account, and caller identity before SageMaker or AWS work. Use when local AWS context is needed or unspecified; do not use for cloud-agnostic model planning.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -310,7 +310,7 @@
   {
     "id": "1221781531-hf-cloud-python-env-setup",
     "name": "hf-cloud-python-env-setup",
-    "description": "name: hf-cloud-python-env-setup",
+    "description": "Create an isolated Python environment with a compatible Python version and boto3 for SageMaker or AWS automation. Use before executing AWS Python code; do not use for general Python environment setup.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -327,7 +327,7 @@
   {
     "id": "1221781531-hf-cloud-sagemaker-deployment-planner",
     "name": "hf-cloud-sagemaker-deployment-planner",
-    "description": "name: hf-cloud-sagemaker-deployment-planner",
+    "description": "Plan and coordinate a model deployment to Amazon SageMaker, including serving stack and real-time versus async inference. Use as the entry point for SageMaker hosting requests, before image, IAM, and endpoint implementation skills.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -344,7 +344,7 @@
   {
     "id": "1221781531-hf-cloud-sagemaker-iam-preflight",
     "name": "hf-cloud-sagemaker-iam-preflight",
-    "description": "name: hf-cloud-sagemaker-iam-preflight",
+    "description": "Verify or select a SageMaker execution role before creating models, endpoints, or training jobs. Use when a role ARN is missing or IAM access fails; inspect existing roles before proposing role creation.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -361,7 +361,7 @@
   {
     "id": "1221781531-hf-cloud-sagemaker-production-defaults",
     "name": "hf-cloud-sagemaker-production-defaults",
-    "description": "name: hf-cloud-sagemaker-production-defaults",
+    "description": "Implement a production SageMaker endpoint with autoscaling, CloudWatch alarms, and tags. Use after the serving image and IAM role are known; use the deployment planner first when architecture is undecided.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -378,7 +378,7 @@
   {
     "id": "1221781531-hf-cloud-serving-image-selection",
     "name": "hf-cloud-serving-image-selection",
-    "description": "name: hf-cloud-serving-image-selection",
+    "description": "Select and verify the current region-specific serving container URI for a SageMaker model deployment. Use after the deployment pathway is chosen and before endpoint code; never infer an image URI from memory.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -395,7 +395,7 @@
   {
     "id": "1221781531-hf-mem",
     "name": "hf-mem",
-    "description": "name: hf-mem",
+    "description": "Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -412,7 +412,7 @@
   {
     "id": "1221781531-huggingface-best",
     "name": "huggingface-best",
-    "description": "name: huggingface-best",
+    "description": "Find and compare recommended Hugging Face models for a task using benchmarks, model size, and device constraints. Use for model selection questions; use huggingface-local-models for GGUF setup and hf-cli for Hub operations.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -429,7 +429,7 @@
   {
     "id": "1221781531-huggingface-community-evals",
     "name": "huggingface-community-evals",
-    "description": "name: huggingface-community-evals",
+    "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -446,7 +446,7 @@
   {
     "id": "1221781531-huggingface-datasets",
     "name": "huggingface-datasets",
-    "description": "name: huggingface-datasets",
+    "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -463,7 +463,7 @@
   {
     "id": "1221781531-huggingface-gradio",
     "name": "huggingface-gradio",
-    "description": "name: huggingface-gradio",
+    "description": "Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -480,7 +480,7 @@
   {
     "id": "1221781531-huggingface-llm-trainer",
     "name": "huggingface-llm-trainer",
-    "description": "name: huggingface-llm-trainer",
+    "description": "Train or fine-tune language models with TRL or Unsloth on Hugging Face Jobs, including SFT, DPO, GRPO, reward models, and GGUF conversion. Use for cloud LLM training; use huggingface-vision-trainer for vision tasks.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -497,7 +497,7 @@
   {
     "id": "1221781531-huggingface-local-models",
     "name": "huggingface-local-models",
-    "description": "name: huggingface-local-models",
+    "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -514,7 +514,7 @@
   {
     "id": "1221781531-huggingface-lora-space-builder",
     "name": "huggingface-lora-space-builder",
-    "description": "name: huggingface-lora-space-builder",
+    "description": "Build and publish a Gradio Hugging Face Space for a user-provided image or video LoRA, including pipeline selection and model-card settings. Use for LoRA demos; use huggingface-spaces for general Space work.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -531,7 +531,7 @@
   {
     "id": "1221781531-huggingface-paper-publisher",
     "name": "huggingface-paper-publisher",
-    "description": "name: huggingface-paper-publisher",
+    "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -548,7 +548,7 @@
   {
     "id": "1221781531-huggingface-papers",
     "name": "huggingface-papers",
-    "description": "name: huggingface-papers",
+    "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -565,7 +565,7 @@
   {
     "id": "1221781531-huggingface-spaces",
     "name": "huggingface-spaces",
-    "description": "name: huggingface-spaces",
+    "description": "Build, deploy, debug, or maintain a Hugging Face Space using Gradio, Docker, or Static SDKs. Use for general Space hosting and configuration; use huggingface-zerogpu for ZeroGPU runtime constraints and lora-space-builder for LoRA demos.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -582,7 +582,7 @@
   {
     "id": "1221781531-huggingface-tool-builder",
     "name": "huggingface-tool-builder",
-    "description": "name: huggingface-tool-builder",
+    "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -599,7 +599,7 @@
   {
     "id": "1221781531-huggingface-trackio",
     "name": "huggingface-trackio",
-    "description": "name: huggingface-trackio",
+    "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -616,7 +616,7 @@
   {
     "id": "1221781531-huggingface-vision-trainer",
     "name": "huggingface-vision-trainer",
-    "description": "name: huggingface-vision-trainer",
+    "description": "Train object-detection, image-classification, or SAM segmentation models on Hugging Face Jobs. Use for vision fine-tuning and evaluation; use huggingface-llm-trainer for language models.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -633,7 +633,7 @@
   {
     "id": "1221781531-huggingface-zerogpu",
     "name": "huggingface-zerogpu",
-    "description": "name: huggingface-zerogpu",
+    "description": "Implement or debug Hugging Face Spaces ZeroGPU code using `@spaces.GPU`, including isolation, state, duration, sizing, and CUDA-wheel constraints. Use for ZeroGPU-specific behavior; use huggingface-spaces for general hosting.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -650,7 +650,7 @@
   {
     "id": "1221781531-humanizer",
     "name": "humanizer",
-    "description": "name: humanizer",
+    "description": "Rewrite AI-generated copy in Spanish and English so it sounds direct, concrete and human while preserving meaning, facts and numbers exactly. Use when drafts feel robotic, verbose or translated and need short active sentences without em-dashes.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -667,7 +667,7 @@
   {
     "id": "1221781531-insecure-defaults",
     "name": "insecure-defaults",
-    "description": "name: insecure-defaults",
+    "description": "Detects fail-open insecure defaults (hardcoded secrets, weak auth, permissive security) that allow apps to run insecurely in production. Use when auditing security, reviewing config management, or analyzing environment variable handling.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -684,7 +684,7 @@
   {
     "id": "1221781531-mcp-builder",
     "name": "mcp-builder",
-    "description": "name: mcp-builder",
+    "description": "Guide the creation of high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when the user wants to build an MCP server to integrate an external API or service, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -701,7 +701,7 @@
   {
     "id": "1221781531-paper-summarizer",
     "name": "paper-summarizer",
-    "description": "name: paper-summarizer",
+    "description": "Agents should invoke this skill for academic or technical papers, arXiv/PubMed/IEEE/ACM links, PDFs, methodology review, limitations, practical implications, or extracting findings for engineering decisions.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -718,7 +718,7 @@
   {
     "id": "1221781531-sarif-parsing",
     "name": "sarif-parsing",
-    "description": "name: sarif-parsing",
+    "description": "Parses and processes SARIF files from static analysis tools like CodeQL, Semgrep, or other scanners. Triggers on \\\"parse sarif\\\", \\\"read scan results\\\", \\\"aggregate findings\\\", \\\"deduplicate alerts\\\", or \\\"process sarif output\\\". Handles filtering, deduplication, format conversion, and CI/CD integration of SARIF data. Does NOT run scans — use the Semgrep or CodeQL skills for that.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -735,7 +735,7 @@
   {
     "id": "1221781531-security-review",
     "name": "security-review",
-    "description": "name: security-review",
+    "description": "Perform a focused security review of pending git changes to identify high-confidence security vulnerabilities with real exploitation potential. Use this skill when the user asks for a security review, security audit, vulnerability scan, or wants to check pending changes on a branch for security issues before merging. This is NOT a general code review.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -752,7 +752,7 @@
   {
     "id": "1221781531-security-threat-model",
     "name": "security-threat-model",
-    "description": "name: security-threat-model",
+    "description": "Create a repository-grounded AppSec threat model covering assets, trust boundaries, attackers, abuse paths, and mitigations. Use only for explicit threat-modeling requests, not general architecture or code review.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -769,7 +769,7 @@
   {
     "id": "1221781531-semgrep-rule-creator",
     "name": "semgrep-rule-creator",
-    "description": "name: semgrep-rule-creator",
+    "description": "Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -786,7 +786,7 @@
   {
     "id": "1221781531-semgrep-rule-variant-creator",
     "name": "semgrep-rule-variant-creator",
-    "description": "name: semgrep-rule-variant-creator",
+    "description": "Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages as input, produces independent rule+test directories for each language.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -803,7 +803,7 @@
   {
     "id": "1221781531-semgrep",
     "name": "semgrep",
-    "description": "name: semgrep",
+    "description": "Run Semgrep static analysis across a codebase, optionally using Semgrep Pro for cross-file taint analysis. Use when Semgrep or a static-analysis scan is requested; use security-review for a manual audit.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -820,7 +820,7 @@
   {
     "id": "1221781531-sharp-edges",
     "name": "sharp-edges",
-    "description": "name: sharp-edges",
+    "description": "Identify error-prone APIs, dangerous configuration, and footgun designs that enable security mistakes. Use for API ergonomics, misuse resistance, secure defaults, or pit-of-success reviews; use code-review for general defects.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -837,7 +837,7 @@
   {
     "id": "1221781531-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "Create new skills (SKILL.md files), modify and improve existing skills, and design skill descriptions for accurate triggering. Use when the user wants to create a new skill from scratch, edit an existing skill, optimize a skill's description, or convert a workflow they just demonstrated into a reusable skill.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -854,7 +854,7 @@
   {
     "id": "1221781531-supply-chain-risk-auditor",
     "name": "supply-chain-risk-auditor",
-    "description": "name: supply-chain-risk-auditor",
+    "description": "Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply chain attack surface, evaluating dependency health, or scoping security engagements.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -871,7 +871,7 @@
   {
     "id": "1221781531-train-sentence-transformers",
     "name": "train-sentence-transformers",
-    "description": "name: train-sentence-transformers",
+    "description": "Train or fine-tune SentenceTransformer bi-encoders, CrossEncoder rerankers, or SparseEncoder models, including losses, negatives, evaluation, distillation, LoRA, and Matryoshka. Use for sentence-transformers training tasks.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -888,7 +888,7 @@
   {
     "id": "1221781531-transformers-js",
     "name": "transformers-js",
-    "description": "name: transformers-js",
+    "description": "Run Hugging Face models in JavaScript or TypeScript with Transformers.js, WebGPU, or WASM across browser, Node.js, Bun, and Deno. Use for client-side or JS-runtime inference, not Python training.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -905,7 +905,7 @@
   {
     "id": "1221781531-trl-training",
     "name": "trl-training",
-    "description": "name: trl-training",
+    "description": "Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -922,7 +922,7 @@
   {
     "id": "1221781531-variant-analysis",
     "name": "variant-analysis",
-    "description": "name: variant-analysis",
+    "description": "Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing security vulnerabilities, or performing systematic code audits after finding an initial issue.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",
@@ -939,7 +939,7 @@
   {
     "id": "1221781531-vuln-report",
     "name": "vuln-report",
-    "description": "name: vuln-report",
+    "description": "Turn one confirmed security finding into a disclosure-ready GitHub advisory with root cause, proof of concept, impact, and source evidence. Use for reporting an established vulnerability, not discovering or validating one.",
     "version": "1.0.0",
     "author": "waybarrios",
     "repository": "https://github.com/waybarrios/opencode-power-pack",

@@ -21,7 +21,7 @@
   {
     "id": "1232927836-brand-lock-extractor",
     "name": "brand-lock-extractor",
-    "description": "name: brand-lock-extractor",
+    "description": "Extract a production-ready brand-lock.md from a brand's existing assets. Point it at a website URL, a brand book PDF, screenshots, or a written description and it produces the nine-section brand-lock the rest of shotkit consumes, with a confidence and source noted for every value. Use when the user wants to onboard a brand, says \"build a brand lock\", \"extract my brand\", \"make a brand pack from my site\", or hands over brand assets. The cold-start killer that turns a blank brand-pack template into a filled, validate-ready file. Pairs with storyboard-architect downstream.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",
@@ -38,7 +38,7 @@
   {
     "id": "1232927836-long-form-architect",
     "name": "long-form-architect",
-    "description": "name: long-form-architect",
+    "description": "Plan a long video from an idea, a treatment or a script. Use for a trailer, a short film, a single scene with dialogue, an episode opening, a documentary short, a brand film or a music video, or any video past about 90 seconds, and when the user says \"plan the film\", \"break down this script\", \"shot list for this scene\", \"plan the shoot\" or \"storyboard the trailer\". Asks its questions first, then writes the story, the sections, the scenes with their coverage, the lock list for people, places and props, and a shot list with a source for every shot (to film, own footage, to generate). Produces story.md plus the same run files as storyboard-architect, so the board, the prompts and the checks work on it unchanged. It plans the piece; it does not render it.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",
@@ -55,7 +55,7 @@
   {
     "id": "1232927836-storyboard-architect",
     "name": "storyboard-architect",
-    "description": "name: storyboard-architect",
+    "description": "Turn a video brief into a storyboard and shot list with shot specs, timing, on-screen text and per-shot rationale. Use when the user asks for a storyboard, a shot list, shot-by-shot beats or structured pre-production for a video, or hands over a script or concept to break into shots. Produces run.json, storyboard.md, shots.json, text-overlays.json and brand-lock.snapshot.md. It plans the video; it does not render it. Pairs with visual-prompt-forge, visual-asset-critic and storyboard-html-preview.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",
@@ -72,7 +72,7 @@
   {
     "id": "1232927836-storyboard-html-preview",
     "name": "storyboard-html-preview",
-    "description": "name: storyboard-html-preview",
+    "description": "Render a shotkit storyboard (shots.json, text-overlays.json, brand-lock.snapshot.md) into one HTML preview page that a reviewer can open, share or print. Use when the user asks to preview, share, export or print a storyboard or shot list, for example \"preview the storyboard\", \"share this storyboard\", \"export the storyboard to HTML\" or \"a print version of the shot list\". A request to share, export or print something that is not a storyboard is not for this skill. It runs when the user asks for it; storyboard-architect offers it and does not start it.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",
@@ -89,7 +89,7 @@
   {
     "id": "1232927836-visual-asset-critic",
     "name": "visual-asset-critic",
-    "description": "name: visual-asset-critic",
+    "description": "Critique a generated image against its source storyboard shot and prompt, producing revision notes. Use when the user has generated an image and wants feedback before committing. Triggers on \"does this match the brief\", \"review this render\", \"is this on-brand\", \"what should I change\", or uploading an image alongside a shot ID. The QA loop for AI visuals. Works even without a storyboard-architect run. Pairs with storyboard-architect upstream, visual-prompt-forge sibling.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",
@@ -106,7 +106,7 @@
   {
     "id": "1232927836-visual-prompt-forge",
     "name": "visual-prompt-forge",
-    "description": "name: visual-prompt-forge",
+    "description": "Write model-specific image and video prompts for the shots in a storyboard or shot list (shots.json). Outputs copy-paste-ready prompts for stills (Midjourney, Flux, Ideogram, GPT Image, Nano Banana, Seedream) and motion video (Kling, Veo, Seedance, Hailuo), and a revision mode that reads critiques and re-emits prompts for only the shots that failed. Use when the user asks for prompts for their shots, storyboard or shot list, hands over shots.json, or asks to apply a critique to failed shots. Naming a generator is not enough on its own; the request has to be for prompts for storyboard shots. Composes with storyboard-architect upstream and visual-asset-critic downstream.",
     "version": "1.0.0",
     "author": "whystrohm",
     "repository": "https://github.com/whystrohm/shotkit",

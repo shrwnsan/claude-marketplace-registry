@@ -21,7 +21,7 @@
   {
     "id": "1439794119-pick-enhance",
     "name": "pick-enhance",
-    "description": "name: pick-enhance",
+    "description": "Enhance pages, a pick page that shows why an existing subject (a mechanic, design, look, UI, system) is weak, one section per problem, with fixes as takes for the author to pick. A page only; nothing is implemented. Use for /pick-enhance or when the author asks what's wrong with something and how to improve it. Argument `noxpln` leaves out each fix's Why.",
     "version": "1.0.0",
     "author": "SummerPain",
     "repository": "https://github.com/SummerPain/pick-pages",
@@ -38,7 +38,7 @@
   {
     "id": "1439794119-pick-expand",
     "name": "pick-expand",
-    "description": "name: pick-expand",
+    "description": "Expand pages, a pick page of new ideas around an existing subject (a mechanic, design, look, system) for the author to pick from. Vertical deepens the subject itself; horizontal adds new siblings of its kind and leaves it as it is. A page only; nothing is implemented. Use for /pick-expand or when the author asks for more depth or variety in something. Arguments `vertical` / `horizontal`; `noxpln` leaves out each idea's Why.",
     "version": "1.0.0",
     "author": "SummerPain",
     "repository": "https://github.com/SummerPain/pick-pages",
@@ -55,7 +55,7 @@
   {
     "id": "1439794119-pick-page",
     "name": "pick-page",
-    "description": "name: pick-page",
+    "description": "Pick pages, self-contained HTML previews where the author browses numbered takes (looks, effects, UI, sounds, mechanics) as a tree, marks them (Pick, Improve, Branch off, Combine, Retry, Drop, Rate, Note) and sends back a pick line. Use when the author asks for designs, previews, looks, takes or a study of something; for a page's next round; and when a pick line arrives. /pick-enhance and /pick-expand use its page base.",
     "version": "1.0.0",
     "author": "SummerPain",
     "repository": "https://github.com/SummerPain/pick-pages",

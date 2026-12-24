@@ -21,7 +21,7 @@
   {
     "id": "1073657969-backend-endpoint",
     "name": "backend-endpoint",
-    "description": "name: backend-endpoint",
+    "description": "Create REST/GraphQL API endpoint with validation, error handling, and tests. Auto-invoke when user says \"add endpoint\", \"create API\", \"new route\", or \"add route\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -38,7 +38,7 @@
   {
     "id": "1073657969-backend-test",
     "name": "backend-test",
-    "description": "name: backend-test",
+    "description": "Generate backend tests (unit, integration, mocks) for existing code. Auto-invoke when user says \"write test for\", \"add test\", \"test this\", or \"create test\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -55,7 +55,7 @@
   {
     "id": "1073657969-database-migration",
     "name": "database-migration",
-    "description": "name: database-migration",
+    "description": "Create database migration with schema changes and rollback. Auto-invoke when user says \"create migration\", \"add table\", \"modify schema\", or \"change database\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -72,7 +72,7 @@
   {
     "id": "1073657969-frontend-component",
     "name": "frontend-component",
-    "description": "name: frontend-component",
+    "description": "Create React/Vue component with TypeScript, tests, and styles. Auto-invoke when user says \"create component\", \"add component\", \"new component\", or \"build component\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -89,7 +89,7 @@
   {
     "id": "1073657969-frontend-test",
     "name": "frontend-test",
-    "description": "name: frontend-test",
+    "description": "Generate frontend component tests (React Testing Library, Vue Test Utils, snapshot) for existing components. Auto-invoke when user says \"test this component\", \"write component test\", or \"add component test\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -106,7 +106,7 @@
   {
     "id": "1073657969-nav-brief",
     "name": "nav-brief",
-    "description": "name: nav-brief",
+    "description": "Render a one-screen intent brief (Goal/Scope/Approach/Limits/Verify/Won't-do/Contradiction) before implementing ambiguous task-shaped prompts, triggered by the prompt_brief op (UserPromptSubmit via hooks/nav_dispatch.py). Confirms scope with max 2 open questions before touching files; detects brief drift mid-task.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -123,7 +123,7 @@
   {
     "id": "1073657969-nav-compact",
     "name": "nav-compact",
-    "description": "name: nav-compact",
+    "description": "Clear conversation context while preserving knowledge via context marker. Use when user says \"clear context\", \"start fresh\", \"done with this task\", or when approaching token limits.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -140,7 +140,7 @@
   {
     "id": "1073657969-nav-deep-research",
     "name": "nav-deep-research",
-    "description": "name: nav-deep-research",
+    "description": "Web deep research producing a cited report from fetched sources, adversarially reviewed and gate-checked, with conclusions ingested into the knowledge graph. Auto-invoke when user says \"deep research on\", \"research the web for\", \"write a research report on\", \"what does the literature say about\", or \"deep dive into\" a topic outside the codebase. For codebase questions use the navigator-research agent instead.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -157,7 +157,7 @@
   {
     "id": "1073657969-nav-diagnose",
     "name": "nav-diagnose",
-    "description": "name: nav-diagnose",
+    "description": "Detect quality drops in AI output and prompt re-anchoring. Auto-triggers after repeated corrections, context confusion, or when user says \"something seems off\", \"you're not getting this\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -174,7 +174,7 @@
   {
     "id": "1073657969-nav-features",
     "name": "nav-features",
-    "description": "name: nav-features",
+    "description": "Show and toggle Navigator features. Auto-invoke when user says \"show features\", \"enable/disable feature\", \"my navigator settings\", or \"configure navigator\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -191,7 +191,7 @@
   {
     "id": "1073657969-nav-graph",
     "name": "nav-graph",
-    "description": "name: nav-graph",
+    "description": "Query project knowledge graph. Search across tasks, SOPs, memories, and concepts. Use when user asks \"what do we know about X?\", \"show everything related to X\", or \"remember this pattern/pitfall/decision\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -208,7 +208,7 @@
   {
     "id": "1073657969-nav-init",
     "name": "nav-init",
-    "description": "name: nav-init",
+    "description": "",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -225,7 +225,7 @@
   {
     "id": "1073657969-nav-loop",
     "name": "nav-loop",
-    "description": "name: nav-loop",
+    "description": "Run tasks until complete with structured completion signals. Auto-invoke when user says \"run until done\", \"keep going until complete\", \"iterate until finished\", \"loop mode\", \"autonomous mode\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -242,7 +242,7 @@
   {
     "id": "1073657969-nav-marker",
     "name": "nav-marker",
-    "description": "name: nav-marker",
+    "description": "Create context save points to preserve conversation state before breaks, risky changes, or compaction. Use when user says \"save my progress\", \"create checkpoint\", \"mark this point\", or before clearing context.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -259,7 +259,7 @@
   {
     "id": "1073657969-nav-onboard",
     "name": "nav-onboard",
-    "description": "name: nav-onboard",
+    "description": "Interactive onboarding for Navigator - learn by doing. Auto-invoke when user says \"onboard me\", \"teach me Navigator\", \"how do I use Navigator\", \"Navigator tutorial\", \"learn Navigator\", \"new to Navigator\", or \"what skills should I use\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -276,7 +276,7 @@
   {
     "id": "1073657969-nav-pilot",
     "name": "nav-pilot",
-    "description": "name: nav-pilot",
+    "description": "Dispatch a Navigator task doc to Pilot as a labeled GitHub issue. Use when user says \"dispatch TASK-XX to Pilot\", \"hand off to Pilot\", \"send to Pilot\", or \"queue for Pilot\". One-way handoff (Navigator authors the spec, Pilot executes autonomously).",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -293,7 +293,7 @@
   {
     "id": "1073657969-nav-profile",
     "name": "nav-profile",
-    "description": "name: nav-profile",
+    "description": "Manage user preferences and corrections for bilateral modeling. Auto-learns from session corrections. Use when user says \"save my preferences\", \"remember I like...\", or auto-triggers after corrections.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -310,7 +310,7 @@
   {
     "id": "1073657969-nav-release",
     "name": "nav-release",
-    "description": "name: nav-release",
+    "description": "Validate and release Navigator plugin to marketplace. Auto-invoke when user says \"release plugin\", \"publish navigator\", \"create release\", or \"deploy new version\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -327,7 +327,7 @@
   {
     "id": "1073657969-nav-roadmaps",
     "name": "nav-roadmaps",
-    "description": "name: nav-roadmaps",
+    "description": "Show every roadmap document in the project's .agent/ tree as one table (title, path, kind, last date, status line) plus per-section ticket counts for ticket-table roadmaps. Auto-invoke when user says \"show roadmaps\", \"list roadmaps\", \"which roadmaps are open\", \"roadmap table\", \"roadmap status\", or \"what roadmaps do we have\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -344,7 +344,7 @@
   {
     "id": "1073657969-nav-route",
     "name": "nav-route",
-    "description": "name: nav-route",
+    "description": "Print a route report in plain words from the active roadmap or task document and live GitHub state - the goal, the roadmap in phases with ticket numbers, side tracks, the queue now, and what waits for the user. Auto-invoke when user says \"route report\", \"show the route\", \"where are we on the plan\", \"status report\", \"what is left\", \"what waits for me\", or when route mode asks for a report (session start and end, after a dispatch, a merge, a review verdict, or a deviation from the plan).",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -361,7 +361,7 @@
   {
     "id": "1073657969-nav-simplify",
     "name": "nav-simplify",
-    "description": "name: nav-simplify",
+    "description": "Simplify and refine code for clarity, consistency, and maintainability while preserving all functionality. Focuses on recently modified code. Auto-invoke after implementation skills or on-demand.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -378,7 +378,7 @@
   {
     "id": "1073657969-nav-skill-creator",
     "name": "nav-skill-creator",
-    "description": "name: nav-skill-creator",
+    "description": "Analyze codebase patterns and create custom skills for repetitive workflows. Use when project needs automation or pattern enforcement. Auto-invoke when user says \"create a skill for...\", \"automate this workflow\", or \"we keep doing X manually\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -395,7 +395,7 @@
   {
     "id": "1073657969-nav-sop",
     "name": "nav-sop",
-    "description": "name: nav-sop",
+    "description": "Create Standard Operating Procedures after solving novel issues, establishing patterns, or documenting workflows. Use when user says \"document this solution\", \"save this for next time\", \"create SOP\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -412,7 +412,7 @@
   {
     "id": "1073657969-nav-start",
     "name": "nav-start",
-    "description": "name: nav-start",
+    "description": "Load Navigator documentation navigator when starting development session, resuming work, or beginning new feature. Use when user mentions starting work, beginning session, resuming after break, or checking project status.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -429,7 +429,7 @@
   {
     "id": "1073657969-nav-stats",
     "name": "nav-stats",
-    "description": "name: nav-stats",
+    "description": "Display session efficiency report showing token savings, cache performance, and optimization recommendations. Use when user asks \"show my stats\", \"how efficient am I?\", \"show session metrics\", or wants to see Navigator's impact.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -446,7 +446,7 @@
   {
     "id": "1073657969-nav-sync-claude",
     "name": "nav-sync-claude",
-    "description": "name: nav-sync-claude",
+    "description": "Sync project CLAUDE.md to the installed Navigator version, preserving customizations. Use when user says \"sync CLAUDE.md\", \"update CLAUDE.md\", or when detecting outdated Navigator configuration.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -463,7 +463,7 @@
   {
     "id": "1073657969-nav-task",
     "name": "nav-task",
-    "description": "name: nav-task",
+    "description": "Manage Navigator task documentation - create implementation plans, archive completed tasks, update task index. Use when user starts new feature, completes work, or says \"document this feature\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -480,7 +480,7 @@
   {
     "id": "1073657969-nav-triz",
     "name": "nav-triz",
-    "description": "name: nav-triz",
+    "description": "Divergent solving for a declared contradiction (\"improving X worsens Y\"). Produces three competing candidates from different TRIZ separation modes, each with cost and downside, then recommends one. Auto-invoke when user says \"find a better solution\", \"alternatives for\", \"resolve the contradiction\", \"triz this\", or when a nav-brief declares a Contradiction on a substantial task.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -497,7 +497,7 @@
   {
     "id": "1073657969-nav-upgrade",
     "name": "nav-upgrade",
-    "description": "name: nav-upgrade",
+    "description": "Automates Navigator plugin updates. Detects current version, updates plugin, verifies installation, updates project CLAUDE.md, and validates new features. Auto-invoke when user mentions upgrading Navigator or getting new features.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -514,7 +514,7 @@
   {
     "id": "1073657969-nav-workflow",
     "name": "nav-workflow",
-    "description": "name: nav-workflow",
+    "description": "Unified workflow orchestration for substantial tasks. Auto-detects complexity, defers to matching skills, or provides phase-based execution. Solves workflow conflicts between skills, loop mode, and CLAUDE.md.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -531,7 +531,7 @@
   {
     "id": "1073657969-plugin-slash-command",
     "name": "plugin-slash-command",
-    "description": "name: plugin-slash-command",
+    "description": "Generate new Navigator slash commands following project conventions. Use when user says \"add slash command\", \"create command\", \"new /nav command\", or \"add /nav:[name] command\".",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -548,7 +548,7 @@
   {
     "id": "1073657969-product-design",
     "name": "product-design",
-    "description": "name: product-design",
+    "description": "Automates design review, token extraction, component mapping, and implementation planning. Reduces design handoff from 6-10 hours to 5 minutes via direct Figma MCP integration. Auto-invoke when user mentions design review, Figma mockup, or design handoff.",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",
@@ -565,7 +565,7 @@
   {
     "id": "1073657969-visual-regression",
     "name": "visual-regression",
-    "description": "name: visual-regression",
+    "description": "",
     "version": "1.0.0",
     "author": "qf-studio",
     "repository": "https://github.com/qf-studio/navigator",

@@ -81,7 +81,7 @@
   {
     "id": "1230639327-architecture-satisfaction",
     "name": "architecture-satisfaction",
-    "description": "name: architecture-satisfaction",
+    "description": "Run a bounded architectural refactor loop toward a stated design.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -98,7 +98,7 @@
   {
     "id": "1230639327-autopilot",
     "name": "autopilot",
-    "description": "name: autopilot",
+    "description": "Build a whole spec while you are away. Asks every question up front, then a runner drives parallel fresh top-level Claude Code, Codex, or Grok sessions, one per ticket in its own worktree, onto one integration branch, delivered as one PR or a stack of PRs.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -115,7 +115,7 @@
   {
     "id": "1230639327-blog-writing",
     "name": "blog-writing",
-    "description": "name: blog-writing",
+    "description": "Write, review, or improve a blog post against this repo's own blog style guide (voice, banned language, post types) and a shared set of craft rules. Use when drafting or reviewing a blog post, announcement, or engineering write-up, or when the user states a blog-writing preference to record as a style rule.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -132,7 +132,7 @@
   {
     "id": "1230639327-brand-guidelines",
     "name": "brand-guidelines",
-    "description": "name: brand-guidelines",
+    "description": "Write or review user-facing copy against this repo's own brand guide (voices, where each applies, spelling, word choices) and a shared set of craft rules. Use when writing UI text, error messages, empty states, onboarding, emails, or marketing copy, or when the user states a copy preference to record as a brand rule.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -149,7 +149,7 @@
   {
     "id": "1230639327-browser-test",
     "name": "browser-test",
-    "description": "name: browser-test",
+    "description": "Test a web app from a start URL and a plain-language prompt, and get one verdict table. Read-only unless you confirm a write.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -166,7 +166,7 @@
   {
     "id": "1230639327-chatter-scout",
     "name": "chatter-scout",
-    "description": "name: chatter-scout",
+    "description": "Sweep the web for new chatter on a topic, skip what earlier runs already saw, verify what is left, and write one ranked, cited findings file to feed a blog post or a digest email.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -183,7 +183,7 @@
   {
     "id": "1230639327-closeout",
     "name": "closeout",
-    "description": "name: closeout",
+    "description": "Check whether this session is safe to close: unsaved work, running jobs, open PRs, unanswered questions, and steps still to run. Each open item names its fix, and closeout runs the fixes the user picks.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -200,7 +200,7 @@
   {
     "id": "1230639327-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "Multi-axis review of the diff since a fixed point: Correctness (bugs, failure modes, security), Standards (repo conventions), Spec (ticket/PRD fidelity) and Design (would a better design have been chosen), plus a UI axis when the diff changes what a user sees. Use when the user wants to review a branch, PR, WIP changes, or asks to \\\"review since X\\\".",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -217,7 +217,7 @@
   {
     "id": "1230639327-code-smells-audit",
     "name": "code-smells-audit",
-    "description": "name: code-smells-audit",
+    "description": "Audit a codebase, path, or branch diff for classic code smells against the 56-smell Luzkan catalog (PHP/Laravel and TS/React heuristics). Use when the user asks for a code-smell audit or smell-check of a module or diff.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -234,7 +234,7 @@
   {
     "id": "1230639327-codebase-design",
     "name": "codebase-design",
-    "description": "name: codebase-design",
+    "description": "Shared vocabulary for designing deep modules in any codebase. Use when designing or improving a class or module's interface, finding deepening opportunities, deciding where a seam goes, making code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -251,7 +251,7 @@
   {
     "id": "1230639327-commit",
     "name": "commit",
-    "description": "name: commit",
+    "description": "Commit the work done in this session, skipping files a parallel session also touched.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -268,7 +268,7 @@
   {
     "id": "1230639327-context-doctor",
     "name": "context-doctor",
-    "description": "name: context-doctor",
+    "description": "Audit every persistent instruction, memory, and configuration source that shapes the agent in this project, and propose the smallest accurate set. Nothing changes until you approve it.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -285,7 +285,7 @@
   {
     "id": "1230639327-dependency-audit",
     "name": "dependency-audit",
-    "description": "name: dependency-audit",
+    "description": "Run a dependency audit for Composer or npm projects and propose a safe upgrade plan.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -302,7 +302,7 @@
   {
     "id": "1230639327-diagnosing-bugs",
     "name": "diagnosing-bugs",
-    "description": "name: diagnosing-bugs",
+    "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -319,7 +319,7 @@
   {
     "id": "1230639327-domain-modeling",
     "name": "domain-modeling",
-    "description": "name: domain-modeling",
+    "description": "Build and sharpen a project's domain model: its GLOSSARY.md and ADRs. Use when pinning down domain terminology or a ubiquitous language, challenging fuzzy terms, recording an architectural decision, or when another skill needs the domain model maintained.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -336,7 +336,7 @@
   {
     "id": "1230639327-fix-ci-failures",
     "name": "fix-ci-failures",
-    "description": "name: fix-ci-failures",
+    "description": "Read a branch's latest failed CI runs, triage each failure from its existing logs, and fix the real ones.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -353,7 +353,7 @@
   {
     "id": "1230639327-fix-github-issues",
     "name": "fix-github-issues",
-    "description": "name: fix-github-issues",
+    "description": "Verify review-bot findings, land fixes on the default branch, and close the issues.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -370,7 +370,7 @@
   {
     "id": "1230639327-fix-nightwatch-issues",
     "name": "fix-nightwatch-issues",
-    "description": "name: fix-nightwatch-issues",
+    "description": "Triage open Laravel Nightwatch production issues by root cause, fix the legit ones, and resolve them with evidence.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -387,7 +387,7 @@
   {
     "id": "1230639327-fix-posthog-issues",
     "name": "fix-posthog-issues",
-    "description": "name: fix-posthog-issues",
+    "description": "Triage active PostHog error-tracking issues by root cause, fix the legit ones, and resolve or suppress the rest with evidence.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -404,7 +404,7 @@
   {
     "id": "1230639327-grill-me",
     "name": "grill-me",
-    "description": "name: grill-me",
+    "description": "Run a grilling session: the user wants their plan, decision, or idea stress-tested one question at a time.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -421,7 +421,7 @@
   {
     "id": "1230639327-grill-with-docs",
     "name": "grill-with-docs",
-    "description": "name: grill-with-docs",
+    "description": "Run a grilling session with domain-modeling alongside, capturing terms in GLOSSARY.md and decisions as ADRs while they land. The default front door for planning work in an existing codebase.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -438,7 +438,7 @@
   {
     "id": "1230639327-grilling",
     "name": "grilling",
-    "description": "name: grilling",
+    "description": "Interview the user one decision at a time until reaching shared understanding, resolving each branch of the decision tree with recommended options and trade-offs. Use when a plan, design, or idea needs its soft spots found and forced into the open, or when another skill needs the interview protocol.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -455,7 +455,7 @@
   {
     "id": "1230639327-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Compact the current conversation into a handoff document for another agent to pick up.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -472,7 +472,7 @@
   {
     "id": "1230639327-harness-tools",
     "name": "harness-tools",
-    "description": "name: harness-tools",
+    "description": "The tool each agent harness (Claude Code, Codex, Grok, agy) uses to start, follow up with, or stop a sub-agent, to message another session, and to ask the user a structured question. Use when a skill names one of these moves and points here, or when you are not sure which tool your harness has for it.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -489,7 +489,7 @@
   {
     "id": "1230639327-housekeeper",
     "name": "housekeeper",
-    "description": "name: housekeeper",
+    "description": "",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -506,7 +506,7 @@
   {
     "id": "1230639327-implement-spec",
     "name": "implement-spec",
-    "description": "name: implement-spec",
+    "description": "Build a whole spec fast: parallel implementer subagents work the ticket frontier, each in its own worktree, merging onto one integration branch, with one verifier checking each ticket as it merges; then one review and one PR or a stack of PRs.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -523,7 +523,7 @@
   {
     "id": "1230639327-implement",
     "name": "implement",
-    "description": "name: implement",
+    "description": "Implement one work item end to end, or every ticket of a spec in one run: scope and claim it when trackable, TDD at chosen seams, commit, review, verify, resolve it, and open a PR when asked.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -540,7 +540,7 @@
   {
     "id": "1230639327-improve-codebase-architecture",
     "name": "improve-codebase-architecture",
-    "description": "name: improve-codebase-architecture",
+    "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -557,7 +557,7 @@
   {
     "id": "1230639327-laravel-herd-worktrees",
     "name": "laravel-herd-worktrees",
-    "description": "name: laravel-herd-worktrees",
+    "description": "Create, serve, or remove git worktrees for Laravel projects served by Laravel Herd on macOS. Use when the user needs a branch worktree, a .test URL for one, or per-worktree database isolation.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -574,7 +574,7 @@
   {
     "id": "1230639327-panel",
     "name": "panel",
-    "description": "name: panel",
+    "description": "Convene a panel of agent CLIs (grok, claude, codex, agy) on a prompt or a code review, then report one consensus grouped by how much they agree.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -591,7 +591,7 @@
   {
     "id": "1230639327-pr",
     "name": "pr",
-    "description": "name: pr",
+    "description": "The pull request body format, built for fast human review. Use when writing or rewriting a PR body.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -608,7 +608,7 @@
   {
     "id": "1230639327-prototype",
     "name": "prototype",
-    "description": "name: prototype",
+    "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -625,7 +625,7 @@
   {
     "id": "1230639327-prune-tests",
     "name": "prune-tests",
-    "description": "name: prune-tests",
+    "description": "Delete low-signal tests (tests that restate the code, always pass, or break on every refactor) one test area at a time, keeping coverage, and open one PR per area. Every run takes an area no earlier run touched.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -642,7 +642,7 @@
   {
     "id": "1230639327-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Commit this session's work, bump the version, tag, push, and publish a GitHub release with grouped notes. Use when the user asks to release, cut, tag, or publish a version.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -659,7 +659,7 @@
   {
     "id": "1230639327-repository-cleanup",
     "name": "repository-cleanup",
-    "description": "name: repository-cleanup",
+    "description": "Audit and clean Git repository state: branches, PRs, stashes, worktrees, and the local databases old worktrees left behind.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -676,7 +676,7 @@
   {
     "id": "1230639327-research",
     "name": "research",
-    "description": "name: research",
+    "description": "Investigate a question against high-trust primary sources and capture the findings as a cited Markdown file. Use when the user wants a topic researched, docs or package facts gathered, reading legwork delegated, or a wayfinder research ticket resolved.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -693,7 +693,7 @@
   {
     "id": "1230639327-resolve-review-comments",
     "name": "resolve-review-comments",
-    "description": "name: resolve-review-comments",
+    "description": "Fix or rebut every review comment on a pull request, human or AI-review bot (Codex, Copilot, Gemini), then reply and resolve each thread. Use when the user wants a PR's review comments addressed, answered, or cleared.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -710,7 +710,7 @@
   {
     "id": "1230639327-resolving-merge-conflicts",
     "name": "resolving-merge-conflicts",
-    "description": "name: resolving-merge-conflicts",
+    "description": "Resolve an in-progress git merge or rebase conflict while preserving both sides' intent. Use when a merge/rebase is blocked on conflicts, or the user asks to finish a conflicted merge or rebase.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -727,7 +727,7 @@
   {
     "id": "1230639327-retro",
     "name": "retro",
-    "description": "name: retro",
+    "description": "Look back over AI-coding sessions (this one, or recent session logs) and propose improvements to the agent's environment.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -744,7 +744,7 @@
   {
     "id": "1230639327-run-after",
     "name": "run-after",
-    "description": "name: run-after",
+    "description": "Run this session's waiting steps (a backfill after deploy, a command after commit or merge) once their trigger lands. Start the deploy, then run this: it confirms the steps, watches for the trigger, and runs them.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -761,7 +761,7 @@
   {
     "id": "1230639327-scratch-cleanup",
     "name": "scratch-cleanup",
-    "description": "name: scratch-cleanup",
+    "description": "Sweep a dusty .scratch/: file research into docs/, remove finished efforts, and report the work still open.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -778,7 +778,7 @@
   {
     "id": "1230639327-scratch-status",
     "name": "scratch-status",
-    "description": "name: scratch-status",
+    "description": "Report what is still open across .scratch/ and the next skill to run for each effort. Read-only.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -795,7 +795,7 @@
   {
     "id": "1230639327-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Configure this repo for the engineering skills: the markdown tracker layout, triage status vocabulary, and domain doc layout.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -812,7 +812,7 @@
   {
     "id": "1230639327-sweep",
     "name": "sweep",
-    "description": "name: sweep",
+    "description": "Find, prove, and fix one unnoticed problem per cycle, one PR each.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -829,7 +829,7 @@
   {
     "id": "1230639327-tdd",
     "name": "tdd",
-    "description": "name: tdd",
+    "description": "The red → green loop for any stack: seams, what a good test is, and the anti-patterns to refuse. Use when building features test-first or when another skill needs the loop.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -846,7 +846,7 @@
   {
     "id": "1230639327-teach",
     "name": "teach",
-    "description": "name: teach",
+    "description": "Teach the user a new skill or concept, within this workspace.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -863,7 +863,7 @@
   {
     "id": "1230639327-to-questionnaire",
     "name": "to-questionnaire",
-    "description": "name: to-questionnaire",
+    "description": "Turn a decision the user can't fully answer into a Markdown questionnaire for someone else to fill in, async or over a meeting.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -880,7 +880,7 @@
   {
     "id": "1230639327-to-spec",
     "name": "to-spec",
-    "description": "name: to-spec",
+    "description": "Turn the current conversation into a spec (PRD) saved under .scratch/, by synthesis, not interview. Use when the user wants a spec written from what a discussion, grilling, or wayfinder session settled, or an existing spec revised in place.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -897,7 +897,7 @@
   {
     "id": "1230639327-to-tickets",
     "name": "to-tickets",
-    "description": "name: to-tickets",
+    "description": "Break a spec into tracer-bullet vertical-slice tickets with explicit blocking edges, settle the build's open decisions, and save one markdown file per ticket beside the spec. Use when the user asks to break a spec or map into tickets.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -914,7 +914,7 @@
   {
     "id": "1230639327-triage-github-pr",
     "name": "triage-github-pr",
-    "description": "name: triage-github-pr",
+    "description": "Review and merge a pull request with up to two fix rounds, carrying later findings into a follow-up PR.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -931,7 +931,7 @@
   {
     "id": "1230639327-triage",
     "name": "triage",
-    "description": "name: triage",
+    "description": "Move markdown issues and external-PR requests through triage roles: categorise, verify, grill if needed, and write agent-ready briefs.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -948,7 +948,7 @@
   {
     "id": "1230639327-ui-design",
     "name": "ui-design",
-    "description": "name: ui-design",
+    "description": "The user's UI/UX design rules plus this repo's own UI rules, each with its reason and a check. Use when building, restyling, or reviewing a page or component, or when the user states a UI preference to record as a rule.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -965,7 +965,7 @@
   {
     "id": "1230639327-upgrade-plan",
     "name": "upgrade-plan",
-    "description": "name: upgrade-plan",
+    "description": "Plan a library or framework upgrade from the installed version to the latest. Finds what breaks, which local patches and workarounds can go, and what to adopt, sorted into must do, should do, and do later.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -982,7 +982,7 @@
   {
     "id": "1230639327-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "Exercise a change end to end in the running application (hit the route, run the command, click through the page) and report what actually happened. Use after tests pass, when a change needs proving in the real app, or when another skill's build step ends.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -999,7 +999,7 @@
   {
     "id": "1230639327-wait-what",
     "name": "wait-what",
-    "description": "name: wait-what",
+    "description": "Stop. That last message did not land. Re-pitch it.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -1016,7 +1016,7 @@
   {
     "id": "1230639327-wayfinder",
     "name": "wayfinder",
-    "description": "name: wayfinder",
+    "description": "Plan work too big for one agent session as a map of decision tickets in markdown under .scratch/, then resolve them one per session, or all in one run, until the route to the destination is clear.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -1033,7 +1033,7 @@
   {
     "id": "1230639327-which-skill",
     "name": "which-skill",
-    "description": "name: which-skill",
+    "description": "Not sure which skill to reach for? Name the situation and get routed to one.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -1050,7 +1050,7 @@
   {
     "id": "1230639327-wizard",
     "name": "wizard",
-    "description": "name: wizard",
+    "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, creating credentials or CI secrets in a third-party dashboard, or running a one-off migration or cutover. For steps the agent can perform itself, perform them.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",
@@ -1067,7 +1067,7 @@
   {
     "id": "1230639327-writing-for-agents",
     "name": "writing-for-agents",
-    "description": "name: writing-for-agents",
+    "description": "Reference for writing documents an agent consumes. Use when creating or editing a skill, or when modifying AGENTS.md, CLAUDE.md, or a reference doc reached by a pointer.",
     "version": "1.0.0",
     "author": "leek",
     "repository": "https://github.com/leek/agent-skills",

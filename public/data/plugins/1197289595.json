@@ -21,7 +21,7 @@
   {
     "id": "1197289595-adopt-project",
     "name": "adopt-project",
-    "description": "name: adopt-project",
+    "description": "Apply agent-starter patterns to an EXISTING project - audits the codebase, proposes components by invasiveness tier (hooks, skills, CLAUDE.md, lint configs, patterns), and applies only what the developer approves. Use when the user says adopt, retrofit, \"apply agent-starter to this project\", or wants starter patterns in an existing codebase.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -38,7 +38,7 @@
   {
     "id": "1197289595-commit-push-pr",
     "name": "commit-push-pr",
-    "description": "name: commit-push-pr",
+    "description": "Create a branch, commit, push, and open or update a pull request with a summary and test plan. Use when the user types /commit-push-pr or asks to ship the current work as a PR.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -55,7 +55,7 @@
   {
     "id": "1197289595-commit",
     "name": "commit",
-    "description": "name: commit",
+    "description": "Create a single git commit from the current changes, with a concise \"why not what\" message that follows the repo's commit style. Use when the user types /commit or asks to commit the current work.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -72,7 +72,7 @@
   {
     "id": "1197289595-dep-vuln-update",
     "name": "dep-vuln-update",
-    "description": "name: dep-vuln-update",
+    "description": "Use when dependencies in a repo have known vulnerabilities and need updating, including when the dep-vuln hook reports advisories at commit or merge request time, when the user asks to fix vulns, patch CVEs or GHSAs, run an audit fix, or bump vulnerable packages. Covers scanning tracked lockfiles with osv-scanner, choosing the smallest version that clears each advisory, overrides for transitive deps, verifying with the repo's own tests, and committing per repo.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -89,7 +89,7 @@
   {
     "id": "1197289595-dream",
     "name": "dream",
-    "description": "name: dream",
+    "description": "",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -106,7 +106,7 @@
   {
     "id": "1197289595-new-project",
     "name": "new-project",
-    "description": "name: new-project",
+    "description": "Bootstrap a new project from scratch. Interviews the developer (name, description, stack, components), then scaffolds the directory structure, CLAUDE.md, config files, hooks, skills, and first commit. Use when starting a new project or repo from nothing; for an existing codebase use adopt-project.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -123,7 +123,7 @@
   {
     "id": "1197289595-product-critic",
     "name": "product-critic",
-    "description": "name: product-critic",
+    "description": "Use when asked to act as a product user, walk through / use / try out / critique a web app at a URL, or find gaps between what the UI promises and what it actually does. Symptoms it targets: unwired or dead buttons, actions that go nowhere, missing features a user would expect, inconsistent or incoherent behavior, and mismatches between expected and actual results. Works on any reachable URL. Needs the `agent-browser` CLI installed.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -140,7 +140,7 @@
   {
     "id": "1197289595-reflect",
     "name": "reflect",
-    "description": "name: reflect",
+    "description": "",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -157,7 +157,7 @@
   {
     "id": "1197289595-remember",
     "name": "remember",
-    "description": "name: remember",
+    "description": "Review auto-memory entries and propose promotions to CLAUDE.md, CLAUDE.local.md, a skill, or a path-scoped rule, and flag outdated, conflicting, and duplicate entries across memory layers. Use when the user wants to review, organize, promote, or clean up memory, or asks where a remembered fact belongs.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -174,7 +174,7 @@
   {
     "id": "1197289595-subagent-dispatch",
     "name": "subagent-dispatch",
-    "description": "name: subagent-dispatch",
+    "description": "Use before every Agent tool call and whenever a subagent hits a rate limit. Covers choosing the model tier by decision content, the one-tier-up fallback after a session limit, one worker per worktree, and freezing a shared contract before parallel dispatch.",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",
@@ -191,7 +191,7 @@
   {
     "id": "1197289595-test-audit",
     "name": "test-audit",
-    "description": "name: test-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "Nick Sawinyh",
     "repository": "https://github.com/sneg55/agent-starter",

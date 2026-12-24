@@ -21,7 +21,7 @@
   {
     "id": "1463362851-forge-kb-check",
     "name": "forge-kb-check",
-    "description": "name: forge-kb-check",
+    "description": "Check the health of this project's knowledge base (CLAUDE.md, AGENTS.md and the topic files they name) - size, repeats, stale text, contradictions, dead references - and say whether to leave, tidy or split it. Read-only: writes only its report.",
     "version": "1.0.0",
     "author": "JZO001",
     "repository": "https://github.com/JZO001/forge-agent-tree",
@@ -38,7 +38,7 @@
   {
     "id": "1463362851-forge-kb-init",
     "name": "forge-kb-init",
-    "description": "name: forge-kb-init",
+    "description": "Set up this project's knowledge base: survey it, ask a few skippable questions, propose a small core (AGENTS.md) with a map of topic files, a policy and a learning rule, and write it after approval. Never overwrites.",
     "version": "1.0.0",
     "author": "JZO001",
     "repository": "https://github.com/JZO001/forge-agent-tree",
@@ -55,7 +55,7 @@
   {
     "id": "1463362851-forge-kb-learn",
     "name": "forge-kb-learn",
-    "description": "name: forge-kb-learn",
+    "description": "Harvest what this session (or a past one) taught into the project's knowledge base: by its bar, with evidence, corrections first; writes on its own and logs it, or proposes first. Never commits.",
     "version": "1.0.0",
     "author": "JZO001",
     "repository": "https://github.com/JZO001/forge-agent-tree",
@@ -72,7 +72,7 @@
   {
     "id": "1463362851-forge-kb-optimize",
     "name": "forge-kb-optimize",
-    "description": "name: forge-kb-optimize",
+    "description": "Split this project's knowledge base: the core where the balance pays, topic files over their size limit; or tidy what the check found; a full careful pass on request. Plans first, writes only on approval, backs up, never commits.",
     "version": "1.0.0",
     "author": "JZO001",
     "repository": "https://github.com/JZO001/forge-agent-tree",

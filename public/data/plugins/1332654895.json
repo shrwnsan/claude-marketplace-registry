@@ -21,7 +21,7 @@
   {
     "id": "1332654895-computer-use-action-picker",
     "name": "computer-use-action-picker",
-    "description": "name: computer-use-action-picker",
+    "description": "Pick a browser or desktop agent's next action by choosing among the actions actually on screen instead of inventing one. Candidates come from the accessibility tree, the task goes in instructions, and a calibrated confidence decides whether to click or hand the step back to your own model. Use when building or debugging computer use, browser automation or a web agent, or on \"it clicked the wrong thing\" and \"how do I stop it looping\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -38,7 +38,7 @@
   {
     "id": "1332654895-content-moderation-gate",
     "name": "content-moderation-gate",
-    "description": "name: content-moderation-gate",
+    "description": "Check user-generated text against a written policy before it is published. One multi-label call scores every policy category independently, the band sets severity, only the middle band reaches a human queue, and hard-block categories are held whatever the score says. Use when a comment box, feed or chat product needs \"moderation\", \"policy enforcement\", \"flag bad posts\", or an answer to \"what do we do with the borderline ones\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -55,7 +55,7 @@
   {
     "id": "1332654895-document-intake-routing",
     "name": "document-intake-routing",
-    "description": "name: document-intake-routing",
+    "description": "Label each page of an intake packet with a document type and a page role before extraction runs, so only confident pages reach an extractor and the rest reach a person. Use when a mailroom, loan file, claim packet or vendor upload arrives as one long PDF. Triggers on \"route these scanned forms\", \"which form type is each page\", \"split this intake packet\", \"sort these scans by form type\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -72,7 +72,7 @@
   {
     "id": "1332654895-downloads-and-inbox-sorter",
     "name": "downloads-and-inbox-sorter",
-    "description": "name: downloads-and-inbox-sorter",
+    "description": "File a downloads or scanned-mail folder by classifying each file from its name plus the first 2,000 characters of text into invoice, receipt, contract, identity document, screenshot, installer or none of these, and moving only the confident ones. Dry run first, an undo log for every move, and anything under 0.8 stays put. Use on \"sort my downloads\", \"file these PDFs\", \"organise the invoices and receipts\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -89,7 +89,7 @@
   {
     "id": "1332654895-headline-filter-map-reduce",
     "name": "headline-filter-map-reduce",
-    "description": "name: headline-filter-map-reduce",
+    "description": "Filter hundreds or thousands of headlines, search results or feed items against a written brief before opening any of them, using a two-stage cascade that spends a fast model on everything and a reasoning model only on the borderline band. Use when a monitoring run, feed sweep or search returns more items than are worth reading. Triggers on \"which of these are relevant\", \"filter this feed\", \"go through these headlines\", \"anything here about X\", \"catch me up on\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -106,7 +106,7 @@
   {
     "id": "1332654895-knowledge-graph-relation-typing",
     "name": "knowledge-graph-relation-typing",
-    "description": "name: knowledge-graph-relation-typing",
+    "description": "Type candidate (subject, sentence, object) triples against a fixed relation schema and flag triples that contradict each other, batched, with a calibrated confidence per edge so only confident edges are written. Use when building a knowledge graph, entity table or fact store from text. Triggers on \"type these relations\", \"what relation is this\", \"build a knowledge graph\", \"do these facts conflict\", \"check these triples\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -123,7 +123,7 @@
   {
     "id": "1332654895-lead-qualification",
     "name": "lead-qualification",
-    "description": "name: lead-qualification",
+    "description": "Qualify inbound form submissions against your own ICP with a keyless classification API: one pass for ICP fit, one for buyer intent, then a route (sales, nurture, drop) gated on calibrated confidence. Covers turning an ICP document into labels and instructions, and a weekly loop over the low-confidence band that fixes the labels rather than the leads. Use on \"qualify these leads\", \"is this in our ICP\", \"who should sales call first\", \"score the demo requests\", \"clean up the contact-form backlog\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -140,7 +140,7 @@
   {
     "id": "1332654895-listing-hygiene-check",
     "name": "listing-hygiene-check",
-    "description": "name: listing-hygiene-check",
+    "description": "Sweep a marketplace or catalogue with a keyless classification API: one pass for category, one multi-label pass for prohibited, counterfeit and misstated-condition signals, one for review-abuse patterns, severity set by the calibrated confidence band, and a queue file only a person acts on. Use on \"check these listings\", \"find counterfeits\", \"audit the catalogue\", \"are these reviews fake\", or before a category goes live.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -157,7 +157,7 @@
   {
     "id": "1332654895-log-and-error-bucketing",
     "name": "log-and-error-bucketing",
-    "description": "name: log-and-error-bucketing",
+    "description": "Turn a stream of log lines or error messages into a histogram of causes — timeouts, auth, quota, bad input, upstream, unknown — by deduplicating to templates, redacting, and classifying one exemplar each, so a million lines cost a few hundred calls. Use when an incident dump, CI log or error table is too big to read. Triggers on \"what is failing here\", \"bucket these errors\", \"group these exceptions\", \"top causes\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -174,7 +174,7 @@
   {
     "id": "1332654895-model-and-skill-router",
     "name": "model-and-skill-router",
-    "description": "name: model-and-skill-router",
+    "description": "Classify an incoming task by intent, difficulty and risk in three parallel calls to a keyless classifier, then route it to a cheap model, a strong model, a named skill or the user, from a routing table you maintain instead of a prompt. Use when deciding which model or skill should take a request, when someone says \"route this\", \"which model should handle this\" or \"pick the right skill\", or when a queue of tasks should not all get the same treatment.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -191,7 +191,7 @@
   {
     "id": "1332654895-prompt-injection-guard",
     "name": "prompt-injection-guard",
-    "description": "name: prompt-injection-guard",
+    "description": "Screen fetched web pages, tool results, emails and file contents for instructions aimed at the agent before they enter context, using a keyless multi-label classifier over chunks. Use before pasting anything you did not write into your own context, and when someone says \"is this page safe to read\", \"check this tool output\", \"screen these emails\" or \"the agent followed something it read\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -208,7 +208,7 @@
   {
     "id": "1332654895-rag-reranker",
     "name": "rag-reranker",
-    "description": "name: rag-reranker",
+    "description": "Rerank retrieved passages by whether each one answers the question, drop the near-misses before they reach the prompt, and check every citation in the answer against the passage it points at. Use after a vector search returns twenty plausible chunks, or when an answer needs its citations verified. Triggers on \"rerank these\", \"which chunks answer this\", \"check these citations\", \"my RAG cites the wrong chunk\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -225,7 +225,7 @@
   {
     "id": "1332654895-resume-to-job-screen",
     "name": "resume-to-job-screen",
-    "description": "name: resume-to-job-screen",
+    "description": "Score resumes against a job description one explicit competency at a time, with a keyless classification API, ordered labels (no evidence, mentions, demonstrated, strong) and an expected value taken from the returned score distribution, producing a weighted ranked shortlist with every number shown. Use on \"screen these CVs\", \"rank these applicants against the JD\", \"who is worth an interview\", \"build a shortlist\". A reading aid only: it never decides, and it scores evidence in the text, never who the candidate is.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -242,7 +242,7 @@
   {
     "id": "1332654895-semantic-ci-lint",
     "name": "semantic-ci-lint",
-    "description": "name: semantic-ci-lint",
+    "description": "Check every changed hunk of a pull request against conventions written in prose (naming, error handling, logging, docs) with a keyless classifier, and comment only on findings above a confidence threshold. Use when a convention cannot be expressed as a lint rule, when someone says \"enforce our conventions in CI\" or \"check the PR against the style guide\", or when the same review comment keeps being typed by hand.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -259,7 +259,7 @@
   {
     "id": "1332654895-soc-alert-triage",
     "name": "soc-alert-triage",
-    "description": "name: soc-alert-triage",
+    "description": "Rank a SIEM or EDR alert queue before a human opens it. Scores each alert likely true positive or likely false positive from its own fields — rule, process, command line, parent, user — with a calibrated confidence, so the sure ones disposition themselves and an analyst starts at the top of the rest. Defensive triage only. Use on \"which of these are worth opening\", \"tune out the noise\", \"rank the queue\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -276,7 +276,7 @@
   {
     "id": "1332654895-spec-conformance-check",
     "name": "spec-conformance-check",
-    "description": "name: spec-conformance-check",
+    "description": "Check an artifact against a written spec one requirement at a time. Splits the spec into testable requirements, scores each met, partly met, not met or not applicable with a calibrated confidence, blocks on a confident not-met and sends the unsure rows to a person. Works on a PR description, an agent's answer, a generated test or an RFC. Use on \"does this meet the spec\", \"did it do everything I asked\", or a definition-of-done gate in CI.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -293,7 +293,7 @@
   {
     "id": "1332654895-support-ticket-triage",
     "name": "support-ticket-triage",
-    "description": "name: support-ticket-triage",
+    "description": "Triage support tickets, emails or contact-form posts into an owning team, an urgency and a refund-or-cancellation flag with three batched calls to a keyless classification API, gate the answers on calibrated confidence so only the unsure ones reach a person, and emit a CSV a helpdesk can import. Use on \"triage these tickets\", \"who owns this one\", \"which of these are refunds\", \"sort the support inbox\", or any queue arriving faster than anyone reads it.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -310,7 +310,7 @@
   {
     "id": "1332654895-tool-call-permission-gate",
     "name": "tool-call-permission-gate",
-    "description": "name: tool-call-permission-gate",
+    "description": "A second opinion on every shell, file and MCP call a coding agent proposes: classify what it would do, refuse the confidently destructive ones, and attach the reason to the confirmation the person already sees, with the command redacted first. Use when setting up a PreToolUse hook.",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",
@@ -327,7 +327,7 @@
   {
     "id": "1332654895-voice-command-or-chatter",
     "name": "voice-command-or-chatter",
-    "description": "name: voice-command-or-chatter",
+    "description": "Decide whether a speech transcript line is aimed at the assistant or at the other people in the room. Classifies each utterance as command, question, chatter or partial with a calibrated confidence, so an always-on microphone wakes on the two that are addressed to it and stays quiet through the rest. Use when wiring Whisper or any ASR to an agent, building a voice assistant, meeting bot or car interface, or on \"it answers things nobody asked it\", \"false wakes\", \"it fires halfway through a sentence\".",
     "version": "1.0.0",
     "author": "Michael Ryaboy",
     "repository": "https://github.com/mrmps/classifier-dev",

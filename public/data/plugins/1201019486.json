@@ -21,7 +21,7 @@
   {
     "id": "1201019486-docs-sync",
     "name": "docs-sync",
-    "description": "name: docs-sync",
+    "description": "Keep Last Light's docs in sync with the code. Use before committing changes to apps/server/workflows/, skills/, config/default.yaml, src/connectors, src/state, src/engine/router.ts, src/config/, packages/cli/src, packages/shared/src (providers/overlay helpers), or agent-context/ — or whenever the docs-check pre-commit hook fires. Maps each changed file to the doc surfaces it affects (the in-repo apps/server/spec/*.md AND the apps/www site) and updates them.",
     "version": "1.0.0",
     "author": "nearform",
     "repository": "https://github.com/nearform/lastlight",

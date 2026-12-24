@@ -21,7 +21,7 @@
   {
     "id": "1146875291-create-agent-tui",
     "name": "create-agent-tui",
-    "description": "name: create-agent-tui",
+    "description": "Scaffolds a complete agent TUI in TypeScript using @openrouter/agent — like create-react-app for terminal agents. Generates a customizable terminal interface with three input styles, four tool display modes, ASCII banners, streaming output, session persistence, and configurable tools. Use when building an agent, creating a TUI, scaffolding an agent project, or building a coding assistant.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1146875291-create-headless-agent",
     "name": "create-headless-agent",
-    "description": "name: create-headless-agent",
+    "description": "Scaffolds a headless agent in TypeScript using @openrouter/agent and Bun — for CLI tools, API servers, queue workers, and pipelines. No terminal UI. Use when building a headless agent, programmatic agent, CLI tool that uses AI, batch agent, pipeline agent, API agent, agent without a UI, or agent service.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1146875291-install-ori-harness",
     "name": "install-ori-harness",
-    "description": "name: install-ori-harness",
+    "description": "Install Ori and run the user's existing coding agent CLI through Ori on OpenRouter, with OAuth sign-in, model selection, upgrades, and install verification.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1146875291-openrouter-agent-migration",
     "name": "openrouter-agent-migration",
-    "description": "name: openrouter-agent-migration",
+    "description": "Migration guide from @openrouter/sdk to @openrouter/agent for callModel, tool(), stop conditions, and agent features. This skill should be used when code imports callModel, tool(), or stop conditions from @openrouter/sdk and needs to migrate to @openrouter/agent.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1146875291-openrouter-analytics-query",
     "name": "openrouter-analytics-query",
-    "description": "name: openrouter-analytics-query",
+    "description": "Construct and execute analytics queries against the OpenRouter API — full parameter reference for metrics, dimensions, filters, time ranges, ordering, and pagination. Use when building or debugging an analytics query, understanding the request/response shape, or handling query errors.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1146875291-openrouter-analytics-schema",
     "name": "openrouter-analytics-schema",
-    "description": "name: openrouter-analytics-schema",
+    "description": "Discover the OpenRouter analytics schema — available metrics, dimensions, filter operators, and granularities. Use when you need to know what analytics data is queryable, what dimensions you can break down by, or how to map a user's question to the right metric/dimension combination.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1146875291-openrouter-analytics",
     "name": "openrouter-analytics",
-    "description": "name: openrouter-analytics",
+    "description": "Answer natural-language questions about a user's OpenRouter usage data — spend, request volume, model breakdown, latency, token usage, and cost optimization. Use when the user asks about their API usage, billing, costs, top models, traffic patterns, or wants to optimize their OpenRouter spend.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1146875291-openrouter-benchmarks",
     "name": "openrouter-benchmarks",
-    "description": "name: openrouter-benchmarks",
+    "description": "Query OpenRouter's Benchmarks API for model benchmark rankings and scores. Use when the user asks for benchmark-backed model selection, model rankings by coding/intelligence/agentic ability, Artificial Analysis or Design Arena ELO/win-rate results, benchmark citations, or wants to call GET /api/v1/benchmarks. Also use alongside openrouter-models when the user asks what model should power an app, product, workflow, or use case and benchmark evidence could inform or rule out part of the recommendation, including creative writing, editing, coding, design, agentic, or intelligence-heavy apps. Do not use for OpenRouter usage analytics, billing/spend analysis, generation metadata, provider uptime/latency, generic model pricing/capability lookup without any selection or benchmark-relevance decision, or creating an evaluation suite for a local app.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1146875291-openrouter-decisions",
     "name": "openrouter-decisions",
-    "description": "name: openrouter-decisions",
+    "description": "Implement decision models through OpenRouter's Decisions API, which returns probabilities instead of generated text: pick the primitive per judgment, build minimal state, write the questions, pin a model from the live catalog, gate in code, and probe thresholds on real inputs. Use when replacing a prompt-and-parse LLM call, a keyword or similarity heuristic, a human review queue, or a misfiring router, filter, or classifier with a decision model, when locating something in an image with a Box question, when moving TypeSafe SDK or System One code onto OpenRouter, when asked to find or implement decision-model use cases in an app or agent, and whenever decision models, Jev, TypeSafe, or System One come up. Covers routing, classification, moderation, guardrails, grounding checks, scoring, ranking, dedupe, escalation and approval gates, bounded extraction, and thresholds. Not for chat completions, text generation, or general OpenRouter setup.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1146875291-openrouter-generations",
     "name": "openrouter-generations",
-    "description": "name: openrouter-generations",
+    "description": "Retrieve detailed metadata and stored content for individual OpenRouter generations. Use when the user wants to inspect a specific request — its cost, latency, token usage, provider routing, or the actual prompt/completion text — or is debugging a failed or unexpected generation.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1146875291-openrouter-images",
     "name": "openrouter-images",
-    "description": "name: openrouter-images",
+    "description": "Generate images from text prompts and edit existing images using OpenRouter's dedicated Image API. Use when the user asks to create, generate, or make an image, picture, or illustration from a description, or wants to edit, modify, transform, or alter an existing image with a text prompt.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1146875291-openrouter-models",
     "name": "openrouter-models",
-    "description": "name: openrouter-models",
+    "description": "Query OpenRouter for available AI models, pricing, capabilities, throughput, and provider performance. Use when the user asks about available OpenRouter models, model pricing, model context lengths, model capabilities, provider latency or uptime, throughput limits, supported parameters, wants to search/filter/compare models, or find the fastest provider for a model.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -225,7 +225,7 @@
   {
     "id": "1146875291-openrouter-oauth",
     "name": "openrouter-oauth",
-    "description": "name: openrouter-oauth",
+    "description": "Implement \"Sign In with OpenRouter\" using OAuth PKCE — framework-agnostic, no SDK or client registration required. Use when the user wants to add OpenRouter login, authentication, sign-in buttons, OAuth, or AI model inference API keys for browser-based apps. No client registration, no backend, no secrets required.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -242,7 +242,7 @@
   {
     "id": "1146875291-openrouter-stt",
     "name": "openrouter-stt",
-    "description": "name: openrouter-stt",
+    "description": "Transcribe speech to text using OpenRouter's speech-to-text API. Use when the user asks to transcribe audio, convert speech to text, extract a transcript from a recording or meeting, caption a video's audio, or mentions STT, speech-to-text, ASR, or transcription.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -259,7 +259,7 @@
   {
     "id": "1146875291-openrouter-tts",
     "name": "openrouter-tts",
-    "description": "name: openrouter-tts",
+    "description": "Generate speech audio from text using OpenRouter's text-to-speech API. Use when the user asks to synthesize speech, narrate text, create a voiceover, generate an audiobook clip, read text aloud, convert text to an audio file, or mentions TTS, text-to-speech, or voice synthesis.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -276,7 +276,7 @@
   {
     "id": "1146875291-openrouter-typescript-sdk",
     "name": "openrouter-typescript-sdk",
-    "description": "name: openrouter-typescript-sdk",
+    "description": "Complete reference for integrating with 300+ AI models through the OpenRouter TypeScript SDK and Agent packages using the callModel pattern",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -293,7 +293,7 @@
   {
     "id": "1146875291-openrouter-video",
     "name": "openrouter-video",
-    "description": "name: openrouter-video",
+    "description": "Generate videos from text prompts (and optional reference or frame images) using OpenRouter's asynchronous video generation API. Use when the user asks to create, generate, or make a video or animation from a description, animate an existing image, or turn a prompt into a short video clip.",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",
@@ -310,7 +310,7 @@
   {
     "id": "1146875291-spawn-ori-eval",
     "name": "spawn-ori-eval",
-    "description": "name: spawn-ori-eval",
+    "description": "Spawn Ori as a subprocess to run a throwaway model eval on a pinned harness and model, then relay the results. Use when the user asks which model they should use, wants to compare models, wants to measure whether their agent or prompt does the right thing, wants to catch regressions in agent behavior, or asks how good their current model is. Applies to any codebase in any language. Do not use for plain unit tests that involve no model, and do not use to re-run an eval that already exists (run `ori eval <file>` directly).",
     "version": "1.0.0",
     "author": "OpenRouterTeam",
     "repository": "https://github.com/OpenRouterTeam/skills",

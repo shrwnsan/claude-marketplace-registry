@@ -21,7 +21,7 @@
   {
     "id": "1338600136-ask",
     "name": "ask",
-    "description": "name: ask",
+    "description": "Ask Google's Antigravity CLI (agy staffer, fast Gemini) a cheap one-shot question - the fast zero-tool mode and the post-install smoke test. Use when the user says /agy:ask, \"ask agy\", \"quick second opinion from agy\", or right after installing to verify the plugin works.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -38,7 +38,7 @@
   {
     "id": "1338600136-brain",
     "name": "brain",
-    "description": "name: brain",
+    "description": "Ask an external AGY reasoning lead to originate the proposal while the host challenges it and owns delivery. Use when the user explicitly invokes /agy:brain or requests this division of responsibilities.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -55,7 +55,7 @@
   {
     "id": "1338600136-implementer",
     "name": "implementer",
-    "description": "name: implementer",
+    "description": "Delegate a coding task to Google's Antigravity CLI (agy staffer, fast Gemini), which edits the working tree directly and can perform explicitly requested Git delivery. Use when the user says /agy:implementer, \"have agy fix/build X\", or wants to hand a well-scoped coding task to the agy staffer instead of doing it in the host model.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -72,7 +72,7 @@
   {
     "id": "1338600136-jobs",
     "name": "jobs",
-    "description": "name: jobs",
+    "description": "Manage agy staffer background jobs - collect results, check status, cancel, follow-up conversation, and setup. Use when an agy job needs collecting, when the user asks \"is the agy job done\", \"show agy's result\", \"cancel the agy job\", \"continue the agy conversation\", or \"set up agy\". This is the orchestrator's skill; the persona skills (staffer/researcher/reviewer/implementer) point here.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -89,7 +89,7 @@
   {
     "id": "1338600136-lead",
     "name": "lead",
-    "description": "name: lead",
+    "description": "Orchestrate an ongoing task with AGY while the current agent owns key decisions, review, and delivery. Use when the user invokes /agy:lead or asks you to coordinate a task using AGY.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -106,7 +106,7 @@
   {
     "id": "1338600136-researcher",
     "name": "researcher",
-    "description": "name: researcher",
+    "description": "Delegate a deep research or survey task to Google's Antigravity CLI (agy staffer, fast Gemini). Use when the user says /agy:researcher, \"ask agy to research\", \"have the agy staffer survey X\", or wants a second, independent deep-dive on a topic or codebase without spending the host model's quota.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -123,7 +123,7 @@
   {
     "id": "1338600136-reviewer",
     "name": "reviewer",
-    "description": "name: reviewer",
+    "description": "Get a second-opinion review from Google's Antigravity CLI (agy staffer, fast Gemini) - of code (a diff, PR, working tree) or of a decision, plan, or design. Use when the user says /agy:reviewer, \"have agy review this\", \"second opinion on my diff/PR/plan\", or after finishing work and wanting an independent verifier that does not share the host model's blind spots.",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",
@@ -140,7 +140,7 @@
   {
     "id": "1338600136-staffer",
     "name": "staffer",
-    "description": "name: staffer",
+    "description": "Delegate a general-purpose task to Google's Antigravity CLI (agy staffer, fast Gemini) with a minimal, unopinionated prompt. Use when the user says /agy:staffer, \"have agy do/handle X\", \"have agy generate an image\", or the task fits none of the specialist personas (researcher / reviewer / implementer / ask) — the template adds no role or output format, only the shared working rules and guardrails, so the task text shapes the output. Also the route to agy-native tools no specialist covers, notably image generation (generate_image).",
     "version": "1.0.0",
     "author": "keli-wen",
     "repository": "https://github.com/keli-wen/agy-staff",

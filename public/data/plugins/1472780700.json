@@ -2,7 +2,7 @@
   {
     "id": "1472780700-anti-sycophancy",
     "name": "anti-sycophancy",
-    "description": "name: anti-sycophancy",
+    "description": "Use when the user asks for an honest assessment, a review, or a second opinion, or pushes back on a prior answer, assess their claim independently, state the conclusion before the evidence, and avoid agreement bias. Also invocable directly as /anti-sycophancy.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -19,7 +19,7 @@
   {
     "id": "1472780700-backend-feature-builder",
     "name": "backend-feature-builder",
-    "description": "name: backend-feature-builder",
+    "description": "Builds, extends or fixes backend API features end to end (reference stack Python, FastAPI, SQLModel/SQLAlchemy, Alembic, Postgres; adapt to yours) - branch, orient, reuse the existing service, schema and error layers, decide honestly whether a migration is needed, keep every query tenant-scoped and role-aware with a cross-tenant test, plan to the plan-contract standard, implement, prove it with lint, types, tests and a real authenticated request, doc-sync, review, local CI and the PR. Use when asked to add or implement a backend endpoint, service, model, migration, worker or integration, change API behaviour, fix a backend bug, or refactor backend code. Plan words (\"plan\", \"explain\", \"what do you think\") get a plan and a stop, not code. Open-ended asks go through issue-intake first.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -36,7 +36,7 @@
   {
     "id": "1472780700-bugfix-loop",
     "name": "bugfix-loop",
-    "description": "name: bugfix-loop",
+    "description": "Work tracker-assigned bugs one at a time, end to end - pull issues assigned to the user (Linear, Jira, GitHub Issues), rank them, branch per issue off a fresh default branch, fix, verify by actually exercising the fix (browser click-through for UI, real authenticated request for an API), open a PR, move the issue to In Review, then repeat. Covers frontend, backend and issues that span both repos, spun-off bugs found while verifying, and \"is ticket X done?\" checks. Use for \"find my issues and fix them\", \"pick up the next issue\", \"what's left\", \"continue with the next ticket\", \"is ENG-123 done?\".",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -53,7 +53,7 @@
   {
     "id": "1472780700-commit-review",
     "name": "commit-review",
-    "description": "name: commit-review",
+    "description": "Explain and judge a git commit (or commit range / branch diff) in plain english, what changed, what each touched file's role is, whether the change was actually necessary, how it compares to a reference branch (staging/main), whether the frontend/backend sides of the change actually agree on the API contract, and whether it followed good practice (DRY, YAGNI, scope discipline, accessibility, repo conventions). Use whenever the user asks to \"explain this commit\", \"walk me through this diff\", \"was this change necessary\", \"compare this branch to staging/main\", \"review my commit history\", \"does the frontend match the backend for this\", or wants a code-review-style explainer rather than just a raw diff. Different from a bug-hunting code review: this is an explainer + judgment pass, trace data flow end to end across repos when relevant, verify claims with grep/git rather than trusting the diff at face value, and call out anything that could've reused existing code.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -70,7 +70,7 @@
   {
     "id": "1472780700-doc-sync",
     "name": "doc-sync",
-    "description": "name: doc-sync",
+    "description": "Keep docs true after a code change. Finds every product doc, agent-context note (AGENTS.md, CLAUDE.md, docs/) and agent memory that cites the changed files, has one agent update them, has a second independent agent check the result against the code, and loops until the checker finds nothing (at most 2 rounds). Use whenever a branch changes behaviour, labels, access, routes or side effects, or moves, renames or deletes files - before review, so the docs ride in the same PR. Runs inside plan-contract (verify), the feature builders, bugfix-loop and ship-pr. Also use for \"update the docs\", \"docs are stale\", \"sync the docs\".",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -87,7 +87,7 @@
   {
     "id": "1472780700-frontend-feature-builder",
     "name": "frontend-feature-builder",
-    "description": "name: frontend-feature-builder",
+    "description": "Builds, extends, fixes or refactors frontend features end to end (reference stack Next.js, React, Tailwind, TanStack Query; adapt to yours) - branch, orient, reuse what exists, verify the backend contract field by field, plan to the plan-contract standard, implement, verify in the browser, test, doc-sync, review, local CI and the PR. Use when asked to add or implement a UI feature, page, component, form or flow, wire the UI to an API, change existing frontend behaviour, fix a frontend bug, or refactor frontend code. Plan words (\"plan\", \"explain\", \"what do you think\") get a plan and a stop, not code. Open-ended or ambiguous asks go through issue-intake first.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -104,7 +104,7 @@
   {
     "id": "1472780700-issue-intake",
     "name": "issue-intake",
-    "description": "name: issue-intake",
+    "description": "",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -121,7 +121,7 @@
   {
     "id": "1472780700-module-loop",
     "name": "module-loop",
-    "description": "name: module-loop",
+    "description": "Redesign or make responsive one module of a web app's frontend (a list page, a detail workspace, settings, the app shell), end to end - read the design language, explore the real module, build variants inside the running app, show them in a live clickable preview for the owner to pick, then plan, review and ship as one reviewable PR. Use at the first design message - \"redesign\", \"revamp\", \"restyle\", design feedback on something shipped, \"make it responsive\", \"mobile friendly\", phone/tablet fit, horizontal scroll. Not for a one-line style fix or a single bug (frontend-feature-builder, bugfix-loop).",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -138,7 +138,7 @@
   {
     "id": "1472780700-plan-contract",
     "name": "plan-contract",
-    "description": "name: plan-contract",
+    "description": "The planning standard for any code change that is size M or L (anything touching queries, endpoints, permissions, migrations, deletes or renames is at least M). Front-loads the work - investigate deeply, verify claims against code, list use cases and edge cases, write per-file task cards precise enough to execute blindly, attack the plan with fresh agents, freeze it, build via the shared build pipeline, then run one verification pass against the cards. Use when work moves from \"what\" to \"build\", or when coming from issue-intake, frontend-feature-builder, backend-feature-builder, module-loop or bugfix-loop. Also use when asked to \"write a plan\", \"plan this properly\", or \"make the plan bulletproof\".",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -155,7 +155,7 @@
   {
     "id": "1472780700-research-and-attack",
     "name": "research-and-attack",
-    "description": "name: research-and-attack",
+    "description": "Research a business question deeply, draft an answer, then have fresh agents attack it from several angles and fact-check it against the code before anyone acts on it. Use for go-to-market, sales, marketing, pricing, positioning, competitor, customer-feedback, \"how do we get customers\", \"how do we convert these leads\", \"what should we build to sell more\", \"research X and make a plan\", \"be thorough\", or \"attack this plan / find holes / poke at it\". Also use when the owner asks to re-check or harden a plan or a section already written. Not for code changes (issue-intake) or a single claim (verify-claim).",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -172,7 +172,7 @@
   {
     "id": "1472780700-ship-pr",
     "name": "ship-pr",
-    "description": "name: ship-pr",
+    "description": "Take every branch of work from this session from \"built\" to \"merged into main and proven there\". Reviews each branch once with fresh reviewers (skipped when the head is already reviewed and stamped), one batched fix, one local CI run on the exact head, catches up with main, opens or updates the PRs, merges bottom-up only after local CI on that head is green, verifies each merge actually reached main, moves tracker tickets to In Review, cleans up, and ends with one plain status block. Use when the owner types /ship-pr, or says \"merge\", \"merge it\", \"ship it\", \"raise the PR\", or when a build has finished and its PR is not open yet. Started without a typed \"merge\" or /ship-pr it runs as `/ship-pr pr`: it stops after the PRs are open.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -189,7 +189,7 @@
   {
     "id": "1472780700-standup-summary",
     "name": "standup-summary",
-    "description": "name: standup-summary",
+    "description": "Build a verified, plain-English standup summary of what the user did in a given window (default: today). Pulls PRs from GitHub and issue activity from the issue tracker (Linear in the examples) and verifies every item before including it. Use whenever the user says \"standup\", \"my standup update\", \"what did I do today\", \"what did I do this week\", \"what did I ship\", \"summary of my PRs\", \"summary of my tickets\", \"recap my work\", or asks for a status update of their own recent activity, even without the word summary.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -206,7 +206,7 @@
   {
     "id": "1472780700-ui-self-audit",
     "name": "ui-self-audit",
-    "description": "name: ui-self-audit",
+    "description": "Use before handing back, publishing or opening a PR for any visual change (a page, landing site, component, artifact, redesign, responsive fix), and whenever the user reports a spacing, alignment, centering, overlap, sizing or \"doesn't fit my screen\" problem. Also use when the user says \"look at it yourself\", \"why do I have to point this out\", \"make it perfect\", \"aligned\", \"symmetrical\" or sends a screenshot of a layout defect.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -223,7 +223,7 @@
   {
     "id": "1472780700-verify-claim",
     "name": "verify-claim",
-    "description": "name: verify-claim",
+    "description": "Use when the user asks to verify, double-check, re-check, confirm, or validate something you or a subagent said earlier, or pushes back on a prior statement (\"are you sure?\", \"is that right?\", \"check that again\", \"that doesn't sound right\", \"prove it\"). Also use to review a pull request's own claims against its diff, by hand or when the `pr-claim-review` hook fires. Runs an authorship-stripped, isolated re-verification instead of re-reading your own message, which is what produces the flip-flopping.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -240,7 +240,7 @@
   {
     "id": "1472780700-verify-deploy",
     "name": "verify-deploy",
-    "description": "name: verify-deploy",
+    "description": "Use when a deploy to staging, a preview environment or production has just finished, before saying a change is live or working there; also for \"check staging\", \"is it working on staging\", \"smoke test the deploy\", or when the owner says something broke after a deploy. A green pipeline proves the image shipped, not that pages load.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",
@@ -257,7 +257,7 @@
   {
     "id": "1472780700-workflow-tune",
     "name": "workflow-tune",
-    "description": "name: workflow-tune",
+    "description": "Audit how Claude sessions in this project are going and tidy the setup - reads the typed messages from saved sessions, counts the nudges the owner keeps repeating, checks which memories and skills are actually used, finds stale names and contradictions, then fixes memory, skills and global rules with a backup first. Use when the owner says \"analyse the sessions\", \"what do I keep repeating\", \"fix the memories\", \"clean up skills\", \"the workflow feels slow or forgetful\", \"tune the workflow\", \"turn this session into skills\", or once a month.",
     "version": "1.0.0",
     "author": "shurutech",
     "repository": "https://github.com/shurutech/goated-skills-pack",

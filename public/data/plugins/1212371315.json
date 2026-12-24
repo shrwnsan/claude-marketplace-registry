@@ -21,7 +21,7 @@
   {
     "id": "1212371315-compete",
     "name": "compete",
-    "description": "name: compete",
+    "description": "Analyze how competing protobuf libraries (gogoproto, vtprotobuf, official Go proto) implement a specific feature. Reports implementation approach, test patterns worth porting, and gaps in wiresmith's coverage.",
     "version": "1.0.0",
     "author": "grafana",
     "repository": "https://github.com/grafana/wiresmith",
@@ -38,7 +38,7 @@
   {
     "id": "1212371315-validate",
     "name": "validate",
-    "description": "name: validate",
+    "description": "Run full pre-push validation — regenerate code, check freshness, run tests, and run conformance. Use before pushing any changes to protobuf codegen or marshal/unmarshal code.",
     "version": "1.0.0",
     "author": "grafana",
     "repository": "https://github.com/grafana/wiresmith",

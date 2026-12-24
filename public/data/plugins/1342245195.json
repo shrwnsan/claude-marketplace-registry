@@ -21,7 +21,7 @@
   {
     "id": "1342245195-human-review-publish-demo",
     "name": "human-review-publish-demo",
-    "description": "name: human-review-publish-demo",
+    "description": "Publish screenshots of an already-generated /human-review report to GitHub Pages — one full-page image per tab, light and dark, plus the feature video, committed and pushed as demo/<slug>/. Explicit invocation only — user types /human-review-publish-demo.",
     "version": "1.0.0",
     "author": "victorrentea",
     "repository": "https://github.com/victorrentea/human-review",
@@ -38,7 +38,7 @@
   {
     "id": "1342245195-publish-demo",
     "name": "publish-demo",
-    "description": "name: publish-demo",
+    "description": "Publish a finished /human-review page as a demo snapshot — copy it into the human-review repo's demo/, render its landing-page card from the page itself, commit and push, which is what makes the Pages copy, the rolling zip and the ghcr image. Explicit invocation only — user types /publish-demo.",
     "version": "1.0.0",
     "author": "victorrentea",
     "repository": "https://github.com/victorrentea/human-review",
@@ -55,7 +55,7 @@
   {
     "id": "1342245195-record-review",
     "name": "record-review",
-    "description": "name: record-review",
+    "description": "After you implemented a change in this conversation, review it adversarially and record what you fixed, declined and assumed in a committed review-points.md, for /human-review to render. Explicit invocation only — user types /record-review [base].",
     "version": "1.0.0",
     "author": "victorrentea",
     "repository": "https://github.com/victorrentea/human-review",

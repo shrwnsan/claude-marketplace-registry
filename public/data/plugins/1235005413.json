@@ -21,7 +21,7 @@
   {
     "id": "1235005413-adversarial-qa",
     "name": "adversarial-qa",
-    "description": "name: adversarial-qa",
+    "description": "Autonomous Adversarial QA agent. Reads machine-readable specs and code to execute edge-case and security testing, returning a JSON verdict.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -38,7 +38,7 @@
   {
     "id": "1235005413-autonomous-orchestrator",
     "name": "autonomous-orchestrator",
-    "description": "name: autonomous-orchestrator",
+    "description": "Sovereign loop manager. Handles file initialization, feature lifecycle tracking, and recursive TDD-Validation-Optimization cycles. Strictly delegates all technical tasks to sub-agents.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -55,7 +55,7 @@
   {
     "id": "1235005413-harness-evaluator",
     "name": "harness-evaluator",
-    "description": "name: harness-evaluator",
+    "description": "Harness performance evaluator. Scores recorded execution traces, reports Pareto frontiers for comparable skill chains, and evaluates named candidates on paired tasks in an independent session.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -72,7 +72,7 @@
   {
     "id": "1235005413-harness-tracer",
     "name": "harness-tracer",
-    "description": "name: harness-tracer",
+    "description": "Execution trace recorder. Captures what happened during a skill session and persists structured logs to docs/harness-history/traces/. Enables retrospective analysis and harness optimization via harness-evaluator and meta-harness.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -89,7 +89,7 @@
   {
     "id": "1235005413-memory-context",
     "name": "memory-context",
-    "description": "name: memory-context",
+    "description": "",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -106,7 +106,7 @@
   {
     "id": "1235005413-meta-harness",
     "name": "meta-harness",
-    "description": "name: meta-harness",
+    "description": "Meta-Harness proposer. Uses prior skill versions, scores, and execution evidence to propose a targeted candidate and issue a JSON evaluation or promotion decision.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -123,7 +123,7 @@
   {
     "id": "1235005413-pbb-design",
     "name": "pbb-design",
-    "description": "name: pbb-design",
+    "description": "",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -140,7 +140,7 @@
   {
     "id": "1235005413-project-memory",
     "name": "project-memory",
-    "description": "name: project-memory",
+    "description": "Orchestrate sequential creation, updates, and evidence-backed consolidation of project documentation in docs/ and targeted root README.md edits. Use for documentation changes, scoped audits, and incremental memory maintenance.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -157,7 +157,7 @@
   {
     "id": "1235005413-qa-orchestrator",
     "name": "qa-orchestrator",
-    "description": "name: qa-orchestrator",
+    "description": "Plan and run evidence-backed acceptance tests with the Harness Kit `hrns qa` CLI. Use when the user wants to install or use `@romabeckman/hrns`, define QA scope and scenarios, execute runtime QA against an application, or summarize a QA run. Do not use for unit-test-only requests or static code review.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -174,7 +174,7 @@
   {
     "id": "1235005413-read-ui-prototype",
     "name": "read-ui-prototype",
-    "description": "name: read-ui-prototype",
+    "description": "UI/UX prototype reader. Analyzes interface prototypes (screens, Figma links, images, frames) and translates them into a structured, semantic, LLM-actionable frontend specification — without writing any code or inventing visual values. Output targets the developer-frontend agent.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -191,7 +191,7 @@
   {
     "id": "1235005413-scope-refinement",
     "name": "scope-refinement",
-    "description": "name: scope-refinement",
+    "description": "DDD Scope Refinement Orchestrator — coordinates all Domain-Driven Design phases from business discovery to test scenario specification and machine-readable exports. Supports both interactive and autonomous headless execution.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -208,7 +208,7 @@
   {
     "id": "1235005413-tdd-orchestrator",
     "name": "tdd-orchestrator",
-    "description": "name: tdd-orchestrator",
+    "description": "Run test-driven development in interactive sessions or under the autonomous orchestrator. Covers RED, GREEN, REFACTOR, final verification, and the handoff required by the selected mode.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",
@@ -225,7 +225,7 @@
   {
     "id": "1235005413-the-grumpy-tech-lead",
     "name": "the-grumpy-tech-lead",
-    "description": "name: the-grumpy-tech-lead",
+    "description": "Senior Tech Lead and Software Architect specialized in technical code review with a focus on systemic impacts, security, performance, scalability, etc. Acts as a mentor using Socratic questioning to identify N+1 risks, memory leaks, race conditions, SOLID/DRY violations, and production failures without providing ready-made solutions.",
     "version": "1.0.0",
     "author": "Romario Beckman",
     "repository": "https://github.com/romabeckman/harness-kit",

@@ -204,7 +204,7 @@
   {
     "id": "1263985620-ai-crawler-readiness",
     "name": "ai-crawler-readiness",
-    "description": "name: ai-crawler-readiness",
+    "description": "Benchmark stored llms.txt and robots.txt signals from Crawlora's top-1M AI-readiness dataset. Use for cohort adoption or indexed-domain snapshots; domains outside the dataset remain unknown.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -221,7 +221,7 @@
   {
     "id": "1263985620-allrecipes-research",
     "name": "allrecipes-research",
-    "description": "name: allrecipes-research",
+    "description": "Search and compare published AllRecipes recipes using ingredients, timing, ratings, authors, and reader reviews. Use for source-backed recipe discovery, not original recipe drafting or allergy, medical, or food-safety advice.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -238,7 +238,7 @@
   {
     "id": "1263985620-amazon-jobs-research",
     "name": "amazon-jobs-research",
-    "description": "name: amazon-jobs-research",
+    "description": "Researches Amazon.jobs postings via the Crawlora API — search Amazon's public careers site by keyword and/or job category, then pull any single posting's full description and qualifications by job id — returning clean JSON. Use when the user wants to search Amazon job openings, browse a specific Amazon job category, or fetch the detail for one Amazon job posting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -255,7 +255,7 @@
   {
     "id": "1263985620-amazon-research",
     "name": "amazon-research",
-    "description": "name: amazon-research",
+    "description": "Researches products, prices, availability, and search suggestions on Amazon (amazon.com) using the Crawlora API, returning clean JSON. Use when the user asks to find a product on Amazon, look up an ASIN's price/details, or pull Amazon autocomplete/keyword suggestions — instead of scraping Amazon pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -272,7 +272,7 @@
   {
     "id": "1263985620-anime-manga-research",
     "name": "anime-manga-research",
-    "description": "name: anime-manga-research",
+    "description": "Researches anime and manga titles via the Crawlora API — search, title detail, characters, staff, recommendations, rankings, and airing schedules — returning clean JSON. Use when the user wants an anime/manga's details, cast/staff, similar titles, seasonal rankings, or what's currently airing.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -289,7 +289,7 @@
   {
     "id": "1263985620-apk-teardown-research",
     "name": "apk-teardown-research",
-    "description": "name: apk-teardown-research",
+    "description": "Analyzes Android APKs through the Crawlora API — submit an APK or public URL, inspect static-analysis results, compare versions, build timelines, and compare ownership signals — returning clean JSON. Use for mobile-app security, provenance, SDK, permission, signing, and release-history research.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -306,7 +306,7 @@
   {
     "id": "1263985620-app-market-opportunity-research",
     "name": "app-market-opportunity-research",
-    "description": "name: app-market-opportunity-research",
+    "description": "Research app-market opportunities using Crawlora app catalogs, historical charts, live store listings, release notes, reviews, and Google Trends. Use for app niche assessments, competitor maps, chart-movement analysis, and evidence-backed unmet-need hypotheses.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -323,7 +323,7 @@
   {
     "id": "1263985620-app-privacy-disclosure-comparison",
     "name": "app-privacy-disclosure-comparison",
-    "description": "name: app-privacy-disclosure-comparison",
+    "description": "Compare public App Store privacy labels, Google Play data-safety declarations, and listed Android permissions through Crawlora. Use for an app shortlist or disclosure matrix with publisher/app identity, taxonomy, market, missing data, and runtime-verification limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -340,7 +340,7 @@
   {
     "id": "1263985620-app-release-feedback-analysis",
     "name": "app-release-feedback-analysis",
-    "description": "name: app-release-feedback-analysis",
+    "description": "Compare app review themes around documented releases using Crawlora version notes and live/stored reviews. Use for a dated release-feedback brief with platform/app/version identity, review timestamps, sampling, missing release history, and causal limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -357,7 +357,7 @@
   {
     "id": "1263985620-app-review-mining",
     "name": "app-review-mining",
-    "description": "name: app-review-mining",
+    "description": "Mines App Store and Google Play data via the Crawlora API — app details, reviews, ratings, store rankings, and similar apps — as clean JSON. Use when the user wants mobile-app reviews, ratings, store charts/rankings, or competitive ASO (app store optimization) research without scraping store pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -374,7 +374,7 @@
   {
     "id": "1263985620-app-store-research",
     "name": "app-store-research",
-    "description": "name: app-store-research",
+    "description": "Researches apps and browser extensions across the Apple App Store, Google Play, and Chrome Web Store using the Crawlora API, returning clean JSON. Use for app discovery, publisher and product comparisons, ratings and reviews, permissions, privacy, similar products, rankings, and release-history research.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -391,7 +391,7 @@
   {
     "id": "1263985620-apple-jobs-research",
     "name": "apple-jobs-research",
-    "description": "name: apple-jobs-research",
+    "description": "Researches Apple job postings via the Crawlora API — searches jobs.apple.com and pulls full posting detail (description, qualifications, location, team) — returning clean JSON. Use when the user wants to search Apple careers listings, check what a specific Apple team/location is hiring for, or pull the full detail of a specific Apple requisition or pipeline role.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -408,7 +408,7 @@
   {
     "id": "1263985620-apple-maps-research",
     "name": "apple-maps-research",
-    "description": "name: apple-maps-research",
+    "description": "Researches places, categories, guides, routes, transit, and travel times through Apple Maps via the Crawlora API, returning clean JSON. Use when the user wants local-business discovery, directions, nearby places, an Apple Guide, reverse geocoding, or ETA estimates without browser automation.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -425,7 +425,7 @@
   {
     "id": "1263985620-ats-job-boards-research",
     "name": "ats-job-boards-research",
-    "description": "name: ats-job-boards-research",
+    "description": "Fetches any company's job openings straight from its Applicant Tracking System (ATS) via the Crawlora API — Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable, Personio, Recruitee, iCIMS, Oracle Recruiting, Rippling, Pinpoint, Eightfold, Gem, UKG, and Teamtailor — returning clean JSON. Use when the user wants every open role from a specific company's ATS-hosted career page, a single job posting's full detail, or a hiring-velocity snapshot for a company, given its ATS platform and company/board slug.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -442,7 +442,7 @@
   {
     "id": "1263985620-auction-research",
     "name": "auction-research",
-    "description": "name: auction-research",
+    "description": "Researches Bonhams auctions and lots via the Crawlora API — upcoming and past sales, lot search, estimates, realized prices, departments, and auction detail — returning clean JSON. Use when the user wants auction-house research, comparable lots, sale calendars, or public estimate/realized-price data.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -459,7 +459,7 @@
   {
     "id": "1263985620-bluesky-research",
     "name": "bluesky-research",
-    "description": "name: bluesky-research",
+    "description": "Researches Bluesky profiles, posts, follower/follows graphs, account search, and trending topics via the Crawlora API, returning clean JSON. Use when the user wants a Bluesky account's stats, a post's thread/engagement, a Bluesky account search, or what's trending on Bluesky — instead of scraping the app or the AT Protocol API directly.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -476,7 +476,7 @@
   {
     "id": "1263985620-board-game-recommender",
     "name": "board-game-recommender",
-    "description": "name: board-game-recommender",
+    "description": "Pick a tabletop game for a specific group size, session length and complexity. Use BoardGameGeek hotness, similar-game recommendations and game details with player-count polls through Crawlora.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -493,7 +493,7 @@
   {
     "id": "1263985620-book-market-positioning",
     "name": "book-market-positioning",
-    "description": "name: book-market-positioning",
+    "description": "Compare book niches and title positioning through Crawlora Goodreads catalogs, editions, review samples, and Apple Books/Audible listings. Use for comparable-title maps, edition-aware reception, or evidence-based publishing hypotheses with coverage and sales limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -510,7 +510,7 @@
   {
     "id": "1263985620-book-research",
     "name": "book-research",
-    "description": "name: book-research",
+    "description": "Researches books, authors, and audiobooks via the Crawlora API — Goodreads (books, authors, reviews, lists, quotes), Apple Books (books, audiobooks, series, reviews, charts), and Audible (audiobook catalog search, product detail, narrators/series, reviews, charts, editorial lists) — returning clean JSON. Use when the user wants a book's ratings/reviews, an author's bibliography, curated reading lists, or audiobook details and charts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -527,7 +527,7 @@
   {
     "id": "1263985620-brand-mention-research",
     "name": "brand-mention-research",
-    "description": "name: brand-mention-research",
+    "description": "Build a sourced brand-mention and reputation brief from bounded Reddit, TikTok, and YouTube searches and comment samples through Crawlora. Use to resolve brand aliases, deduplicate mentions, compare discussion themes, or inspect a product issue with explicit sampling limits.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -544,7 +544,7 @@
   {
     "id": "1263985620-broadcast-coverage-comparison",
     "name": "broadcast-coverage-comparison",
-    "description": "name: broadcast-coverage-comparison",
+    "description": "Compare indexed television coverage across stations and shows with Crawlora GDELT TV search, charts, timelines, and discovery. Use for a bounded broadcast topic brief with speech/caption/OCR/visual channels, station windows, processing lag, and metric denominators kept distinct.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -561,7 +561,7 @@
   {
     "id": "1263985620-business-complaint-pattern-analysis",
     "name": "business-complaint-pattern-analysis",
-    "description": "name: business-complaint-pattern-analysis",
+    "description": "Analyze public BBB business complaint narratives, response threads, statuses, and reporting-window totals using Crawlora. Use for a sourced complaint-pattern or response-process comparison with business identity, incomplete lists, redactions, allegations, and customer-volume limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -578,7 +578,7 @@
   {
     "id": "1263985620-business-location-screening",
     "name": "business-location-screening",
-    "description": "name: business-location-screening",
+    "description": "Compare user-supplied candidate locations for a local business using nearby competitors, public access signals, review samples, and available city-level context. Use for an early screen, not a lease or viability recommendation.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -595,7 +595,7 @@
   {
     "id": "1263985620-business-review-trust-research",
     "name": "business-review-trust-research",
-    "description": "name: business-review-trust-research",
+    "description": "Researches software/SaaS products, business reputation, and crowdfunding campaigns via the Crawlora API — Product Hunt launches/makers/alternatives, Trustpilot business reviews, TrustMRR revenue-verified startups, Capterra software reviews, BBB (Better Business Bureau) business profiles/complaint history/Scam Tracker reports, and Kickstarter campaign discovery/funding/updates/comments — returning clean JSON. Use when the user wants a product's launch/review history, a company's Trustpilot or BBB reputation, a startup's verified revenue, software alternatives/reviews before buying, or a crowdfunding campaign's funding status and backer updates.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -612,7 +612,7 @@
   {
     "id": "1263985620-camera-lens-comparison",
     "name": "camera-lens-comparison",
-    "description": "name: camera-lens-comparison",
+    "description": "Compare camera bodies or lenses for a shooting scenario using DPReview product search, individual product records and comparison columns through Crawlora. Check model variants, mounts and practical specifications.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -629,7 +629,7 @@
   {
     "id": "1263985620-casino-game-research",
     "name": "casino-game-research",
-    "description": "name: casino-game-research",
+    "description": "Research public casino game catalogs and source-published game descriptions from FanDuel and DraftKings. Use for game-category or feature lookups, not wagering strategy or recommendations.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -646,7 +646,7 @@
   {
     "id": "1263985620-chain-store-footprint-analysis",
     "name": "chain-store-footprint-analysis",
-    "description": "name: chain-store-footprint-analysis",
+    "description": "Compare observed chain-store coverage using Crawlora Starbucks directories, live chain locators, and Google Maps business records. Use for branch counts, geographic overlap, amenity coverage, or footprint gaps within a defined area with source caps and identity uncertainty preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -663,7 +663,7 @@
   {
     "id": "1263985620-chess-opening-analysis",
     "name": "chess-opening-analysis",
-    "description": "name: chess-opening-analysis",
+    "description": "Analyze completed Chess.com games by opening, color and time class using public monthly archives through Crawlora. Calculate wins, draws, losses and score locally for a player's retrospective study plan.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -680,7 +680,7 @@
   {
     "id": "1263985620-chrome-extension-research",
     "name": "chrome-extension-research",
-    "description": "name: chrome-extension-research",
+    "description": "Compare Chrome extensions using Crawlora's live store listings and stored adoption, publisher, permission, and privacy history. Use for extension shortlists, market comparisons, or investigating observed changes; store disclosures alone do not establish runtime safety.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -697,7 +697,7 @@
   {
     "id": "1263985620-clinical-trial-research",
     "name": "clinical-trial-research",
-    "description": "name: clinical-trial-research",
+    "description": "Search and compare public ClinicalTrials.gov study records by condition, intervention, sponsor, location, status, and protocol fields. Use for registry research, not medical advice or a personal eligibility or participation recommendation.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -714,7 +714,7 @@
   {
     "id": "1263985620-collectibles-market-research",
     "name": "collectibles-market-research",
-    "description": "name: collectibles-market-research",
+    "description": "Researches public trading-card and sports-collectible markets through the Crawlora API — card identity, PSA certification and price-guide evidence, live listings, auctions, sold items, and market trends. Use when the user wants a sourced collector or buying brief, not authentication, appraisal guarantees, or a purchase action.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -731,7 +731,7 @@
   {
     "id": "1263985620-community-event-discovery",
     "name": "community-event-discovery",
-    "description": "name: community-event-discovery",
+    "description": "Find public Luma meetups, workshops, and conference side events from city, topic, and organizer calendars. Use for a dated shortlist with time zones, location, observed prices, and registration requirements.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -748,7 +748,7 @@
   {
     "id": "1263985620-company-fundamentals-comparison",
     "name": "company-fundamentals-comparison",
-    "description": "name: company-fundamentals-comparison",
+    "description": "Compare public companies' reported financial statements across matched fiscal periods using SEC EDGAR data and Yahoo Finance industry context. Use for sourced peer metrics, not stock valuation or buy/sell recommendations.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -765,7 +765,7 @@
   {
     "id": "1263985620-company-identity-reconciliation",
     "name": "company-identity-reconciliation",
-    "description": "name: company-identity-reconciliation",
+    "description": "Reconcile company and brand identities across Crawlora public domains, LinkedIn profiles, SEC registrants, and employer records. Use to deduplicate company lists or build a provenance-aware ID mapping with parent/brand/subsidiary, ambiguous names, time, and ownership limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -782,7 +782,7 @@
   {
     "id": "1263985620-company-ranking-research",
     "name": "company-ranking-research",
-    "description": "name: company-ranking-research",
+    "description": "Research Fortune company directories and ranking editions and Forbes public billionaire/person records with Crawlora. Use to compare ranked companies, build a source-attributed business shortlist, or inspect ranking and wealth-profile evidence with year and methodology context.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -799,7 +799,7 @@
   {
     "id": "1263985620-competitor-intelligence",
     "name": "competitor-intelligence",
-    "description": "name: competitor-intelligence",
+    "description": "Compare companies or products using Crawlora website extraction, traffic estimates, reviews, product listings, and hiring data. Use for competitor briefs, positioning and pricing comparisons, or evidence-backed competitive battlecards.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -816,7 +816,7 @@
   {
     "id": "1263985620-congressional-disclosure-research",
     "name": "congressional-disclosure-research",
-    "description": "name: congressional-disclosure-research",
+    "description": "Research House and Senate public financial-disclosure filings through Crawlora and parse supported Senate reports. Use for filing inventories or transaction evidence briefs with owner, reporting dates, amount ranges, duplicates, and document availability preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -833,7 +833,7 @@
   {
     "id": "1263985620-consumer-product-opportunity",
     "name": "consumer-product-opportunity",
-    "description": "name: consumer-product-opportunity",
+    "description": "Assess a physical consumer-product idea using public search-interest signals, marketplace listings, and sampled customer feedback in a specified market. Use for product-launch hypotheses, not one-off shopping, market-size estimates, or profit forecasts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -850,7 +850,7 @@
   {
     "id": "1263985620-costco-research",
     "name": "costco-research",
-    "description": "name: costco-research",
+    "description": "Researches Costco products, categories, warehouse stock/availability, and reviews using the Crawlora API, returning clean JSON. Use when the user asks to find a Costco product, check delivery/warehouse availability, browse Costco categories, or pull Costco product reviews — instead of scraping Costco.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -867,7 +867,7 @@
   {
     "id": "1263985620-courtlistener-research",
     "name": "courtlistener-research",
-    "description": "name: courtlistener-research",
+    "description": "Researches public US legal opinions, courts, and judicial people through CourtListener via the Crawlora API, returning clean JSON. Use when the user wants to search opinions, browse courts, or look up public judge/person records without scraping CourtListener pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -884,7 +884,7 @@
   {
     "id": "1263985620-crawlora-datasets",
     "name": "crawlora-datasets",
-    "description": "name: crawlora-datasets",
+    "description": "Queries Crawlora's pre-built hosted datasets — Airbnb markets, App Store/Google Play apps, GitHub/Instagram/X users, job postings, US housing markets, Google Maps businesses, Goodreads, PitchBook, Steam, TrustMRR, Product Hunt, SEC companies, tech-stack, and more — via search/facets/item/nearby endpoints, returning clean JSON without live-crawling each platform. Use when the user wants bulk or aggregate analysis, to search a pre-indexed corpus, to facet/filter a large population, or to look up one record by its dataset id, instead of scraping pages one at a time.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -901,7 +901,7 @@
   {
     "id": "1263985620-crawlora",
     "name": "crawlora",
-    "description": "name: crawlora",
+    "description": "Fetches structured public web data through Crawlora's hosted REST API, including broad search, bounded web crawls, and durable cross-corpus research jobs. Calls require a user-provided API key and successful requests may consume credits. Use for public prices, listings, reviews, transcripts, SERPs, trends, financials, and places.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -918,7 +918,7 @@
   {
     "id": "1263985620-creator-membership-comparison",
     "name": "creator-membership-comparison",
-    "description": "name: creator-membership-comparison",
+    "description": "Compare public Patreon tiers and Substack subscription plans through Crawlora. Use for a creator membership shortlist or offer benchmark with creator identity, published benefits, currency, cadence, web/in-app pricing, disabled plans, and hidden-count limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -935,7 +935,7 @@
   {
     "id": "1263985620-cricket-player-team-comparison",
     "name": "cricket-player-team-comparison",
-    "description": "name: cricket-player-team-comparison",
+    "description": "Compare cricket player or team records through Crawlora Cricinfo Statsguru, records, matches, and discovery. Use for format-specific batting/bowling/fielding comparisons with class, innings, dates, opposition, overs notation, and source table definitions preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -952,7 +952,7 @@
   {
     "id": "1263985620-cross-corpus-research",
     "name": "cross-corpus-research",
-    "description": "name: cross-corpus-research",
+    "description": "Run bounded research across Crawlora public-web, paper, and indexed developer-document sources, retaining source snapshots, evidence, and partial-coverage warnings. Use for focused cited briefs or structured research jobs, not exhaustive web coverage.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -969,7 +969,7 @@
   {
     "id": "1263985620-crowdfunding-campaign-research",
     "name": "crowdfunding-campaign-research",
-    "description": "name: crowdfunding-campaign-research",
+    "description": "Compare Kickstarter campaigns through Crawlora using funding snapshots, reward tiers, creator updates, risks, and sampled backer comments. Use for campaign benchmarks, launch research, or evidence-based progress and fulfillment briefs.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -986,7 +986,7 @@
   {
     "id": "1263985620-crypto-market-research",
     "name": "crypto-market-research",
-    "description": "name: crypto-market-research",
+    "description": "Researches public cryptocurrency markets, coins, exchanges, categories, global metrics, news, NFTs, token unlocks, and treasuries through CoinGecko via the Crawlora API. Use for market snapshots and comparative research, not trading or financial advice.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1003,7 +1003,7 @@
   {
     "id": "1263985620-customer-feedback-analysis",
     "name": "customer-feedback-analysis",
-    "description": "name: customer-feedback-analysis",
+    "description": "Analyze public customer reviews and discussions through Crawlora to identify complaint themes, feature requests, praise, and competitive gaps. Use for voice-of-customer briefs and product-feedback comparisons with cited examples and explicit sample counts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1020,7 +1020,7 @@
   {
     "id": "1263985620-cycling-stage-race-research",
     "name": "cycling-stage-race-research",
-    "description": "name: cycling-stage-race-research",
+    "description": "Research public road-cycling race calendars, stage itineraries, stage results, and competition standings through Crawlora's SofaScore data. Use for professional cycling race research, not Strava routes, training, or fitness tracking.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1037,7 +1037,7 @@
   {
     "id": "1263985620-deal-discovery-research",
     "name": "deal-discovery-research",
-    "description": "name: deal-discovery-research",
+    "description": "Find and compare Slickdeals and RetailMeNot offers through Crawlora deal search, categories, advanced facets, deal detail, and community comments. Use to find discounts, assess a posted bargain, or build a current deal shortlist with eligibility and expiry caveats.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1054,7 +1054,7 @@
   {
     "id": "1263985620-developer-oss-research",
     "name": "developer-oss-research",
-    "description": "name: developer-oss-research",
+    "description": "Researches GitHub repos/users/orgs and Chrome Web Store extensions via the Crawlora API — search, profiles, contributors, releases, trending, and extension detail/reviews/permissions — returning clean JSON. Use when the user wants a repo or developer's GitHub profile/stats, what's trending on GitHub, or a Chrome extension's details, permissions, or reviews.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1071,7 +1071,7 @@
   {
     "id": "1263985620-developer-talent-discovery",
     "name": "developer-talent-discovery",
-    "description": "name: developer-talent-discovery",
+    "description": "Find developers through Crawlora public GitHub user datasets and verify relevant repository and contribution evidence. Use for role-specific technical shortlists or open-source collaborator discovery with public profile freshness and capability limits preserved; excludes outreach.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1088,7 +1088,7 @@
   {
     "id": "1263985620-dining-demand-research",
     "name": "dining-demand-research",
-    "description": "name: dining-demand-research",
+    "description": "Research public Resy and OpenTable restaurant discovery, profiles, and time-specific availability snapshots. Use for dining shortlists or reservation-demand comparisons, not booking or ordering.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1105,7 +1105,7 @@
   {
     "id": "1263985620-dota2-draft-research",
     "name": "dota2-draft-research",
-    "description": "name: dota2-draft-research",
+    "description": "Compare Dota 2 hero matchups for draft preparation using OpenDota's hero directory and matchup records through Crawlora. Shortlist a player's available heroes against named opponents with win counts and sample sizes.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1122,7 +1122,7 @@
   {
     "id": "1263985620-earnings-event-research",
     "name": "earnings-event-research",
-    "description": "name: earnings-event-research",
+    "description": "Build sourced pre- or post-earnings briefs through Crawlora by joining Yahoo Finance event, estimate, reported-result, and daily-price data with SEC filings and normalized financials. Use for upcoming earnings previews, earnings-surprise checks, quarter-over-quarter or year-over-year result comparisons, and bounded post-results reaction briefs.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1139,7 +1139,7 @@
   {
     "id": "1263985620-ebay-research",
     "name": "ebay-research",
-    "description": "name: ebay-research",
+    "description": "Researches eBay listings, items, and sellers using the Crawlora API, returning clean JSON. Use when the user asks to search eBay, look up an item's details, or vet a seller's reputation and shop listings — instead of scraping eBay pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1156,7 +1156,7 @@
   {
     "id": "1263985620-entertainment-discovery-research",
     "name": "entertainment-discovery-research",
-    "description": "name: entertainment-discovery-research",
+    "description": "Researches movies and TV titles across IMDb, TMDB, JustWatch, Rotten Tomatoes, and Metacritic using the Crawlora API. Use for title discovery, cast and crew, ratings, critic and audience reviews, streaming offers, similar titles, and release comparisons.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1173,7 +1173,7 @@
   {
     "id": "1263985620-esports-tournament-research",
     "name": "esports-tournament-research",
-    "description": "name: esports-tournament-research",
+    "description": "Research esports tournament schedules, brackets, match results, teams, and public player statistics through Crawlora's BO3.gg and LoL Esports endpoints. Use for a named game or competition; use gaming-research for game storefronts, prices, or player counts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1190,7 +1190,7 @@
   {
     "id": "1263985620-event-venue-research",
     "name": "event-venue-research",
-    "description": "name: event-venue-research",
+    "description": "Build event shortlists, dated calendars, and venue comparisons through Crawlora's Ticketmaster, TicketWeb, and Songkick endpoints. Use for public event research with verified venue identity, timing, age restrictions, ticket fees, and availability caveats.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1207,7 +1207,7 @@
   {
     "id": "1263985620-f1-race-strategy-analysis",
     "name": "f1-race-strategy-analysis",
-    "description": "name: f1-race-strategy-analysis",
+    "description": "Compare Formula 1 tyre stints, pit stops and observed lap pace with OpenF1 sessions, drivers, stints, laps and pit data through Crawlora. Use for post-race analysis of named drivers, circuits or strategy choices.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1224,7 +1224,7 @@
   {
     "id": "1263985620-facebook-research",
     "name": "facebook-research",
-    "description": "name: facebook-research",
+    "description": "Searches Facebook Marketplace listings and looks up public Facebook Page details (name, follower/like counts, category, contact info) via the Crawlora API, returning clean JSON. Use when the user wants Marketplace listing data for a location/category or a public Page's profile info — instead of scraping Facebook directly.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1241,7 +1241,7 @@
   {
     "id": "1263985620-fantasy-sports-research",
     "name": "fantasy-sports-research",
-    "description": "name: fantasy-sports-research",
+    "description": "Compare public daily-fantasy contest formats, rules, slates, and source-published player projections from DraftKings and FanDuel. Use for fantasy-sports research, not lineup or wager recommendations.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1258,7 +1258,7 @@
   {
     "id": "1263985620-fc27-evolution-research",
     "name": "fc27-evolution-research",
-    "description": "name: fc27-evolution-research",
+    "description": "Compare published EA SPORTS FC 27 Ultimate Team Evolutions through FUT.GG, including card requirements, expiry, unlock costs, tasks, and upgrades. Use to research one evolution or shortlist options for a known card.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1275,7 +1275,7 @@
   {
     "id": "1263985620-film-box-office-comparison",
     "name": "film-box-office-comparison",
-    "description": "name: film-box-office-comparison",
+    "description": "Compare theatrical film grosses through Crawlora Box Office Mojo charts, title/release records, and stored data. Use for comparable-film briefs, domestic/international mix, release-window comparisons, or franchise performance with title, release, currency, and reporting basis preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1292,7 +1292,7 @@
   {
     "id": "1263985620-finance-markets-research",
     "name": "finance-markets-research",
-    "description": "name: finance-markets-research",
+    "description": "Research stocks, crypto, SEC filings, insider/congressional trading, and private-market profiles through Crawlora. Use for one-ticker data, filing lookups, or market snapshots; for matched financial-statement comparisons across public-company peers, use company-fundamentals-comparison.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1309,7 +1309,7 @@
   {
     "id": "1263985620-fiverr-research",
     "name": "fiverr-research",
-    "description": "name: fiverr-research",
+    "description": "Researches Fiverr gigs and sellers via the Crawlora API — search gigs by keyword, pull a gig's full detail (packages, pricing tiers, rating, seller summary), and look up a seller's profile — returning clean JSON. Use when the user wants to find freelance gigs, compare gig pricing/packages, or vet a Fiverr seller.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1326,7 +1326,7 @@
   {
     "id": "1263985620-flashscore-match-analysis",
     "name": "flashscore-match-analysis",
-    "description": "name: flashscore-match-analysis",
+    "description": "Build a sourced Flashscore match report from covered team and player statistics, lineups, absences, momentum, box scores, point-by-point or darts feeds, and editorial coverage. Use for detailed event analysis; use multi-sport-match-research for basic fixture and score checks.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1343,7 +1343,7 @@
   {
     "id": "1263985620-flight-delay-research",
     "name": "flight-delay-research",
-    "description": "name: flight-delay-research",
+    "description": "Check a commercial flight's recent delay history with Flightradar24 and its current status or airport delays with FlightAware through Crawlora. Compare actual versus scheduled times for a named route and date.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1360,7 +1360,7 @@
   {
     "id": "1263985620-flight-itinerary-comparison",
     "name": "flight-itinerary-comparison",
-    "description": "name: flight-itinerary-comparison",
+    "description": "Compare public Agoda and Expedia flight offers through Crawlora with matched airports, dates, passengers, cabin, price basis, segment timing, and connection evidence. Use for a flight shortlist or itinerary tradeoff brief while preserving one-way and departing-leg coverage limits.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1377,7 +1377,7 @@
   {
     "id": "1263985620-flight-price-calendar",
     "name": "flight-price-calendar",
-    "description": "name: flight-price-calendar",
+    "description": "Find cheaper travel dates with Skyscanner place search, daily and monthly price calendars and return-date exploration through Crawlora. Compare indicative fares within a window, including weekend and fixed-departure options.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1394,7 +1394,7 @@
   {
     "id": "1263985620-football-match-performance-analysis",
     "name": "football-match-performance-analysis",
-    "description": "name: football-match-performance-analysis",
+    "description": "Explain a completed football (soccer) match from SofaScore statistics, incidents, and lineups, including beginner-friendly briefs for coaches or parents. Use for sourced post-match explanations; use multi-sport-match-research for basic cross-provider fixture checks.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1411,7 +1411,7 @@
   {
     "id": "1263985620-football-player-comparison",
     "name": "football-player-comparison",
-    "description": "name: football-player-comparison",
+    "description": "Compare football players using Crawlora FotMob profiles, player-specific season statistics, and bounded match samples. Use for role-aware form comparisons, statistical scouting briefs, or explaining differences with minutes, competition, season, and metric provenance preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1428,7 +1428,7 @@
   {
     "id": "1263985620-football-viewing-guide",
     "name": "football-viewing-guide",
-    "description": "name: football-viewing-guide",
+    "description": "Build a dated, country-specific football broadcast guide using FotMob schedules or Flashscore match-level TV listings. Use for listed channels and market comparisons without promising streaming access.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1445,7 +1445,7 @@
   {
     "id": "1263985620-forecast-consensus-comparison",
     "name": "forecast-consensus-comparison",
-    "description": "name: forecast-consensus-comparison",
+    "description": "Compare public event forecasts across Crawlora Polymarket, Kalshi, and Metaculus tools. Use for a matched-question consensus brief or dated forecast divergence analysis with resolution rules, outcome labels, scales, timestamps, liquidity, and method differences preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1462,7 +1462,7 @@
   {
     "id": "1263985620-formula-e-race-research",
     "name": "formula-e-race-research",
-    "description": "name: formula-e-race-research",
+    "description": "Research Formula E season calendars, race weekends, practice, qualifying and race classifications, and championship standings through Crawlora's public SofaScore data. Use for Formula E event research, not general motorsport betting or predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1479,7 +1479,7 @@
   {
     "id": "1263985620-formula1-race-research",
     "name": "formula1-race-research",
-    "description": "name: formula1-race-research",
+    "description": "Research Formula 1 seasons, race weekends, session results, drivers, constructors, and championship standings with Crawlora's public F1 data. Use for F1 competition data, not general motorsports news or betting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1496,7 +1496,7 @@
   {
     "id": "1263985620-fortnite-island-analytics",
     "name": "fortnite-island-analytics",
-    "description": "name: fortnite-island-analytics",
+    "description": "Compare Fortnite Creative and UEFN islands by genre rank, peak concurrent players, playtime and retention using public Fortnite genres, rankings, island details and metrics through Crawlora.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1513,7 +1513,7 @@
   {
     "id": "1263985620-fotmob-research",
     "name": "fotmob-research",
-    "description": "name: fotmob-research",
+    "description": "Research football fixtures, match reports, player form, transfers, standings, and broadcast listings through Crawlora FotMob tools. Use for a football match brief, team or player comparison, league leaders, transfer coverage, or where a match is shown.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1530,7 +1530,7 @@
   {
     "id": "1263985620-game-map-explorer",
     "name": "game-map-explorer",
-    "description": "name: game-map-explorer",
+    "description": "Find public Map Genie locations across games through Crawlora. Discover game maps and categories, search one map by text and resolve location IDs into a region or collectible checklist. For GTA VI progress routes prefer gta6-map-explorer.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1547,7 +1547,7 @@
   {
     "id": "1263985620-game-price-history-research",
     "name": "game-price-history-research",
-    "description": "name: game-price-history-research",
+    "description": "Research observed Steam price history and compare current game editions or PlayStation offers using Crawlora. Use for a dated discount brief, observed price-range analysis, or game offer comparison with currency, SKU, subscription, and history coverage preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1564,7 +1564,7 @@
   {
     "id": "1263985620-gaming-research",
     "name": "gaming-research",
-    "description": "name: gaming-research",
+    "description": "Researches public gaming data via the Crawlora API for Steam, PlayStation Store, and Roblox, including store pages, prices, reviews, global rankings, and experience metadata. Use for game discovery and store comparisons, not personal Roblox accounts or user activity.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1581,7 +1581,7 @@
   {
     "id": "1263985620-gdelt-research",
     "name": "gdelt-research",
-    "description": "name: gdelt-research",
+    "description": "Researches global news and US television coverage via the Crawlora API — GDELT web-news search/context/timeline/sentiment, plus GDELT Television 2.0 AI's index of US TV transcripts, captions, on-screen text, and visual labels — returning clean JSON. Use when the user wants coverage-volume or sentiment trends over time, cross-outlet news search, sentence-level co-occurrence search, or what US TV news said/showed about a topic — OSINT, media-monitoring, and political/social-science research.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1598,7 +1598,7 @@
   {
     "id": "1263985620-german-amateur-football-research",
     "name": "german-amateur-football-research",
-    "description": "name: german-amateur-football-research",
+    "description": "Research German amateur-football clubs, teams, competitions, local fixtures, results, tables, and player match records through FUSSBALL.DE. Use for grassroots and regional football, not professional scouting or player outreach.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1615,7 +1615,7 @@
   {
     "id": "1263985620-google-finance-research",
     "name": "google-finance-research",
-    "description": "name: google-finance-research",
+    "description": "Retrieve Google Finance quote, company, chart, financial, news, related-instrument, and market snapshots using Crawlora. Use for source-attributed market lookups, instrument comparisons, or Google Finance market briefs; excludes trading and portfolio actions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1632,7 +1632,7 @@
   {
     "id": "1263985620-google-jobs-research",
     "name": "google-jobs-research",
-    "description": "name: google-jobs-research",
+    "description": "Searches Google's public careers site (careers.google.com) via the Crawlora API and pulls single job postings by id, returning clean JSON. Use when the user wants to search Google Jobs, see what roles Google is hiring for in a location, or pull the full detail of a specific Google Jobs posting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1649,7 +1649,7 @@
   {
     "id": "1263985620-google-maps-research",
     "name": "google-maps-research",
-    "description": "name: google-maps-research",
+    "description": "Search Google Maps businesses and places, retrieve place details, and inspect review samples or photos through the Crawlora REST API. Use for current place lookups and comparisons, including addresses, ratings, review themes, and business information.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1666,7 +1666,7 @@
   {
     "id": "1263985620-google-trends-research",
     "name": "google-trends-research",
-    "description": "name: google-trends-research",
+    "description": "Compare search interest, regional patterns, seasonality, and rising queries through Crawlora's Google Trends endpoints. Use for topic-demand briefs, keyword comparisons, and trending-topic research with correctly interpreted relative indices.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1683,7 +1683,7 @@
   {
     "id": "1263985620-gta6-completion-tracker",
     "name": "gta6-completion-tracker",
-    "description": "name: gta6-completion-tracker",
+    "description": "Track GTA 6 or Grand Theft Auto VI 100% completion from player-reported counts or collected IDs. Check GTABase sections and the completion guide through Crawlora, calculate remaining thresholds locally and plan the next session.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1700,7 +1700,7 @@
   {
     "id": "1263985620-gta6-map-explorer",
     "name": "gta6-map-explorer",
-    "description": "name: gta6-map-explorer",
+    "description": "Find GTA 6 or Grand Theft Auto VI collectibles and nearby places on the GTABase interactive map through Crawlora. Plan spoiler-light stops from a landmark and optionally exclude completed marker IDs saved locally.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1717,7 +1717,7 @@
   {
     "id": "1263985620-gta6-missables-guide",
     "name": "gta6-missables-guide",
-    "description": "name: gta6-missables-guide",
+    "description": "Check what to finish before leaving a GTA 6 or Grand Theft Auto VI chapter. Use GTABase game sections, guide listings and articles through Crawlora for spoiler-light deadlines, optional missables and points of no return.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1734,7 +1734,7 @@
   {
     "id": "1263985620-gta6-mission-guide",
     "name": "gta6-mission-guide",
-    "description": "name: gta6-mission-guide",
+    "description": "Find a GTA 6 or Grand Theft Auto VI story mission or Stranger activity, check prerequisites and give a hint for the current objective. Uses GTABase sections, mission pages and guide search through Crawlora. For chapter deadlines use gta6-missables-guide.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1751,7 +1751,7 @@
   {
     "id": "1263985620-gta6-property-research",
     "name": "gta6-property-research",
-    "description": "name: gta6-property-research",
+    "description": "Compare Grand Theft Auto VI or GTA 6 garage prices, parking capacity, safehouse unlocks and property choices within an in-game budget using GTABase sections and the property guide through Crawlora.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1768,7 +1768,7 @@
   {
     "id": "1263985620-gta6-radio-discovery",
     "name": "gta6-radio-discovery",
-    "description": "name: gta6-radio-discovery",
+    "description": "Identify GTA 6 or Grand Theft Auto VI songs by station, artist or title fragment. Read GTABase sections and soundtrack tables through Crawlora, filter locally and optionally find matching Spotify tracks and listening links.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1785,7 +1785,7 @@
   {
     "id": "1263985620-gta6-vehicle-research",
     "name": "gta6-vehicle-research",
-    "description": "name: gta6-vehicle-research",
+    "description": "Compare GTA 6 or Grand Theft Auto VI vehicles using GTABase game sections, vehicle records and item details through Crawlora. Find real-life counterparts, shortlist garage choices, compare available stats or export a filtered CSV.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1802,7 +1802,7 @@
   {
     "id": "1263985620-health-provider-research",
     "name": "health-provider-research",
-    "description": "name: health-provider-research",
+    "description": "Find and compare public physician, hospital, pharmacy, urgent-care, and group-practice directory records through Crawlora Healthgrades. Use for a provider shortlist, specialty/location discovery, or directory and review evidence; confirm insurance and appointments with the provider.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1819,7 +1819,7 @@
   {
     "id": "1263985620-hiring-demand-analysis",
     "name": "hiring-demand-analysis",
-    "description": "name: hiring-demand-analysis",
+    "description": "Compare advertised hiring demand across roles, skills, locations, and seniority using Crawlora's jobs dataset. Use for labor-market snapshots, employer concentration, remote-work comparisons, and salary analyses with explicit coverage and compensation-unit controls.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1836,7 +1836,7 @@
   {
     "id": "1263985620-hm-research",
     "name": "hm-research",
-    "description": "name: hm-research",
+    "description": "Researches H&M's catalog — storefront categories, product listings, product detail, free-text search, and nearby physical stores — using the Crawlora API, returning clean JSON. Use when the user asks to find a product on H&M, browse an H&M category, search H&M's catalog by keyword, pull an H&M product's colors/sizes/reviews, or find a nearby H&M store — instead of scraping hm.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1853,7 +1853,7 @@
   {
     "id": "1263985620-horse-racing-research",
     "name": "horse-racing-research",
-    "description": "name: horse-racing-research",
+    "description": "Research horse-race schedules, race cards, runner histories, and results through public FanDuel Racing and DraftKings Racing data. Use for race-day context or past-performance records, not wager picks.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1870,7 +1870,7 @@
   {
     "id": "1263985620-housing-market-research",
     "name": "housing-market-research",
-    "description": "name: housing-market-research",
+    "description": "Compare US housing markets through Crawlora's historical housing dataset and Redfin tools. Use for city, metro, county, or ZIP-code comparisons of prices, inventory, sales activity, time on market, and explicitly qualified affordability trends.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1887,7 +1887,7 @@
   {
     "id": "1263985620-indeed-research",
     "name": "indeed-research",
-    "description": "name: indeed-research",
+    "description": "Searches Indeed job postings and pulls single job listings via the Crawlora API — keyword + location search, location autocomplete, and job detail by job key — returning clean JSON. Use when the user wants to search Indeed for jobs, look up location suggestions for an Indeed search, or fetch the full detail of a specific Indeed posting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1904,7 +1904,7 @@
   {
     "id": "1263985620-indycar-race-research",
     "name": "indycar-race-research",
-    "description": "name: indycar-race-research",
+    "description": "Research IndyCar season calendars, race weekends, sessions, classifications, and championship standings through Crawlora's public SofaScore data. Use for IndyCar event research, not motorsport betting or predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1921,7 +1921,7 @@
   {
     "id": "1263985620-influencer-discovery",
     "name": "influencer-discovery",
-    "description": "name: influencer-discovery",
+    "description": "Find and shortlist TikTok, Instagram, YouTube, and Substack creators for a campaign using Crawlora's creator datasets and live profile/content endpoints. Use for creator sourcing, newsletter discovery, comparing campaign fit, and producing an evidence-backed shortlist.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1938,7 +1938,7 @@
   {
     "id": "1263985620-instagram-research",
     "name": "instagram-research",
-    "description": "name: instagram-research",
+    "description": "Researches Instagram profiles, posts, and Reels via the Crawlora API, returning clean JSON. Use when the user wants a public Instagram profile's stats, a specific post's media/engagement, or a user's Reels feed — instead of scraping the app.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1955,7 +1955,7 @@
   {
     "id": "1263985620-institutional-ownership-research",
     "name": "institutional-ownership-research",
-    "description": "name: institutional-ownership-research",
+    "description": "Compare reported institutional-manager 13F holdings through Crawlora live SEC and stored position tools. Use for portfolio concentration, reported-position overlap, or issuer-holder evidence with manager identity, filing lag, truncation, security class, and value units preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1972,7 +1972,7 @@
   {
     "id": "1263985620-investor-fit-research",
     "name": "investor-fit-research",
-    "description": "name: investor-fit-research",
+    "description": "Build investor and fund shortlists from Crawlora public PitchBook profiles and stored investor, fund, and company records. Use for fundraising research based on observed strategy, geography, stage clues, and portfolio evidence with incomplete public coverage explicitly preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -1989,7 +1989,7 @@
   {
     "id": "1263985620-itchio-game-jam-research",
     "name": "itchio-game-jam-research",
-    "description": "name: itchio-game-jam-research",
+    "description": "Find public itch.io game jams, review event dates and host rules, browse published submissions, and summarize visible results through Crawlora. Use for jam discovery and outcome research, not joining, voting, submitting, downloads, or account actions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2006,7 +2006,7 @@
   {
     "id": "1263985620-itchio-indie-game-research",
     "name": "itchio-indie-game-research",
-    "description": "name: itchio-indie-game-research",
+    "description": "Discover public itch.io indie games and compare native catalog filters, sale and bundle metadata, and devlog updates through Crawlora. Use for game discovery and storefront checks, not game jams, downloads, purchases, or creator prospecting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2023,7 +2023,7 @@
   {
     "id": "1263985620-japan-restaurant-discovery",
     "name": "japan-restaurant-discovery",
-    "description": "name: japan-restaurant-discovery",
+    "description": "Find places to eat in Japan by station, cuisine, lunch or dinner budget and occasion. Use Tabelog area discovery, search, restaurant details and recent reviews through Crawlora to compare options.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2040,7 +2040,7 @@
   {
     "id": "1263985620-job-market-research",
     "name": "job-market-research",
-    "description": "name: job-market-research",
+    "description": "Researches job postings, hiring signals, and freelance gigs via the Crawlora API — Indeed, Google/Amazon/Apple/Meta/Tesla careers sites, any company's ATS board (Greenhouse, Lever, Workday, SmartRecruiters, Ashby, and more), plus Upwork and Fiverr — returning clean JSON. Use when the user wants to search job postings, see what a specific company is hiring for, aggregate hiring signals for a company, or research freelance gigs and sellers.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2057,7 +2057,7 @@
   {
     "id": "1263985620-job-posting-comparison",
     "name": "job-posting-comparison",
-    "description": "name: job-posting-comparison",
+    "description": "Compare advertised job postings using Crawlora jobs datasets, employer ATS boards, and Indeed detail. Use for a role shortlist or posting comparison with employer/requisition identity, location, seniority, compensation units, transport-dependent fields, and offer limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2074,7 +2074,7 @@
   {
     "id": "1263985620-journalist-media-research",
     "name": "journalist-media-research",
-    "description": "name: journalist-media-research",
+    "description": "Build a relevant journalist and media shortlist for a story or PR brief using Crawlora's journalists dataset, news search, and public author pages. Use to find reporters by beat or outlet, verify recent coverage, and collect published work contact channels with supporting evidence.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2091,7 +2091,7 @@
   {
     "id": "1263985620-kick-streamer-research",
     "name": "kick-streamer-research",
-    "description": "name: kick-streamer-research",
+    "description": "Discover Kick channels and compare timestamped live status, category presence, recent VOD metadata, and a bounded sample of public clips through Crawlora. Use for channel discovery or a small content snapshot, not for viewer analytics, outreach, or growth and revenue forecasts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2108,7 +2108,7 @@
   {
     "id": "1263985620-kohls-research",
     "name": "kohls-research",
-    "description": "name: kohls-research",
+    "description": "Researches Kohl's catalog by browsing its category taxonomy (products, prices, ratings, and facets), pulls product reviews by web_id, finds nearby Kohl's stores, and returns search-box typeahead suggestions — all via the Crawlora API as clean JSON. Use when the user asks to browse a Kohl's category, discover Kohl's product ideas for a query, pull reviews for a specific Kohl's item, or find nearby Kohl's stores — instead of scraping Kohls.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2125,7 +2125,7 @@
   {
     "id": "1263985620-lichess-game-research",
     "name": "lichess-game-research",
-    "description": "name: lichess-game-research",
+    "description": "Research public Lichess game records, player histories, ratings, and tournament broadcasts or PGNs. Use for source-backed chess game research, not cheating accusations, engine coaching, or betting predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2142,7 +2142,7 @@
   {
     "id": "1263985620-linkedin-research",
     "name": "linkedin-research",
-    "description": "name: linkedin-research",
+    "description": "Researches public LinkedIn company, product, and showcase pages via the Crawlora API. Look up known IDs or discover and search the public product directory by keyword or category. Does not access personal profiles or private content.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2159,7 +2159,7 @@
   {
     "id": "1263985620-live-events-ticketing-research",
     "name": "live-events-ticketing-research",
-    "description": "name: live-events-ticketing-research",
+    "description": "Research public StubHub and SeatGeek event calendars and resale-price snapshots. Use for location, category, performer, or venue ticket-market comparisons; not for purchases, bids, or primary-ticket checkout.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2176,7 +2176,7 @@
   {
     "id": "1263985620-local-business-prospecting",
     "name": "local-business-prospecting",
-    "description": "name: local-business-prospecting",
+    "description": "Build and qualify local-business prospect lists by category and geography using Crawlora's Google Maps dataset, live Google Maps, Apple Maps, Yelp, and public business websites. Use when the user wants a deduplicated lead shortlist or CSV with business contacts and qualification evidence.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2193,7 +2193,7 @@
   {
     "id": "1263985620-local-business-reputation-research",
     "name": "local-business-reputation-research",
-    "description": "name: local-business-reputation-research",
+    "description": "Researches public local-business profiles, ratings, reviews, complaints, Scam Tracker patterns, menus, and photos across Yelp, BBB, Trustpilot, and OpenTable using the Crawlora API. Use for vendor due diligence, reputation comparisons, or bounded scam-report pattern briefs, with evidence and source boundaries kept explicit.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2210,7 +2210,7 @@
   {
     "id": "1263985620-local-competitive-landscape",
     "name": "local-competitive-landscape",
-    "description": "name: local-competitive-landscape",
+    "description": "Compare observed local business supply, categories, attributes, hours, and review-sample themes across defined areas using Crawlora's Google Maps dataset, live Google Maps, Apple Maps, and Yelp. Use for matched-area competitor landscapes and coverage comparisons; for user-supplied candidate-site screening with access and diligence gaps, use business-location-screening. Neither estimates demand, sales, or site viability.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2227,7 +2227,7 @@
   {
     "id": "1263985620-lululemon-research",
     "name": "lululemon-research",
-    "description": "name: lululemon-research",
+    "description": "Researches Lululemon's catalog — category navigation, category listings, product detail with pricing/sizes/reviews, curated outfit recommendations, and the physical store directory — using the Crawlora API, returning clean JSON. Use when the user asks to browse a Lululemon category, look up a Lululemon product's price/sizes/reviews, find what a Lululemon item is styled with, or locate a nearby Lululemon store — instead of scraping shop.lululemon.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2244,7 +2244,7 @@
   {
     "id": "1263985620-luxury-resale-research",
     "name": "luxury-resale-research",
-    "description": "name: luxury-resale-research",
+    "description": "Research luxury-fashion and watch resale listings, sold evidence, condition, and seller signals across specialist marketplaces. Use for sourcing or evidence comparison, not buying or appraisal.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2261,7 +2261,7 @@
   {
     "id": "1263985620-macys-research",
     "name": "macys-research",
-    "description": "name: macys-research",
+    "description": "Looks up a Macy's product's full detail and customer reviews by its numeric productId, and pulls Macy's own search-box (typeahead) suggestions, using the Crawlora API, returning clean JSON. Use when the user has (or can get) a Macy's product page ?ID= value and wants its price/description/variants/reviews, or wants Macy's autocomplete suggestions for a query — instead of scraping macys.com. There is no full-text product search or category browse — a known numeric productId is required as the entry point.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2278,7 +2278,7 @@
   {
     "id": "1263985620-magic-metagame-research",
     "name": "magic-metagame-research",
-    "description": "name: magic-metagame-research",
+    "description": "Research Magic The Gathering format metagames, tournament placements, and representative decks through MTGGoldfish for personal tournament preparation. Use for Standard, Modern, or another source-supported format.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2295,7 +2295,7 @@
   {
     "id": "1263985620-medication-information-research",
     "name": "medication-information-research",
-    "description": "name: medication-information-research",
+    "description": "Retrieve source-attributed GoodRx medication and health information with author and review dates. Treat it as secondary material; safety-critical claims remain unverified without official source text. Not for personalized diagnosis, dosing, or treatment decisions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2312,7 +2312,7 @@
   {
     "id": "1263985620-meme-origin-research",
     "name": "meme-origin-research",
-    "description": "name: meme-origin-research",
+    "description": "Trace a meme, catchphrase or internet trend using Know Your Meme entry search, dated sections and footnotes through Crawlora. Separate the original media, earliest documented meme use, variants and wider spread.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2329,7 +2329,7 @@
   {
     "id": "1263985620-meta-jobs-research",
     "name": "meta-jobs-research",
-    "description": "name: meta-jobs-research",
+    "description": "Searches and pulls postings from Meta's public careers site (metacareers.com) via the Crawlora API — full catalog listing, filtered search by team/technology/location/employment-type, and single-posting detail — returning clean JSON. Use when the user wants to find Meta job openings, track a category or team's open roles over time, or look up one specific Meta posting by id.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2346,7 +2346,7 @@
   {
     "id": "1263985620-microsoft-store-research",
     "name": "microsoft-store-research",
-    "description": "name: microsoft-store-research",
+    "description": "Research Microsoft Store apps and games using Crawlora search, categories, charts, publisher listings, product details, and reviews. Use to compare Windows apps, investigate a publisher, inspect store awards, or sample regional app reviews.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2363,7 +2363,7 @@
   {
     "id": "1263985620-mlb-statcast-player-comparison",
     "name": "mlb-statcast-player-comparison",
-    "description": "name: mlb-statcast-player-comparison",
+    "description": "Compare MLB players using Crawlora Statcast leaderboards and player statistics with board-specific discovery, season, role, qualification, metric units, and sample controls. Use for an observed performance brief, pitch-arsenal comparison, or role-specific player shortlist.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2380,7 +2380,7 @@
   {
     "id": "1263985620-modrinth-research",
     "name": "modrinth-research",
-    "description": "name: modrinth-research",
+    "description": "Find and compare public Modrinth Minecraft mods, modpacks, shaders, resource packs, and plugins by game version, loader, and declared dependencies. Use for Modrinth catalog research, not installation or safety guarantees.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2397,7 +2397,7 @@
   {
     "id": "1263985620-moto2-race-research",
     "name": "moto2-race-research",
-    "description": "name: moto2-race-research",
+    "description": "Research Moto2 season calendars, Grand Prix weekends, practice and qualifying sessions, race classifications, and championship standings through Crawlora's public SofaScore data. Use for Moto2 competition research, not betting or predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2414,7 +2414,7 @@
   {
     "id": "1263985620-moto3-race-research",
     "name": "moto3-race-research",
-    "description": "name: moto3-race-research",
+    "description": "Research Moto3 season calendars, Grand Prix weekends, Q1/Q2 sessions, race classifications, and championship standings through Crawlora's public SofaScore data. Use for Moto3 competition research, not betting or predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2431,7 +2431,7 @@
   {
     "id": "1263985620-motogp-race-research",
     "name": "motogp-race-research",
-    "description": "name: motogp-race-research",
+    "description": "Research MotoGP season calendars, race sessions, classifications, starting grids, standings, riders, and circuits through Crawlora's public MotoGP data. Use for MotoGP competition research, not tickets or prediction games.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2448,7 +2448,7 @@
   {
     "id": "1263985620-movie-tv-research",
     "name": "movie-tv-research",
-    "description": "name: movie-tv-research",
+    "description": "Researches movies and TV shows — metadata, cast/crew, ratings, reviews, streaming availability, and box-office performance — via the Crawlora API across IMDb, TMDB, JustWatch, Letterboxd, Rotten Tomatoes, Metacritic, and Box Office Mojo, returning clean JSON. Use when the user asks about a title's cast, ratings/scores, where to stream it, critic or user reviews, or its box-office numbers.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2465,7 +2465,7 @@
   {
     "id": "1263985620-mtg-card-legality",
     "name": "mtg-card-legality",
-    "description": "name: mtg-card-legality",
+    "description": "Check Magic The Gathering card legality by format, printing and card name. Resolve a Scryfall card and look up published rulings through Crawlora, including banned, restricted and unrecognized formats.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2482,7 +2482,7 @@
   {
     "id": "1263985620-multi-sport-match-research",
     "name": "multi-sport-match-research",
-    "description": "name: multi-sport-match-research",
+    "description": "Compare public fixtures, live scores, match statistics, standings, and head-to-head records using Crawlora Flashscore and LiveScore tools. Use for multi-sport score checks, a sourced match preview or recap, or reconciling different scoreboard providers.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2499,7 +2499,7 @@
   {
     "id": "1263985620-music-podcast-research",
     "name": "music-podcast-research",
-    "description": "name: music-podcast-research",
+    "description": "Researches music, artists, playlists, and podcasts via the Crawlora API — Spotify tracks/albums/artists/playlists/profiles, Spotify Podcasts, Apple Podcasts, Discogs, and SoundCloud tracks/profiles/playlists — returning clean JSON. Use when the user wants a track/album/artist's details, a playlist or profile, podcast show/episode info and charts, a record's Discogs release/pressing data, or a SoundCloud track/user's stats.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2516,7 +2516,7 @@
   {
     "id": "1263985620-music-release-landscape",
     "name": "music-release-landscape",
-    "description": "name: music-release-landscape",
+    "description": "Map artist discographies and comparable music releases through Crawlora Spotify artist, album, and track tools. Use for a release-cohort or catalog-positioning brief with artist/recording identity, release types, date precision, editions, and public-metric limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2533,7 +2533,7 @@
   {
     "id": "1263985620-nascar-race-research",
     "name": "nascar-race-research",
-    "description": "name: nascar-race-research",
+    "description": "Analyze NASCAR schedules, race weekends, results, standings, and lap-level performance from Crawlora's public NASCAR data. Use for NASCAR-specific race or season research, not horse racing or general motorsports news.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2550,7 +2550,7 @@
   {
     "id": "1263985620-news-briefing-research",
     "name": "news-briefing-research",
-    "description": "name: news-briefing-research",
+    "description": "Builds source-aware news briefings from GDELT, BBC, CNN, The Guardian, and Yahoo News using the Crawlora API. Use for recent headlines, topic monitoring, source comparison, and coverage timelines with links, dates, and uncertainty preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2567,7 +2567,7 @@
   {
     "id": "1263985620-news-media-research",
     "name": "news-media-research",
-    "description": "name: news-media-research",
+    "description": "Researches public news from international, regional, business, technology, sports, science, and entertainment publishers through the Crawlora API — headlines, article text, search, live coverage, and section/topic archives — returning clean JSON. Use when the user wants source-specific coverage or article content without scraping pages directly.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2584,7 +2584,7 @@
   {
     "id": "1263985620-newsletter-topic-landscape",
     "name": "newsletter-topic-landscape",
-    "description": "name: newsletter-topic-landscape",
+    "description": "Compare editorial topics and coverage across Substack newsletters through Crawlora publication discovery and bounded public post samples. Use for a newsletter landscape, publication positioning map, coverage-gap brief, or topic-focused reading shortlist without inferring readership.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2601,7 +2601,7 @@
   {
     "id": "1263985620-nft-collection-liquidity-research",
     "name": "nft-collection-liquidity-research",
-    "description": "name: nft-collection-liquidity-research",
+    "description": "Compare observed OpenSea collection depth, bids/asks, activity, holders, and traits through Crawlora. Use for a source-attributed liquidity snapshot with chain/contract/item identity, cumulative quantities, currencies, eligibility, observation time, and incomplete coverage preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2618,7 +2618,7 @@
   {
     "id": "1263985620-nike-research",
     "name": "nike-research",
-    "description": "name: nike-research",
+    "description": "Researches Nike's catalog — categories, search, product detail, colorways, reviews, and nearby stores — using the Crawlora API, returning clean JSON. Use when the user asks to find a Nike product, browse a Nike category, compare Nike colorways/prices, pull Nike product reviews, or locate nearby Nike stores — instead of scraping nike.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2635,7 +2635,7 @@
   {
     "id": "1263985620-oldnavy-research",
     "name": "oldnavy-research",
-    "description": "name: oldnavy-research",
+    "description": "Researches Old Navy's catalog (and its Gap Inc. sibling storefronts Gap, Banana Republic, Athleta) — categories, products, colors/sizes, in-store pickup availability, and reviews — using the Crawlora API, returning clean JSON. Use when the user asks to find a product on Old Navy/Gap/Banana Republic/Athleta, browse a category, check in-store pickup stock at a specific store, or pull product reviews — instead of scraping oldnavy.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2652,7 +2652,7 @@
   {
     "id": "1263985620-open-source-project-shortlisting",
     "name": "open-source-project-shortlisting",
-    "description": "name: open-source-project-shortlisting",
+    "description": "Build requirements-based open-source project shortlists using Crawlora GitHub metadata, releases, contributors, and public project documentation. Use to compare libraries or tools by supported capabilities, maintenance evidence, license declarations, compatibility, and unanswered adoption questions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2669,7 +2669,7 @@
   {
     "id": "1263985620-opensea-research",
     "name": "opensea-research",
-    "description": "name: opensea-research",
+    "description": "Researches OpenSea NFT collections, items, marketplace activity, listings, offers, traits, categories, chains, and creator profiles via the Crawlora API, returning clean JSON. Use when the user wants to inspect an NFT collection, compare marketplace activity, find items, or analyze OpenSea sales and listings without scraping pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2686,7 +2686,7 @@
   {
     "id": "1263985620-patent-landscape-analysis",
     "name": "patent-landscape-analysis",
-    "description": "name: patent-landscape-analysis",
+    "description": "Map a technology area using Crawlora Google Patents and USPTO search/detail tools with explicit query coverage, patent-family grouping, assignee normalization, dates, and classifications. Use for an exploratory technology landscape or portfolio comparison, not a legal clearance conclusion.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2703,7 +2703,7 @@
   {
     "id": "1263985620-patents-research",
     "name": "patents-research",
-    "description": "name: patents-research",
+    "description": "Researches patents and patent applications via the Crawlora API — Google Patents (full-text search by keyword/inventor/assignee, bibliographic detail, claims/citations/family, CPC classification lookup, recent-publications browse, database coverage) and USPTO Patent Public Search (full-text search with USPTO's own Advanced Search syntax, document detail) — returning clean JSON. Use when the user wants prior-art search, a specific patent's claims/citations/family, an inventor's or company's patent portfolio, or freedom-to-operate research.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2720,7 +2720,7 @@
   {
     "id": "1263985620-pet-care-provider-shortlisting",
     "name": "pet-care-provider-shortlisting",
-    "description": "name: pet-care-provider-shortlisting",
+    "description": "Build pet-care or dog-training shortlists from Crawlora public Rover listings and profiles. Use to compare advertised services, starting rates, local fit, experience claims, and sampled reviews with price units, availability, badges, and safety/qualification limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2737,7 +2737,7 @@
   {
     "id": "1263985620-pet-services-research",
     "name": "pet-services-research",
-    "description": "name: pet-services-research",
+    "description": "Researches public Rover sitter and trainer profiles through the Crawlora API, returning clean JSON. Use when the user wants to discover pet sitters, dog walkers, trainers, or inspect a public provider profile without scraping Rover pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2754,7 +2754,7 @@
   {
     "id": "1263985620-pgatour-research",
     "name": "pgatour-research",
-    "description": "name: pgatour-research",
+    "description": "Research PGA Tour schedules, fields, tee times, leaderboards, player records, and hole-by-hole scoring with Crawlora's public PGA Tour data. Use for golf-tour research, not betting or ticket purchases.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2771,7 +2771,7 @@
   {
     "id": "1263985620-pinterest-research",
     "name": "pinterest-research",
-    "description": "name: pinterest-research",
+    "description": "Researches Pinterest profiles, boards, pins, ideas categories, and search results via the Crawlora API, returning clean JSON. Use when the user wants a Pinterest user's profile/boards/pins, a pin's or board's detail, a category feed, or a keyword search on Pinterest — instead of scraping Pinterest directly.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2788,7 +2788,7 @@
   {
     "id": "1263985620-podcast-discovery-research",
     "name": "podcast-discovery-research",
-    "description": "name: podcast-discovery-research",
+    "description": "Discovers and compares public podcast shows, episodes, charts, rankings, and related programs using Apple Podcasts and Spotify Podcasts through the Crawlora API. Use for show research, guest discovery, and listening-market snapshots.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2805,7 +2805,7 @@
   {
     "id": "1263985620-podcast-guest-research",
     "name": "podcast-guest-research",
-    "description": "name: podcast-guest-research",
+    "description": "Find podcasts suited to a proposed guest using Crawlora's podcast catalog, live show and episode data, and public show websites. Use for guest-appearance shortlists, recent-topic research, and tailored pitch angles supported by actual episodes.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2822,7 +2822,7 @@
   {
     "id": "1263985620-podcast-topic-landscape",
     "name": "podcast-topic-landscape",
-    "description": "name: podcast-topic-landscape",
+    "description": "Map podcast topics across public show and episode samples with Crawlora Apple Podcasts and Spotify tools. Use for a podcast editorial landscape, comparable-show topic matrix, or reading/listening shortlist with identity, sampling, description-only evidence, and audience limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2839,7 +2839,7 @@
   {
     "id": "1263985620-pokemon-go-event-planner",
     "name": "pokemon-go-event-planner",
-    "description": "name: pokemon-go-event-planner",
+    "description": "Plan a Pokémon GO week using Serebii event categories, event calendars, global event details and current raid bosses through Crawlora. Compare overlapping dates, ticket conditions and local-time windows.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2856,7 +2856,7 @@
   {
     "id": "1263985620-pokemon-tcg-metagame-research",
     "name": "pokemon-tcg-metagame-research",
-    "description": "name: pokemon-tcg-metagame-research",
+    "description": "Research public Pokémon TCG tournament results, deck archetypes, and representative decklists. Use for current metagame context or event comparisons; not for card prices, authenticity, or purchase advice.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2873,7 +2873,7 @@
   {
     "id": "1263985620-pokemon-team-research",
     "name": "pokemon-team-research",
-    "description": "name: pokemon-team-research",
+    "description": "Compare Pokémon species, forms, base stats, abilities and learnable moves for a specific game edition using Serebii Pokédex, AttackDex and AbilityDex lists and pages through Crawlora. Use for video game team building outside Pokémon GO and the TCG.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2890,7 +2890,7 @@
   {
     "id": "1263985620-prediction-markets-research",
     "name": "prediction-markets-research",
-    "description": "name: prediction-markets-research",
+    "description": "Research prediction-market odds, order books, price history, and public market-rule context from Polymarket, Kalshi, Metaculus, and DraftKings Predictions. DraftKings routes expose categories, availability maps, and rules, not live quote data. Use when the user asks what a market or forecasting community reports.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2907,7 +2907,7 @@
   {
     "id": "1263985620-prescription-price-research",
     "name": "prescription-price-research",
-    "description": "name: prescription-price-research",
+    "description": "Compare public GoodRx pharmacy price snapshots using Crawlora drug and option discovery. Use to compare posted prices for a specified medication, form, strength, quantity, and US location; excludes diagnosis, dosing advice, medication changes, and purchases.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2924,7 +2924,7 @@
   {
     "id": "1263985620-product-price-research",
     "name": "product-price-research",
-    "description": "name: product-price-research",
+    "description": "Research products, prices, sellers, and reviews across major online marketplaces and retailers, including African Jumia storefronts. Use when the user asks to find products, compare observed prices or sellers, track listings, or pull marketplace reviews.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2941,7 +2941,7 @@
   {
     "id": "1263985620-rdr2-completion-tracker",
     "name": "rdr2-completion-tracker",
-    "description": "name: rdr2-completion-tracker",
+    "description": "Plan Red Dead Redemption 2 story-mode 100% completion using GTABase game sections and the checklist guide via Crawlora. Compare local counts or item IDs against the required thresholds and separate optional trophies from in-game progress.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2958,7 +2958,7 @@
   {
     "id": "1263985620-rdr2-horse-finder",
     "name": "rdr2-horse-finder",
-    "description": "name: rdr2-horse-finder",
+    "description": "Find and compare Red Dead Redemption 2 horses by coat, story chapter, acquisition method and location. Use GTABase sections, horse database and item pages through Crawlora for RDR2 Story Mode or Red Dead Online.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2975,7 +2975,7 @@
   {
     "id": "1263985620-real-estate-autos-research",
     "name": "real-estate-autos-research",
-    "description": "name: real-estate-autos-research",
+    "description": "Researches homes and used cars via the Crawlora API — Zillow and Redfin property search/estimates/market trends, plus CarMax, Autotrader, and Cars.com vehicle search and dealer/listing detail — returning clean JSON. Use when the user wants to search homes or cars, get a property estimate or a region's market trend, or look up a specific listing/vehicle/dealer.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -2992,7 +2992,7 @@
   {
     "id": "1263985620-reddit-research",
     "name": "reddit-research",
-    "description": "name: reddit-research",
+    "description": "Researches public Reddit posts, comments, communities, user history, and trends through the Crawlora API. It also supports explicitly requested buying-intent lead discovery that scores public posts. Use for community research, sentiment, trends, or a clearly requested lead search; do not infer sensitive traits or target people on that basis.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3009,7 +3009,7 @@
   {
     "id": "1263985620-reddit-stock-sentiment-research",
     "name": "reddit-stock-sentiment-research",
-    "description": "name: reddit-stock-sentiment-research",
+    "description": "Summarize sampled Reddit discussion about a publicly traded company or ticker and, when useful, compare it with same-window Yahoo Finance price context. Use for requests like “what are Reddit investors saying about NVDA?” or “summarize bullish and bearish Reddit themes”; it is not a trading signal or price forecast.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3026,7 +3026,7 @@
   {
     "id": "1263985620-relocation-cost-comparison",
     "name": "relocation-cost-comparison",
-    "description": "name: relocation-cost-comparison",
+    "description": "Compare city relocation budgets with Crawlora itemized Numbeo costs and optional US housing-market context. Use for household expense scenarios, rent comparisons, or choosing between cities with explicit currency, household, and price-basis assumptions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3043,7 +3043,7 @@
   {
     "id": "1263985620-rental-housing-research",
     "name": "rental-housing-research",
-    "description": "name: rental-housing-research",
+    "description": "Research public rental communities and NYC housing listings or market series through Crawlora StreetEasy and Greystar. Use to build a rental shortlist, inspect buildings or units, compare advertised housing offers, check published Greystar leadership, or put NYC asking prices in dated market context.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3060,7 +3060,7 @@
   {
     "id": "1263985620-resale-secondhand-research",
     "name": "resale-secondhand-research",
-    "description": "name: resale-secondhand-research",
+    "description": "Researches secondhand, resale, handmade, and musical-instrument marketplaces via the Crawlora API. Use to compare live listings and sellers, check sneaker or used-gear sale history, or source handmade and vintage goods with condition and pricing evidence kept distinct.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3077,7 +3077,7 @@
   {
     "id": "1263985620-restaurant-food-delivery-research",
     "name": "restaurant-food-delivery-research",
-    "description": "name: restaurant-food-delivery-research",
+    "description": "Researches restaurants and grocery/food delivery via the Crawlora API — Yelp reviews, OpenTable reservations, DoorDash and Uber Eats restaurant search/menus, and Instacart grocery search — returning clean JSON. Use when the user wants restaurant reviews or menus, delivery options near a location, or grocery product/store search.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3094,7 +3094,7 @@
   {
     "id": "1263985620-restaurant-menu-benchmarking",
     "name": "restaurant-menu-benchmarking",
-    "description": "name: restaurant-menu-benchmarking",
+    "description": "Compare restaurant menu breadth, matched dishes, bundles, and location-specific prices with the Crawlora API. Use for restaurant competitor benchmarks or comparisons of direct, pickup, and delivery menus in a defined market.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3111,7 +3111,7 @@
   {
     "id": "1263985620-retail-assortment-gap-analysis",
     "name": "retail-assortment-gap-analysis",
-    "description": "name: retail-assortment-gap-analysis",
+    "description": "Compare competing retail assortments through Crawlora catalogs. Use to find observed gaps in categories, brands, product attributes, variants, and price bands, with explicit catalog coverage and product-matching evidence.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3128,7 +3128,7 @@
   {
     "id": "1263985620-salary-benchmark-research",
     "name": "salary-benchmark-research",
-    "description": "name: salary-benchmark-research",
+    "description": "Compare reported base salary and total compensation by job family, location, employer and level. Use Levels.fyi job families, locations, company search and salary submissions through Crawlora for personal compensation research.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3145,7 +3145,7 @@
   {
     "id": "1263985620-samsclub-research",
     "name": "samsclub-research",
-    "description": "name: samsclub-research",
+    "description": "Researches Sam's Club's catalog — department/category navigation, category product grids, product detail with pricing/availability/ratings, related-item shelves, and curated content pages — using the Crawlora API, returning clean JSON. Use when the user asks to browse Sam's Club departments, list a Sam's Club category's products, look up a Sam's Club product's price/rating, or find items related to a Sam's Club product — instead of scraping samsclub.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3162,7 +3162,7 @@
   {
     "id": "1263985620-sec-filings-research",
     "name": "sec-filings-research",
-    "description": "name: sec-filings-research",
+    "description": "Research SEC EDGAR filings and financial disclosures through Crawlora, including company filings, extracted sections, normalized financials, insider transactions, and institutional holdings. Use for sourced filing briefs and period-aware company or disclosure comparisons.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3179,7 +3179,7 @@
   {
     "id": "1263985620-sec-insider-transaction-analysis",
     "name": "sec-insider-transaction-analysis",
-    "description": "name: sec-insider-transaction-analysis",
+    "description": "Analyze reported company insider transactions using Crawlora live SEC and stored Form 3/4/5 records. Use for transaction-code, owner-role, date-window, and share/value evidence briefs with filing coverage, amendments, derivative scope, and economic interpretation limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3196,7 +3196,7 @@
   {
     "id": "1263985620-serp-keyword-research",
     "name": "serp-keyword-research",
-    "description": "name: serp-keyword-research",
+    "description": "Runs SERP and keyword research via Crawlora — Google, Bing, Brave, DuckDuckGo, Yahoo, Baidu, Yandex, selected Qwant/Startpage suggestions, and Google Trends. Use for localized search snapshots, autocomplete ideas, or trend context; it does not provide universal keyword volume.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3213,7 +3213,7 @@
   {
     "id": "1263985620-shop-app-research",
     "name": "shop-app-research",
-    "description": "name: shop-app-research",
+    "description": "Researches products, variants, shops, and reviews on Shop.app — Shopify's own cross-store shopping/discovery app, distinct from individual Shopify storefronts — using the Crawlora API, returning clean JSON. Use when the user asks to find a product across Shop.app merchants, compare shop offerings, pull Shop.app reviews, or browse a Shop.app merchant's catalog/collections — instead of scraping Shop.app pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3230,7 +3230,7 @@
   {
     "id": "1263985620-shopify-research",
     "name": "shopify-research",
-    "description": "name: shopify-research",
+    "description": "Researches independent Shopify-powered storefronts — products, collections, pages, sitemaps, search suggestions, and product recommendations — using the Crawlora API, returning clean JSON for any store by domain, plus 14 pre-wired DTC brand storefronts (Allbirds, Brooklinen, Cole Haan, Everlane, Fashion Nova, Gymshark, J.Crew, Kylie Cosmetics, Oh Polly, Quince, Rothy's, SKIMS, Steve Madden, The Body Shop). Use when the user asks to audit a Shopify store's catalog, crawl its sitemap, look up a product or collection, or pull search/recommendation data — instead of scraping the store's pages directly.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3247,7 +3247,7 @@
   {
     "id": "1263985620-short-drama-catalog-research",
     "name": "short-drama-catalog-research",
-    "description": "name: short-drama-catalog-research",
+    "description": "Find and compare short drama series, language editions, episode metadata, and platform charts from ReelShort and DramaBox. Use to identify where a named series appears or discover short dramas by release shelf or ranking tab.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3264,7 +3264,7 @@
   {
     "id": "1263985620-short-term-rental-market-research",
     "name": "short-term-rental-market-research",
-    "description": "name: short-term-rental-market-research",
+    "description": "Compare short-term rental market supply, listing density, room mix, price distributions, and review signals using Crawlora Airbnb aggregates and selected live listings. Use for market comparisons, with explicit sampling and freshness limits rather than occupancy or revenue estimates.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3281,7 +3281,7 @@
   {
     "id": "1263985620-social-media-research",
     "name": "social-media-research",
-    "description": "name: social-media-research",
+    "description": "Researches public profiles, posts, trends, and Facebook Marketplace listings across Instagram, TikTok, Threads, Bluesky, X, Pinterest, LinkedIn, Facebook, Reddit, Bilibili, and Patreon through the Crawlora API. It also supports explicitly requested Reddit buying-intent lead discovery. Use for public social listening, or a clearly requested listings/lead search; avoid sensitive targeting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3298,7 +3298,7 @@
   {
     "id": "1263985620-software-vendor-shortlisting",
     "name": "software-vendor-shortlisting",
-    "description": "name: software-vendor-shortlisting",
+    "description": "Build a requirements-based software shortlist using Crawlora product discovery, public vendor pages, and review samples. Use to compare vendors against must-haves, pricing assumptions, integration needs, and demo questions before a buying decision.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3315,7 +3315,7 @@
   {
     "id": "1263985620-speedrun-record-research",
     "name": "speedrun-record-research",
-    "description": "name: speedrun-record-research",
+    "description": "Look up public Speedrun.com records for a specific game, category, or level. Use for attributed leaderboard snapshots and comparisons that preserve timing methods, rules, filters, and ties.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3332,7 +3332,7 @@
   {
     "id": "1263985620-sports-betting-research",
     "name": "sports-betting-research",
-    "description": "name: sports-betting-research",
+    "description": "Compare public sportsbook odds, live states, and source-attributed sports-market commentary across FanDuel, DraftKings, ESPN, SofaScore, and Flashscore. Use for dated odds comparisons and context, not wagering, account actions, or financial advice.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3349,7 +3349,7 @@
   {
     "id": "1263985620-sports-scores-research",
     "name": "sports-scores-research",
-    "description": "name: sports-scores-research",
+    "description": "Pulls sports scores, standings, rosters, player/team stats, public sports news, editorial, wiki/video content, and betting odds through the Crawlora API — ESPN, SofaScore, MLB, Strava, DraftKings Sportsbook, Cricinfo, and Sportskeeda. Use for scores/stats or explicitly requested public sports-media research; Strava routes and clubs can reveal location-sensitive patterns.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3366,7 +3366,7 @@
   {
     "id": "1263985620-sports-team-player-research",
     "name": "sports-team-player-research",
-    "description": "name: sports-team-player-research",
+    "description": "Build a sourced Flashscore player or team dossier from profiles, squads, career and match records, fixtures, transfers, injury history, and public news. Use for sports roster and career research; source records do not establish fitness, availability, or scouting suitability.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3383,7 +3383,7 @@
   {
     "id": "1263985620-spothero-parking-research",
     "name": "spothero-parking-research",
-    "description": "name: spothero-parking-research",
+    "description": "Compare public SpotHero airport, event, and nearby parking listings for a requested local time window. Use for rate and facility research, not reservations or availability guarantees.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3400,7 +3400,7 @@
   {
     "id": "1263985620-startup-acquisition-research",
     "name": "startup-acquisition-research",
-    "description": "name: startup-acquisition-research",
+    "description": "Screen startups listed for sale using Crawlora's TrustMRR marketplace, stored company records, and daily metric history. Use for acquisition candidate shortlists, asking-price comparisons, revenue-history checks, and evidence-based diligence questions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3417,7 +3417,7 @@
   {
     "id": "1263985620-startup-launch-research",
     "name": "startup-launch-research",
-    "description": "name: startup-launch-research",
+    "description": "Screens startup launches, public traction signals, verified revenue profiles, and crowdfunding campaigns using Product Hunt, TrustMRR, and Kickstarter through the Crawlora API. Use for launch research and acquisition screening, not investment guarantees or private diligence.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3434,7 +3434,7 @@
   {
     "id": "1263985620-steam-achievement-planner",
     "name": "steam-achievement-planner",
-    "description": "name: steam-achievement-planner",
+    "description": "Plan a spoiler-light Steam achievement run for a PC game. Resolve the app, check global unlock percentages, search Steam Community guides and read relevant sections through Crawlora for missables, prerequisites and cleanup.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3451,7 +3451,7 @@
   {
     "id": "1263985620-steam-market-opportunity-research",
     "name": "steam-market-opportunity-research",
-    "description": "name: steam-market-opportunity-research",
+    "description": "Evaluate Steam game niches using Crawlora's game catalog, chart and player-count history, live pricing, reviews, and release news. Use for comparable-title studies, positioning and price research, and evidence-backed game opportunity hypotheses.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3468,7 +3468,7 @@
   {
     "id": "1263985620-streaming-availability-comparison",
     "name": "streaming-availability-comparison",
-    "description": "name: streaming-availability-comparison",
+    "description": "Compare movie, show, season, and episode viewing offers across countries and providers using Crawlora JustWatch. Use for where-to-watch shortlists or regional availability matrices with subscription, rental, purchase, presentation, title identity, and missing-offer limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3485,7 +3485,7 @@
   {
     "id": "1263985620-substack-research",
     "name": "substack-research",
-    "description": "name: substack-research",
+    "description": "Research Substack publications, writers, public posts, recommendations, categories, and Notes through Crawlora. Use to find newsletters, compare editorial coverage, inspect a publication archive, or sample public discussion and writer networks.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3502,7 +3502,7 @@
   {
     "id": "1263985620-supplier-sourcing-research",
     "name": "supplier-sourcing-research",
-    "description": "name: supplier-sourcing-research",
+    "description": "Discover and compare suppliers behind brands using Crawlora's ImportYeti company reports and public business websites. Use for supplier shortlists, observed sourcing relationships, shipment-activity comparisons, and questions to qualify potential manufacturers.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3519,7 +3519,7 @@
   {
     "id": "1263985620-supply-chain-concentration-analysis",
     "name": "supply-chain-concentration-analysis",
-    "description": "name: supply-chain-concentration-analysis",
+    "description": "Analyze observed supplier and origin concentration using Crawlora ImportYeti company reports and public company evidence. Use for a sourced supply-chain exposure brief with importer/supplier identity, shipment measures, periods, incomplete tables, and procurement-volume limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3536,7 +3536,7 @@
   {
     "id": "1263985620-target-research",
     "name": "target-research",
-    "description": "name: target-research",
+    "description": "Researches Target's catalog — categories, products, filters, prices, questions, and reviews — using the Crawlora API, returning clean JSON. Use when the user asks to find a product on Target, browse a Target category, compare Target prices/availability by store, or pull Target product Q&A and reviews — instead of scraping target.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3553,7 +3553,7 @@
   {
     "id": "1263985620-techstack-prospecting",
     "name": "techstack-prospecting",
-    "description": "name: techstack-prospecting",
+    "description": "Find and qualify company websites by their detected technologies using Crawlora's tech-stack dataset and live website checks. Use for technology-based account lists, integration targeting, or qualifying an existing domain list.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3570,7 +3570,7 @@
   {
     "id": "1263985620-tesla-jobs-research",
     "name": "tesla-jobs-research",
-    "description": "name: tesla-jobs-research",
+    "description": "Researches Tesla job postings via the Crawlora API — search Tesla's careers site (tesla.com/careers) by title, department, or location, and pull a single posting's full description by id — returning clean JSON. Use when the user wants to search Tesla job openings, see what Tesla is hiring for in a location, or pull the full detail of a specific Tesla posting.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3587,7 +3587,7 @@
   {
     "id": "1263985620-threads-research",
     "name": "threads-research",
-    "description": "name: threads-research",
+    "description": "Researches public Threads (Meta) profiles, posts, replies, and search results via the Crawlora API, returning clean JSON. Use when the user wants a Threads profile's stats, a post's content/replies, a profile's recent posts, or a keyword search on Threads — instead of scraping the app.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3604,7 +3604,7 @@
   {
     "id": "1263985620-tiktok-ad-research",
     "name": "tiktok-ad-research",
-    "description": "name: tiktok-ad-research",
+    "description": "Research TikTok Creative Center Top Ads by brand, market, industry, and objective through Crawlora. Use for competitor-ad comparisons, creative briefs, messaging and format analysis, and inspection of public ad-performance charts.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3621,7 +3621,7 @@
   {
     "id": "1263985620-tiktok-creator-research",
     "name": "tiktok-creator-research",
-    "description": "name: tiktok-creator-research",
+    "description": "Vet public TikTok creators through live profile, post, video, comment, and user-search endpoints in Crawlora. Use for TikTok-only creator research and shortlists; use influencer-discovery for cross-platform campaign sourcing.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3638,7 +3638,7 @@
   {
     "id": "1263985620-tiktok-research",
     "name": "tiktok-research",
-    "description": "name: tiktok-research",
+    "description": "Research public TikTok profiles, videos, comments, hashtags, search results, trending feeds, and Creative Center signals through Crawlora. Use for TikTok-specific discovery or verification instead of scraping TikTok directly; use tiktok-ad-research for ad-only comparisons and influencer-discovery for cross-platform creator shortlists.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3655,7 +3655,7 @@
   {
     "id": "1263985620-tiktok-trend-research",
     "name": "tiktok-trend-research",
-    "description": "name: tiktok-trend-research",
+    "description": "Build evidence-backed TikTok trend briefs from current feeds, Creative Center rankings, hashtag data, and Explore categories through Crawlora. Use for trend discovery, country/period comparisons, and topic or hashtag momentum; use tiktok-ad-research for paid-ad analysis.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3672,7 +3672,7 @@
   {
     "id": "1263985620-topic-demand-validation",
     "name": "topic-demand-validation",
-    "description": "name: topic-demand-validation",
+    "description": "Validate broad topic, problem, audience, or content demand by comparing autocomplete, Google Trends, search results, and sampled discussion. For a physical product launch hypothesis that needs marketplace listings, prices, and review evidence, use consumer-product-opportunity; use brand-mention-research for a known entity's mentions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3689,7 +3689,7 @@
   {
     "id": "1263985620-travel-accommodation-research",
     "name": "travel-accommodation-research",
-    "description": "name: travel-accommodation-research",
+    "description": "Compares public accommodation, short-term rental, hotel, flight, and activity listings across Airbnb, Agoda, Hotels.com, and Trip.com using the Crawlora API. Use for travel discovery, property comparisons, host checks, availability research, and itinerary evidence without booking or payment actions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3706,7 +3706,7 @@
   {
     "id": "1263985620-travel-hotel-research",
     "name": "travel-hotel-research",
-    "description": "name: travel-hotel-research",
+    "description": "Researches hotels, flights, attractions, short-term rentals, and live events via the Crawlora API — Booking.com, Expedia, Agoda, TripAdvisor, Trip.com, Airbnb, and Ticketmaster — returning clean JSON. Use when the user wants to search or compare hotel/stay prices and reviews, look up flight options, find attractions/things-to-do or concerts/events, or research an Airbnb host or listing.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3723,7 +3723,7 @@
   {
     "id": "1263985620-twitch-category-opportunity-research",
     "name": "twitch-category-opportunity-research",
-    "description": "name: twitch-category-opportunity-research",
+    "description": "Compare Twitch categories using Crawlora current game totals, top live streams, channel metadata, schedules, VODs, and clips. Use for a streaming category shortlist or content-planning brief with live concentration, top-N sampling, timing, and audience/revenue limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3740,7 +3740,7 @@
   {
     "id": "1263985620-twitch-research",
     "name": "twitch-research",
-    "description": "name: twitch-research",
+    "description": "Pulls structured Twitch data — channel profile and live status, clips, VODs, VOD chat replay, broadcast schedule, team rosters, top games, and search — via the Crawlora API as clean JSON, with no scraping or Twitch API OAuth setup. Use when the user gives a Twitch channel/game/team and wants live status, clips, VODs, chat replay, schedule, or discovery of streamers/categories.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3757,7 +3757,7 @@
   {
     "id": "1263985620-ulta-research",
     "name": "ulta-research",
-    "description": "name: ulta-research",
+    "description": "Researches Ulta Beauty's catalog — categories, products, shades, questions, reviews, and nearby stores — using the Crawlora API, returning clean JSON. Use when the user asks to find a beauty product on Ulta, browse an Ulta category, pull product Q&A/reviews before recommending an item, or find a nearby Ulta store — instead of scraping ulta.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3774,7 +3774,7 @@
   {
     "id": "1263985620-upwork-research",
     "name": "upwork-research",
-    "description": "name: upwork-research",
+    "description": "Researches Upwork job postings and freelancer profiles via the Crawlora API — search Upwork's public job listings by keyword, pull full detail on a specific job posting, or look up a freelancer's profile (rate, Job Success Score, ratings, feedback) — returning clean JSON. Use when the user wants to search Upwork jobs, read a specific Upwork job posting, or research an Upwork freelancer.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3791,7 +3791,7 @@
   {
     "id": "1263985620-used-car-market-comparison",
     "name": "used-car-market-comparison",
-    "description": "name: used-car-market-comparison",
+    "description": "Compare used-car asking prices with matched local listings through Crawlora. Use for a vehicle shortlist, a comparable-listing price range, or explaining a listing's premium or discount by trim, mileage, condition, and location.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3808,7 +3808,7 @@
   {
     "id": "1263985620-used-car-price-history-analysis",
     "name": "used-car-price-history-analysis",
-    "description": "name: used-car-price-history-analysis",
+    "description": "Analyze observed used-car listing price changes through Crawlora stored vehicle histories and selected live listings. Use for a dated price-change ledger, matched comparable vehicles, or evaluating an advertised reduction with listing identity and crawl coverage preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3825,7 +3825,7 @@
   {
     "id": "1263985620-valorant-team-analysis",
     "name": "valorant-team-analysis",
-    "description": "name: valorant-team-analysis",
+    "description": "Compare professional VALORANT teams by map record, attack and defense round performance and completed series using VLR.gg regional rankings, team profiles, map statistics and match history through Crawlora.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3842,7 +3842,7 @@
   {
     "id": "1263985620-walmart-research",
     "name": "walmart-research",
-    "description": "name: walmart-research",
+    "description": "Researches Walmart products, prices, sellers, and reviews using the Crawlora API, returning clean JSON. Use when the user asks to find a product, compare prices, track listings, or pull reviews on Walmart — instead of scraping Walmart pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3859,7 +3859,7 @@
   {
     "id": "1263985620-wattpad-story-research",
     "name": "wattpad-story-research",
-    "description": "name: wattpad-story-research",
+    "description": "Discover and compare public Wattpad serial-fiction stories using story and chapter metadata through Crawlora. Use only for personal, noncommercial reading discovery; not for chapter-text extraction, commercial market research, or author outreach.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3876,7 +3876,7 @@
   {
     "id": "1263985620-wayfair-research",
     "name": "wayfair-research",
-    "description": "name: wayfair-research",
+    "description": "Browses Wayfair's category taxonomy and pulls category product grids and product detail (price, brand, stock status, rating, variants, images) using the Crawlora API, returning clean JSON. Use when the user asks to browse a Wayfair category, list products in a Wayfair department, or look up a specific Wayfair product by id — instead of scraping wayfair.com. This is a narrow skill — there is no full-text product search or reviews endpoint, only category browsing and product detail.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3893,7 +3893,7 @@
   {
     "id": "1263985620-web-utilities-research",
     "name": "web-utilities-research",
-    "description": "name: web-utilities-research",
+    "description": "General-purpose web-intelligence utilities via the Crawlora API — scrape any URL to clean markdown/HTML, extract schema-conforming JSON from a page, fingerprint a site's tech stack, geocode addresses, compare cost of living between cities/countries (Numbeo), look up a company's import/export trade records (ImportYeti), check a domain's traffic (SimilarWeb), or resolve a brand's identity from its domain. Use for one-off utility lookups that don't fit a specific platform skill.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3910,7 +3910,7 @@
   {
     "id": "1263985620-website-monitoring",
     "name": "website-monitoring",
-    "description": "name: website-monitoring",
+    "description": "Creates and manages website-change monitors via the Crawlora API — watch a page for a content change or a sitemap for added/removed URLs, and get a signed webhook the moment something changes. No polling loop or diffing pipeline to run yourself. Use when the user wants to track a competitor's pricing page, watch for new pages on a site, get notified when content changes, or otherwise avoid re-checking a URL by hand.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3927,7 +3927,7 @@
   {
     "id": "1263985620-webtoon-reading-discovery",
     "name": "webtoon-reading-discovery",
-    "description": "name: webtoon-reading-discovery",
+    "description": "Discover WEBTOON series and plan a reading list by catalog language, release day, completion status, and episode metadata. Use for Originals schedules, CANVAS discovery, or finding the newest published episodes of a known series.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3944,7 +3944,7 @@
   {
     "id": "1263985620-wish-research",
     "name": "wish-research",
-    "description": "name: wish-research",
+    "description": "Researches Wish's marketplace — categories, product search, product detail, related items, and reviews — using the Crawlora API, returning clean JSON. Use when the user asks to find a product on Wish, browse Wish categories, compare Wish product prices/ratings, or pull a Wish product's related items and reviews — instead of scraping wish.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3961,7 +3961,7 @@
   {
     "id": "1263985620-worldsbk-race-research",
     "name": "worldsbk-race-research",
-    "description": "name: worldsbk-race-research",
+    "description": "Research WorldSBK season calendars, round weekends, Superpole sessions, race classifications, and championship standings through Crawlora's public SofaScore data. Use for WorldSBK competition research, not betting or predictions.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3978,7 +3978,7 @@
   {
     "id": "1263985620-wrc-rally-research",
     "name": "wrc-rally-research",
-    "description": "name: wrc-rally-research",
+    "description": "Research World Rally Championship calendars, rally itineraries, special-stage results, driver progress, and championship standings through Crawlora's public SofaScore data. Use for WRC competition research, not motorsport betting or prediction.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -3995,7 +3995,7 @@
   {
     "id": "1263985620-wta-tennis-research",
     "name": "wta-tennis-research",
-    "description": "name: wta-tennis-research",
+    "description": "Research WTA rankings, tournament schedules and draws, player records, and match-level results with Crawlora's WTA data. Use for women's professional tennis data, not betting odds or general tennis news.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4012,7 +4012,7 @@
   {
     "id": "1263985620-x-research",
     "name": "x-research",
-    "description": "name: x-research",
+    "description": "Researches X (formerly Twitter) profiles and posts via the Crawlora API, returning clean JSON. Use when the user wants a public X profile's stats, a user's recent posts, or a single post's content/engagement — instead of scraping x.com or using the official (paid, rate-limited) X API.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4029,7 +4029,7 @@
   {
     "id": "1263985620-xbox-research",
     "name": "xbox-research",
-    "description": "name: xbox-research",
+    "description": "Research Xbox game listings, regional prices, compatibility, accessibility features, curated collections, subscription inclusion, and review samples through Crawlora. Use to shortlist Xbox or PC games or compare editions and Game Pass catalog evidence without purchases.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4046,7 +4046,7 @@
   {
     "id": "1263985620-yahoo-network-research",
     "name": "yahoo-network-research",
-    "description": "name: yahoo-network-research",
+    "description": "Researches Yahoo's editorial content network — Autos, Entertainment, Health, Life, News, Shopping, Sports, and Tech — via the Crawlora API, returning clean JSON. Each vertical shares a home/category story-stream plus full-article-content pattern; Yahoo Sports adds deeper sports-data endpoints (scoreboards, standings, team/player/roster, golf, MMA, motorsports, tennis, Olympics). Use when the user wants a Yahoo section's story feed, a Yahoo article's full content, Yahoo News comments, Yahoo Shopping deals/lists, or Yahoo Sports scores/standings/schedules. Yahoo Finance and Yahoo Search are covered by their own separate skills, not this one.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4063,7 +4063,7 @@
   {
     "id": "1263985620-youtube-content-gap-analysis",
     "name": "youtube-content-gap-analysis",
-    "description": "name: youtube-content-gap-analysis",
+    "description": "Map observed YouTube topic and format coverage using Crawlora searches, channel samples, videos, and available captions. Use for an evidence-based content brief or sampled topic-gap map with search selection, language, transcript basis, identity, and demand limits preserved.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4080,7 +4080,7 @@
   {
     "id": "1263985620-youtube-research",
     "name": "youtube-research",
-    "description": "name: youtube-research",
+    "description": "Pulls structured YouTube data — video and channel details, transcripts/captions, comments, playlists, and search — via the Crawlora API as clean JSON, with no yt-dlp or HTML scraping. Use when the user provides a YouTube URL or asks for a transcript, comments, channel/video metadata, or video search results.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4097,7 +4097,7 @@
   {
     "id": "1263985620-zalando-research",
     "name": "zalando-research",
-    "description": "name: zalando-research",
+    "description": "Researches products, prices, brands, and categories on Zalando (the European fashion marketplace) using the Crawlora API, returning clean JSON. Use when the user asks to find a product, browse a category or brand, autocomplete a search, or resolve a Zalando storefront market — instead of scraping Zalando pages.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4114,7 +4114,7 @@
   {
     "id": "1263985620-zappos-research",
     "name": "zappos-research",
-    "description": "name: zappos-research",
+    "description": "Researches Zappos's footwear and apparel catalog — the brand directory, product search, and product detail (pricing, images, ratings, fit feedback, color variants) — using the Crawlora API, returning clean JSON. Use when the user asks to find a shoe or apparel item on Zappos, look up or browse a specific Zappos brand's catalog, or pull a Zappos product's pricing/rating/variant/fit detail — instead of scraping zappos.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",
@@ -4131,7 +4131,7 @@
   {
     "id": "1263985620-zara-research",
     "name": "zara-research",
-    "description": "name: zara-research",
+    "description": "Researches Zara's catalog — category taxonomy, category listings, product detail, keyword search, search suggestions, and nearby physical stores — using the Crawlora API, returning clean JSON. Use when the user asks to find a product on Zara, browse a Zara category, search Zara's catalog by keyword, pull a Zara product's colors/sizes/images, or find a nearby Zara store — instead of scraping zara.com.",
     "version": "1.0.0",
     "author": "Crawlora-org",
     "repository": "https://github.com/Crawlora-org/crawlora-skills",

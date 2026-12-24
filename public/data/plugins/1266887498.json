@@ -2,7 +2,7 @@
   {
     "id": "1266887498-abandon",
     "name": "abandon",
-    "description": "name: abandon",
+    "description": "Human-triggered driver for `plumbbob abandon`: drop the in-flight step while keeping its work in the tree, and return to the boundary. The step stays planned.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -19,7 +19,7 @@
   {
     "id": "1266887498-build",
     "name": "build",
-    "description": "name: build",
+    "description": "The default engine: read the next planned step from intent, implement it (its proof, seam, Decisions, Constraints), then verify it through to the approval pause. Swappable: build by hand/vibed/another harness and run /plumbbob:verify instead. `--auto` self-approves and chains to done; a step range like `1-3`, or a list like `20,5-9`, self-approves exactly the steps it names, in build order, then stops.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -36,7 +36,7 @@
   {
     "id": "1266887498-doctor",
     "name": "doctor",
-    "description": "name: doctor",
+    "description": "Diagnose the plugin install from inside a session: is plumbbob linked, are the skills and hooks present, is there a collision, is this repo set up for a first build. A thin trigger for `plumbbob doctor`. Matters most for a marketplace install, where the CLI is on PATH only inside Claude Code.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -53,7 +53,7 @@
   {
     "id": "1266887498-finish",
     "name": "finish",
-    "description": "name: finish",
+    "description": "Finish the build: write the report (what shipped, decisions, parked/harvested items, deferred tangents), then make the final commit that closes the session. The build folder rides the branch into the PR: no separate archive. Report by default, no gate.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -70,7 +70,7 @@
   {
     "id": "1266887498-harvest",
     "name": "harvest",
-    "description": "name: harvest",
+    "description": "Triage the park list at a step boundary: propose one class (blocker/tangent/pivot) for every open parked item at once, and once the human settles them in one reply, fold a confirmed blocker into intent and record the rest with plumbbob harvest. A run's stop card carries its own harvest.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -87,7 +87,7 @@
   {
     "id": "1266887498-next",
     "name": "next",
-    "description": "name: next",
+    "description": "The one command to remember: asks what to do next as a short list of choices, the moves open from where the build stands, then makes the one you pick. A move that lands work or starts a run stays typed, and its choice says what to type.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -104,7 +104,7 @@
   {
     "id": "1266887498-order",
     "name": "order",
-    "description": "name: order",
+    "description": "Set the build order: turn the human's sequence (or a relative one, such as 7 and 8 before 5) into the full list of undone steps and write it by shelling `plumbbob order`, never by editing intent.md. A step keeps its number; the sequence moves, and the CLI re-cuts the build ranges to follow it.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -121,7 +121,7 @@
   {
     "id": "1266887498-park",
     "name": "park",
-    "description": "name: park",
+    "description": "Compose one tidy tagged park line, get the human's OK in-turn, then capture it by shelling `plumbbob park`, never by editing a file. The capture half of the park/harvest loop.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -138,7 +138,7 @@
   {
     "id": "1266887498-plan",
     "name": "plan",
-    "description": "name: plan",
+    "description": "Frame a fresh goal and author the whole plan (Frame, Decisions, Constraints, all Steps, and the build ranges) before any code. Three input modes: no arg interviews you; a file path (or @-mention) absorbs a spec; any other text expands your inline intent.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -155,7 +155,7 @@
   {
     "id": "1266887498-recover",
     "name": "recover",
-    "description": "name: recover",
+    "description": "Human-triggered driver for `plumbbob recover`; reconcile the control plane when the session looks wrong: a cursor pointing at a build that is gone, a step marked in flight that the plan no longer has, leftovers from an interrupted spike. Reports by default; `--fix` repairs the stale files it can.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -172,7 +172,7 @@
   {
     "id": "1266887498-refine",
     "name": "refine",
-    "description": "name: refine",
+    "description": "Keep intent.md true: attack the plan for holes (append as Open questions) and refine or repair the Frame, Decisions, Constraints, Steps, and build ranges to match reality (`ranges` re-cuts the whole section). Usable at any point; you propose, the human approves.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -189,7 +189,7 @@
   {
     "id": "1266887498-revert",
     "name": "revert",
-    "description": "name: revert",
+    "description": "Human-triggered driver for `plumbbob revert`: git reset --hard to a checkpoint SHA (discarding the half-done step) and return to the boundary.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -206,7 +206,7 @@
   {
     "id": "1266887498-run",
     "name": "run",
-    "description": "name: run",
+    "description": "Run what is left of the range holding the next step, or of range N: the plan's `## Build ranges` names the steps, the turn hook mints their grant from the plan, and the run walks them the way a typed range is walked, then ends on the stop card, the range's review with every open park proposed, which one reply settles. A bare range builds its one step to its pause. Reads the build skill beside it for the per-step loop.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -223,7 +223,7 @@
   {
     "id": "1266887498-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Human-triggered driver for `plumbbob setup`: get a repo that has never used plumbbob ready for its first build. It adds only what is missing: the `.plumbbob/` folder, an empty `settings.json`, and the folder's own ignore file for the control files.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -240,7 +240,7 @@
   {
     "id": "1266887498-spike",
     "name": "spike",
-    "description": "name: spike",
+    "description": "Human-triggered driver for `plumbbob spike`: open a throwaway worktree experiment for a genuine fork, scaffold a spike report for a spike-as-step, or tear it down with `spike done`.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -257,7 +257,7 @@
   {
     "id": "1266887498-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Show the orientation dashboard: where you are, what's done, what's parked, and the next move. A thin trigger for `plumbbob status`.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -274,7 +274,7 @@
   {
     "id": "1266887498-step",
     "name": "step",
-    "description": "name: step",
+    "description": "Revise the next increment just-in-time: sharpen the next undone step against what's now true, or (with input) re-cut, split, or add a step. Empty input runs an automatic sharpen. One at a time; the human approves.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -291,7 +291,7 @@
   {
     "id": "1266887498-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "The verify tick: run the check, self-review the diff against intent, validate the step's proof, pause for your approval, then checkpoint. Executor-agnostic: it reads the diff, not who wrote it.",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",
@@ -308,7 +308,7 @@
   {
     "id": "1266887498-version",
     "name": "version",
-    "description": "name: version",
+    "description": "Bump the project version (major, minor, or patch), add a changelog entry, then tag and push to trigger the npm publish + GitHub Release. Use when preparing a release, cutting a version, or the user says \"/version\".",
     "version": "1.0.0",
     "author": "robmclarty",
     "repository": "https://github.com/robmclarty/plumbbob",

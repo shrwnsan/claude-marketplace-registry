@@ -2,7 +2,7 @@
   {
     "id": "1304413822-about-me-avatar",
     "name": "about-me-avatar",
-    "description": "name: about-me-avatar",
+    "description": "Generate a 1-bit monochrome pixel-art portrait from a user's About Me. Central face anchored to a fixed base; surrounding elements derived from About Me. Always black-and-white, no text, gender-neutral by default. Triggers on \"Agent's view of me\" visualization, About Me page avatars, user portrait generation.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1304413822-academic-paper-reviewer",
     "name": "academic-paper-reviewer",
-    "description": "name: academic-paper-reviewer",
+    "description": "Simulates academic peer review, evaluating papers across Originality, Methodology, Results, and Writing to provide Major/Minor Revision recommendations with actionable feedback. Triggers when a user asks to \\\"review my paper,\\\" \\\"simulate peer review,\\\" or \\\"give my paper a peer review.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1304413822-ad-copywriter",
     "name": "ad-copywriter",
-    "description": "name: ad-copywriter",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1304413822-ad-creative",
     "name": "ad-creative",
-    "description": "name: ad-creative",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -70,7 +70,7 @@
   {
     "id": "1304413822-adhd-assistant",
     "name": "adhd-assistant",
-    "description": "name: adhd-assistant",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -87,7 +87,7 @@
   {
     "id": "1304413822-adhd-daily-planner",
     "name": "adhd-daily-planner",
-    "description": "name: adhd-daily-planner",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -104,7 +104,7 @@
   {
     "id": "1304413822-anki-card-maker",
     "name": "anki-card-maker",
-    "description": "name: anki-card-maker",
+    "description": "Extract key knowledge from study materials (text, Markdown, notes) and generate front-question + back-answer flashcards, producing an Anki-compatible CSV file ready for import. Trigger when users mention flashcards, Anki, spaced repetition, need to convert notes into Q&A pairs, or request memory cards or review cards from their study content.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -121,7 +121,7 @@
   {
     "id": "1304413822-api-doc-gen",
     "name": "api-doc-gen",
-    "description": "name: api-doc-gen",
+    "description": "从 Flask、FastAPI、Express 或 Gin 等 Web 框架的源代码中自动扫描路由定义，生成符合 OpenAPI 3.0 / Swagger 规范的标准化 API 文档文件。当用户需要生成 API 文档、提到 OpenAPI、Swagger、接口文档、路由扫描或从代码自动提取接口信息时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -138,7 +138,7 @@
   {
     "id": "1304413822-api-shape-explorer",
     "name": "api-shape-explorer",
-    "description": "name: api-shape-explorer",
+    "description": "Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions \"design it twice\".",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -155,7 +155,7 @@
   {
     "id": "1304413822-astro-observation-report-cn",
     "name": "astro-observation-report-cn",
-    "description": "name: astro-observation-report-cn",
+    "description": "用于撰写 LIGO、Virgo、KAGRA 探测到的致密双星合并事件（BNS、BBH、NSBH）引力波观测结果论文的 Skill。覆盖论文架构、首页版式、参数估计图、不确定度标记、可信区间图、统计约定、页眉等，复刻《Physical Review X》双栏期刊风格。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -172,7 +172,7 @@
   {
     "id": "1304413822-astro-observation-report",
     "name": "astro-observation-report",
-    "description": "name: astro-observation-report",
+    "description": "Skill for writing gravitational-wave observational results papers for compact binary coalescence events (BNS, BBH, NSBH) detected by LIGO, Virgo, or KAGRA. Covers paper architecture, first-page layout, parameter estimation figures, uncertainty notation, credible region plots, statistical conventions, and running headers in Physical Review X two-column journal style.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -189,7 +189,7 @@
   {
     "id": "1304413822-audience-adapter",
     "name": "audience-adapter",
-    "description": "name: audience-adapter",
+    "description": "向上汇报与跨部门沟通助手，根据受众角色（CEO、VP、技术负责人或运营）自动调整信息粒度、语言风格和侧重点，生成邮件、汇报要点或文档。当用户提到向上汇报、跨部门沟通、stakeholder update、executive summary、管理层汇报、给老板/VP/CEO写邮件简报、技术团队同步、运营侧对齐、写汇报材料或项目进展同步时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -206,7 +206,7 @@
   {
     "id": "1304413822-audience-adaptive-comms",
     "name": "audience-adaptive-comms",
-    "description": "name: audience-adaptive-comms",
+    "description": "Adapt stakeholder communication to the target audience (CEO, VP, Tech Lead, or Operations), adjusting detail level, language, and focus. Output tailored emails, briefings, or slide outlines. Trigger when a user asks for an executive briefing, stakeholder update, project status report for leadership, cross-team sync, or mentions writing to a VP, CEO, or tech lead.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -223,7 +223,7 @@
   {
     "id": "1304413822-auto-hypothesis-test",
     "name": "auto-hypothesis-test",
-    "description": "name: auto-hypothesis-test",
+    "description": "Automatically selects and runs the right statistical test for your data — t-test, ANOVA, chi-square, Mann-Whitney, or others — and provides plain-language interpretations of the results. Triggered when you ask about group comparisons, significance, p-values, hypothesis testing, or mention specific tests like t-test, ANOVA, or chi-square.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -240,7 +240,7 @@
   {
     "id": "1304413822-auto-stat-test",
     "name": "auto-stat-test",
-    "description": "name: auto-stat-test",
+    "description": "自动执行统计检验，根据数据特征（组数、正态性、配对设计）智能选择 t 检验、卡方检验、ANOVA、Mann-Whitney U 等合适方法，并输出包含 p 值、效应量和通俗中文解读的完整报告。当用户需要进行假设检验、组间比较、显著性分析，或提及 t 检验、卡方、方差分析、p 值、配对检验、非参数检验等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -257,7 +257,7 @@
   {
     "id": "1304413822-backend-building-swarm",
     "name": "backend-building-swarm",
-    "description": "name: backend-building-swarm",
+    "description": "Swarm-aware backend building that grafts tRPC + Drizzle ORM + Hono onto an existing webapp-building-swarm frontend. Grafts in place on a worktree of the shared repo (created via swarm-workspace) and commits on a backend branch the main agent merges. Supports incremental features (db, auth) and fullstack-template provisioning (--template). Use when the user needs a backend, API, database, server, or authentication in a swarm setup. Requires webapp-building-swarm first.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -274,7 +274,7 @@
   {
     "id": "1304413822-backend-building",
     "name": "backend-building",
-    "description": "name: backend-building",
+    "description": "Backend building that grafts tRPC + Drizzle ORM + Hono onto an existing webapp-building frontend. Supports incremental features (db, auth). Use when the user needs a backend, API, database, server, authentication, or wants to add tRPC/Drizzle to their webapp-building project. Requires webapp-building first.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -291,7 +291,7 @@
   {
     "id": "1304413822-baoyu-infographic",
     "name": "baoyu-infographic",
-    "description": "name: baoyu-infographic",
+    "description": "生成专业级信息图。提供 21 种版式与 21 种视觉风格。可自动解析内容，推荐最优「版式 × 风格」组合，并输出可直接发布的信息图成品。适用于用户提出“信息图 / infographic”、“视觉总结”、“可视化”或“高密度信息大图”等需求时使用。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -308,7 +308,7 @@
   {
     "id": "1304413822-batch-download",
     "name": "batch-download",
-    "description": "name: batch-download",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -325,7 +325,7 @@
   {
     "id": "1304413822-bloom-quiz-maker",
     "name": "bloom-quiz-maker",
-    "description": "name: bloom-quiz-maker",
+    "description": "按布鲁姆认知分类学（记忆→理解→应用→分析→评价→创造）自动生成包含选择题、简答题、案例分析题在内的模拟试题，每题均附带考点、难度、解题思路等完整解析。当用户请求出题、制作模拟题或考试题，或提及布鲁姆、认知层次、quiz、test questions、Bloom's taxonomy等相关词汇和场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -342,7 +342,7 @@
   {
     "id": "1304413822-brand-name-forge",
     "name": "brand-name-forge",
-    "description": "name: brand-name-forge",
+    "description": "A systematic brand naming workshop that generates 8 distinct name candidates using classic methods like portmanteau and metaphor, each with meaning, rationale, and domain suggestions. Triggered when a user needs to name a product, service, or company, or asks for brand name ideas, brainstorming, or naming help.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -359,7 +359,7 @@
   {
     "id": "1304413822-brand-naming-lab",
     "name": "brand-naming-lab",
-    "description": "name: brand-naming-lab",
+    "description": "为产品、服务或项目提供系统性品牌命名方案，运用8种经典命名方法（组合造词、隐喻意象、拟声词等）生成候选名称，每个名称附带含义解读、命名逻辑和域名建议，并从跨文化安全、商标可注册性及可拼读性等维度进行综合推荐。当用户需要为新产品、新公司、新项目“取名”、“命名”、“起名”，或提及品牌命名（brand naming）、想品牌名、取个名字等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -376,7 +376,7 @@
   {
     "id": "1304413822-browse",
     "name": "browse",
-    "description": "name: browse",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -393,7 +393,7 @@
   {
     "id": "1304413822-business-plan-ppt",
     "name": "business-plan-ppt",
-    "description": "name: business-plan-ppt",
+    "description": "创建专业精美的投资路演PPT和商业计划书，风格参照中国创业公司融资路演材料，默认输出18页、白色背景搭配藏青色点缀的PPTX格式，也可导出PDF，支持中英文内容。当用户需要为投资人制作路演PPT、撰写商业计划书或融资方案、生成包含市场分析和财务预测的公司概览幻灯片，或提及创业融资/投资备忘录演示文稿时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -410,7 +410,7 @@
   {
     "id": "1304413822-campaign-plan",
     "name": "campaign-plan",
-    "description": "name: campaign-plan",
+    "description": "Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success metrics. Use when planning a product launch, lead-gen push, or awareness campaign, when you need a week-by-week content calendar with dependencies, or when translating a marketing goal into a structured, executable plan.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -427,7 +427,7 @@
   {
     "id": "1304413822-campaign-planner",
     "name": "campaign-planner",
-    "description": "name: campaign-planner",
+    "description": "生成完整的营销活动策划方案，涵盖目标设定、受众分析、核心信息、渠道策略、内容日历及效果指标。适用于产品发布、获客推广或品牌曝光等场景，擅长按周规划执行路径。当用户提出规划、设计、策划或搭建一个营销活动，或使用诸如“营销方案”、“活动策划”、“推广计划”、“campaign”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -444,7 +444,7 @@
   {
     "id": "1304413822-cashflow-valuation",
     "name": "cashflow-valuation",
-    "description": "name: cashflow-valuation",
+    "description": "DCF现金流折现估值模型，支持完整的自由现金流预测、终值计算和企业价值推导，并生成增长率 × 折现率的敏感性分析矩阵。当用户需要进行企业估值、DCF分析、现金流折现计算、WACC折现、终值计算、敏感性分析、股权价值或每股价值估算，或提及关键词如DCF、估值、折现、现金流、WACC、terminal value、sensitivity analysis、企业价值、equity value、Gordon Growth Model、自由现金流时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -461,7 +461,7 @@
   {
     "id": "1304413822-chart-gen",
     "name": "chart-gen",
-    "description": "name: chart-gen",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -478,7 +478,7 @@
   {
     "id": "1304413822-chart-image",
     "name": "chart-image",
-    "description": "name: chart-image",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -495,7 +495,7 @@
   {
     "id": "1304413822-chrono-flow",
     "name": "chrono-flow",
-    "description": "name: chrono-flow",
+    "description": "根据JSON数据生成精美的交互式时间线HTML页面，支持垂直、水平、双侧三种布局，可自定义主题色、展开详情，并适配移动端。适合展示项目里程碑、产品版本记录、公司发展历程或个人简历。当用户提及制作时间线、历程图、历史记录可视化，或需要将一系列事件、日期与描述数据转换为网页时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -512,7 +512,7 @@
   {
     "id": "1304413822-churn-prevention",
     "name": "churn-prevention",
-    "description": "name: \"churn-prevention\"",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -529,7 +529,7 @@
   {
     "id": "1304413822-cite-style-converter",
     "name": "cite-style-converter",
-    "description": "name: cite-style-converter",
+    "description": "Convert academic citations between APA, MLA, IEEE, and Harvard styles with batch processing and format validation. Trigger when users ask to convert, check, or fix their references, mention specific citation styles, or talk about their bibliography.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -546,7 +546,7 @@
   {
     "id": "1304413822-cn-finance-data",
     "name": "cn-finance-data",
-    "description": "name: cn-finance-data",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -563,7 +563,7 @@
   {
     "id": "1304413822-code-arch-optimizer",
     "name": "code-arch-optimizer",
-    "description": "name: code-arch-optimizer",
+    "description": "探索代码库，识别架构摩擦点，并通过“加深浅模块”来提升可测试性，最终输出包含多种接口设计方案的详细重构建议与GitHub Issue RFC。当用户希望改进架构、寻找重构机会、合并紧耦合模块，或让代码库更易于AI导航和理解时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -580,7 +580,7 @@
   {
     "id": "1304413822-code-mentor",
     "name": "code-mentor",
-    "description": "name: code-mentor",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -597,7 +597,7 @@
   {
     "id": "1304413822-code-safety-audit",
     "name": "code-safety-audit",
-    "description": "name: code-safety-audit",
+    "description": "扫描代码安全漏洞，检测依赖漏洞、密钥泄露和OWASP安全模式。当用户提到安全扫描、漏洞检测、依赖审计、密钥泄露、API key、OWASP、npm audit、pip-audit或SQL注入/XSS等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -614,7 +614,7 @@
   {
     "id": "1304413822-code-to-chart",
     "name": "code-to-chart",
-    "description": "name: code-to-chart",
+    "description": "解析代码仓库的 import/依赖关系，自动生成架构图、流程图和组织架构图，输出 Mermaid 文本或 SVG 图片。支持 Python、JavaScript、TypeScript、Go 和 Java 项目。当用户需要可视化代码结构、分析模块依赖、生成架构文档，或提及“代码架构图”、“依赖关系图”、“流程图”、“组织架构图”、“Mermaid 图”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -631,7 +631,7 @@
   {
     "id": "1304413822-code-to-diagram",
     "name": "code-to-diagram",
-    "description": "name: code-to-diagram",
+    "description": "Analyze codebases and automatically generate architecture diagrams, flowcharts, and org charts. Uses AST parsing to map import dependencies for Python, JS/TS, Go, and Java, outputting Mermaid or SVG files. Triggered when users ask to visualize code architecture, understand dependencies, draw a flowchart, or create a module diagram from source code.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -648,7 +648,7 @@
   {
     "id": "1304413822-code-vuln-audit",
     "name": "code-vuln-audit",
-    "description": "name: code-vuln-audit",
+    "description": "Scan code for security issues: dependency vulnerabilities (npm/pip audit), secret leaks (regex and entropy analysis), and OWASP anti-patterns like SQL injection, XSS, or command injection. Use when the user mentions security scans, vulnerability detection, secret leaks, API keys, OWASP, npm audit, pip-audit, hardcoded passwords, or code security checks.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -665,7 +665,7 @@
   {
     "id": "1304413822-commodities-outlook",
     "name": "commodities-outlook",
-    "description": "name: commodities-outlook",
+    "description": "Produce institutional-grade commodity outlook reports with supply-demand analysis, price forecasts, and trade recommendations, formatted as PDF, DOCX, or PPTX documents. Triggered when users request commodity market reports, ask for trade ideas on energy, metals, or agricultural commodities, or mention keywords like commodity outlook, research note, or price drivers.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -682,7 +682,7 @@
   {
     "id": "1304413822-commodity-research-outlook",
     "name": "commodity-research-outlook",
-    "description": "name: commodity-research-outlook",
+    "description": "撰写遵循卖方券商惯例的大宗商品专业研究报告与投资建议，涵盖能源、金属及农产品，输出机构级的展望报告、交易建议、主题投资演示或研究报告，支持PDF、DOCX和PPTX格式。当用户请求撰写大宗商品市场展望、构建交易建议、制作研究报告，或提及大宗商品价格预测、供需分析、宏观投资主题等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -699,7 +699,7 @@
   {
     "id": "1304413822-competitive-seo-intel",
     "name": "competitive-seo-intel",
-    "description": "name: competitive-seo-intel",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -716,7 +716,7 @@
   {
     "id": "1304413822-competitor-analysis",
     "name": "competitor-analysis",
-    "description": "name: competitor-analysis",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -733,7 +733,7 @@
   {
     "id": "1304413822-compliance-review-planner",
     "name": "compliance-review-planner",
-    "description": "name: compliance-review-planner",
+    "description": "为特定业务场景构建合规检查清单，覆盖 GDPR、个保法、广告法、数据安全法等主要法规，输出包含检查项、法规依据、风险等级和整改建议的结构化清单。当用户描述业务场景并提及合规检查、合规清单、GDPR 检查、个保法合规、广告法审查、数据合规、隐私合规、compliance checklist、数据出境评估、个人信息保护、合规自查、隐私影响评估（PIA/DPIA）、上线前合规审查或询问“这个功能合不合规”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -750,7 +750,7 @@
   {
     "id": "1304413822-content-research-writer",
     "name": "content-research-writer",
-    "description": "name: content-research-writer",
+    "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -767,7 +767,7 @@
   {
     "id": "1304413822-conventional-commit-gen",
     "name": "conventional-commit-gen",
-    "description": "name: conventional-commit-gen",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -784,7 +784,7 @@
   {
     "id": "1304413822-copy-editing",
     "name": "copy-editing",
-    "description": "name: copy-editing",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -801,7 +801,7 @@
   {
     "id": "1304413822-copy-editor",
     "name": "copy-editor",
-    "description": "name: copy-editor",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -818,7 +818,7 @@
   {
     "id": "1304413822-copywriting",
     "name": "copywriting",
-    "description": "name: copywriting",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -835,7 +835,7 @@
   {
     "id": "1304413822-corr-insight",
     "name": "corr-insight",
-    "description": "name: corr-insight",
+    "description": "计算变量间的Pearson或Spearman相关矩阵、偏相关分析，并自动识别因混淆变量导致的伪相关。当用户需要检查数据相关性、计算相关系数、进行偏相关分析，或提及伪相关、spurious correlation、混淆变量等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -852,7 +852,7 @@
   {
     "id": "1304413822-correlation-auditor",
     "name": "correlation-auditor",
-    "description": "name: correlation-auditor",
+    "description": "Analyzes correlation matrices (Pearson/Spearman), computes partial correlations to control for confounding variables, and flags potential spurious correlations in your data. Triggered when users ask about relationships between variables, need correlation matrices, or mention Pearson/Spearman coefficients, partial correlation, confounding factors, or spurious correlations.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -869,7 +869,7 @@
   {
     "id": "1304413822-creative-writing",
     "name": "creative-writing",
-    "description": "name: creative-writing",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -886,7 +886,7 @@
   {
     "id": "1304413822-cross-examine",
     "name": "cross-examine",
-    "description": "name: cross-examine",
+    "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -903,7 +903,7 @@
   {
     "id": "1304413822-cross-platform-adapter",
     "name": "cross-platform-adapter",
-    "description": "name: cross-platform-adapter",
+    "description": "Adapts and repurposes content (blog posts, articles, reports, newsletters) for LinkedIn, Twitter/X, WeChat Official Accounts, Zhihu, and Slack — adjusting tone, length, formatting, and language to match each platform's norms, including English-Chinese cross-language adaptation. Use when a user wants to repurpose, cross-post, adapt, or convert existing content for different platforms.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -920,7 +920,7 @@
   {
     "id": "1304413822-customer-reply-craft",
     "name": "customer-reply-craft",
-    "description": "name: customer-reply-craft",
+    "description": "客服话术生成器，为售前咨询、售后服务、投诉处理、退换货四大场景生成专业回复，包含五级客户情绪安抚策略与禁忌用语规避。当用户说“帮我写个客服回复”、“客户很生气怎么办”、“退货话术怎么说”，或提及客服话术、客诉应对、情绪安抚、回复模板等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -937,7 +937,7 @@
   {
     "id": "1304413822-cv-tailor",
     "name": "cv-tailor",
-    "description": "name: cv-tailor",
+    "description": "Optimize resumes by matching keywords to the job description, rewriting experience with the quantified STAR method, and checking ATS compatibility. Triggered when users ask for resume help, review, or polishing, mention JD matching, STAR method, ATS, or want to tailor their resume for a specific role.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -954,7 +954,7 @@
   {
     "id": "1304413822-data-viz-gen",
     "name": "data-viz-gen",
-    "description": "name: data-viz-gen",
+    "description": "从 JSON 数据生成自包含的 HTML/SVG 信息图，支持 KPI 统计卡片、分组柱状图对比、流程图和混合仪表盘四种类型，提供 8 套配色方案和 24 个内置图标，输出完全自包含的 HTML 文件，无需外部依赖。当用户需要数据可视化、信息图、图表、仪表盘，或提及生成图表、制作 dashboard、展示统计数据等请求时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -971,7 +971,7 @@
   {
     "id": "1304413822-data-viz-renderer",
     "name": "data-viz-renderer",
-    "description": "name: data-viz-renderer",
+    "description": "Generate self-contained HTML/SVG infographics from JSON data, including stat cards, bar charts, flow diagrams, and mixed dashboards. Offers 8 color palettes and built-in icons with no external dependencies. Triggered when users request data visualization, infographics, charts, or dashboards.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -988,7 +988,7 @@
   {
     "id": "1304413822-database-inspector",
     "name": "database-inspector",
-    "description": "name: database-inspector",
+    "description": "探索 SQLite 或 PostgreSQL 数据库，执行安全只读查询，提供表列表、详细表结构（列/类型/约束/索引）、数据预览，并生成 Mermaid ER 图。当用户需要查看数据库架构、探索表关系、预览数据、执行只读查询，或提及 schema、ER 图、SQL 查询、数据预览、describe table、数据库探索等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1005,7 +1005,7 @@
   {
     "id": "1304413822-database-scout",
     "name": "database-scout",
-    "description": "name: database-scout",
+    "description": "Explore SQLite and PostgreSQL databases: list tables, inspect schemas (columns/types/constraints), preview data, generate Mermaid ER diagrams, and run safe read-only queries. Triggered by requests to explore a database, view table structures, describe tables, generate diagrams, or query data, and by keywords like database exploration, schema, ER diagram, or SQL query.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1022,7 +1022,7 @@
   {
     "id": "1304413822-dataset-health-audit",
     "name": "dataset-health-audit",
-    "description": "name: dataset-health-audit",
+    "description": "执行数据质量检查，对CSV/Excel/TSV/JSON等表格数据进行12个维度的全面审计，输出质量评分、问题详情和修复建议。当用户需要进行数据质量检测、查看缺失值、重复行、异常值、格式问题、类型混淆，或提及数据质量、质检、数据清洗前检查、异常值检测、格式校验、空值、数据健康度、质量评分等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1039,7 +1039,7 @@
   {
     "id": "1304413822-dataset-quality-audit",
     "name": "dataset-quality-audit",
-    "description": "name: dataset-quality-audit",
+    "description": "Run comprehensive quality checks on tabular data (CSV/Excel/TSV/JSON), detecting missing values, duplicates, outliers, format issues, and type inconsistencies to produce an overall score, grade, and actionable suggestions. Triggered when users ask to check data quality, find missing or duplicate values, detect outliers, validate formats, profile data, or clean data.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1056,7 +1056,7 @@
   {
     "id": "1304413822-ddd-glossary-gen",
     "name": "ddd-glossary-gen",
-    "description": "name: ddd-glossary-gen",
+    "description": "从当前对话中提取和规范领域术语，生成DDD风格统一语言术语表，识别歧义并给出规范用语建议，保存为UBIQUITOUS_LANGUAGE.md文件。当用户需要定义领域术语、构建术语表、统一词汇规范、创建统一语言，或在讨论中提及“领域模型”、“DDD”或“统一语言”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1073,7 +1073,7 @@
   {
     "id": "1304413822-deep-module-refactor",
     "name": "deep-module-refactor",
-    "description": "name: deep-module-refactor",
+    "description": "Explore a codebase to find opportunities for architectural improvement, focusing on making the codebase more testable by deepening shallow modules. Use when user wants to improve architecture, find refactoring opportunities, consolidate tightly-coupled modules, or make a codebase more AI-navigable.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1090,7 +1090,7 @@
   {
     "id": "1304413822-deep-probe",
     "name": "deep-probe",
-    "description": "name: deep-probe",
+    "description": "对用户的方案或设计进行连环追问，逐一排查决策树的每个分支，直到双方达成共识。当用户希望压力测试某个方案、被深度质询设计思路，或提到“帮我审一下”、“追问一下”、“挑挑毛病”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1124,7 +1124,7 @@
   {
     "id": "1304413822-deep-research",
     "name": "deep-research",
-    "description": "name: deep-research",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1141,7 +1141,7 @@
   {
     "id": "1304413822-design-system-builder",
     "name": "design-system-builder",
-    "description": "name: design-system-builder",
+    "description": "Extract design systems from reference UI images and generate implementation-ready UI design prompts. Use when users provide UI screenshots/mockups and want to create consistent designs, generate design systems, or build MVP UIs matching reference aesthetics.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1158,7 +1158,7 @@
   {
     "id": "1304413822-dev-guide-generator",
     "name": "dev-guide-generator",
-    "description": "name: dev-guide-generator",
+    "description": "Generates complete technical tutorials from prerequisites and environment setup to core steps, troubleshooting, and a final cheatsheet. Trigger on requests to write a tutorial, create a setup guide, organize steps for beginners, or keywords like step-by-step, quickstart, or how-to guide.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1175,7 +1175,7 @@
   {
     "id": "1304413822-dev-guide-writer",
     "name": "dev-guide-writer",
-    "description": "name: dev-guide-writer",
+    "description": "技术教程生成器：将任何技术主题转化为完整教程，包含前置知识、环境搭建、核心步骤、常见报错和进阶拓展，并生成速查表（Cheatsheet）。当用户提到编写教程、操作指南、入门手册、环境搭建步骤，或使用如“tutorial”、“step-by-step”、“getting started”、“how-to guide”、“速查表”、“快速上手”、“帮我写个教程”、“怎么从零开始搭这个环境”等关键词或请求时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1192,7 +1192,7 @@
   {
     "id": "1304413822-discounted-cashflow-model",
     "name": "discounted-cashflow-model",
-    "description": "name: discounted-cashflow-model",
+    "description": "Builds a discounted cash flow (DCF) valuation model, calculating enterprise value, equity value, and per-share price with a growth-rate × discount-rate sensitivity analysis matrix. Triggered by requests like 'do a DCF on [company]', 'run a valuation', 'calculate WACC/discount rate', or mentions of free cash flow, terminal value, or sensitivity analysis.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1209,7 +1209,7 @@
   {
     "id": "1304413822-docx",
     "name": "docx",
-    "description": "name: docx",
+    "description": "Create and edit Word documents (.docx) — C# + OpenXML SDK for creation, WIR engine for editing/comments/tracked changes. Use for any .docx task including document creation, editing, comments, revisions, footnotes, TOC, and Markdown-to-Word conversion.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1226,7 +1226,7 @@
   {
     "id": "1304413822-domain-glossary",
     "name": "domain-glossary",
-    "description": "name: domain-glossary",
+    "description": "Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to define domain terms, build a glossary, harden terminology, create a ubiquitous language, or mentions \"domain model\" or \"DDD\".",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1243,7 +1243,7 @@
   {
     "id": "1304413822-earnings-review-note",
     "name": "earnings-review-note",
-    "description": "name: earnings-review-note",
+    "description": "Generate professional sell-side earnings review reports for quarterly or annual results, producing PDF/DOCX/PPTX documents with EPS analysis, guidance review, and variance tables. Triggered when users request an earnings review, need a quarterly wrap, ask for a beat/miss analysis, or mention summarizing an earnings call for any public company.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1260,7 +1260,7 @@
   {
     "id": "1304413822-ecom-copy-assistant",
     "name": "ecom-copy-assistant",
-    "description": "name: ecom-copy-assistant",
+    "description": "一站式生成电商平台商品详情页文案，包括标题、核心卖点、规格参数和FAQ问答，适配淘宝、京东、亚马逊三大平台的特定风格规范。当用户需要撰写或优化商品文案，提及产品标题、卖点提炼、商品详情页、listing文案、五点描述、规格表、产品FAQ，或直接提到淘宝标题、京东文案、亚马逊listing、A+页面、电商文案、商品上架等场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1277,7 +1277,7 @@
   {
     "id": "1304413822-ecom-listing-copywriter",
     "name": "ecom-listing-copywriter",
-    "description": "name: ecom-listing-copywriter",
+    "description": "Writes complete e-commerce product listing copy including titles, selling points, specifications, and FAQs, styled for Taobao, JD.com, or Amazon. Triggered by requests for product copy, titles, detail pages, bullet points, specifications, or platform-specific listings like Taobao titles or Amazon A+ content.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1294,7 +1294,7 @@
   {
     "id": "1304413822-edge-tts",
     "name": "edge-tts",
-    "description": "name: edge-tts",
+    "description": "Convert text to high-quality spoken audio using Microsoft Edge's neural TTS, supporting multiple voices, languages, speed, and pitch adjustments, plus subtitle generation. Use when a user requests voice output, mentions TTS, wants content read aloud for multitasking or accessibility, or specifies a particular voice, speed, or format.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1311,7 +1311,7 @@
   {
     "id": "1304413822-email-manager",
     "name": "email-manager",
-    "description": "name: email-manager",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1328,7 +1328,7 @@
   {
     "id": "1304413822-email-newsletter-builder",
     "name": "email-newsletter-builder",
-    "description": "name: email-newsletter-builder",
+    "description": "Generate professional HTML email newsletters compatible with Gmail and Outlook. Creates table-based layouts with inline CSS for reliable rendering. Use it when asked to \\\"build a newsletter,\\\" \\\"create an email template,\\\" or draft a marketing, internal, or digest email.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1345,7 +1345,7 @@
   {
     "id": "1304413822-email-to-calendar",
     "name": "email-to-calendar",
-    "description": "name: email-to-calendar",
+    "description": "Extract calendar events and deadlines from emails and create calendar entries. Two modes: monitor your inbox directly, or process emails you forward to a dedicated address. Trigger when a user asks to scan emails for events, mentions an event in an email, or wants to add something from an email to their calendar.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1362,7 +1362,7 @@
   {
     "id": "1304413822-equity-earnings-review",
     "name": "equity-earnings-review",
-    "description": "name: equity-earnings-review",
+    "description": "生成专业的卖方股票财报点评文档，覆盖上市公司季度或年度业绩回顾。输出内容包括EPS超预期/不及预期分析、业绩指引点评、盈利预测调整、估值更新、分部业务评述，以及实际业绩与市场一致预期的对比分析，并可整理财报电话会要点形成结构化报告。支持任意行业和公司。当用户请求撰写财报点评、业绩总结、财务模型差异分析，或提及EPS超预期、业绩指引、盈利预测调整、估值更新等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1379,7 +1379,7 @@
   {
     "id": "1304413822-equity-research-report-cn",
     "name": "equity-research-report-cn",
-    "description": "name: equity-research-report-cn",
+    "description": "创建机构级别的投资研报，采用卖方研究视觉风格、信息密集型版面与完整章节结构。适用于股票、固定收益、策略、行业、衍生品、ETF 或量化研究。对标高盛、摩根士丹利、摩根大通等投行研报风格，带封面页、编号图表、术语表与披露声明。支持 PDF、DOCX、PPTX 多种输出。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1396,7 +1396,7 @@
   {
     "id": "1304413822-equity-research-report",
     "name": "equity-research-report",
-    "description": "name: equity-research-report",
+    "description": "Create institutional-grade investment research reports with sell-side styling, dense information layout, and comprehensive section structure. Use for equity, fixed-income, strategy, sector, derivatives, ETF, or quantitative research. Mimics Goldman Sachs, Morgan Stanley, or JPMorgan style with cover pages, exhibit-numbered charts, glossary, and disclosures. Supports PDF, DOCX, and PPTX output.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1413,7 +1413,7 @@
   {
     "id": "1304413822-equity-research",
     "name": "equity-research",
-    "description": "name: equity-research",
+    "description": "Analyze companies and generate investment research for Chinese A-shares, HK stocks, and US stocks. Two output modes:(1) Tear Sheet — concise 3-5 page PDF. (2) Equity Report — in-depth ≥25 page PDF with financial model. Triggered by ANY company analysis request including:'analyze [company]', 'look into [stock]', 'what do you think of [company]', 'tell me about [stock]', 'research [company]', or explicit keywords:'tear sheet', 'one pager', 'deep dive', 'equity report', or any stock code (e.g., 600519.SH, 0700.HK, AAPL). When intent is ambiguous, ask the user whether they want a report or just a quick conversational answer.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1430,7 +1430,7 @@
   {
     "id": "1304413822-equity-researcher",
     "name": "equity-researcher",
-    "description": "name: equity-researcher",
+    "description": "机构级投研报告生成技能。覆盖中国A股、港股、美股上市公司。输出模式：1）投资速览：3-5页，含公司概览、核心财务指标、估值倍数、投资逻辑与风险因素；2）深度研报：≥25页，含行业分析、产业链图谱、三表模型、DCF估值、情景分析与敏感性测试。触发条件：1）直接请求：分析/看看/研究/调研/介绍一下 + 公司名或股票；2）投资询问：你怎么看/能不能买/值得投吗/帮我看看/扒一扒 + 公司或股票；3）关键词：研报、投资简报、投资速览、公司一页纸、深度研报、深度研究、深度分析、个股分析、一页纸、速览、公司速览、投研报告；4）股票代码：标准格式（如 600519.SH、0700.HK、AAPL、TSLA、BYD）。意图不明确时主动询问输出模式，禁止默认推断。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1447,7 +1447,7 @@
   {
     "id": "1304413822-event-etf-study",
     "name": "event-etf-study",
-    "description": "name: event-etf-study",
+    "description": "基于关键事件进行ETF研究。从概念或事件出发，识别相关股票，构建市值加权ETF指数，分析事件窗口期间的市值变化，并生成交互式HTML仪表盘。当用户询问概念股、概念ETF、事件驱动分析或事件研究时使用。触发条件：提及影响A股概念板块的热门话题、政策或事件；请求构建主题ETF或概念指数；分析特定事件前后的股票表现。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1464,7 +1464,7 @@
   {
     "id": "1304413822-fashion-sketch-cn",
     "name": "fashion-sketch-cn",
-    "description": "name: fashion-sketch-cn",
+    "description": "创建专业服装技术规格包（Tech Pack），包含系列概览、款式规格、工艺细节、尺寸表、面料库、物料清单（BOM）、质量标准与签核页。适用于服装、鞋履、配饰等需要结构化、专业技术文档格式的品类。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1481,7 +1481,7 @@
   {
     "id": "1304413822-fashion-sketch",
     "name": "fashion-sketch",
-    "description": "name: Fashion Sketch",
+    "description": "Create professional apparel technical specification packages (tech packs) with collection overviews, style specs, construction details, measurement charts, fabric libraries, bills of materials, quality standards, and sign-off pages. Use for garments, footwear, or accessories requiring a structured, professional technical document format.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1498,7 +1498,7 @@
   {
     "id": "1304413822-fast-browser-use",
     "name": "fast-browser-use",
-    "description": "name: fast-browser-use",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1515,7 +1515,7 @@
   {
     "id": "1304413822-financial-ratio-toolkit",
     "name": "financial-ratio-toolkit",
-    "description": "name: financial-ratio-toolkit",
+    "description": "Analyzes company fundamentals by computing 20+ financial ratios (profitability, solvency, liquidity, efficiency, and growth) and DuPont Analysis from user-provided financial statements. Triggered by requests for financial ratio calculation, DuPont/ROE analysis, or phrases like \\\"analyze these financials\\\" or \\\"calculate solvency ratios.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1532,7 +1532,7 @@
   {
     "id": "1304413822-financial-report-reader",
     "name": "financial-report-reader",
-    "description": "name: financial-report-reader",
+    "description": "财报三表（利润表、资产负债表、现金流量表）深度解读，自动进行同比/环比变动分析并执行多维度财务异常检测（如应收账款暴增、经营现金流与净利润背离、存货积压及毛利率突变等）。当用户需要解读财报、分析三表、做同比/环比比较、检测财务异常信号、评估现金流质量或计算关键财务比率时触发，关键词包括财报、三表、同比、环比、异常检测、应收账款、现金流背离、毛利率、financial statements、earnings report。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1549,7 +1549,7 @@
   {
     "id": "1304413822-financial-statement-analyzer",
     "name": "financial-statement-analyzer",
-    "description": "name: financial-statement-analyzer",
+    "description": "Analyzes income statement, balance sheet, and cash flow statement data to generate YoY/QoQ trend analysis and flag anomalies like AR surges or cash flow divergence. Trigger when users ask to analyze financials, compare YoY/QoQ, detect red flags, or assess earnings quality.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1566,7 +1566,7 @@
   {
     "id": "1304413822-flashcard-studio",
     "name": "flashcard-studio",
-    "description": "name: flashcard-studio",
+    "description": "从学习材料（文本、Markdown、笔记）中提取核心知识点，生成符合间隔重复记忆原理的正面问题+反面答案闪卡，输出可直接导入Anki的CSV文件。当用户提到闪卡、Anki、记忆卡片、知识点提取、复习卡片、间隔重复，或需要将学习内容转换成问答对进行复习时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1583,7 +1583,7 @@
   {
     "id": "1304413822-fund-risk-analyzer",
     "name": "fund-risk-analyzer",
-    "description": "name: fund-risk-analyzer",
+    "description": "ETF多维对比工具：基于用户提供的净值CSV数据，自动计算并对比多只ETF或基金的年化收益率、最大回撤、夏普比率，并生成相关性矩阵图表。当用户需要对比基金风险收益、计算年化收益/最大回撤/夏普比率、进行相关性分析，或提到关键词如ETF对比、净值分析、风险收益、波动率、Sharpe Ratio、max drawdown时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1600,7 +1600,7 @@
   {
     "id": "1304413822-fund-risk-compare",
     "name": "fund-risk-compare",
-    "description": "name: fund-risk-compare",
+    "description": "Compare multiple ETFs using NAV CSV data, generating key risk-return metrics like annualized return, max drawdown, Sharpe ratio, and a correlation matrix. Triggered when users ask to compare ETFs or funds, calculate performance metrics, analyze NAV data, or mention terms like Sharpe ratio, correlation analysis, or max drawdown.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1617,7 +1617,7 @@
   {
     "id": "1304413822-fundraising-bp-planner",
     "name": "fundraising-bp-planner",
-    "description": "name: fundraising-bp-planner",
+    "description": "生成融资BP大纲，完整覆盖从问题定义到融资需求的六大核心模块，并为每个模块提供具体的数据呈现建议与视觉化指引。当用户提及融资BP、商业计划书、pitch deck、融资大纲等关键词，或表达如“帮我写个BP”、“理一下融资思路”、“准备投资人材料”等需求时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1634,7 +1634,7 @@
   {
     "id": "1304413822-gantt-chart-builder",
     "name": "gantt-chart-builder",
-    "description": "name: gantt-chart-builder",
+    "description": "根据任务列表和依赖关系生成交互式HTML甘特图，支持关键路径分析（CPM），可视化项目时间线、依赖关系和可延迟的浮动时间。当用户提到甘特图、项目时间线、关键路径、任务排期、项目进度图、依赖关系可视化、工期计算或直接说“帮我排一下项目时间”、“生成一个项目进度图”、“分析一下哪些任务是关键路径”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1651,7 +1651,7 @@
   {
     "id": "1304413822-gantt-planner",
     "name": "gantt-planner",
-    "description": "name: gantt-planner",
+    "description": "Generate interactive HTML Gantt charts with Critical Path Method (CPM) analysis from task lists and dependencies, highlighting the critical path and calculating float times. Use when the user asks to create a Gantt chart, schedule project tasks, analyze the critical path, visualize dependencies, or mentions project timelines, milestones, or task scheduling.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1668,7 +1668,7 @@
   {
     "id": "1304413822-general-writing",
     "name": "general-writing",
-    "description": "name: general-writing",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1685,7 +1685,7 @@
   {
     "id": "1304413822-geo-magazine-slides-cn",
     "name": "geo-magazine-slides-cn",
-    "description": "name: geo-magazine-slides-cn",
+    "description": "创建震撼的地理杂志风格演示文稿（PPTX），具备编辑级版式、大幅主图、数据驱动图表与奢华美学。适用于地点合集、奢侈房产展示、旅行目的地演讲、地图主题策展、建筑作品集等，带杂志风格的网格概览与章节分隔页。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1702,7 +1702,7 @@
   {
     "id": "1304413822-geo-magazine-slides",
     "name": "geo-magazine-slides",
-    "description": "name: geo-magazine-slides",
+    "description": "Create stunning geographic magazine-style presentation decks (PPTX) with editorial-quality layouts, large hero imagery, data-driven charts, and luxury aesthetic. Use for location collections, luxury real estate showcases, travel destination decks, curated map-based presentations, or architecture portfolios with magazine-style grid overviews and section dividers.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1719,7 +1719,7 @@
   {
     "id": "1304413822-git-repo-audit",
     "name": "git-repo-audit",
-    "description": "name: git-repo-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1736,7 +1736,7 @@
   {
     "id": "1304413822-gitlab-cli-guide",
     "name": "gitlab-cli-guide",
-    "description": "name: gitlab-cli-guide",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1753,7 +1753,7 @@
   {
     "id": "1304413822-gitlab-cli-skills",
     "name": "gitlab-cli-skills",
-    "description": "name: gitlab-cli-skills",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1770,7 +1770,7 @@
   {
     "id": "1304413822-guizang-ppt-skill",
     "name": "guizang-ppt-skill",
-    "description": "name: guizang-ppt-skill",
+    "description": "生成横向翻页网页 PPT（单 HTML 文件），含 WebGL 背景、章节幕封、数据大字报、图片网格等模板。提供两种风格：① \"电子杂志 × 电子墨水\"（衬线 + 流体背景 + 暖色） ② \"瑞士国际主义\"（无衬线 + 网格点阵 + IKB/柠檬黄/柠檬绿/安全橙高亮）。当用户需要制作分享 / 演讲 / 发布会风格的网页 PPT，或提到\"杂志风 PPT\"、\"瑞士风 PPT\"、\"Swiss Style\"、\"horizontal swipe deck\"时使用。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1787,7 +1787,7 @@
   {
     "id": "1304413822-html-email-builder",
     "name": "html-email-builder",
-    "description": "name: html-email-builder",
+    "description": "生成兼容 Gmail/Outlook 等主流邮件客户端 HTML Newsletter，使用 table 布局和 inline CSS 确保渲染一致，支持单栏、双栏、Hero Banner、内容摘要等多种版式。当用户需要制作公司周报、产品公告、营销邮件、活动邀请函或内容摘要邮件，或提及 Newsletter、HTML 邮件、邮件模板、兼容 Outlook 等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1804,7 +1804,7 @@
   {
     "id": "1304413822-html-mail-builder",
     "name": "html-mail-builder",
-    "description": "name: html-mail-builder",
+    "description": "生成兼容 Gmail/Outlook/Apple Mail 的 HTML 邮件模板，采用 table 布局和 inline CSS 确保一致渲染，支持响应式设计。适用于欢迎邮件、促销邮件、密码重置、通知邮件和订单确认邮件等场景。当用户需要创建或设计营销邮件（EDM）、事务性邮件、Newsletter，或提及邮件模板、HTML 邮件、兼容性设计等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1821,7 +1821,7 @@
   {
     "id": "1304413822-html-mailer-builder",
     "name": "html-mailer-builder",
-    "description": "name: html-mailer-builder",
+    "description": "Generate professional HTML email templates compatible with Gmail, Outlook, and Apple Mail, using table layouts and inline CSS for responsive design. Triggered by requests for welcome emails, promotional campaigns, password resets, notifications, order confirmations, or any mention of creating EDM, newsletters, or transactional email templates.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1838,7 +1838,7 @@
   {
     "id": "1304413822-http-load-profiler",
     "name": "http-load-profiler",
-    "description": "name: http-load-profiler",
+    "description": "Run stepped HTTP load tests with ab/wrk, ramping concurrency levels to collect p50/p90/p99 latency, detect performance inflection points, and recommend optimal concurrency. Triggered by requests like 'load test this URL', 'benchmark my API', 'find the max concurrency', or mentions of p99 latency, throughput saturation, or capacity planning.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1855,7 +1855,7 @@
   {
     "id": "1304413822-http-load-tester",
     "name": "http-load-tester",
-    "description": "name: http-load-tester",
+    "description": "HTTP 阶梯式并发压测工具，自动执行多级并发压力测试，采集 p50/p90/p99 延迟百分位数，分析性能拐点（如延迟激增、吞吐饱和或错误率飙升），并输出结构化报告与最优并发建议。使用纯 Python 标准库，零外部依赖。当用户提及 HTTP 压测、基准测试、ab、wrk、并发测试、阶梯压测、延迟百分位、p99、拐点分析、性能测试、QPS、RPS 或容量规划等关键词或场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1872,7 +1872,7 @@
   {
     "id": "1304413822-humanizer-zh-by-guizang",
     "name": "humanizer-zh-by-guizang",
-    "description": "name: humanizer-zh-by-guizang",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1889,7 +1889,7 @@
   {
     "id": "1304413822-humanizer-zh",
     "name": "humanizer-zh",
-    "description": "name: humanizer-zh",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1906,7 +1906,7 @@
   {
     "id": "1304413822-humanizer",
     "name": "humanizer",
-    "description": "name: humanizer",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1923,7 +1923,7 @@
   {
     "id": "1304413822-idea-to-prd",
     "name": "idea-to-prd",
-    "description": "name: idea-to-prd",
+    "description": "一句话需求生成完整产品需求文档（PRD），包含用户故事、功能清单、MoSCoW优先级排序和验收标准。当用户提及编写PRD、产品需求文档、需求分析，或使用如“帮我把这个想法写成PRD”、“这个需求帮我细化一下”、“帮我拆解功能点”、“写用户故事”、“排优先级”、“定验收标准”等具体请求时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1940,7 +1940,7 @@
   {
     "id": "1304413822-imap-smtp-email",
     "name": "imap-smtp-email",
-    "description": "name: imap-smtp-email",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1957,7 +1957,7 @@
   {
     "id": "1304413822-incident-retrospective",
     "name": "incident-retrospective",
-    "description": "name: incident-retrospective",
+    "description": "线上事故复盘与结构化 Blameless Postmortem 撰写工具，遵循 SRE 最佳实践。帮助用户撰写专业的事故复盘报告，通过六步 SOP 引导完成从时间线梳理、5 Whys 根因分析到制定 SMART 改进措施的全过程，输出格式化的复盘文档。当用户需要撰写事故复盘、进行根因分析（RCA）、创建 blameless postmortem、分析线上故障、制定改进措施（action items）或总结事故教训时触发，常见于提到 postmortem、事故复盘、故障分析、RCA、5 Whys、incident review、故障报告等关键词的场景。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1974,7 +1974,7 @@
   {
     "id": "1304413822-incident-review-guide",
     "name": "incident-review-guide",
-    "description": "name: incident-review-guide",
+    "description": "Blameless postmortem and incident review writing tool based on SRE best practices. Produces structured incident reports with timelines, root cause analysis (5 Whys), action items, and lessons learned. Trigger when users need to write incident reviews, perform RCAs, analyze production outages, or use keywords like postmortem, incident report, root cause analysis, or 5 Whys.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -1991,7 +1991,7 @@
   {
     "id": "1304413822-interactive-research-report-en",
     "name": "interactive-research-report-en",
-    "description": "name: interactive-research-report",
+    "description": "Turn any deep report/research document into a McKinsey/GS-grade interactive research website — theme-native visual grammar, editorial typesetting, four-state animated cover, signature chart library, every number drillable, persistent right-rail dashboard. Use when the user asks for an \"interactive research report site / interactive report / turn a report into a website / data-visualization report\". Zero-build vanilla JS; delivers a multi-file site plus a single-file version that opens over file://.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2008,7 +2008,7 @@
   {
     "id": "1304413822-interface-design-lab",
     "name": "interface-design-lab",
-    "description": "name: interface-design-lab",
+    "description": "为模块生成多种截然不同的接口设计方案，通过并行探索产出多个接口签名、使用示例和封装说明，并详细对比其简洁性、通用性、深度与易用性。当用户需要设计API、探索接口方案、对比模块形态，或明确提及“设计两次”原则、并行设计、接口形态比较时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2025,7 +2025,7 @@
   {
     "id": "1304413822-interview-simulator",
     "name": "interview-simulator",
-    "description": "name: interview-simulator",
+    "description": "模拟真实面试官进行追问训练，覆盖行为面试、技术面试和案例面试三大场景，每次训练包含3-5轮循序渐进的追问，并基于STAR框架对用户回答进行结构化诊断与优化，输出综合评分和改进建议。当用户希望练习面试、提及行为面试/技术面试/案例面试等关键词、或直接给出面试问题或回答内容时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2042,7 +2042,7 @@
   {
     "id": "1304413822-investment-memo",
     "name": "investment-memo",
-    "description": "name: investment-memo",
+    "description": "创建结构清晰、文字为主的投资分析备忘录，输出为 DOCX 或 PDF 文件。支持两种经典格式：风投式交易备忘录（问题/方案/市场结构）和主题/宏观备忘录（叙事性文章风格），适用于撰写投资论点、交易备忘录、合伙人信函或投委会材料，并进行深入的私募、风投或公开市场分析。当用户提及“投资备忘录”、“交易备忘录”、“投委会材料”、“写一下对[公司/主题]的分析”或“起草一份投资论点”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2059,7 +2059,7 @@
   {
     "id": "1304413822-investor-letter-writer",
     "name": "investor-letter-writer",
-    "description": "name: investor-letter-writer",
+    "description": "Draft classic investment memos as DOCX or PDF files, in the style of top VC deal memos or investor letters. Triggered when users ask to write an investment memo, deal memo, or IC memo, or to analyze a company, startup, or theme and document the thesis.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2076,7 +2076,7 @@
   {
     "id": "1304413822-investor-pitch-planner",
     "name": "investor-pitch-planner",
-    "description": "name: investor-pitch-planner",
+    "description": "Generate a structured fundraising pitch deck outline covering Problem, Solution, Market, Business Model, Team, and The Ask, with data visualization suggestions. Trigger when users mention pitch decks, fundraising, investor presentations, or ask for help writing a deck or preparing to raise funds.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2093,7 +2093,7 @@
   {
     "id": "1304413822-iso-27001-evidence-collection",
     "name": "iso-27001-evidence-collection",
-    "description": "name: iso-27001-evidence-collection",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2110,7 +2110,7 @@
   {
     "id": "1304413822-iteration-planner",
     "name": "iteration-planner",
-    "description": "name: iteration-planner",
+    "description": "敏捷 Sprint 规划助手，基于团队产能和历史 Velocity 完成 Sprint 范围选定、任务拆分估点、依赖分析和负载均衡分配，输出可执行的 Sprint 计划。当用户需要进行 Sprint Planning、迭代规划、分配 Story 或 Task、检查负载均衡、分析依赖关系或计算团队产能时触发。不适用于 Sprint 回顾、站会、项目周报或通用任务管理场景。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2127,7 +2127,7 @@
   {
     "id": "1304413822-journalistic-portrait-cn",
     "name": "journalistic-portrait-cn",
-    "description": "name: journalistic-portrait-cn",
+    "description": "创建复刻《南方人物周刊》视觉设计的中文杂志风格 HTML 网页。适用于特稿版面、带红色边框的封面页、配肖像照片的目录页，以及带编辑章节标题的双栏内页，复刻中文周刊的排版与配色。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2144,7 +2144,7 @@
   {
     "id": "1304413822-journalistic-portrait",
     "name": "journalistic-portrait",
-    "description": "name: journalistic-portrait",
+    "description": "Create magazine-style HTML pages replicating the visual design of Southern People Weekly. Use for feature article layouts, cover pages with red border frames, table-of-contents pages with portrait photography, and dual-column inner pages with editorial section headers, mimicking the typography and color scheme of Chinese weekly magazines.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2161,7 +2161,7 @@
   {
     "id": "1304413822-k8s-cluster-ops",
     "name": "k8s-cluster-ops",
-    "description": "name: k8s-cluster-ops",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2178,7 +2178,7 @@
   {
     "id": "1304413822-keynote-composer",
     "name": "keynote-composer",
-    "description": "name: keynote-composer",
+    "description": "Generates professional speech drafts for product launches, galas, TED-style talks, and more using the Rhetorical Triangle framework, with auto-annotated pause/tone/pace cues and delivery time estimates. Trigger when users mention writing a speech, keynote, opening remarks, or phrases like \\\"help me write a speech\\\" or \\\"give a talk at the gala\\\".",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2195,7 +2195,7 @@
   {
     "id": "1304413822-kimi-find-skills",
     "name": "kimi-find-skills",
-    "description": "name: kimi-find-skills",
+    "description": "Search and discover skills for the agent. Use when the user expresses intent to find a skill, search for a skill, or needs a skill to solve a specific problem. Triggers on phrases like \"find skill\", \"search skill\", \"look for skill\", or when the user describes a problem and asks for a skill recommendation. Also triggers when the user asks about available skills or skill discovery.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2212,7 +2212,7 @@
   {
     "id": "1304413822-kimi-help-center",
     "name": "kimi-help-center",
-    "description": "name: kimi-help-center",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2229,7 +2229,7 @@
   {
     "id": "1304413822-kimi-skills-finder",
     "name": "kimi-skills-finder",
-    "description": "name: kimi-skills-finder",
+    "description": "帮助用户搜索和发现Skills。当用户有意寻找、搜索技能，或需要技能解决特定问题时使用。触发词包括“查找技能”、“搜索技能”、“寻找技能”，或者用户描述问题并请求技能推荐时。也会在用户询问可用技能或技能发现时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2246,7 +2246,7 @@
   {
     "id": "1304413822-kimi-slides",
     "name": "kimi-slides",
-    "description": "name: kimi-slides",
+    "description": "Create and edit presentations in PPTX format. This skill defines a .pptd intermediate format to simplify OOXML operations. Any task involving the generation or editing of PPTX files must use this skill and no other method. This skill can also be used to read uploaded PPTX files and convert PPTX documents into images. When the user requests an infographic or poster without specifying an image or HTML format, this skill may likewise be used to create it as a PPTX file.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2263,7 +2263,7 @@
   {
     "id": "1304413822-kimi-widget",
     "name": "kimi-widget",
-    "description": "name: kimi-widget",
+    "description": "Kimi widget design system. Read this BEFORE rendering any inline widget. Defines when to use a widget and the runtime contract; the full visual style lives in references/design-system.md. Your widget runs in a sandboxed iframe with the Kimi design system pre-loaded — reference the provided CSS variables, never hardcode colors or fonts.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2280,7 +2280,7 @@
   {
     "id": "1304413822-kubectl",
     "name": "kubectl",
-    "description": "name: kubectl",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2297,7 +2297,7 @@
   {
     "id": "1304413822-landing-page-scaffold",
     "name": "landing-page-scaffold",
-    "description": "name: landing-page-scaffold",
+    "description": "Generate a self-contained landing page HTML prototype with five standard sections (Hero → Social Proof → Features → Pricing → CTA), outputting a single inlined HTML file ready to preview in any browser. Triggered when the user asks to build, generate, or scaffold a landing page, wireframe, or marketing page prototype, or mentions specific sections like hero, pricing, or CTA.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2314,7 +2314,7 @@
   {
     "id": "1304413822-legal-contract-gen",
     "name": "legal-contract-gen",
-    "description": "name: legal-contract-gen",
+    "description": "通过交互式问答生成常用法律文书初稿，支持NDA（保密协议）、服务协议、隐私政策、合作框架协议等类型。当用户提到NDA、保密协议、服务协议、隐私政策、合同模板、法律文书、合作协议，或相应的英文术语（如terms of service、privacy policy、service agreement、non-disclosure agreement、contract template、legal document）时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2331,7 +2331,7 @@
   {
     "id": "1304413822-legal-risk-analyzer",
     "name": "legal-risk-analyzer",
-    "description": "name: legal-risk-analyzer",
+    "description": "法律风险评估助手，基于“严重性 × 发生概率”的框架评估法律风险，提供风险评分、等级（绿/黄/橙/红）及具体行动建议（从接受监控到上报法务负责人或聘请外部律师）。适用于用户询问合同风险、交易风险、问题分级、或是否需要上报高级法务/外部律师等场景，当用户提及风险评估、风险等级、法律风险分析或类似关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2348,7 +2348,7 @@
   {
     "id": "1304413822-legal-risk-assessment",
     "name": "legal-risk-assessment",
-    "description": "name: legal-risk-assessment",
+    "description": "Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating contract risk, assessing deal exposure, classifying issues by severity, or determining whether a matter needs senior counsel or outside legal review.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2365,7 +2365,7 @@
   {
     "id": "1304413822-locale-guard",
     "name": "locale-guard",
-    "description": "name: locale-guard",
+    "description": "在前端代码库（React/TypeScript、Vue等）中搭建、审计和规范国际化/本地化流程，包括配置i18n框架、将硬编码字符串替换为翻译键、确保en-US/zh-CN等语言文件覆盖完整、映射本地化错误消息，并校验翻译键一致性、复数规则和格式化。当用户需要实施或审查多语言支持，提及i18n、本地化、翻译键、多语言文件，或询问如何替换硬编码字符串、配置react-i18next/next-intl、处理复数规则、进行语言审计时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2382,7 +2382,7 @@
   {
     "id": "1304413822-localization-toolkit",
     "name": "localization-toolkit",
-    "description": "name: localization-toolkit",
+    "description": "This skill should be used when setting up, auditing, or enforcing internationalization/localization in UI codebases (React/TS, i18next or similar, JSON locales), including installing/configuring the i18n framework, replacing hard-coded strings, ensuring en-US/zh-CN coverage, mapping error codes to localized messages, and validating key parity, pluralization, and formatting.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2399,7 +2399,7 @@
   {
     "id": "1304413822-log-diagnostic",
     "name": "log-diagnostic",
-    "description": "name: log-diagnostic",
+    "description": "分析日志文件的错误模式，支持JSON、syslog、Nginx等常见格式，自动检测并输出错误聚类、频率统计和时间分布报告，用于排查问题、定位高发时段。当用户上传.log文件并要求排查错误、分析错误分布、定位高发时段，或提及错误统计、日志分析等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2416,7 +2416,7 @@
   {
     "id": "1304413822-log-error-digest",
     "name": "log-error-digest",
-    "description": "name: log-error-digest",
+    "description": "Analyze log files to troubleshoot errors, identify peak error periods, and produce error clustering, frequency statistics, and time distribution reports. Supports JSON, syslog, and Nginx formats with automatic detection. Use when a user uploads a .log file and asks to analyze errors, find patterns, debug issues, or get distribution stats.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2433,7 +2433,7 @@
   {
     "id": "1304413822-longread",
     "name": "longread",
-    "description": "name: longread",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2450,7 +2450,7 @@
   {
     "id": "1304413822-lp-proto-gen",
     "name": "lp-proto-gen",
-    "description": "name: lp-proto-gen",
+    "description": "一键生成结构完整的落地页HTML原型，包含Hero主标题、Social Proof合作品牌、Features产品特性、Pricing定价方案和CTA行动召唤五大核心板块，输出为自包含HTML文件（CSS内联）可直接在浏览器中预览。当用户请求生成落地页、营销页、产品主页的HTML原型、线框图或快速demo，或提及“Landing Page”、“营销页”、“产品主页”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2467,7 +2467,7 @@
   {
     "id": "1304413822-market-insight-report",
     "name": "market-insight-report",
-    "description": "name: market-insight-report",
+    "description": "生成具有顶级咨询公司视觉风格的数据驱动市场洞察报告，内容涵盖高管摘要、趋势分析和战略建议，输出为PDF、DOCX或PPTX格式。当用户需要创建、撰写或制作市场研究报告、行业分析报告、消费者行为报告、竞争格局分析、市场趋势报告、战略洞察报告、行业白皮书或购物者报告时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2484,7 +2484,7 @@
   {
     "id": "1304413822-market-research-brief",
     "name": "market-research-brief",
-    "description": "name: market-research-brief",
+    "description": "Generate professional consulting-style market insight reports with data-driven analysis, executive summaries, and strategic recommendations. Triggers when users request market or industry analysis, competitive landscape reports, consumer behavior studies, or strategic documents in a top-tier consulting firm visual style.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2501,7 +2501,7 @@
   {
     "id": "1304413822-marketing-writer",
     "name": "marketing-writer",
-    "description": "name: marketing-writer",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2518,7 +2518,7 @@
   {
     "id": "1304413822-meeting-recap",
     "name": "meeting-recap",
-    "description": "name: meeting-recap",
+    "description": "将会议录音文字稿、笔记或聊天记录等原始材料整理为结构化会议纪要，自动提取议题、讨论要点、结论以及包含负责人与截止日期的行动项。当用户提供会议素材并提及会议记录、纪要、meeting minutes、会议总结、行动项、整理会议或会后跟踪等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2535,7 +2535,7 @@
   {
     "id": "1304413822-mock-interview-drill",
     "name": "mock-interview-drill",
-    "description": "name: mock-interview-drill",
+    "description": "Conduct realistic mock interviews with follow-up question drills across Behavioral, Technical, and Case scenarios, providing structured STAR framework diagnostics and polished sample answers to improve performance. Triggers when users mention practicing for interviews, preparing for behavioral/technical/case questions, or wanting to simulate follow-up questions and get feedback.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2552,7 +2552,7 @@
   {
     "id": "1304413822-nuwa-by-huashu",
     "name": "nuwa-by-huashu",
-    "description": "name: nuwa-by-huashu",
+    "description": "女娲造人。输入人名/主题/甚至是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。触发词：造skill、蒸馏XX、女娲造人、XX的思维方式、做个XX视角、更新XX的skill。模糊需求触发：“我想提升决策质量”、“有没有一种思维方式能帮我...”、“我需要一个思维顾问”。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2569,7 +2569,7 @@
   {
     "id": "1304413822-obsidian-markdown",
     "name": "obsidian-markdown",
-    "description": "name: obsidian-markdown",
+    "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2586,7 +2586,7 @@
   {
     "id": "1304413822-okr-planner",
     "name": "okr-planner",
-    "description": "name: okr-planner",
+    "description": "OKR 制定/拆解/复盘教练。当用户提到以下场景时触发：OKR、目标管理、关键结果、OKR制定、OKR拆解、OKR复盘、OKR检查、OKR对齐、季度目标、objectives and key results、目标拆解、KR制定、OKR评分、OKR改进。即使用户只是说'帮我写个OKR''这个OKR写得好不好''帮我复盘一下这个季度的OKR''目标怎么拆解'，也应触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2603,7 +2603,7 @@
   {
     "id": "1304413822-okr-strategist",
     "name": "okr-strategist",
-    "description": "name: okr-strategist",
+    "description": "OKR drafting, breakdown, and retrospective coach that helps users craft high-quality objectives and key results, decompose goals into actionable layers, and conduct periodic reviews. Use when the user mentions OKR, goal management, key results, drafting, breakdown, retrospective, review, alignment, quarterly goals, or asks for help writing, reviewing, or breaking down an OKR.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2620,7 +2620,7 @@
   {
     "id": "1304413822-outlier-scan",
     "name": "outlier-scan",
-    "description": "name: outlier-scan",
+    "description": "CSV数据异常检测工具，使用Z-score、IQR（四分位距）、移动平均偏离三种方法进行扫描，并自动将检测到的异常点分类为「可解释」或「需关注」，输出详细的JSON报告。当用户需要异常检测、离群值排查或数据质量巡检，提及outlier detection、Z-score、IQR、移动平均偏离等关键词或直接上传CSV文件时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2637,7 +2637,7 @@
   {
     "id": "1304413822-paper-review-coach",
     "name": "paper-review-coach",
-    "description": "name: paper-review-coach",
+    "description": "模拟学术同行评审，从原创性、方法论、结果、写作四个维度系统分析论文，给出明确的 Major/Minor Revision 建议和可操作的修改意见。当用户提出审稿请求，例如“帮我审一下论文”、“模拟审稿”、“给我的 paper 做 peer review”、“论文投稿前想找人看看”或提及自查、诊断、评审练习等场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2654,7 +2654,7 @@
   {
     "id": "1304413822-paper-writing",
     "name": "paper-writing",
-    "description": "name: paper-writing",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2671,7 +2671,7 @@
   {
     "id": "1304413822-pdf",
     "name": "pdf",
-    "description": "name: pdf",
+    "description": "Professional PDF solution. Create PDFs using HTML+Paged.js (academic papers, reports, documents). Process existing PDFs using Python (read, extract, merge, split, fill forms). Supports KaTeX math formulas, Mermaid diagrams, three-line tables, citations, and other academic elements. Also use this skill when user explicitly requests LaTeX (.tex) or native LaTeX compilation.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2688,7 +2688,7 @@
   {
     "id": "1304413822-photo-magazine-cn",
     "name": "photo-magazine-cn",
-    "description": "name: photo-magazine-cn",
+    "description": "创建具备杂志级编辑设计品质的高端横版文档。产出视觉冲击力强的报告，主打粗体大字排版、满版出血摄影、数据可视化卡片与叙事化版面布局。适用于需要编辑美学、多栏布局、大字号数据看板、分章节导航的企业、调研或创意类报告，把叙事与数据融合在一起。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2705,7 +2705,7 @@
   {
     "id": "1304413822-photo-magazine",
     "name": "photo-magazine",
-    "description": "name: photo-magazine",
+    "description": "Create premium landscape documents with magazine-quality editorial design. Produces visually rich reports featuring bold typography, full-bleed photography, data visualization cards, and narrative layouts. Use for corporate, research, or creative reports needing editorial aesthetics, multi-column layouts, big-number dashboards, and section-based navigation that blend narrative storytelling with data.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2722,7 +2722,7 @@
   {
     "id": "1304413822-pipeline-blueprint",
     "name": "pipeline-blueprint",
-    "description": "name: pipeline-blueprint",
+    "description": "Provide CI/CD best practices and pipeline templates for GitHub Actions and GitLab CI, recommending configurations based on project type (frontend, backend, fullstack, library, monorepo, mobile). Trigger when users ask about setting up CI/CD, automating builds, improving pipelines, or mention keywords like GitHub Actions, GitLab CI, pipeline templates, or deployment automation.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2739,7 +2739,7 @@
   {
     "id": "1304413822-pitch-deck-creator",
     "name": "pitch-deck-creator",
-    "description": "name: pitch-deck-creator",
+    "description": "Creates professional pitch decks and business plans in the style of a Chinese startup funding proposal (融资计划书 / BP). Triggered by requests to create investor decks, financing proposals, company overviews with market analysis, or any fundraising presentation. Supports Chinese and English content, outputs PPTX by default, and follows a polished 18-slide template with clean white backgrounds and navy blue accents.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2756,7 +2756,7 @@
   {
     "id": "1304413822-playwright-scraper-skill",
     "name": "playwright-scraper-skill",
-    "description": "name: playwright-scraper-skill",
+    "description": "Scrape dynamic and anti-bot protected websites using Playwright, returning page content, titles, and screenshots. Triggers when users ask to fetch, scrape, or extract data from a URL, especially for sites with JavaScript rendering, Cloudflare, or known blocking (like Discuss.com.hk).",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2773,7 +2773,7 @@
   {
     "id": "1304413822-podcast-blueprint",
     "name": "podcast-blueprint",
-    "description": "name: podcast-blueprint",
+    "description": "为播客节目生成结构化的完整脚本，包含开场白、分段话题、过渡语、预设问题和收尾CTA，所有段落均带时间戳。当用户说“帮我写一期播客”、“策划一下节目脚本”、“准备播客的问题和话题”，或提及播客脚本、podcast script、播客文案、播客大纲、播客开场白、节目脚本、播客策划、podcast outline等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2790,7 +2790,7 @@
   {
     "id": "1304413822-podcast-episode-writer",
     "name": "podcast-episode-writer",
-    "description": "name: podcast-episode-writer",
+    "description": "Creates complete, structured podcast scripts with timestamps for intros, segmented topics, transitions, prepared questions, and closing CTAs. Triggered by requests like 'help me write a podcast episode', 'plan my script', or keywords such as podcast script, outline, intro, CTA, or episode planning.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2807,7 +2807,7 @@
   {
     "id": "1304413822-pricing-advisor",
     "name": "pricing-advisor",
-    "description": "name: pricing-advisor",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2824,7 +2824,7 @@
   {
     "id": "1304413822-pricing-strategy",
     "name": "pricing-strategy",
-    "description": "name: \"pricing-strategy\"",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2841,7 +2841,7 @@
   {
     "id": "1304413822-primary-market-research",
     "name": "primary-market-research",
-    "description": "name: primary-market-research",
+    "description": "生成专业的一级市场/风险投资（PE/VC）行业研究报告，覆盖TMT、消费、医疗健康、工业等常见赛道，输出深度讨论型（15-25页）或传统行业型（30-60页）的PDF、DOCX或PPTX文档。当用户要求创建行业研究报告、赛道深度研究、市场分析报告、投资备忘录、Best Ideas摘要，或请求分析特定行业、市场趋势、竞争格局及技术图谱时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2858,7 +2858,7 @@
   {
     "id": "1304413822-pro-email-composer",
     "name": "pro-email-composer",
-    "description": "name: pro-email-composer",
+    "description": "商务邮件写作助手，为催办、跟进、拒绝、感谢、道歉、通知、请求、介绍、投诉等常见场景生成得体邮件，并根据收件人身份（如上级、平级、下属、客户、供应商或陌生人）自动校准语气与措辞，支持中英文双语输出。当用户需要撰写邮件、寻找邮件模板，或提及任何具体邮件场景如催办邮件、跟进邮件、拒绝信、感谢信、道歉函、通知、请求函、介绍信、投诉函，以及对应的英文关键词如 business email, follow-up email, reminder email, thank-you email, apology email, complaint email 等时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2875,7 +2875,7 @@
   {
     "id": "1304413822-process-doc",
     "name": "process-doc",
-    "description": "name: process-doc",
+    "description": "Document a business process — flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, building a RACI to clarify who owns what, writing an SOP for a handoff or audit, or capturing the exceptions and edge cases of how work actually gets done.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2892,7 +2892,7 @@
   {
     "id": "1304413822-product-spec-writer",
     "name": "product-spec-writer",
-    "description": "name: product-spec-writer",
+    "description": "Transform one-line product ideas into complete PRD documents with user stories, feature lists, MoSCoW prioritization, and acceptance criteria. Trigger when users ask to 'write a PRD', 'turn this idea into a spec', 'flesh out requirements', or mention product requirements, user stories, feature breakdowns, or acceptance criteria.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2909,7 +2909,7 @@
   {
     "id": "1304413822-professional-email-composer",
     "name": "professional-email-composer",
-    "description": "name: professional-email-composer",
+    "description": "Write professional business emails for reminders, follow-ups, declines, thank-yous, apologies, and more, with tone automatically adjusted for the recipient's role and bilingual Chinese-English support. Trigger when users ask to draft an email, need a template, or mention specific email types like a reminder, follow-up, rejection, or complaint.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2926,7 +2926,7 @@
   {
     "id": "1304413822-programming-tutor",
     "name": "programming-tutor",
-    "description": "name: programming-tutor",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2943,7 +2943,7 @@
   {
     "id": "1304413822-project-sizing-guide",
     "name": "project-sizing-guide",
-    "description": "name: project-sizing-guide",
+    "description": "Software project effort estimation assistant. Outputs three-point estimates (optimistic/most-likely/pessimistic values with confidence intervals), T-shirt sizes, or Function Point Analysis (FPA) counts. Triggered when users ask 'how long will this feature take,' need to assess project workload, perform PERT estimation, T-shirt sizing, FPA, sprint planning, or quote-based effort breakdowns.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2960,7 +2960,7 @@
   {
     "id": "1304413822-py-perf-analyzer",
     "name": "py-perf-analyzer",
-    "description": "name: py-perf-analyzer",
+    "description": "定位 Python 脚本的性能瓶颈，集成 cProfile、tracemalloc 和 line_profiler，一键执行 CPU 热点函数、内存分配或逐行耗时分析，并可输出 JSON 报告。当用户提到优化脚本、分析性能、定位 CPU 或内存热点、进行逐行分析，或询问代码为什么慢、如何加速、内存泄漏等问题时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2977,7 +2977,7 @@
   {
     "id": "1304413822-quick-event-etf-study",
     "name": "quick-event-etf-study",
-    "description": "name: quick-event-etf-study",
+    "description": "Event-driven concept ETF research: start from a concept or event, identify related stocks, build a market-cap-weighted ETF index, analyze market-cap changes around the event window, and produce an interactive HTML dashboard. Use when the user asks about concept stocks, concept ETFs, event-driven analysis, or event studies. Triggers on: mentions of hot topics, policies, or events impacting China A-share concept sectors; requests to build thematic ETFs or concept indices; analysis of stock performance before and after specific events.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -2994,7 +2994,7 @@
   {
     "id": "1304413822-quick-strategy-backtest",
     "name": "quick-strategy-backtest",
-    "description": "name: quick-strategy-backtest",
+    "description": "Convert trading strategy descriptions (including event-driven studies, stock selection, and portfolio) into runnable backtest code, and output backtest results, visual dashboards, and analytical writeups. Trigger this skill when the user describes buy/sell conditions, post-event return questions, or stock-universe screening backtests.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3011,7 +3011,7 @@
   {
     "id": "1304413822-r2-upload",
     "name": "r2-upload",
-    "description": "name: r2-upload",
+    "description": "Upload files to Cloudflare R2, AWS S3, or any S3-compatible storage (like MinIO) and generate secure, time-limited presigned download links with configurable expiration, typically set to 5 minutes. Use when the user needs to upload a file to cloud storage and get a shareable link, or mentions R2, S3, presigned URLs, temporary links, or file uploads with expiration.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3028,7 +3028,7 @@
   {
     "id": "1304413822-ref-style-converter",
     "name": "ref-style-converter",
-    "description": "name: ref-style-converter",
+    "description": "参考文献格式转换工具，可在APA、MLA、IEEE、Harvard四种主流学术格式间相互转换，支持批量处理和格式错误检查。当用户需要转换参考文献格式、检查引用是否正确，或提到citation、bibliography、APA/MLA/IEEE/Harvard格式、批量格式化引用等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3045,7 +3045,7 @@
   {
     "id": "1304413822-regression-insight",
     "name": "regression-insight",
-    "description": "name: regression-insight",
+    "description": "对 CSV/Excel 数据执行线性回归（OLS）或逻辑回归（Logistic），一键输出完整统计结果（包含回归系数、R²、p值、VIF等）和中文通俗解读。当用户提及回归分析、拟合模型、查看系数显著性、R方、p值、共线性（VIF），或使用关键词如 回归、regression、OLS、logit、拟合、显著性 时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3062,7 +3062,7 @@
   {
     "id": "1304413822-regression-modeler",
     "name": "regression-modeler",
-    "description": "name: regression-modeler",
+    "description": "Run regression analysis (OLS or logistic) on uploaded CSV/Excel data, generating coefficients, R², p-values, VIF, and plain-language interpretation. Triggered by requests for regression modeling, fitting data, testing significance, checking multicollinearity, or keywords like OLS, logit, coefficient, p-value, or R-squared.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3079,7 +3079,7 @@
   {
     "id": "1304413822-regulatory-audit-generator",
     "name": "regulatory-audit-generator",
-    "description": "name: regulatory-audit-generator",
+    "description": "Builds compliance checklists for business scenarios involving GDPR, PIPL, or advertising/data laws. Outputs a structured checklist with check items, legal basis, risk levels, and actionable recommendations. Triggered by requests like \\\"run a compliance check,\\\" \\\"GDPR/PIPL compliance,\\\" \\\"pre-launch review,\\\" \\\"privacy impact assessment (PIA/DPIA),\\\" or asking if a feature is compliant.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3096,7 +3096,7 @@
   {
     "id": "1304413822-repo-audit",
     "name": "repo-audit",
-    "description": "name: repo-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3113,7 +3113,7 @@
   {
     "id": "1304413822-report-writing",
     "name": "report-writing",
-    "description": "name: report-writing",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3130,7 +3130,7 @@
   {
     "id": "1304413822-research-advisor",
     "name": "research-advisor",
-    "description": "name: research-advisor",
+    "description": "协助科研人员进行选题构思、项目规划、问题排查与科研决策，输出具体的研究方案、风险评估矩阵或决策树等文档。当用户提出新研究想法、分享当前项目遇到的卡点、咨询战略性问题，或使用“选题”、“开题”、“项目构思”、“研究方向”、“研究路径”、“风险评估”、“问题排查”、“卡住了”、“下一步怎么走”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3147,7 +3147,7 @@
   {
     "id": "1304413822-research-paper-refiner",
     "name": "research-paper-refiner",
-    "description": "name: research-paper-refiner",
+    "description": "学术论文英文润色助手，按学术写作标准逐段审查语法、用词、语态与逻辑衔接，输出修改建议与润色后的文本。当用户请求论文润色、语法检查、或提交英文论文片段寻求改进，例如说“帮我润色这段英文”、“这段论文语法有没有问题”、“改成学术英语”，或提及paper polishing、academic writing、manuscript editing、SCI润色等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3164,7 +3164,7 @@
   {
     "id": "1304413822-research-writer",
     "name": "research-writer",
-    "description": "name: research-writer",
+    "description": "提供高质量的研究写作支持：从资料调研、补充引用，到优化开头、完善结构大纲，并实时提供逐节反馈与打磨建议。当用户提出写作协助请求，如“帮忙调研资料”、“优化开头”、“梳理大纲”，或需要逐节审阅、补充引用、润色文章时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3181,7 +3181,7 @@
   {
     "id": "1304413822-resume-craft",
     "name": "resume-craft",
-    "description": "name: resume-craft",
+    "description": "优化简历，基于目标岗位JD进行关键词匹配分析，用STAR法则量化改写经历描述，并进行ATS友好度检查，最终输出一份针对性强、通过率高的优化简历。当用户请求优化、修改、润色简历，提到JD匹配、关键词、STAR法则、ATS，或询问“帮我改一下简历”、“这份简历能不能优化”、“简历怎么过ATS”等具体问题时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3198,7 +3198,7 @@
   {
     "id": "1304413822-retention-manager",
     "name": "retention-manager",
-    "description": "name: retention-manager",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3215,7 +3215,7 @@
   {
     "id": "1304413822-retro-tech-illustration-cn",
     "name": "retro-tech-illustration-cn",
-    "description": "name: retro-tech-illustration-cn",
+    "description": "创建复古科技艺术风格的视觉内容，包括图像、插画与设计文档。覆盖 Synthwave、Vaporwave、Cyberpunk、复古漫画与复古未来主义美学。适用于霓虹网格风景、像素艺术、蒸汽波场景、CRT 与半调效果、配色方案与字体系统，服务于 80/90 年代科技黑色主题项目。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3232,7 +3232,7 @@
   {
     "id": "1304413822-retro-tech-illustration",
     "name": "retro-tech-illustration",
-    "description": "name: retro-tech-illustration",
+    "description": "Create retro tech art style visual content including images, illustrations, and design documents. Covers Synthwave, Vaporwave, Cyberpunk, retro comics, and retro-futuristic aesthetics. Use for neon-grid landscapes, pixel art, vaporwave scenes, CRT and halftone effects, color palettes, and typography systems for nostalgic 80s/90s tech-noir projects.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3249,7 +3249,7 @@
   {
     "id": "1304413822-rhetoric-speech-craft",
     "name": "rhetoric-speech-craft",
-    "description": "name: rhetoric-speech-craft",
+    "description": "生成适用于发布会、年会、TED演讲等场景的专业演讲稿，基于修辞三角（Ethos可信度、Pathos情感、Logos逻辑）框架设计说服策略，并在稿件中自动嵌入停顿、语气、语速和动作提示，同时预估演讲总时长。当用户提出撰写演讲稿的需求，如“帮我写个演讲稿”、“准备年会讲话”、“做一个TED分享”，或提及发布会演讲、开幕词、毕业演讲、就职演说、主题演讲、领导讲话稿等具体场景和关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3266,7 +3266,7 @@
   {
     "id": "1304413822-risk-heatmap",
     "name": "risk-heatmap",
-    "description": "name: risk-heatmap",
+    "description": "项目风险管理工具：录入风险条目（概率、影响、类别、责任人、应对措施），自动计算风险评分并生成可交互的HTML风险热力图（5×5概率-影响矩阵）。当用户提到风险登记册、风险矩阵、风险热力图、概率影响矩阵，或请求进行风险评估、项目风险管理、梳理项目风险、做个风险分析时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3283,7 +3283,7 @@
   {
     "id": "1304413822-route-to-openapi",
     "name": "route-to-openapi",
-    "description": "name: route-to-openapi",
+    "description": "Generates RESTful API documentation (OpenAPI 3.0 / Swagger spec) by scanning route definitions in code for Flask, FastAPI, Express, Gin, and other frameworks. Trigger when users ask about API documentation, OpenAPI, Swagger, endpoint docs, generating docs from code, or extracting endpoints.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3300,7 +3300,7 @@
   {
     "id": "1304413822-rust-browser-pilot",
     "name": "rust-browser-pilot",
-    "description": "name: rust-browser-pilot",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3317,7 +3317,7 @@
   {
     "id": "1304413822-saas-analyzer",
     "name": "saas-analyzer",
-    "description": "name: saas-analyzer",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3334,7 +3334,7 @@
   {
     "id": "1304413822-saas-metrics-coach",
     "name": "saas-metrics-coach",
-    "description": "name: saas-metrics-coach",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3351,7 +3351,7 @@
   {
     "id": "1304413822-scholarly-writing-refiner",
     "name": "scholarly-writing-refiner",
-    "description": "name: scholarly-writing-refiner",
+    "description": "Polishes academic English paragraph by paragraph, reviewing grammar, word choice, voice, coherence, and sentence structure. Outputs revision suggestions alongside polished text. Triggered by phrases like 'polish this paragraph,' 'check the grammar,' 'rewrite in academic English,' or keywords like manuscript editing, SCI polishing, and journal submission editing.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3368,7 +3368,7 @@
   {
     "id": "1304413822-sci-paper-cn",
     "name": "sci-paper-cn",
-    "description": "name: sci-paper-cn",
+    "description": "按 CVPR、ICCV、NeurIPS、ICML、ACL、ICLR 等顶级会议惯例撰写、排版与呈现科研论文的结构化指南。覆盖全流程：分章节起草、图表设计、LaTeX 排版、叙事逻辑与投稿前打磨。适用于撰写、修改或将手稿排版成 camera-ready 或预印本 PDF。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3385,7 +3385,7 @@
   {
     "id": "1304413822-sci-paper",
     "name": "sci-paper",
-    "description": "name: sci-paper",
+    "description": "Structured guidance for composing, formatting, and presenting scientific research papers for top-tier venues (CVPR, ICCV, NeurIPS, ICML, ACL, ICLR, etc.). Covers the full workflow: section-by-section drafting, figure and table design, LaTeX typography, narrative logic, and submission-ready polishing. Use to write, revise, or format a manuscript into camera-ready or preprint PDF.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3402,7 +3402,7 @@
   {
     "id": "1304413822-scientific-problem-selection",
     "name": "scientific-problem-selection",
-    "description": "name: scientific-problem-selection",
+    "description": "This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting stuck projects, or strategic scientific decisions. Use this skill when users ask to pitch a new research idea, work through a project problem, evaluate project risks, plan research strategy, navigate decision trees, or get help choosing what scientific problem to work on. Typical requests include \"I have an idea for a project\", \"I'm stuck on my research\", \"help me evaluate this project\", \"what should I work on\", or \"I need strategic advice about my research\".",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3419,7 +3419,7 @@
   {
     "id": "1304413822-secure-code-review",
     "name": "secure-code-review",
-    "description": "name: secure-code-review",
+    "description": "Systematically reviews code for SQL injection, XSS, SSRF, broken access control, cryptographic failures, and other common OWASP Top 10 vulnerabilities, providing vulnerable code examples and ready-to-use remediation guidance. Trigger this skill when users ask for a security review, vulnerability scan, or penetration testing assistance, or mention keywords like OWASP, SQL injection, XSS, code audit, or security checklist.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3436,7 +3436,7 @@
   {
     "id": "1304413822-seo-analyzer",
     "name": "seo-analyzer",
-    "description": "name: seo-analyzer",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3453,7 +3453,7 @@
   {
     "id": "1304413822-seo-audit",
     "name": "seo-audit",
-    "description": "name: seo-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3470,7 +3470,7 @@
   {
     "id": "1304413822-seo-content-writer",
     "name": "seo-content-writer",
-    "description": "name: seo-content-writer",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3487,7 +3487,7 @@
   {
     "id": "1304413822-seo-copywriting-guide",
     "name": "seo-copywriting-guide",
-    "description": "name: seo-copywriting-guide",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3504,7 +3504,7 @@
   {
     "id": "1304413822-short-video-script",
     "name": "short-video-script",
-    "description": "name: short-video-script",
+    "description": "生成抖音、TikTok、Reels等平台的短视频脚本，按照「3秒Hook → 冲突 → 反转 → CTA」黄金结构输出完整脚本，并附带逐镜分镜提示和精确时长控制。当用户直接说“帮我写一条抖音”、“策划一个短视频”、“写个带货视频文案”，或提及短视频脚本、视频文案、3秒hook、短视频分镜、口播脚本、带货脚本、种草视频、TikTok脚本等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3521,7 +3521,7 @@
   {
     "id": "1304413822-skill-creator-swarm",
     "name": "skill-creator-swarm",
-    "description": "name: skill-creator-swarm",
+    "description": "Guide for creating effective skills. Use when users want to create a new skill or update an existing skill that extends an agent's capabilities with specialized knowledge, workflows, tool usage, or reusable resources. Also use when users want to refine a skill through swarm-style evaluation using subagents, baseline comparisons, grading, and analysis inside an agent swarm framework.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3538,7 +3538,7 @@
   {
     "id": "1304413822-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends agent's capabilities with specialized knowledge, workflows, or tool integrations.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3555,7 +3555,7 @@
   {
     "id": "1304413822-smart-commit-gen",
     "name": "smart-commit-gen",
-    "description": "name: smart-commit-gen",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3572,7 +3572,7 @@
   {
     "id": "1304413822-smart-web-scraper",
     "name": "smart-web-scraper",
-    "description": "name: smart-web-scraper",
+    "description": "基于 Playwright 智能爬取网页内容，内置绕过 Cloudflare 等反爬机制的能力，提供简单模式和隐身模式两种方案以应对不同反爬强度，输出网页标题、文本内容和截图。当用户需要抓取动态网页、获取被保护网站的数据，或提到爬虫、反爬虫、Cloudflare、网页截图、JavaScript渲染等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3589,7 +3589,7 @@
   {
     "id": "1304413822-software-testing-guide",
     "name": "software-testing-guide",
-    "description": "name: software-testing-guide",
+    "description": "建立全面的软件QA测试流程，包括制定测试策略、按照Google AAA标准编写测试用例、执行测试计划、使用P0-P4分级追踪缺陷、计算质量指标（如通过率与覆盖率）以及生成每日/每周进度报告。提供完整的文档模板，可直接用于外包团队交接，并实施OWASP安全测试，以90%的覆盖率为目标。当用户提到搭建QA流程、编写测试用例、制定测试计划、追踪缺陷（P0-P4）、计算质量指标、生成QA报告、进行安全测试或准备外包交接时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3606,7 +3606,7 @@
   {
     "id": "1304413822-sop-writer",
     "name": "sop-writer",
-    "description": "name: sop-writer",
+    "description": "将业务流程梳理成完整的标准操作流程文档（SOP），包括流程图、RACI分工矩阵、详细操作步骤以及异常情况处理。当用户需要将隐性经验显性化、明确岗位职责、规范工作交接、或记录特殊场景和边界情况时触发，例如用户提及“梳理流程”、“制定SOP”、“明确分工”、“规范操作”或直接描述一个流程名称。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3623,7 +3623,7 @@
   {
     "id": "1304413822-speech-synthesis",
     "name": "speech-synthesis",
-    "description": "name: speech-synthesis",
+    "description": "将文本转换为高质量语音，支持多语言、多种音色，可调节语速、音调和音量，并生成字幕，输出MP3音频文件。当你需要朗读文本（比如文章、消息）、为视频或演示文稿生成配音，或直接提到“TTS”、“文字转语音”、“配音”、“朗读”时，就会使用这个技能。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3640,7 +3640,7 @@
   {
     "id": "1304413822-split-test-evaluator",
     "name": "split-test-evaluator",
-    "description": "name: split-test-evaluator",
+    "description": "A/B测试分析工具：对A/B测试数据进行全面统计分析，包括计算转化率差异、进行显著性检验（Z检验/卡方检验）、构建置信区间、评估统计功效以及估算最小样本量，输出JSON结果和中文建议报告。当用户提供A/B测试的访客和转化数据，或询问如何分析、解读、设计A/B测试，以及使用诸如“A/B测试结果”、“显著性”、“转化率提升”、“统计功效”、“样本量估算”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3657,7 +3657,7 @@
   {
     "id": "1304413822-sprint-plan-builder",
     "name": "sprint-plan-builder",
-    "description": "name: sprint-plan-builder",
+    "description": "Agile Sprint planning assistant that builds actionable plans by selecting scope based on team capacity and historical velocity, breaking down stories into estimated tasks, analyzing dependencies, and balancing workloads. Triggers when a user asks for Sprint Planning, iteration scoping, story/task assignment, workload balancing, dependency analysis, or team capacity calculation.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3674,7 +3674,7 @@
   {
     "id": "1304413822-sql-insight",
     "name": "sql-insight",
-    "description": "name: sql-insight",
+    "description": "Translate natural language to SQL, optimize query performance, and interpret EXPLAIN plans for SQLite and PostgreSQL. Triggered when users ask to convert questions into SQL, improve slow queries, tune indexes, analyze execution plans, or mention keywords like NL2SQL, query tuning, or full table scan.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3691,7 +3691,7 @@
   {
     "id": "1304413822-sql-tutor",
     "name": "sql-tutor",
-    "description": "name: sql-tutor",
+    "description": "帮助用户编写和优化 SQL 查询，包括将自然语言转换为 SQL、提供查询优化建议以及解读 EXPLAIN 执行计划。当用户需要 SQL 相关帮助时触发，例如直接请求“自然语言转SQL”、“帮我优化这条SQL”、“解释一下这个执行计划”，或提及关键词如 NL2SQL、SQL优化、慢查询、索引建议、全表扫描、SQL调优，以及支持 SQLite 和 PostgreSQL 数据库时。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3708,7 +3708,7 @@
   {
     "id": "1304413822-stock-finance-profiler",
     "name": "stock-finance-profiler",
-    "description": "name: stock-finance-profiler",
+    "description": "股票基本面分析工具：基于用户提供的三张财务报表（资产负债表、利润表、现金流量表），计算超过 20 项核心财务指标（涵盖盈利能力、偿债能力、流动性、营运效率、每股指标、现金流和成长能力）并进行详细的杜邦分析。当用户提及财报分析、基本面分析、财务指标计算、杜邦分解、ROE 分析，或使用类似“帮我分析一下这家公司的财报”、“计算一下财务比率”等表述时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3725,7 +3725,7 @@
   {
     "id": "1304413822-stock-research-report-cn",
     "name": "stock-research-report-cn",
-    "description": "name: stock-research-report-cn",
+    "description": "生成国泰海通/海通国际风格的证券研究报告。适用于个股研究、行业跟踪、投资简报等金融文档。触发词：国泰海通、海通国际、行业跟踪、股票研究、证券研究。支持国内与国际双模板。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3742,7 +3742,7 @@
   {
     "id": "1304413822-stock-research-report",
     "name": "stock-research-report",
-    "description": "name: stock-research-report",
+    "description": "Generate securities research reports in Guotai Haitong / Haitong International style. Use for Chinese equity research, industry tracking, investment notes, and financial research documents. Triggers on mentions of Guotai Haitong, Haitong International, industry tracking, equity research, or securities research. Supports domestic and international templates.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3759,7 +3759,7 @@
   {
     "id": "1304413822-stock-signal-analyzer",
     "name": "stock-signal-analyzer",
-    "description": "name: stock-signal-analyzer",
+    "description": "Analyzes OHLCV data to compute 15+ technical indicators (including MA, MACD, RSI, Bollinger Bands, KDJ) and generates a bullish/bearish signal summary with an overall assessment. Triggered when users request technical analysis, ask to calculate indicators like MACD or RSI, mention candlestick analysis, or discuss signals from moving average crossovers, Bollinger Band breakouts, or RSI overbought/oversold levels.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3776,7 +3776,7 @@
   {
     "id": "1304413822-stock-tech-analysis",
     "name": "stock-tech-analysis",
-    "description": "name: stock-tech-analysis",
+    "description": "OHLCV 技术指标分析工具，可从股票OHLCV数据计算15+种常见技术指标（包括MA、MACD、RSI、布林带、KDJ、ATR等），并生成多空信号汇总与综合研判报告。当用户提出技术分析、指标计算、K线分析等请求，或使用具体词汇如“MACD金叉”、“RSI超买”、“均线交叉”、“量价分析”，或直接询问“帮我算一下技术指标”、“分析这段K线的多空信号”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3793,7 +3793,7 @@
   {
     "id": "1304413822-storage-analyzer-khazix",
     "name": "storage-analyzer-khazix",
-    "description": "name: storage-analyzer-khazix",
+    "description": "macOS / Windows 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出占空间大户，把每一项分成 🟢可自动清理 / 🟡需人工判断 / 🔴谨慎清理 三级并给出可执行处置方案，生成排版精美、可折叠、命令可一键复制的交互式 HTML 报告，并可起本地服务在网页上一键删除（移废纸篓/直接删）。扫描全程只读。务必在以下场景使用：用户说\"存储分析\"、\"磁盘满了\"、\"C盘/硬盘满了\"、\"空间不够\"、\"清理空间\"、\"清理磁盘\"、\"占空间\"、\"哪些东西占地方\"、\"帮我看看存储\"、\"看一下电脑存储/空间\"、\"存储空间\"、\"电脑空间不够\"、\"内存满了/不够/不足\"、\"看下内存/存储\"（中文口语里\"内存\"常指存储空间）、\"storage analysis\"、\"disk cleanup\"、\"清缓存\"、\"磁盘清理\"，或用户抱怨电脑没空间、想知道什么东西吃硬盘、想要清理建议时。注意：若用户明确指运行内存/RAM（如\"哪个进程吃内存\"\"内存占用高\"想看活动监视器），那是 RAM 不是存储，不属于本 skill。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3810,7 +3810,7 @@
   {
     "id": "1304413822-story-map-builder",
     "name": "story-map-builder",
-    "description": "name: story-map-builder",
+    "description": "Generates an interactive HTML user story map visualizing product requirements in an Epic → Feature → Story structure, with MoSCoW priority tagging and Release swimlane grouping. Trigger when the user mentions story mapping, backlog visualization, MoSCoW priority, release planning, or asks to organize requirements into a story map.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3827,7 +3827,7 @@
   {
     "id": "1304413822-structured-minutes",
     "name": "structured-minutes",
-    "description": "name: structured-minutes",
+    "description": "Transforms raw meeting materials (transcripts, notes, chat logs) into structured minutes by automatically extracting agenda topics, discussion highlights, decisions, and action items with owners and deadlines. Use when a user provides a transcript, notes, or chat log and asks to create meeting minutes, summarize a meeting, extract action items, recap a discussion, or clean up a transcript.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3844,7 +3844,7 @@
   {
     "id": "1304413822-sun-path",
     "name": "sun-path",
-    "description": "name: sun-path",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3861,7 +3861,7 @@
   {
     "id": "1304413822-sunlight-analysis",
     "name": "sunlight-analysis",
-    "description": "name: sunlight-analysis",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3878,7 +3878,7 @@
   {
     "id": "1304413822-support-response-writer",
     "name": "support-response-writer",
-    "description": "name: support-response-writer",
+    "description": "Generate professional customer support replies for pre-sale, after-sale, complaints, and returns, including emotional de-escalation strategies. Triggered by requests like \\\"help me write a support reply,\\\" \\\"the customer is furious,\\\" or \\\"how to word a return response.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3895,7 +3895,7 @@
   {
     "id": "1304413822-swarm-workspace",
     "name": "swarm-workspace",
-    "description": "name: swarm-workspace",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3912,7 +3912,7 @@
   {
     "id": "1304413822-tdd-coach",
     "name": "tdd-coach",
-    "description": "name: tdd-coach",
+    "description": "指导测试驱动开发，遵循红-绿-重构循环来编写聚焦行为的测试和最小化实现。当用户希望以TDD方式开发功能或修复Bug、提到\\\"红绿重构\\\"、需要进行集成测试、或要求测试先行开发时使用。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3929,7 +3929,7 @@
   {
     "id": "1304413822-terraform-deploy-pitfalls",
     "name": "terraform-deploy-pitfalls",
-    "description": "name: terraform-deploy-pitfalls",
+    "description": "Operational traps for Terraform provisioners, multi-environment isolation, and zero-to-deployment reliability. Covers provisioner timing races, SSH connection conflicts, DNS record duplication, volume permissions, database bootstrap gaps, snapshot cross-contamination, Cloudflare credential format errors, hardcoded domains in Caddyfiles/compose, and init-data-only-on-first-boot pitfalls. Activate when writing null_resource provisioners, creating multi-environment Terraform setups, debugging containers that are Restarting/unhealthy after terraform apply, setting up fresh instances with cloud-init, or any IaC code that SSHs into remote hosts. Also activate when the user mentions terraform plan/apply errors, provisioner failures, infrastructure drift, TLS certificate errors, or Caddy/gateway configuration.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3946,7 +3946,7 @@
   {
     "id": "1304413822-terraform-deploy-traps",
     "name": "terraform-deploy-traps",
-    "description": "name: terraform-deploy-traps",
+    "description": "Terraform 部署实战踩坑指南，提供对常见运维陷阱（如 provisioner 时序竞争、SSH 连接冲突、DNS 记录重复、卷权限问题、数据库初始化遗漏、Caddyfile 硬编码域名等）的根因分析及可直接复制的修复方案。当用户编写 null_resource provisioner、搭建多环境配置、排查 terraform apply 后容器持续重启或不健康、使用 cloud-init 初始化实例，或遇到 terraform plan/apply 报错、provisioner 执行失败、基础设施漂移、TLS 证书错误以及 Caddy/网关配置问题时，此技能将被激活。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3963,7 +3963,7 @@
   {
     "id": "1304413822-test-driven-dev",
     "name": "test-driven-dev",
-    "description": "name: test-driven-dev",
+    "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3980,7 +3980,7 @@
   {
     "id": "1304413822-test-suite-architect",
     "name": "test-suite-architect",
-    "description": "name: test-suite-architect",
+    "description": "This skill should be used when establishing comprehensive QA testing processes for any software project. Use when creating test strategies, writing test cases following Google Testing Standards, executing test plans, tracking bugs with P0-P4 classification, calculating quality metrics, or generating progress reports. Includes autonomous execution capability via master prompts and complete documentation templates for third-party QA team handoffs. Implements OWASP security testing and achieves 90% coverage targets.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -3997,7 +3997,7 @@
   {
     "id": "1304413822-theme-factory",
     "name": "theme-factory",
-    "description": "name: theme-factory",
+    "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4014,7 +4014,7 @@
   {
     "id": "1304413822-theme-kit",
     "name": "theme-kit",
-    "description": "name: theme-kit",
+    "description": "主题样式工具箱，为演示文稿、文档、报告、HTML页面等内容提供专业的主题样式设计，内置10种预设风格（含配色与字体），也支持按需生成自定义主题。当用户需要美化内容、统一视觉风格，或提及“主题”、“配色”、“风格”、“设计幻灯片”、“美化文档”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4031,7 +4031,7 @@
   {
     "id": "1304413822-timeline-builder",
     "name": "timeline-builder",
-    "description": "name: timeline-builder",
+    "description": "Generate beautiful interactive timeline HTML pages from JSON data, with vertical, horizontal, or dual-side layouts, collapsible details, and custom colors. Ideal for project milestones, company histories, or resumes. Triggered when a user mentions 'timeline', 'history of events', 'project milestones', 'release log', or asks to visualize a chronological sequence of data.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4048,7 +4048,7 @@
   {
     "id": "1304413822-tos-clause-scanner",
     "name": "tos-clause-scanner",
-    "description": "name: tos-clause-scanner",
+    "description": "Audit Terms of Service, user agreements, and privacy policies for consumer risks, producing a structured report that flags unfair clauses, data traps, and liability issues. Trigger when a user asks to review, audit, or analyze a ToS, privacy policy, or user agreement, or mentions specific concerns like auto-renewal or data authorization.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4065,7 +4065,7 @@
   {
     "id": "1304413822-tos-risk-checker",
     "name": "tos-risk-checker",
-    "description": "name: tos-risk-checker",
+    "description": "以消费者视角审计服务条款（服务条款、用户协议、隐私政策），识别霸王条款、隐蔽数据授权、自动续费陷阱、单方面修改权、责任免除滥用等风险，输出包含总体评级、逐项风险分析和消费者行动建议的结构化审计报告。当用户要求审计服务条款、审查用户协议、分析隐私政策，或提及霸王条款、数据授权、自动续费、terms of service audit、ToS review、privacy policy review、用户协议风险分析、条款合规检查、消费者权益审计时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4082,7 +4082,7 @@
   {
     "id": "1304413822-trading-strategy-backtest",
     "name": "trading-strategy-backtest",
-    "description": "name: trading-strategy-backtest",
+    "description": "将「投资交易策略描述」（含事件驱动、选股、组合）转成可运行的「回测代码」，输出回测结果、可视化图表和分析报告。当用户描述买卖条件、事件后收益、股票池筛选回测等量化场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4099,7 +4099,7 @@
   {
     "id": "1304413822-translation-craft",
     "name": "translation-craft",
-    "description": "name: translation-craft",
+    "description": "Delivers professional Chinese-English translation across academic, business, technical, and legal domains, adhering to the Faithfulness-Expressiveness-Elegance framework with rigorous quality checks. Triggered by translation requests such as 'translate this', 'Chinese to English', or specific domain needs like academic paper or contract translation.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4116,7 +4116,7 @@
   {
     "id": "1304413822-ui-blueprint",
     "name": "ui-blueprint",
-    "description": "name: ui-blueprint",
+    "description": "从参考 UI 截图或设计稿中提取完整的设计系统，生成包含配色、字体、组件和间距规范的设计文档，并最终产出可直接用于实现、风格一致的 MVP 界面提示词。当用户提供 UI 截图并希望提取设计规范、构建设计系统文档、或需要基于参考风格创建新界面时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4133,7 +4133,7 @@
   {
     "id": "1304413822-user-story-canvas",
     "name": "user-story-canvas",
-    "description": "name: user-story-canvas",
+    "description": "将产品需求可视化为交互式HTML用户故事地图，按Epic → Feature → Story三层结构组织，支持MoSCoW优先级色标和版本发布划线分组。当用户提到用户故事地图、story mapping、需求地图、epic feature story、backlog可视化、MoSCoW优先级、release planning、版本规划地图、产品路线图可视化，或直接说“帮我画一张故事地图”、“把需求按版本排列出来”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4150,7 +4150,7 @@
   {
     "id": "1304413822-value-invest-scorer",
     "name": "value-invest-scorer",
-    "description": "name: value-invest-scorer",
+    "description": "巴菲特/格雷厄姆风格的价值投资评估技能，从护城河、管理层、财务、估值四大维度共20个细项对目标公司进行系统性评分（满分100分），并给出综合评级与投资建议。当用户需要进行价值投资分析、基本面打分、护城河或管理层评估、财务健康度检查、估值判断、安全边际计算，或使用诸如“分析一下XX的基本面”、“用巴菲特的方法评估一下这家公司值不值得投”等表述时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4167,7 +4167,7 @@
   {
     "id": "1304413822-value-investing-scorecard",
     "name": "value-investing-scorecard",
-    "description": "name: value-investing-scorecard",
+    "description": "Buffett/Graham value investing scorecard — evaluates a company across 20 criteria in four dimensions (moat, management, financials, valuation) for a 0-100 score. Triggered when users request a value-investing analysis, fundamental scoring, moat assessment, or ask 'is this company worth investing in', 'analyze the fundamentals of XX', or 'evaluate this using Buffett's method'.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4184,7 +4184,7 @@
   {
     "id": "1304413822-vc-industry-research",
     "name": "vc-industry-research",
-    "description": "name: vc-industry-research",
+    "description": "Generate professional primary market / venture capital industry research reports, including sector deep-dives, investment memos, and market analysis. Produces detailed PDF reports covering TMT, consumer, healthcare, and industrials. Triggered by requests to analyze an industry, create a market report, write a sector deep-dive, or generate any PE/VC-style research document in Chinese or English.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4201,7 +4201,7 @@
   {
     "id": "1304413822-vibecoding-general-swarm",
     "name": "vibecoding-general-swarm",
-    "description": "name: vibecoding-general-swarm",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4218,7 +4218,7 @@
   {
     "id": "1304413822-vibecoding-webapp-swarm",
     "name": "vibecoding-webapp-swarm",
-    "description": "name: vibecoding-webapp-swarm",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4235,7 +4235,7 @@
   {
     "id": "1304413822-video-compare-tool",
     "name": "video-compare-tool",
-    "description": "name: video-compare-tool",
+    "description": "对比两个视频的压缩质量，计算画质指标（PSNR、SSIM），并生成包含逐帧视觉对比的交互式 HTML 报告。当用户需要评估压缩效果、比较视频画质，或提及“视频对比”、“压缩分析”、“压缩前后对比”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4252,7 +4252,7 @@
   {
     "id": "1304413822-video-outline-planner",
     "name": "video-outline-planner",
-    "description": "name: video-outline-planner",
+    "description": "为B站知识区、生活区、科技区UP主生成完整的视频策划方案，包含选题分析（热度评估与差异化定位）、结构设计（黄金节奏与开头钩子）以及互动设计（弹幕引导与一键三连话术）。当用户提及B站视频大纲、脚本、选题策划、视频结构，或讨论知识区、科技区、生活区的内容创作，以及弹幕互动、一键三连等具体需求时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4269,7 +4269,7 @@
   {
     "id": "1304413822-video-quality-diff",
     "name": "video-quality-diff",
-    "description": "name: video-quality-diff",
+    "description": "This skill should be used when comparing two videos to analyze compression results or quality differences. Generates interactive HTML reports with quality metrics (PSNR, SSIM) and frame-by-frame visual comparisons. Triggers when users mention \"compare videos\", \"video quality\", \"compression analysis\", \"before/after compression\", or request quality assessment of compressed videos.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4286,7 +4286,7 @@
   {
     "id": "1304413822-web-security-audit",
     "name": "web-security-audit",
-    "description": "name: web-security-audit",
+    "description": "基于 OWASP Top 10 (2021) 标准提供代码安全审查，逐项检查 SQL 注入、XSS、SSRF、访问控制、加密失败等常见漏洞，并给出具体的漏洞代码示例与修复方案。当用户需要代码安全审查、安全加固、渗透测试辅助，或提及 OWASP、安全检查、SQL 注入、XSS、代码审计、安全清单等关键词时触发此技能。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4303,7 +4303,7 @@
   {
     "id": "1304413822-webapp-building-swarm",
     "name": "webapp-building-swarm",
-    "description": "name: webapp-building-swarm",
+    "description": "Tools for building modern React webapps with TypeScript, Tailwind CSS and shadcn/ui. Best suited for applications with complex UI components and state management. Supports optional templates for specialized requirement.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4320,7 +4320,7 @@
   {
     "id": "1304413822-webapp-building",
     "name": "webapp-building",
-    "description": "name: webapp-building",
+    "description": "Tools for building modern React webapps with TypeScript, Tailwind CSS and shadcn/ui. Best suited for applications with complex UI components and state management. Supports optional templates for specialized requirement.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4337,7 +4337,7 @@
   {
     "id": "1304413822-wechat-post-craft",
     "name": "wechat-post-craft",
-    "description": "name: wechat-post-craft",
+    "description": "微信公众号文章写作助手，帮你写出高打开率、高转发率的爆款文章。掌握标题党技巧、排版规范、引流CTA设计，并适配专业、情感、干货、娱乐等不同公众号调性。当用户提到写公众号、微信推文、公众号标题、公众号排版、引流文案、爆款文章、10万+，或直接说“帮我写一篇推文”、“公众号怎么写能火”、“帮我起个标题”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4354,7 +4354,7 @@
   {
     "id": "1304413822-weighted-scorer",
     "name": "weighted-scorer",
-    "description": "name: weighted-scorer",
+    "description": "Builds weighted scoring decision matrices for technology selection, vendor evaluation, and multi-criteria option comparisons. Guides you through defining criteria, assigning weights, scoring options, and validating results with sensitivity analysis. Trigger when users ask about decision matrices, weighted scoring, comparing options, vendor selection, or build vs. buy choices.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4371,7 +4371,7 @@
   {
     "id": "1304413822-weighted-scoring",
     "name": "weighted-scoring",
-    "description": "name: weighted-scoring",
+    "description": "加权评分决策矩阵框架，用于技术选型、供应商选择、方案对比等多准则决策场景。引导用户系统化地明确评估维度、分配权重、逐项评分，并通过敏感性分析验证结论的稳健性。当用户提到决策矩阵、加权评分、技术选型、方案对比、供应商评估、build vs buy、多维度打分、权重分配、评分表、选型对比，或询问“选哪个方案好”、“帮我比较几个选项”时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4388,7 +4388,7 @@
   {
     "id": "1304413822-whatsapp-integration",
     "name": "whatsapp-integration",
-    "description": "name: whatsapp-integration",
+    "description": "",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4405,7 +4405,7 @@
   {
     "id": "1304413822-work-recap-writer",
     "name": "work-recap-writer",
-    "description": "name: work-recap-writer",
+    "description": "Turn scattered work notes and git logs into structured weekly or monthly reports in data-driven, narrative, or OKR-aligned styles. Triggered when the user mentions a weekly report, monthly report, work summary, sprint summary, status update, OKR progress, or needs to organize scattered records into a formal recap.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4422,7 +4422,7 @@
   {
     "id": "1304413822-work-report-writer",
     "name": "work-report-writer",
-    "description": "name: work-report-writer",
+    "description": "从零散的工作记录和 git log 生成结构化的周报或月报，支持数据导向、叙事型和 OKR 对齐等多种汇报风格。当用户提到周报、月报、工作总结、weekly report、monthly report、sprint summary、迭代总结、写周报、写月报、OKR 进展汇报，或需要把散乱的工作记录整理成结构化报告时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4439,7 +4439,7 @@
   {
     "id": "1304413822-workload-calculator",
     "name": "workload-calculator",
-    "description": "name: workload-calculator",
+    "description": "软件项目工时估算助手，使用三点估算(PERT)、T-shirt sizing或功能点分析(FPA)等方法，将需求拆解为工作包，计算出乐观、最可能和悲观工时，并提供项目总工时、标准差和置信区间等结果。当用户需要估算开发工时、评估项目工作量、做三点估算、T恤尺码估算、功能点分析、Sprint规划、报价工时拆分，或询问“这个功能要多久”、“评估一下工作量”等关键词或场景时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4456,7 +4456,7 @@
   {
     "id": "1304413822-x-thread-crafter",
     "name": "x-thread-crafter",
-    "description": "name: x-thread-crafter",
+    "description": "Craft engaging Twitter/X threads from long-form content, with ≤280-character tweets, a compelling hook opener, and a clear CTA closing. Triggered when users provide articles, blog posts, or essays and ask to \\\"make this a thread,\\\" \\\"tweet this,\\\" \\\"break this into tweets,\\\" or repurpose content for Twitter/X.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4473,7 +4473,7 @@
   {
     "id": "1304413822-xhs-note-creator",
     "name": "xhs-note-creator",
-    "description": "name: xhs-note-creator",
+    "description": "小红书笔记全流程创作工具，根据用户提供的素材或主题自动撰写符合平台风格的笔记内容（标题+正文+标签），并渲染生成精美的3:4比例图片卡片（含封面和正文卡，支持8种视觉主题与4种分页模式），最终可一键发布。当用户提出创作小红书笔记、生成种草文案、需要将内容转为图片卡片，或提及“小红书”、“笔记”、“封面”、“视觉主题”、“一键发布”等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4490,7 +4490,7 @@
   {
     "id": "1304413822-xindaya-translator",
     "name": "xindaya-translator",
-    "description": "name: xindaya-translator",
+    "description": "提供专业的中英双向翻译，遵循信达雅原则，并包含回译验证和质量检查清单。覆盖学术论文、商务文书、技术文档和法律合同四大领域，提供专业术语对照与句式转换模板。当用户提出翻译请求，例如“翻译”、“translate”、“中翻英”、“英翻中”，或提及具体场景如“学术翻译”、“论文翻译”、“商务翻译”、“合同翻译”、“技术翻译”、“法律翻译”，或使用“帮我翻译这段话”、“translate this paragraph”等短语时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4507,7 +4507,7 @@
   {
     "id": "1304413822-xlsx",
     "name": "xlsx",
-    "description": "name: xlsx",
+    "description": "Specialized utility for advanced manipulation, analysis, and creation of spreadsheet files, including (but not limited to) XLSX, XLSM, CSV formats. Core functionalities include formula deployment, complex formatting (including automatic currency formatting for financial tasks), data visualization, mandatory post-processing recalculation, and finance-focused Excel modeling workflows such as three-statement models, DCF valuation, and public comps analysis.",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",
@@ -4524,7 +4524,7 @@
   {
     "id": "1304413822-zhihu-viral-answer",
     "name": "zhihu-viral-answer",
-    "description": "name: zhihu-viral-answer",
+    "description": "知乎高赞回答生成助手。分析问题类型（经验求助、观点讨论、知识科普、情感共鸣、盘点推荐），匹配故事+干货+金句的最佳回答结构，生成符合知乎社区调性的高质量长文。当用户直接请求写知乎回答、生成知乎内容、制作高赞爆款，或提到知乎写作、知乎体、zhihu answer等关键词时触发。",
     "version": "1.0.0",
     "author": "serejaris",
     "repository": "https://github.com/serejaris/kimi-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1420538286-code-standards",
     "name": "code-standards",
-    "description": "name: code-standards",
+    "description": "Unity C# coding standards, write-time performance rules and code review. Use whenever writing, editing or refactoring Unity C# scripts (MonoBehaviours, gameplay systems, UI, managers), even if the user doesn't mention performance or standards, so code is written fast and allocation-free from the start. Also use when the user mentions coding standards or conventions, writing code to spec, defining standards for a project, cohesion and coupling, design pattern selection, or naming conventions, or wants a code review on the design and standards dimension. A review aimed at speed, frame rate or memory belongs to unity-performance.",
     "version": "1.0.0",
     "author": "MomSesImSpcl",
     "repository": "https://github.com/MomSesImSpcl/Unity-Performance",
@@ -38,7 +38,7 @@
   {
     "id": "1420538286-csharp-zero-gc",
     "name": "csharp-zero-gc",
-    "description": "name: csharp-zero-gc",
+    "description": "C# zero-GC engineering plans. Use when the user asks to make a system allocation-free, or mentions zero-GC, zero allocation, GC spikes, per-frame allocation budgets, object pooling systems, or preventing GC regressions. Produces a plan with commitment levels, acceptance criteria and regression guards, not a one-off code fix. For general stutter or FPS problems, or a single allocation found while optimizing, use unity-performance instead.",
     "version": "1.0.0",
     "author": "MomSesImSpcl",
     "repository": "https://github.com/MomSesImSpcl/Unity-Performance",
@@ -55,7 +55,7 @@
   {
     "id": "1420538286-unity-authoring",
     "name": "unity-authoring",
-    "description": "name: unity-authoring",
+    "description": "Unity content and editor-workflow how-to. Use when the task is to create or set up content or editor tooling rather than gameplay code — animations and the Animator, Timeline, Cinemachine, Shader Graph and shaders, materials, decals, lighting, lightmaps and probes, post-processing and color grading, particles and VFX Graph (fire, explosions, weather, healing auras, portals, lightning, card reveals and UI coin effects), 2D sprites, tilemaps and 2D lights, XR setup, level design and blockout, ProBuilder, Splines, Terrain, NavMesh for NPCs, Input System and game feel, custom inspectors and editor windows, Presets, AssetPostprocessor, prefab variants and Build Profiles. Also use when the user asks for one of the on-demand guides (Git setup for Unity, project settings review, choosing netcode, script templates).",
     "version": "1.0.0",
     "author": "MomSesImSpcl",
     "repository": "https://github.com/MomSesImSpcl/Unity-Performance",
@@ -72,7 +72,7 @@
   {
     "id": "1420538286-unity-performance",
     "name": "unity-performance",
-    "description": "name: unity-performance",
+    "description": "Unity performance optimization. Use when the user asks to optimize a class, view, function, folder or an entire module, or mentions stutter, lag, frame drops, low FPS, jank, overheating, battery drain, GC allocation, memory leaks, DrawCalls, batching, overdraw, slow loading, large build size, Profiler, PerfDog, or crash rates. Also covers pure C# micro-optimization: algorithmic complexity, memory layout, SIMD, and compiler-level tuning. Fixing individual allocations found while optimizing belongs here; a committed plan to make a whole system allocation-free with regression guards belongs to csharp-zero-gc.",
     "version": "1.0.0",
     "author": "MomSesImSpcl",
     "repository": "https://github.com/MomSesImSpcl/Unity-Performance",

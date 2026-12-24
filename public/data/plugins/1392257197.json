@@ -2,7 +2,7 @@
   {
     "id": "1392257197-social-idea",
     "name": "social-idea",
-    "description": "name: social-idea",
+    "description": "从文献语料和数据形状里找出真正的研究空白，生成候选社科定量研究 idea。用十个分析透镜找角度（六个默认开、四个按学科开），机械去重，客观可行性筛选，产出 ideas.json。被 social-research 主链的环节 3 调用，也可单独使用。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",
@@ -19,7 +19,7 @@
   {
     "id": "1392257197-social-identification",
     "name": "social-identification",
-    "description": "name: social-identification",
+    "description": "审一个因果设计站不站得住——处理时点是不是内生、对照组合不合适、有没有溢出与抢跑。机器已算的诊断不重复，只判机器判不了的那一半。被 social-research 主链在研究类型是因果（含从因果降级的）或仿真货箱时调用。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",
@@ -36,7 +36,7 @@
   {
     "id": "1392257197-social-paper",
     "name": "social-paper",
-    "description": "name: social-paper",
+    "description": "把分析结果写成一篇社科定量论文的初稿。产出 paper.md，正文只用占位符引用统计结果，不手打数字。被 social-research 主链的环节 7 调用，也可单独使用。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",
@@ -53,7 +53,7 @@
   {
     "id": "1392257197-social-research",
     "name": "social-research",
-    "description": "name: social-research",
+    "description": "从一个研究方向和一份或多份数据，产出一篇社科定量论文。串起数据画像、文献检索、找研究空白、可行性检验、计量分析、论文写作全流程。用于「做个社科研究」「帮我从这份数据出一篇论文」「社科选题到成稿」等请求。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",
@@ -70,7 +70,7 @@
   {
     "id": "1392257197-social-review",
     "name": "social-review",
-    "description": "name: social-review",
+    "description": "把写好的社科论文初稿交给别家模型审，产出可行动的修改清单。审的是「话」不是「数字」——数字已由占位符机制保证。被 social-research 主链的环节 8 调用，也可单独使用。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",
@@ -87,7 +87,7 @@
   {
     "id": "1392257197-social-sim",
     "name": "social-sim",
-    "description": "name: social-sim",
+    "description": "从一段设计描述到验收合格的仿真货箱：整理成表确认一次、体检模拟器环境、建箱填配料单、生成跑单逐场执行、装箱验货入库。用于「跑仿真」「仿真实验」「/social-sim」「用 OASIS 跑一场模拟」「多智能体仿真」等请求。产出可直接接 `/social-research`（数据段写 sim:<箱>）走完整论文全流程。",
     "version": "1.0.0",
     "author": "Omni-Scientist",
     "repository": "https://github.com/Omni-Scientist/openSocialScience",

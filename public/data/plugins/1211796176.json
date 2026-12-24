@@ -24,7 +24,7 @@
   {
     "id": "1211796176-tendril-debug-job",
     "name": "tendril-debug-job",
-    "description": "name: tendril-debug-job",
+    "description": "Analyze a Tendril job's execution artifacts to identify issues and improvement opportunities in Tendril, promptware instructions, memory, or tools.",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",
@@ -41,7 +41,7 @@
   {
     "id": "1211796176-tendril-debug-plan",
     "name": "tendril-debug-plan",
-    "description": "name: tendril-debug-plan",
+    "description": "Debug a Tendril plan by analyzing its execution logs, session JSONL, verification results, and checking infrastructure. Produces actionable bugfix and improvement recommendations. Use when the user wants to investigate why a plan failed, behaved unexpectedly, or to audit plan execution quality.",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",
@@ -58,7 +58,7 @@
   {
     "id": "1211796176-tendril-extension",
     "name": "tendril-extension",
-    "description": "name: tendril-extension",
+    "description": "",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",
@@ -75,7 +75,7 @@
   {
     "id": "1211796176-tendril-release",
     "name": "tendril-release",
-    "description": "name: tendril-release",
+    "description": "Updates the used Ivy NuGet packages to the latest stable versions in a branch from development, builds/verifies, merges into development, creates a PR into main, merges it, merges main back to development, and triggers the GitHub Actions release workflow.",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",
@@ -92,7 +92,7 @@
   {
     "id": "1211796176-tendril-review",
     "name": "tendril-review",
-    "description": "name: tendril-review",
+    "description": "Comprehensive post-change review of all modified files. Checks for code smells, cleanup opportunities, unnecessary legacy support, missing tests, broken tests, and obsolete tests. Use after a big change to leave the codebase in better health.",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",
@@ -109,7 +109,7 @@
   {
     "id": "1211796176-tendrillable",
     "name": "tendrillable",
-    "description": "name: tendrillable",
+    "description": "",
     "version": "1.0.0",
     "author": "Ivy-Interactive",
     "repository": "https://github.com/Ivy-Interactive/Ivy-Tendril",

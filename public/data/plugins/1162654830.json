@@ -180,7 +180,7 @@
   {
     "id": "1162654830-analyze-duplicates",
     "name": "analyze-duplicates",
-    "description": "name: analyze-duplicates",
+    "description": "Analyze codebase or documentation for code/text duplication using jscpd. Generates a Markdown report with collapsible sections (suitable for GitHub/Gitea issues) showing duplicate clusters, statistics, and a mediation plan proposing refactoring strategies.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -197,7 +197,7 @@
   {
     "id": "1162654830-author-apm-skills",
     "name": "author-apm-skills",
-    "description": "name: author-apm-skills",
+    "description": "Create, update, package, and validate reusable skills specifically for distribution through APM, including maintenance in con/skills or another dedicated skill repository. Use when APM distribution or maintenance of that published collection is requested. Do not trigger for a generic request to create a skill, a project-local experiment, or a downstream installation alone.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -214,7 +214,7 @@
   {
     "id": "1162654830-awk-practices",
     "name": "awk-practices",
-    "description": "name: awk-practices",
+    "description": "AWK practices for awk in shell scripts, Makefiles, CI steps, and container recipes, under gawk, mawk, the one-true-awk, and BusyBox awk — the house's preferences (portable awk unless every caller runs gawk, values passed with -v or ENVIRON rather than spliced into the program, one lookup array for a closed set, locals as extra parameters, explicit string or numeric comparison, quoted values in commands built from data), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing awk programs, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -231,7 +231,7 @@
   {
     "id": "1162654830-bisect-and-patch-git-annex",
     "name": "bisect-and-patch-git-annex",
-    "description": "name: bisect-and-patch-git-annex",
+    "description": "",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -248,7 +248,7 @@
   {
     "id": "1162654830-bot-pr-sweep",
     "name": "bot-pr-sweep",
-    "description": "name: bot-pr-sweep",
+    "description": "Sweep repositories for open dependabot[bot] and pre-commit-ci[bot] pull requests, verify authors by account ID, gate on complete and passing CI, squash-merge the green ones guarded by the head SHA (optionally approving the ones branch protection holds back), assign the maintainer, and report the rest. Use for dependency-bot PR triage, on demand or on a schedule.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -265,7 +265,7 @@
   {
     "id": "1162654830-code-quality-report-conventions",
     "name": "code-quality-report-conventions",
-    "description": "name: code-quality-report-conventions",
+    "description": "Shared report conventions for the review skills (review-repo-code-quality, review-org-code-quality) — where a dated review report goes, the provenance stamp recording which skill version produced it, evidence rules, handling of security-sensitive findings, re-review of a prior report, confidence/status labels, and which detail goes inside dropdowns. Not invoked directly. Use when a review skill (review-repo-code-quality, review-org-code-quality) tells you to read it, or when asked what format those reports follow.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -282,7 +282,7 @@
   {
     "id": "1162654830-con-skill-conventions",
     "name": "con-skill-conventions",
-    "description": "name: con-skill-conventions",
+    "description": "Shared conventions that skills in this collection follow at run time: respecting the target project's own configuration, settings, and contribution rules (pull request template, contribution guide) over the skill's defaults. Not invoked directly. Use when a skill tells you to read it.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -299,7 +299,7 @@
   {
     "id": "1162654830-credit-contributions",
     "name": "credit-contributions",
-    "description": "name: credit-contributions",
+    "description": "Annotate a paper or work with CRediT (Contributor Roles Taxonomy) author contributions and render the LaTeX byline. Creates a `.tributors.credit.yaml` overlay (single source of truth, compatible with con/tributors), seeds it from sibling repos' git history when present, renders the \"Author Contributions\" section into LaTeX or Markdown for the target venue, emits JATS XML for publisher metadata, and (via render_authors.py) renders the `\\author{}` block with affiliation references. Use when a paper needs a CRediT statement, when standardising contributor attribution across a multi-repo work, when authors need an auto-generated byline + affiliation block, or when the user mentions CRediT / NISO Z39.104 / contributor roles / author contribution section.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -316,7 +316,7 @@
   {
     "id": "1162654830-general-practices",
     "name": "general-practices",
-    "description": "name: general-practices",
+    "description": "Language-agnostic practices that every <language>-practices guide builds on — how to weigh the guides (the project's own rules first, then house preferences and tie-breakers, never a checklist that overrides judgment), the static and consent marks on their tools and who may grant consent, the finding categories, the architecture principles (one source of truth, boundaries and direction, effects at the edges, cohesion and size, a deliberate public surface with one deprecation cycle, cross-cutting concerns solved once), and how to add a guide. Use with any <language>-practices guide when writing, changing, or reviewing code, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -333,7 +333,7 @@
   {
     "id": "1162654830-github-project-status",
     "name": "github-project-status",
-    "description": "name: github-project-status",
+    "description": "Check the health and maintenance status of a GitHub project. Use when user asks about project status, whether a project is maintained, abandoned, or looking for alternatives. Analyzes commit history, releases, issues, PRs, and searches for active forks or community discussions about project future.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -350,7 +350,7 @@
   {
     "id": "1162654830-go-practices",
     "name": "go-practices",
-    "description": "name: go-practices",
+    "description": "Go practices for single-module command-line tools, small services, and data-transfer utilities — the house's preferences (typed constants for closed sets, errors wrapped with %w and checked with errors.Is and errors.As, interfaces declared by their consumer, no work in init, context.Context first, slices and maps over hand-written helpers, tidy modules), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing Go code, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -367,7 +367,7 @@
   {
     "id": "1162654830-haskell-practices",
     "name": "haskell-practices",
-    "description": "name: haskell-practices",
+    "description": "Haskell practices for large, long-lived applications built with cabal-install or Stack — the house's preferences (a closed set as a sum type deriving Enum and Bounded, newtypes, total functions, Text over String, strict accumulators and I/O, export lists and no orphan instances, a default-language in every component), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing Haskell code, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -384,7 +384,7 @@
   {
     "id": "1162654830-install-apm-skills",
     "name": "install-apm-skills",
-    "description": "name: install-apm-skills",
+    "description": "Install, update, or migrate skills from any APM-compatible source at project or user scope. Keeps dependency metadata reproducible and generated copies separate from source development.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -401,7 +401,7 @@
   {
     "id": "1162654830-issue-triage",
     "name": "issue-triage",
-    "description": "name: issue-triage",
+    "description": "Triage open GitHub issues by cross-referencing against codebase and git history",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -418,7 +418,7 @@
   {
     "id": "1162654830-make-scriv-changelog",
     "name": "make-scriv-changelog",
-    "description": "name: make-scriv-changelog",
+    "description": "Create a scriv changelog fragment in changelog.d/ following project conventions",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -435,7 +435,7 @@
   {
     "id": "1162654830-pr-feedback-review",
     "name": "pr-feedback-review",
-    "description": "name: pr-feedback-review",
+    "description": "Load a PR's review feedback (human + bot) **and CI status**, classify each comment, and recommend what to address vs dismiss with draft responses. CI failures (merge conflicts, lint, tests, workflow runs) are first-class — diagnose, propose a fix, and bundle into the same actionable report. Works from a local repo directory or a PR URL. It drafts and waits for the user; to post the answer to a review once that is decided, use pr-review-response.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -452,7 +452,7 @@
   {
     "id": "1162654830-pr-iterative-review",
     "name": "pr-iterative-review",
-    "description": "name: pr-iterative-review",
+    "description": "Review a pull request, or a local branch before its pull request exists, with independent reviewers who each take one angle, including the change's domain (frontend, backend, skills, compute, pipelines, CI, docs, packaging), cross-check each other until they agree, and post one consistently formatted review. Runs as an autonomous routine and asks no questions. Follows up its own review after the author responds until the pull request is all good, and reviews again in full when substantial new code arrives. Use when asked to review a pull request, to answer review requests for a companion review account, or to pre-review your own branch. To decide with a person what to do about a review a pull request received, use pr-feedback-review; to post the answer, pr-review-response.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -469,7 +469,7 @@
   {
     "id": "1162654830-pr-review-response",
     "name": "pr-review-response",
-    "description": "name: pr-review-response",
+    "description": "Post the answer to a review that a pull request you opened, or were asked to get mergeable, has received, from a person, a bot or pr-iterative-review, once what to do about each finding is decided. Reply in each finding's thread, resolve the threads you fixed, and finish with one closing summary comment that lists every finding with the commit that fixed it or the reason it was declined. Use when you answer review comments on such a pull request, also when a pull request event woke you and no person is present, and when a review asks for a closing summary. To decide with a person what to address or dismiss, use pr-feedback-review, which drafts these replies; to review a pull request, pr-iterative-review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -486,7 +486,7 @@
   {
     "id": "1162654830-pr-review-update",
     "name": "pr-review-update",
-    "description": "name: pr-review-update",
+    "description": "Review dashboard PRs needing your response and generate high-confidence update proposals for PRs where maintainers are waiting",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -503,7 +503,7 @@
   {
     "id": "1162654830-python-practices",
     "name": "python-practices",
-    "description": "name: python-practices",
+    "description": "Python practices for scientific Python packages — the house's preferences (pyproject metadata and dependency groups, pixi environments, SPEC 0 support windows, one Enum for a growing Literal set, no import-time effects, NumPy's Generator, pytest idioms), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing Python code, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -520,7 +520,7 @@
   {
     "id": "1162654830-review-human-prose",
     "name": "review-human-prose",
-    "description": "name: review-human-prose",
+    "description": "Revise prose that is difficult to follow in documentation, READMEs, reports, and chat. Use for clarity requests or complaints about unintelligible text, explanations that are hard to understand, excessive jargon, or dense language. Also use when the user asks for more humane, human friendly, or human-friendly language, even for a short answer.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -537,7 +537,7 @@
   {
     "id": "1162654830-review-org-code-quality",
     "name": "review-org-code-quality",
-    "description": "name: review-org-code-quality",
+    "description": "Audit code health across an organization-wide ecosystem of similarly styled, interconnected data/ML/ETL pipelines or repositories. Focuses on systemic risk (template drift, contract fragility, cross-repo duplication, blast radius, bus factor) rather than single-repo code smells, and writes a dated report. Use when asked to review, audit, or assess the health of a set of related repositories or pipelines. For one repository use review-repo-code-quality instead.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -554,7 +554,7 @@
   {
     "id": "1162654830-review-repo-code-quality",
     "name": "review-repo-code-quality",
-    "description": "name: review-repo-code-quality",
+    "description": "Functionality-preserving code-quality review of a single repository — architecture, dead code, duplication, consolidation, cleanup, and items needing verification — written as a dated Markdown report with per-finding location, proposed change, safety confidence, and a verification command. Language-agnostic; it loads a <language>-practices guide for each language the repository uses. Use when asked to review, audit, or assess the code quality or health of one codebase. For an organization of related repositories use review-org-code-quality instead.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -571,7 +571,7 @@
   {
     "id": "1162654830-rust-practices",
     "name": "rust-practices",
-    "description": "name: rust-practices",
+    "description": "Rust practices for command-line tools and small async services in single crates or small workspaces — the house's preferences (one enum with FromStr and Display for a closed set, Result and typed errors over panics in library code, SAFETY comments, workspace inheritance, additive features, LazyLock over lazy_static, rustup over actions-rs in CI), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing Rust code, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -588,7 +588,7 @@
   {
     "id": "1162654830-scan-projects",
     "name": "scan-projects",
-    "description": "name: scan-projects",
+    "description": "Scan subdirectories and files to create/update projects.tsv with metadata and LLM-generated summaries",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -605,7 +605,7 @@
   {
     "id": "1162654830-setup-chromatic",
     "name": "setup-chromatic",
-    "description": "name: setup-chromatic",
+    "description": "Set up Chromatic visual regression testing for a one- or multi-page web app, with Storybook stories for component and page states, Playwright snapshots of whole pages at several viewports, the GitHub workflows that build and upload them, and a README section. Use when asked to add Chromatic, Storybook, visual snapshots or visual regression testing to a repo, or to explain stories versus Playwright snapshots.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -622,7 +622,7 @@
   {
     "id": "1162654830-setup-codespell",
     "name": "setup-codespell",
-    "description": "name: setup-codespell",
+    "description": "Set up codespell spell-checking in a project. Creates branch, config file, CI workflow (GitHub Actions or Forgejo Actions for Codeberg), pre-commit hook. Lists typos, helps identify paths/words to ignore, and fixes typos interactively. Use when setting up codespell in a new project.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -639,7 +639,7 @@
   {
     "id": "1162654830-setup-duplicates-analysis",
     "name": "setup-duplicates-analysis",
-    "description": "name: setup-duplicates-analysis",
+    "description": "Set up code/text duplication analysis (jscpd) as a permanent part of a project's development workflow — a pre-commit hook, tox env, pixi task, Makefile target, or npm script, wired into whatever CI the project uses. Detects whether it's already set up (and if so, whether it's already clean), runs the analysis via /analyze-duplicates, proposes and applies mitigation refactors, and iterates until checks come out clean, committing along the way. Use when setting up jscpd duplication analysis in a project, or when asked to \"set up duplicate analysis\" / \"introduce duplicate analysis\" / \"add a DRY check\" / \"wire up jscpd in CI\". For a one-shot duplication report, use /analyze-duplicates instead.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -656,7 +656,7 @@
   {
     "id": "1162654830-setup-git-bug",
     "name": "setup-git-bug",
-    "description": "name: setup-git-bug",
+    "description": "Set up git-bug distributed issue tracking in a git project. Configures GitHub bridge, syncs issues, pushes refs, and documents workflow in DEVELOPMENT.md and CLAUDE.md. Use when setting up git-bug in a new project.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -673,7 +673,7 @@
   {
     "id": "1162654830-setup-intuit-auto",
     "name": "setup-intuit-auto",
-    "description": "name: setup-intuit-auto",
+    "description": "Set up automated releases using intuit/auto in a project. Creates .autorc, GitHub Actions release workflow, GitHub labels (with optional prefix to avoid dependabot conflicts), CHANGELOG transition, and release documentation. Use when setting up auto-release for GitHub projects (Python/PyPI, JS/npm, or pure GitHub releases).",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -690,7 +690,7 @@
   {
     "id": "1162654830-setup-reuse-compliance",
     "name": "setup-reuse-compliance",
-    "description": "name: setup-reuse-compliance",
+    "description": "Set up REUSE specification compliance (LICENSES/ directory, REUSE.toml, SPDX headers) in a software project or BIDS dataset, then validate it. Covers BIDS data-vs-code separation, DUO (Data Use Ontology) integration, DEP-3 patch tagging for vendoring repos, and integration with tox / pre-commit / Makefile / GitHub Actions. Use when adding licensing metadata to a project, fixing `reuse lint` failures, licensing a BIDS dataset, or annotating patches in a vendoring repo.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -707,7 +707,7 @@
   {
     "id": "1162654830-shell-practices",
     "name": "shell-practices",
-    "description": "name: shell-practices",
+    "description": "Shell practices for Bash and POSIX sh in project scripts and in CI workflows, Makefiles, Dockerfiles, and Singularity/Apptainer recipes — the house's preferences (POSIX syntax under /bin/sh, strict mode, quoted expansions, one list for a closed set of values, one script for copied snippets, mktemp and trap, shellcheck and shfmt), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing shell scripts or embedded shell, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -724,7 +724,7 @@
   {
     "id": "1162654830-skill-security-review",
     "name": "skill-security-review",
-    "description": "name: skill-security-review",
+    "description": "Security audit of a Claude Code skill directory. Reads SKILL.md and any bundled scripts, checks for prompt injection vectors, capability mismatch, dangerous permissions, exfiltration patterns, and unsafe subprocess use. Emits a structured report. Use when reviewing a skill before merging or publishing.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -741,7 +741,7 @@
   {
     "id": "1162654830-suggest-skill-fixes",
     "name": "suggest-skill-fixes",
-    "description": "name: suggest-skill-fixes",
+    "description": "Shared procedure a skill follows at the end of a run that showed the skill itself falling short (a result the user corrects by hand every time, a setup it cannot read, an input whose shape has changed). Reports suggested skill changes after the run's output and, in an attended run of a skill whose source repository is known, asks before preparing a pull request there. Not invoked directly. Use when a skill tells you to follow it at the end of a run.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -758,7 +758,7 @@
   {
     "id": "1162654830-tinuous-analyzer",
     "name": "tinuous-analyzer",
-    "description": "name: tinuous-analyzer",
+    "description": "Analyze con/tinuous CI log collections to identify test regressions, compare successful vs failing runs, and provide investigation recommendations. Use when users mention test failures, CI regressions, or need to understand what changed between CI runs.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -775,7 +775,7 @@
   {
     "id": "1162654830-ts-practices",
     "name": "ts-practices",
-    "description": "name: ts-practices",
+    "description": "TypeScript and JavaScript practices — the house's preferences (one as-const list for a growing string-literal union, no effects at module scope, one module system without import cycles, no casts that hide a known type, no floating promises, supported Node.js lines and compiler), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Framework guides build on it (ts-vue-practices for Vue 3, ts-vuetify-practices for Vuetify 3). Use when writing, changing, or reviewing TypeScript or JavaScript, including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -792,7 +792,7 @@
   {
     "id": "1162654830-ts-vue-practices",
     "name": "ts-vue-practices",
-    "description": "name: ts-vue-practices",
+    "description": "Vue 3 practices on top of ts-practices — the house's preferences (script setup, typed props and emits from one as-const list, no lost reactivity, computed over watchers that copy, keyed v-for, links over navigating click handlers, one composable for repeated logic), public surface and deprecation, false positives, and verification, with the review tools and detailed checks in references/review.md. Use when writing, changing, or reviewing Vue components or a Vue application, including in a pull-request review or a code-quality review; read ts-practices with it, and ts-vuetify-practices where the project uses Vuetify.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",
@@ -809,7 +809,7 @@
   {
     "id": "1162654830-ts-vuetify-practices",
     "name": "ts-vuetify-practices",
-    "description": "name: ts-vuetify-practices",
+    "description": "Vuetify 3 practices on top of ts-vue-practices — prefer a component's own props (to, href, active) and Vuetify's utility classes over custom CSS, wrapper links, and click handlers that navigate; a named route in a Vuetify :to passes its own params; false positives, and checks in the browser, with the static searches and the worked example in references/review.md. Use when writing, changing, or reviewing Vue components that use Vuetify — especially when adding navigation, click handling, layout or spacing, or before adding a style scoped block, a wrapper a or router-link, or a click handler that navigates — including in a pull-request review or a code-quality review.",
     "version": "1.0.0",
     "author": "con",
     "repository": "https://github.com/con/skills",

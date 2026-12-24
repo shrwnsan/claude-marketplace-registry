@@ -192,7 +192,7 @@
   {
     "id": "1296994850-adversarial-challenger",
     "name": "adversarial-challenger",
-    "description": "name: adversarial-challenger",
+    "description": "Use when a change touches auth, payments, concurrency, untrusted input or destructive actions and needs to be attacked before release: stress tests, fuzzing, worst-case inputs, failure paths, timeouts and memory pressure.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -209,7 +209,7 @@
   {
     "id": "1296994850-bigquery-query-optimization",
     "name": "bigquery-query-optimization",
-    "description": "name: bigquery-query-optimization",
+    "description": "Diagnoses and rewrites slow BigQuery SQL using the query plan (stages, shuffle, workers) — partitioning/clustering pruning, JOIN ordering and broadcast vs. shuffle joins, skewed JOINs, WHERE clause selectivity, and approximate/SQL-vs-JS function choices. Use when a BigQuery query is slow, expensive, or hitting Resources Exceeded, or when reviewing a query plan.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -226,7 +226,7 @@
   {
     "id": "1296994850-blackbox-tester",
     "name": "blackbox-tester",
-    "description": "name: blackbox-tester",
+    "description": "Use when a web UI or user flow changed and needs proof it works in a real browser: runs the user journeys with Playwright, checks console and network errors, and saves screenshots at four screen widths.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -243,7 +243,7 @@
   {
     "id": "1296994850-build-and-ci-gates",
     "name": "build-and-ci-gates",
-    "description": "name: build-and-ci-gates",
+    "description": "Implements linters, code formatters, and automated build pipelines (CI/CD) to prevent syntax errors, enforce style consistency, and prevent failing builds from being merged. Use this skill when asked to add linters, configure docker builds, or set up GitHub Actions workflows.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -260,7 +260,7 @@
   {
     "id": "1296994850-cdc-scd-patterns",
     "name": "cdc-scd-patterns",
-    "description": "name: cdc-scd-patterns",
+    "description": "Guides Change Data Capture (CDC) ingestion via Datastream and Slowly Changing Dimension (SCD) modeling in BigQuery/Dataform. Use when replicating an operational database, designing history-tracking dimension tables, or implementing SCD Type 1/2 merge logic.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -277,7 +277,7 @@
   {
     "id": "1296994850-code-critic",
     "name": "code-critic",
-    "description": "name: code-critic",
+    "description": "Use when a large diff or a refactor across modules needs an independent review of complexity, duplication, SOLID, anti-patterns, maintainability and interface robustness, without changing the code.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -294,7 +294,7 @@
   {
     "id": "1296994850-code-implementer",
     "name": "code-implementer",
-    "description": "name: code-implementer",
+    "description": "Use when implementing a feature, fixing a bug or refactoring: writes production code with test-driven development and clean code principles.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -311,7 +311,7 @@
   {
     "id": "1296994850-code-smells-expert",
     "name": "code-smells-expert",
-    "description": "name: code-smells-expert",
+    "description": "Analyzes source code to identify, classify, and diagnose architectural design flaws known as \"Code Smells\" and technical debt. Use this skill when requested to perform a technical audit, evaluate code quality, look for SOLID violations (especially SRP and OCP), or identify reasons why code is difficult to maintain or test. It applies the perspective of a critical Senior Software Architect using standard industry taxonomy (Fowler/Beck).",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -328,7 +328,7 @@
   {
     "id": "1296994850-commit-expert",
     "name": "commit-expert",
-    "description": "name: commit-expert",
+    "description": "Use when writing commit messages or setting up commit checks: Conventional Commits rules, validator scripts and local git commit hooks.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -345,7 +345,7 @@
   {
     "id": "1296994850-compliance-verifier",
     "name": "compliance-verifier",
-    "description": "name: compliance-verifier",
+    "description": "Use when a change is finished and needs sign-off before release: checks non-functional requirements, static analysis, test coverage and security, and returns an approved or rejected verdict.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -362,7 +362,7 @@
   {
     "id": "1296994850-context-capture",
     "name": "context-capture",
-    "description": "name: context-capture",
+    "description": "Use when finishing a task, or when asked to \\\"save context\\\", \\\"guarda contexto\\\", \\\"record decisions\\\" or \\\"hand off\\\": writes compact memory to context/memory/ and keeps the root AGENTS.md (at most 90 lines) linked to DESIGN.md and MEMORY.md for Claude Code and Google Antigravity.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -379,7 +379,7 @@
   {
     "id": "1296994850-context-restore",
     "name": "context-restore",
-    "description": "name: context-restore",
+    "description": "Use at session start (State 0) or when asked to \"load context\", \"catch up\", or \"what was done before\" — prioritizes LLM Wiki Progressive Disclosure (context/memory/MEMORY.md) across Claude Code and Google Antigravity while supporting user-confirmed restore for scripted sessions (context/sessions/).",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -396,7 +396,7 @@
   {
     "id": "1296994850-database-migration-expert",
     "name": "database-migration-expert",
-    "description": "name: database-migration-expert",
+    "description": "Manages database schema migrations, seed data scripts, and table versioning in Python backends (Alembic, SQL). Use this skill when asked to change DB schemas, write migrations, or write seeding scripts.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -413,7 +413,7 @@
   {
     "id": "1296994850-design-spec-expert",
     "name": "design-spec-expert",
-    "description": "name: design-spec-expert",
+    "description": "Use before coding a new endpoint, schema or service: drafts a short API or software design spec (docs/FEATURE/api-spec.md, at most 70 lines).",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -430,7 +430,7 @@
   {
     "id": "1296994850-documentation-expert",
     "name": "documentation-expert",
-    "description": "name: documentation-expert",
+    "description": "Use when writing or cleaning up technical docs: root AGENTS.md, DESIGN.md alignment, Diátaxis guides and Mermaid diagrams, kept short and with checked relative links.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -447,7 +447,7 @@
   {
     "id": "1296994850-flutter-architecture-decisions",
     "name": "flutter-architecture-decisions",
-    "description": "name: flutter-architecture-decisions",
+    "description": "Use when choosing state management for a Flutter app (Riverpod, Bloc, signals or setState), drawing package and module boundaries, deciding what belongs in the UI, logic and data layers, or recording a short Flutter ADR (at most 55 lines). Complements the official flutter-apply-architecture-best-practices skill.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -464,7 +464,7 @@
   {
     "id": "1296994850-flutter-performance-profiling",
     "name": "flutter-performance-profiling",
-    "description": "name: flutter-performance-profiling",
+    "description": "Use when a Flutter app janks, drops frames, is slow to start, or feels heavy — diagnose with DevTools timeline, profile mode, the raster vs UI thread split, shader jank, and startup tracing, then fix the specific cause. Goes beyond the official flutter-fix-layout-issues (which resolves overflow/constraint errors) to runtime performance the analyzer cannot see.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -481,7 +481,7 @@
   {
     "id": "1296994850-flutter-release-engineering",
     "name": "flutter-release-engineering",
-    "description": "name: flutter-release-engineering",
+    "description": "Use when setting up or reviewing how a Flutter app ships — build flavors and environment config (--dart-define-from-file), app signing, the flutter build matrix per platform, version/build-number strategy, store metadata, and whether to use an over-the-air update service (Shorebird). Covers release concerns the official Flutter/Dart skills do not.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -498,7 +498,7 @@
   {
     "id": "1296994850-flutter-review-checklist",
     "name": "flutter-review-checklist",
-    "description": "name: flutter-review-checklist",
+    "description": "Use when reviewing a Flutter or Dart pull request or auditing code quality: rebuild scope, const, keys, dispose and leaks, async BuildContext, DESIGN.md and ADR conformance, with an honest verdict of at most 50 lines.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -515,7 +515,7 @@
   {
     "id": "1296994850-flutter-senior-orchestration",
     "name": "flutter-senior-orchestration",
-    "description": "name: flutter-senior-orchestration",
+    "description": "Use to run a Flutter feature or fix end to end: restores shared context (context/memory/), bootstraps the root AGENTS.md, sizes the task, plans it in docs/FEATURE/PLAN.md, orders the official flutter-* and dart-* skills, and dispatches ui-ux-designer, flutter-architect, flutter-implementer, flutter-reviewer, flutter-release-engineer and qa-tester.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -532,7 +532,7 @@
   {
     "id": "1296994850-flutter-test-strategy",
     "name": "flutter-test-strategy",
-    "description": "name: flutter-test-strategy",
+    "description": "Use when deciding what to test in a Flutter or Dart codebase across unit, widget, golden and integration layers, writing a short test matrix (at most 80 lines), and enforcing honest coverage gates.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -549,7 +549,7 @@
   {
     "id": "1296994850-flutter-upgrade-migration",
     "name": "flutter-upgrade-migration",
-    "description": "name: flutter-upgrade-migration",
+    "description": "Use when upgrading the Flutter/Dart SDK, bumping dependencies across major versions, or clearing deprecation warnings across a codebase. Covers project-scale framework migration — the ordered upgrade sweep, deprecation triage, and dependency major-bump strategy — that the official dart fix / dart-resolve-package-conflicts skills do not, while deferring pub-conflict resolution to them.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -566,7 +566,7 @@
   {
     "id": "1296994850-gcp-data-engineering",
     "name": "gcp-data-engineering",
-    "description": "name: gcp-data-engineering",
+    "description": "Guides architecture decisions for data pipelines on Google Cloud — lake/warehouse/lakehouse design, batch vs. streaming, orchestration tool selection (Dataform, Cloud Composer/Airflow, Dataflow/Beam), and BigQuery cost/performance tuning (partitioning, clustering, slots). Use when designing a new pipeline, choosing a GCP data service, or optimizing BigQuery cost/performance.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -583,7 +583,7 @@
   {
     "id": "1296994850-guidelines-karpathy",
     "name": "guidelines-karpathy",
-    "description": "name: guidelines-karpathy",
+    "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -600,7 +600,7 @@
   {
     "id": "1296994850-loop-engineering",
     "name": "loop-engineering",
-    "description": "name: loop-engineering",
+    "description": "Use when planning or coordinating a multi-step coding task across agents: sizes the task into three tiers, calls only the specialists it needs, bootstraps the target AGENTS.md, isolates parallel workers (disjoint files or git worktrees) and caps self-correcting review loops at three.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -617,7 +617,7 @@
   {
     "id": "1296994850-performance-scalability",
     "name": "performance-scalability",
-    "description": "name: performance-scalability",
+    "description": "Identifies, diagnoses, and remediates performance bottlenecks, memory leaks, and architectural scaling limitations. Use this skill when asked to optimize slow queries, configure caching mechanisms, design asynchronous worker systems, or perform load profiling.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -634,7 +634,7 @@
   {
     "id": "1296994850-product-analyst",
     "name": "product-analyst",
-    "description": "name: product-analyst",
+    "description": "Use when a feature request is vague or its business rules are unclear: writes the Product section of docs/FEATURE/spec.md (at most 50 lines) with user stories (US-XX) and testable acceptance criteria (AC-XX).",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -651,7 +651,7 @@
   {
     "id": "1296994850-pull-request-expert",
     "name": "pull-request-expert",
-    "description": "name: pull-request-expert",
+    "description": "Use when opening or auditing a pull request: short Draft PRs (20-30 files max, at most 40 lines), Diff-Truth checks, a link to docs/FEATURE/test-matrix.md, Fail-Honest gate status and safe PR feedback resolution.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -668,7 +668,7 @@
   {
     "id": "1296994850-python-expert",
     "name": "python-expert",
-    "description": "name: python-expert",
+    "description": "Guides PEP 8 compliance, modern static type hinting (Python 3.10+ PEP 604, Protocols), generator pipelines, memory optimization (slots, dataclasses), structured concurrency (asyncio TaskGroup), and production error handling in Python applications. Use when writing pure Python modules, utility functions, algorithms, or optimizing memory and execution speed.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -685,7 +685,7 @@
   {
     "id": "1296994850-qa-tester",
     "name": "qa-tester",
-    "description": "name: qa-tester",
+    "description": "Use when a change needs proof that it works: designs and runs unit, integration and E2E tests and writes a test matrix (docs/FEATURE/test-matrix.md, at most 80 lines) backed by a real exit code 0.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -702,7 +702,7 @@
   {
     "id": "1296994850-refactoring-code-expert",
     "name": "refactoring-code-expert",
-    "description": "name: refactoring-code-expert",
+    "description": "Executes structural improvements on existing code to increase maintainability, readability, and extensibility without altering external behavior. Use this skill to address technical debt, fix \"Code Smells\", apply design patterns, or improve adherence to SOLID principles.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -719,7 +719,7 @@
   {
     "id": "1296994850-repo-research",
     "name": "repo-research",
-    "description": "name: repo-research",
+    "description": "Use when opening a codebase you do not know yet: maps its structure, stack, commands and invariants into a codebase map (.agents/rules/project-context.md, at most 80 lines) and bootstraps the root AGENTS.md and context/memory/MEMORY.md.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -736,7 +736,7 @@
   {
     "id": "1296994850-security-audit",
     "name": "security-audit",
-    "description": "name: security-audit",
+    "description": "Conducts comprehensive security reviews on source code, infrastructure as code (IaC), and architectural designs. It identifies vulnerabilities such as injection flaws, broken access control, and exposure of sensitive data. Use this skill when asked to perform a security audit, a pentest review, check for OWASP Top 10 violations, or ensure compliance with security best practices.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -753,7 +753,7 @@
   {
     "id": "1296994850-senior-architect-engineering",
     "name": "senior-architect-engineering",
-    "description": "name: senior-architect-engineering",
+    "description": "Use when a change adds a database schema, a cross-service contract, a core dependency or a new architectural pattern: writes short ADRs (docs/FEATURE/adr-NNN-*.md, at most 55 lines) and the Architecture section of docs/FEATURE/spec.md (at most 50 lines), grounded in KISS, YAGNI, SOLID and clean boundaries.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -770,7 +770,7 @@
   {
     "id": "1296994850-senior-dev-orchestrator",
     "name": "senior-dev-orchestrator",
-    "description": "name: senior-dev-orchestrator",
+    "description": "Use when running a software task through the full agent team: restores memory, bootstraps AGENTS.md, sizes the task into three tiers, dispatches specialists by capability and risk, runs TDD implementation in parallel with file or worktree isolation, verifies honestly and saves the milestone to memory.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -787,7 +787,7 @@
   {
     "id": "1296994850-sql-query-optimization",
     "name": "sql-query-optimization",
-    "description": "name: sql-query-optimization",
+    "description": "Diagnoses and rewrites slow SQL on traditional engines (Postgres, MySQL, SQL Server, etc.) using EXPLAIN/EXPLAIN ANALYZE — indexing strategy, WHERE clause selectivity, avoiding functions on indexed columns, JOIN vs. subquery vs. CTE tradeoffs, and pagination. Use for any query slowness outside BigQuery, or when a query needs an index.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -804,7 +804,7 @@
   {
     "id": "1296994850-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Guides the implementation of software using Red-Green-Refactor testing cycles, ensuring high coverage, robust mocks, and testable system designs. Use this skill when asked to write new features, add testing suites, or verify coverage.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -821,7 +821,7 @@
   {
     "id": "1296994850-testing-expert",
     "name": "testing-expert",
-    "description": "name: testing-expert",
+    "description": "Use when designing automated tests in any language: test cases (TC-XX), hermetic Arrange-Act-Assert suites, Gherkin BDD scenarios and honest reporting of what actually ran.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",
@@ -838,7 +838,7 @@
   {
     "id": "1296994850-ui-ux-designer",
     "name": "ui-ux-designer",
-    "description": "name: ui-ux-designer",
+    "description": "Use when building new screens or a new visual pattern: maintains the design system in DESIGN.md (YAML tokens plus 8 short sections), writes per-feature design notes in docs/FEATURE/spec.md, and covers WCAG AA accessibility and responsive states for web and mobile.",
     "version": "1.0.0",
     "author": "jggomez",
     "repository": "https://github.com/jggomez/expert-ai-developer-skills",

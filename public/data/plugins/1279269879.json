@@ -21,7 +21,7 @@
   {
     "id": "1279269879-archlang-brief-to-plan",
     "name": "archlang-brief-to-plan",
-    "description": "name: archlang-brief-to-plan",
+    "description": "Use when the user gives a written brief for a new floor plan (rooms, areas, how rooms connect, a plot size) and wants the drawing, e.g. \"design a two-bedroom flat of about 75 m²\" or \"lay out a small office with four rooms\". Writes an ArchLang .arch file from the brief, checks it against the brief with the archlang CLI, and finishes it as a sheet. Not for changing an existing plan (archlang-edit-plan) or for exporting one (archlang-export).",
     "version": "1.0.0",
     "author": "ChanMeng666",
     "repository": "https://github.com/ChanMeng666/archlang",
@@ -38,7 +38,7 @@
   {
     "id": "1279269879-archlang-edit-plan",
     "name": "archlang-edit-plan",
-    "description": "name: archlang-edit-plan",
+    "description": "Use when the user wants to change an existing ArchLang .arch floor plan, e.g. \"make the bedroom 1 m wider\", \"add a bathroom next to the hall\", \"move the front door to the south wall\", \"merge the kitchen into the living room\". Reads the plan's facts with the archlang CLI, makes the smallest edit that does the job, and re-verifies. Not for writing a plan from a brief (archlang-brief-to-plan).",
     "version": "1.0.0",
     "author": "ChanMeng666",
     "repository": "https://github.com/ChanMeng666/archlang",
@@ -55,7 +55,7 @@
   {
     "id": "1279269879-archlang-export",
     "name": "archlang-export",
-    "description": "name: archlang-export",
+    "description": "Use when the user wants an ArchLang .arch floor plan delivered as files, e.g. \"export this plan as PDF\", \"give me a DXF for CAD\", \"a PNG I can paste into a document\", \"one sheet per floor\", \"print it at 1:50 on A3\". Covers SVG, PNG, PDF and DXF output, paper size and scale, multi-storey plans and batches, through the archlang CLI, or through the ArchLang MCP tools and the Playground where the CLI cannot run. Not for writing or changing the plan itself.",
     "version": "1.0.0",
     "author": "ChanMeng666",
     "repository": "https://github.com/ChanMeng666/archlang",
@@ -72,7 +72,7 @@
   {
     "id": "1279269879-archlang-review-plan",
     "name": "archlang-review-plan",
-    "description": "name: archlang-review-plan",
+    "description": "Use when the user wants an existing ArchLang .arch floor plan checked rather than changed, e.g. \"review this plan\", \"does this layout meet the brief?\", \"is every room reachable?\", \"check it for accessibility\", \"why does lint complain?\". Reads the plan's facts, runs the lint profiles and the intent gate through the archlang CLI, and reports findings with suggested fixes. It edits nothing unless asked.",
     "version": "1.0.0",
     "author": "ChanMeng666",
     "repository": "https://github.com/ChanMeng666/archlang",

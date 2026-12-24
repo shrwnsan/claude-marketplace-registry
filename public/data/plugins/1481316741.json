@@ -21,7 +21,7 @@
   {
     "id": "1481316741-cierre-de-mes",
     "name": "cierre-de-mes",
-    "description": "name: cierre-de-mes",
+    "description": "Closes a business's financial month with StellaDock data - Collected, Expenses, Estimated profit and Margin for the month against the previous one, account balances and owner loan at month end, and a list of items to review (overdue collections, uncategorized expenses, possible duplicates). Use it when the user says \\\"close the month\\\", \\\"how did we close October\\\", \\\"last month's summary\\\", \\\"what is left to close the month\\\", \\\"month-end review\\\". It does not cover taxes or formal accounting entries, does not reconcile against the bank statement and does not project (use flujo-de-caja-13-semanas). Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1481316741-cobranza-por-cobrar",
     "name": "cobranza-por-cobrar",
-    "description": "name: cobranza-por-cobrar",
+    "description": "Shows what customers owe the business according to StellaDock - total pending, overdue by age bucket (1-30, 31-60, over 60 days) and by client - and prepares payment-reminder drafts for the user to send. Use it when the user says \\\"who owes me\\\", \\\"what is receivable\\\", \\\"overdue invoices\\\", \\\"accounts receivable\\\", \\\"who do I need to chase\\\", \\\"prepare payment reminders\\\". It sends no messages or emails (drafts only), calculates no interest or legal late fees, and does not project future cash (use flujo-de-caja-13-semanas). Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1481316741-flujo-de-caja-13-semanas",
     "name": "flujo-de-caja-13-semanas",
-    "description": "name: flujo-de-caja-13-semanas",
+    "description": "Builds a weekly 13-week cash projection from today's StellaDock account balances, expected collections and recurring expenses, and flags the weeks when cash falls below a minimum cushion. Use it when the user says \\\"how much cash will I have\\\", \\\"cash flow\\\", \\\"cash projection\\\", \\\"can I cover payments in December\\\", \\\"when do I run short\\\", \\\"13-week cash flow\\\". It is not a budget (use presupuesto-vs-real), does not reconcile against the bank statement and is an estimate based on expected dates, not a sure prediction nor financing advice. Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1481316741-limpiar-gastos",
     "name": "limpiar-gastos",
-    "description": "name: limpiar-gastos",
+    "description": "Reviews the expenses recorded in StellaDock to find possible duplicates, vendors paid every month but not marked as recurring, uncategorized expenses and expenses with no client assigned, and proposes corrections one by one that are applied only if the user confirms them. Use it when the user says \\\"clean up my expenses\\\", \\\"I have duplicate expenses\\\", \\\"review my expenses\\\", \\\"what subscriptions do I pay\\\", \\\"mark the recurring ones\\\", \\\"tidy the expenses before sending them to the accountant\\\". Whether an expense is deductible is decided by their accountant, not this skill; it does not invent categories (it only uses the ones that already exist in their workspace) and does not delete anything. Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1481316741-paquete-para-el-contador",
     "name": "paquete-para-el-contador",
-    "description": "name: paquete-para-el-contador",
+    "description": "Prepares the package a business hands to its accountant for a month, quarter or year - instructions to export the StellaDock ledger, a summary of figures with their source (by month and by category, with account balances and owner loan at period end), a list of open items and questions, and an email draft for the user to send. Use it when the user says \\\"prepare the accountant's package\\\", \\\"what do I send my accountant\\\", \\\"quarter package\\\", \\\"year-end for the accountant\\\", \\\"my accountant is asking for the expenses\\\", \\\"prepare the paperwork for taxes\\\". It does not calculate taxes, does not sort expenses into tax-form lines (for example Schedule C or 1099 lines), files nothing with the tax authority and does not send the email. Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1481316741-presupuesto-vs-real",
     "name": "presupuesto-vs-real",
-    "description": "name: presupuesto-vs-real",
+    "description": "Compares a budget given by the user (by month and line item - income and expenses by category or vendor) against the actuals recorded in StellaDock, and shows variances in amount and percentage with the line items that deviate most. Use it when the user says \\\"how am I doing against budget\\\", \\\"budget vs actual\\\", \\\"am I overspending\\\", \\\"how far off was I this month\\\", \\\"compare with what I planned\\\", \\\"build a budget from last year\\\". StellaDock does not store budgets, so the user supplies the budget (table, CSV or dictated). It does not create budgets inside the app, does not project cash (use flujo-de-caja-13-semanas) and does not say whether a budget is \\\"right\\\". Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1481316741-rentabilidad-por-cliente",
     "name": "rentabilidad-por-cliente",
-    "description": "name: rentabilidad-por-cliente",
+    "description": "Calculates, from StellaDock data, how much the business has collected from each client, how much direct expense is assigned to each one, their margin and how much the business depends on its largest clients. Use it when the user says \\\"which clients earn me the most\\\", \\\"profitability by client\\\", \\\"which client is not worth it\\\", \\\"how much does each client bill me\\\", \\\"do I depend too much on one client\\\", \\\"margin by client\\\". It does not allocate overhead or team hours (StellaDock does not assign them to clients), it is not formal cost accounting and it does not recommend raising prices or dropping clients. Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1481316741-resumen-del-dia",
     "name": "resumen-del-dia",
-    "description": "name: resumen-del-dia",
+    "description": "Summarizes the person's day in StellaDock with real data: overdue tasks, today's and this week's, and open deals with something pending. It only reads and changes nothing. Use it when they say \\\"what do I have today\\\", \\\"day summary\\\", \\\"where do I start\\\". Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1481316741-retomar-lo-del-agente",
     "name": "retomar-lo-del-agente",
-    "description": "name: retomar-lo-del-agente",
+    "description": "Helps the person pick up what their agent (Claude or another) left done in StellaDock: finds the agent's tasks and notes, explains what it did and what is missing, and prepares the review without changing anything until the person decides. Use it when they say \\\"what did my agent do\\\", \\\"pick up yesterday's work\\\", \\\"review what Claude left\\\". Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1481316741-salud-financiera-kpis",
     "name": "salud-financiera-kpis",
-    "description": "name: salud-financiera-kpis",
+    "description": "Builds a short dashboard of business financial-health indicators from StellaDock data - Collected, Expenses, Margin and its 6-month trend, weight of recurring expenses, average collection delay, overdue over pending, client concentration and months of expenses covered by the accounts - each with its calculation and source. Use it when the user says \\\"how is my business doing\\\", \\\"financial health\\\", \\\"give me the KPIs\\\", \\\"how are we doing this year\\\", \\\"business indicators\\\", \\\"executive finance summary\\\". It does not compare with other businesses or industry averages (there is no data for that), gives no grades or investment recommendations and does not project the future (use flujo-de-caja-13-semanas). Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1481316741-seguimiento-de-cliente",
     "name": "seguimiento-de-cliente",
-    "description": "name: seguimiento-de-cliente",
+    "description": "Prepares and schedules the follow-up of a client or prospect in StellaDock (lead, deal or contact): reads the record and its history, proposes the next step and, if the person confirms, leaves the linked task and a note. Use it when they say \\\"follow up with X\\\", \\\"what is next for X\\\", \\\"schedule the follow-up for X\\\". Requires the StellaDock MCP connector.",
     "version": "1.0.0",
     "author": "stelladock",
     "repository": "https://github.com/stelladock/stelladock-skills",

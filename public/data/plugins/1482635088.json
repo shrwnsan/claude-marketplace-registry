@@ -21,7 +21,7 @@
   {
     "id": "1482635088-ai-in-scripts",
     "name": "ai-in-scripts",
-    "description": "name: ai-in-scripts",
+    "description": "Decide where an engine really needs AI judgment and wire it in the cheapest reliable way - pure code first, rules/templates second, batched cheap AI last (claude CLI with haiku on the user's plan, optional OpenAI/Gemini keys, free local Ollama, or driving ChatGPT/Gemini web through a browser engine). Use when an engine must choose, write, rate, classify or check images (\"pick the best products\", \"write 100 captions\", \"check the generated images\", \"sort these into categories\"), when the user asks \"which model should my script use\", \"make it cheaper\", \"do I need an API key\", or worries about AI cost/usage in automations.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1482635088-ai-video-bot",
     "name": "ai-video-bot",
-    "description": "name: ai-video-bot",
+    "description": "Build an engine that generates AI videos on web video generators (OpenAI Sora, Google Flow / Veo, Gemini, Kling, Runway, Hailuo/MiniMax and similar) from a queue, in a real browser with the user's own account and credits - text-to-video and image-to-video, option setting (aspect, duration, model), long waits, download, QA and credit/limit awareness, no API keys. Use when the user wants many AI video clips, \"generate videos in Sora/Veo/Kling automatically\", faceless b-roll, product animations from photos, or is tired of prompting video tools by hand.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1482635088-automate",
     "name": "automate",
-    "description": "name: automate",
+    "description": "Build a self-running Python \"engine\" for any repetitive task so the work runs forever at zero Claude usage instead of Claude doing it by hand. Use whenever the user wants to automate, script, batch, schedule or \"do X every day\" - posting/uploading to TikTok, Instagram, YouTube or any website, generating images or videos in ChatGPT/Gemini/other web tools, filling forms, scraping, renaming/converting files, editing media, data entry, or any task they repeat. Also use when the user says \"make a script for this\", \"stop doing this manually\", \"save my usage/tokens\", \"automate my workflow\", or describes a process step by step. Prefer this over doing the repetitive task yourself or driving the screen with computer-use.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1482635088-autopilot",
     "name": "autopilot",
-    "description": "name: autopilot",
+    "description": "Schedule a kenso engine to run by itself - daily at a time, every N hours, at logon, on certain weekdays - on Windows (Task Scheduler / schtasks), macOS (launchd) or Linux (cron), with health checks and phone notifications (Telegram bot, Discord webhook, ntfy). Use when the user says \"run it every day\", \"schedule it\", \"make it run automatically\", \"run overnight\", \"every morning at 9\", \"I don't want to double-click it\", \"notify me when it fails\", \"set up Telegram alerts\", \"why didn't it run\", \"it stopped running\", or after automate finishes an engine and the user wants hands-off operation. Also use for nightly maintenance (retry failed jobs, clean logs) and active-hours rules.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1482635088-browser-bot",
     "name": "browser-bot",
-    "description": "name: browser-bot",
+    "description": "Build a self-running Playwright engine for ANY website or web app (studios, dashboards, shops, AI web tools, forms, admin panels) that clicks, types, uploads and downloads like a person in a real Chrome window, so the user never repeats the web task by hand and Claude never clicks through it step by step. Use when the user says \"automate this website\", \"fill this form every day\", \"upload these to <site>\", \"click through <site> for me\", \"bot for <web app>\", \"scrape/act on a page that needs login\", or when another kenso skill needs a site flow learned. Learns the site once with a cheap element map, then hardcodes selectors with fallbacks.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1482635088-caption-writer",
     "name": "caption-writer",
-    "description": "name: caption-writer",
+    "description": "Write titles, captions, hashtags and descriptions for hundreds of posts at near-zero usage - free spintax templates with no AI, or one batched AI call per 40 items - with per-platform limits (TikTok, Instagram, YouTube Shorts, Facebook, X), multiple languages, banned-word/claim filtering, a CTA library, CSV output for poster engines and .txt sidecars for inbox folders. Use when the user needs captions, hashtags, titles or descriptions in bulk, \"write captions for all my videos\", multi-language posts, or wants to stop asking Claude for captions one by one.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1482635088-chatgpt-images",
     "name": "chatgpt-images",
-    "description": "name: chatgpt-images",
+    "description": "Build an engine that generates images in ChatGPT from a queue - through the ChatGPT desktop app (default, Windows, free) or chatgpt.com in a real browser, no OpenAI API key - using the user's own logged-in account, with reference image uploads, exact output sizes (9:16, 4:5, 1:1), automatic QA, narrow \"same picture, change only this\" fixes in the same chat, rate-limit pause/resume and crash-safe resume. Use when the user wants many AI images (product shots, carousel backgrounds, thumbnails, faceless content) made in ChatGPT or Gemini, says \"generate 50 images in ChatGPT\", \"use my ChatGPT Plus for images\", or is tired of prompting images one by one.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1482635088-data-harvester",
     "name": "data-harvester",
-    "description": "name: data-harvester",
+    "description": "Build an engine that scrapes and monitors websites on its own - list pages and detail pages, pagination and infinite scroll, robust field selectors, clean CSV/XLSX (optional Google Sheets), and alerts for new items, price drops and changes. Use when the user wants to scrape a site, collect product/price/listing data, track competitor prices, watch for new listings or restocks, \"check this page every day and tell me when it changes\", export a site's table to Excel, or stop copying data from websites by hand.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1482635088-desktop-bot",
     "name": "desktop-bot",
-    "description": "name: desktop-bot",
+    "description": "Build a self-running Python engine that drives a native desktop app (ChatGPT desktop, CapCut, Excel desktop, any Windows .exe, mac apps) through UI Automation instead of Claude computer-use, so repetitive clicking/typing in an app runs forever at zero Claude usage. Use when the user says \"automate this program\", \"click through <app> for me\", \"fill this desktop app\", \"export from CapCut every day\", \"bot for an .exe\", or when a task only exists in a native app.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1482635088-find-automations",
     "name": "find-automations",
-    "description": "name: find-automations",
+    "description": "Audit a workflow, a described work day, a Claude Code project or the current repo and list every step that can become a script (a kenso \"engine\") so Claude stops spending usage on it, ranked by usage and time saved, without lowering output quality or speed. Use when the user asks \"which steps of my workflow can be done by Python scripts\", \"what can I automate\", \"how do I save usage / tokens\", \"what repetitive work do I do\", \"audit my project\", \"where does Claude waste usage\", \"what should I automate first\", \"find what a script could do for me\", describes their day or process step by step, or has a Claude Code project where Claude repeats the same tasks every session.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1482635088-fix-bot",
     "name": "fix-bot",
-    "description": "name: fix-bot",
+    "description": "Repair a kenso engine (automation bot) that stopped working because a website or app changed - broken selector, button moved, new popup, layout change, \"it worked yesterday\", \"the bot fails now\", \"my TikTok/Instagram/YouTube/ChatGPT poster stopped\", \"selector not found\", \"timeout\", failed jobs with logs/fail_*.png. Use whenever an engine returns exit code 1/2 repeatedly, `status` shows failed jobs, or the user pastes an error from an engine. Diagnoses with the minimum tokens (reads AUTOMATION.md, the failure log, the screenshot, then only a few elements of the saved HTML) instead of re-exploring the site.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1482635088-hq",
     "name": "hq",
-    "description": "name: hq",
+    "description": "Headquarters for all the user's automation engines and projects - keeps the HQ.md registry, per-engine STATUS.md handover notes, a decisions log, a model-per-step table and a usage log, runs a weekly \"CEO review\", and prints a no-AI status report (what ran, what failed, what needs the user). Use when the user says \"what's the status of my bots\", \"where did we stop\", \"continue the project\", \"new chat, pick up where we left off\", \"which engines do I have\", \"weekly review\", \"what should I automate next\", \"what earns money\", \"track my usage\", \"which model should I use for this\", or when starting a new chat about an existing engine. Also use after automate finishes an engine, to register and hand over it.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1482635088-instagram-poster",
     "name": "instagram-poster",
-    "description": "name: instagram-poster",
+    "description": "Build an engine that posts Reels, photos and carousels to Instagram from a folder, through instagram.com in the user's own logged-in browser - caption with hashtags, crop/aspect, location, collaborators, several accounts, approval before sharing, and a check that posts are live. Use when the user wants to auto-post / bulk upload / schedule Instagram Reels or carousels, post to several Instagram accounts, \"post this folder to Instagram every day\", or stop uploading to Instagram by hand.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1482635088-money-recipes",
     "name": "money-recipes",
-    "description": "name: money-recipes",
+    "description": "Ready end-to-end automation pipelines for making money with content, built from kenso engines - TikTok Shop affiliate posts, faceless shorts channels, repurposing long videos into clips, print-on-demand listings, theme pages with carousels. Use when the user asks \"how can I make money with Claude/automation\", \"set up a TikTok Shop affiliate system\", \"build me a faceless channel\", \"automate my content business\", \"what side hustle can I automate\", or wants several engines chained into one money workflow.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1482635088-slide-maker",
     "name": "slide-maker",
-    "description": "name: slide-maker",
+    "description": "Render TikTok / Instagram carousel slides and text-on-image graphics with code (Pillow) so the text is pixel-perfect, inside the app's safe zone, in brand fonts, at any volume, with zero AI usage per slide. Use when the user wants carousels, photo-mode posts, slideshow slides, \"text on my AI images\", product slides with prices, tip lists, quote cards, or complains that ChatGPT/AI misspells text or puts it under the TikTok buttons. Pairs with chatgpt-images (backgrounds) and video-factory (turn slides into a video).",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1482635088-start",
     "name": "start",
-    "description": "name: start",
+    "description": "Onboarding and router for kenso-skills. Use when the user is new, types /kenso:start, asks \"what can you automate for me\", \"how do I use kenso\", \"where do I begin\", \"help me make money with automation\", or describes a goal without knowing which kenso skill fits. Checks the computer is ready (Python, ffmpeg, Chrome), creates the ~/kenso-automations workspace, then routes the user to the right skill.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1482635088-tiktok-poster",
     "name": "tiktok-poster",
-    "description": "name: tiktok-poster",
+    "description": "Build an engine that posts videos and photo carousels to TikTok from a folder, through TikTok Studio in the user's own logged-in browser - captions with hashtags and mentions, TikTok Shop affiliate product links, schedule, draft, visibility, AI-generated label, several accounts, approval before posting, and a check that posts are live. Use when the user wants to auto-post / schedule / bulk upload to TikTok, post TikTok Shop affiliate videos, run several TikTok accounts, \"post my videos every day\", or stop uploading to TikTok by hand.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1482635088-trend-scout",
     "name": "trend-scout",
-    "description": "name: trend-scout",
+    "description": "Build an engine that finds what sells and trends before content is made - TikTok Creative Center top products/hashtags/songs/ads, Google Trends, Amazon and marketplace best-seller pages, and analytics sites the user has an account on (Kalodata, FastMoss, exports) - into a dated CSV with prices, sales signals and top video links, refuses stale data, and optionally ranks the top products (one cheap batched AI call) into the next engine's queue. Use when the user asks what products to promote, wants winning / trending TikTok Shop products, product research, \"find me products to sell\", daily trend reports, or to feed a content engine with fresh picks automatically.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1482635088-video-factory",
     "name": "video-factory",
-    "description": "name: video-factory",
+    "description": "Build an ffmpeg engine that mass-produces short-form videos with zero AI usage per video - image slideshows with Ken Burns motion and crossfades, free AI voice-over (edge-tts, 100+ voices incl. Polish) or ElevenLabs, word-highlighted burned subtitles (local Whisper or TTS timings), hook text in the first 2 seconds, ducked music bed, loudness normalisation, and TikTok/Reels/Shorts export; also cuts long videos into vertical clips. Use when the user wants faceless shorts, slideshow videos, \"turn my carousel into a video\", voice-over, captions/subtitles on videos, clips from a podcast/stream, or any repetitive video editing.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1482635088-youtube-poster",
     "name": "youtube-poster",
-    "description": "name: youtube-poster",
+    "description": "Build an engine that uploads YouTube Shorts and videos from a folder through YouTube Studio in the user's own logged-in browser - title, description, tags, made-for-kids answer, altered/AI content disclosure, thumbnail, public/unlisted/private or scheduled, several channels, approval before publishing, and a check that videos are live. Use when the user wants to auto-upload / bulk upload / schedule YouTube Shorts or videos, run several YouTube channels, \"post my shorts every day\", or stop uploading to YouTube by hand.",
     "version": "1.0.0",
     "author": "kenso",
     "repository": "https://github.com/cieepo/kenso-skills",

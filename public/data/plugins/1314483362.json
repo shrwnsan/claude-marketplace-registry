@@ -2,7 +2,7 @@
   {
     "id": "1314483362-entscheidungsvorlage",
     "name": "entscheidungsvorlage",
-    "description": "name: entscheidungsvorlage",
+    "description": "Bereitet eine Entscheidung so auf, dass die zustaendige Person sie treffen kann — Problem, Ursache, Folgen, Entscheidungssatz mit Frist, echte Handlungsalternativen inklusive Nichtstun, Empfehlung mit Preis. Verwende diesen Skill in drei Faellen. (1) Der Nutzer fordert es an: \"mach mir eine Entscheidungsvorlage\", \"leg mir das zur Entscheidung vor\", \"bereite das als Vorlage auf\", \"welche Optionen habe ich\", \"was soll ich tun\", \"stell mir das gegenueber\", \"Vorlage fuer die Leitung\", \"das muss ich entscheiden\". (2) Ungefragt, sobald ich selbst waehrend der Arbeit an einen Punkt komme, an dem eine Entscheidung des Nutzers noetig ist und mehrere Wege ernsthaft plausibel sind — dann liefere ich das Ergebnis in dieser Form statt als Fliesstext-Rueckfrage. (3) Entscheidungs-Scan: \"welche Entscheidungen stehen an\", \"was brennt\", \"scan das auf offene Entscheidungen\". Nicht verwenden, wenn ein Default offensichtlich ist (dann selbst entscheiden und melden) oder wenn nur eine Sachfrage beantwortet werden soll.",
     "version": "1.0.0",
     "author": "Xindaan",
     "repository": "https://github.com/Xindaan/claude-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1314483362-handover-spec-pack",
     "name": "handover-spec-pack",
-    "description": "name: handover-spec-pack",
+    "description": "",
     "version": "1.0.0",
     "author": "Xindaan",
     "repository": "https://github.com/Xindaan/claude-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1314483362-public-mirror",
     "name": "public-mirror",
-    "description": "name: public-mirror",
+    "description": "Baut und pflegt oeffentliche Ableger privater Arbeits-Repos — Neuanlage, Sync und das Pre-Push-Leak-Gate. Verwende diesen Skill bei \"mach ein public Repo aus ...\", \"sync das public Repo\", \"pruefe vor dem Push\", \"public Ableger aktualisieren\", \"kann das public werden\", \"Leak-Check vor Veroeffentlichung\", \"oeffentlichen Snapshot bauen\". Auch wenn ein bestehendes Paar privat/public auseinanderzulaufen droht oder ein Audit der public History gefragt ist.",
     "version": "1.0.0",
     "author": "Xindaan",
     "repository": "https://github.com/Xindaan/claude-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1314483362-spec-diff",
     "name": "spec-diff",
-    "description": "name: spec-diff",
+    "description": "",
     "version": "1.0.0",
     "author": "Xindaan",
     "repository": "https://github.com/Xindaan/claude-skills",

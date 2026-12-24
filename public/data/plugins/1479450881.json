@@ -21,7 +21,7 @@
   {
     "id": "1479450881-app-ui",
     "name": "app-ui",
-    "description": "name: app-ui",
+    "description": "Build, fix or review app screens (dashboards, admin panels, settings, data tables, editors, multi-step forms, onboarding inside an app) so they are calm, consistent and quick to use, and do not look machine-made. Applies restraint rules that kakkoo-ui's website skills deliberately drop. Use when the target is an app UI, including when told an app \"looks AI-made\" or \"feels off\". Not for website pages such as landing pages or corporate sites (use kakkoo-ui to route those), and not for user research, information architecture of a whole product, or building a design system from scratch.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -38,7 +38,7 @@
   {
     "id": "1479450881-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "Review a built website or website page (a landing page, a product, corporate, brand or careers site and the like), given as a file, a local server or a URL - for signs that it looks machine-made or like a template, for copy that strays from its source, and for the risks a bold page brings (page length, in-page links, narrow screens, drift from the brief). Measures with its bundled script (Playwright itself is not bundled) and returns findings with locations. Use after building or strengthening a website, or when asked whether a page looks AI-made. For app screens, use app-ui, whose review keeps restraint rules.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -55,7 +55,7 @@
   {
     "id": "1479450881-bolder",
     "name": "bolder",
-    "description": "name: bolder",
+    "description": "Strengthen an existing website or website page (a landing page, a product, corporate, brand or careers site and the like) that works and looks tidy but is flat or forgettable, keeping its content, facts and brand rules while replacing its look and structure. Use when told \"it's boring\", \"make it bolder\", \"more impact\", or when an audit finds the page reads as a template. When only the size of motion or the colors should change after client feedback, use refine. To build from scratch, use direction (or brief when another agent builds); for app UI, use app-ui, which treats restraint as right there.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -72,7 +72,7 @@
   {
     "id": "1479450881-brief",
     "name": "brief",
-    "description": "name: brief",
+    "description": "For a website (a landing or sales page, a campaign, product, corporate, brand or careers site) that must have impact, write the brief and the order that an orchestrating agent gives a design agent (a subagent that designs and builds the page), so that the page does not come back tidy but flat. Covers what to drop from the request, how to ask for strength, which assets to allow, which rules the orchestrator keeps and which decisions the designer owns, and what to review after a bold page comes back. For several versions at different levels of motion or in different directions, use variants. When you build the page yourself, use direction; for app UI, use app-ui; when it is not yet clear which kind the target is, use kakkoo-ui.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -89,7 +89,7 @@
   {
     "id": "1479450881-direction",
     "name": "direction",
-    "description": "name: direction",
+    "description": "Build or redesign a website (a landing or sales page, a campaign, product, corporate, brand or careers site) with impact yourself, when no design subagent is used. Fixes a direction that belongs to this product only, the page's form and a plan of its parts before any code, then builds and checks the page by looking at it. When another agent builds the page, use brief; for several versions to choose from, use variants; to strengthen an existing page while keeping its content, use bolder; for app UI, use app-ui; when the kind of target is not yet clear, use kakkoo-ui.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -106,7 +106,7 @@
   {
     "id": "1479450881-refine",
     "name": "refine",
-    "description": "name: refine",
+    "description": "Finish a built website or website page after the client has seen or touched it - turn the client's impressions (\"too dark\", \"twitchy\", \"unstable on my phone\", \"make it bigger\", \"doesn't sound like us\") into measurable criteria, fix them, and tell the client what each fix trades off. Covers colors, copy, the size of motion, scroll pacing and stability on real phones. Use for a feedback round on an existing page whose structure and look stay; when the feedback asks for a new structure or look (\"it's boring\", \"make it bolder\"), use bolder; for a review without client feedback, use audit; for app UI, use app-ui.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",
@@ -123,7 +123,7 @@
   {
     "id": "1479450881-variants",
     "name": "variants",
-    "description": "name: variants",
+    "description": "Produce several variations of a website or one of its pages for the client to choose from - at different levels of motion and expression (a still version, a version with motion on a normal scrolling page, a full scene version), in different visual directions, or both - and compare them side by side. Use when asked for options, alternatives, \"a few versions\", \"a calmer version too\", or when it is unclear how bold the client wants the page. For one page at full strength, use brief or direction; for app UI, use app-ui.",
     "version": "1.0.0",
     "author": "Kaz Namba",
     "repository": "https://github.com/kulikala/kakkoo-ui",

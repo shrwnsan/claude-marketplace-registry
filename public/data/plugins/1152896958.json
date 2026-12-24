@@ -21,7 +21,7 @@
   {
     "id": "1152896958-extract-terminology",
     "name": "extract-terminology",
-    "description": "name: extract-terminology",
+    "description": "Walk a project's documentation and code, extract the domain terminology (abbreviations, service names, product names, domain concepts), and record each term into the paparats glossary via the term_record MCP tool. Deduplicates against existing terms through the built-in similarity gate. Invoke only when the user types /extract-terminology — never auto-trigger.",
     "version": "1.0.0",
     "author": "IBazylchuk",
     "repository": "https://github.com/IBazylchuk/paparats-mcp",
@@ -38,7 +38,7 @@
   {
     "id": "1152896958-review-pr-comments",
     "name": "review-pr-comments",
-    "description": "name: review-pr-comments",
+    "description": "Fetch PR review comments via gh CLI, classify them (valid & fix / valid & skip / invalid), fix the valid ones, reply and resolve the threads, and fix any CI failures. Invoke only when the user types /review-pr-comments — never auto-trigger.",
     "version": "1.0.0",
     "author": "IBazylchuk",
     "repository": "https://github.com/IBazylchuk/paparats-mcp",

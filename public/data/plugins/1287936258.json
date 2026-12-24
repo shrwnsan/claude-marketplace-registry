@@ -2,7 +2,7 @@
   {
     "id": "1287936258-sellersprite-rpa-skills",
     "name": "sellersprite-rpa-skills",
-    "description": "name: sellersprite-rpa",
+    "description": "Unified sellersprite.com (Amazon seller analytics) RPA skill — one CLI for all 5 data sections. fetch --section products/keywords/markets/aba/competitors drives the user's real logged-in browser via BrowserSkill (bsk) and writes per-station + combined CSVs; analyze --section generates Chinese multi-station comparison Markdown reports. API-first sections (products/aba/competitors) call the v3 JSON APIs from page context; DOM sections (keywords/markets) scrape the v2 server-rendered tables. No API token, no Selenium, no resident daemon.",
     "version": "1.0.0",
     "author": "liangdabiao",
     "repository": "https://github.com/liangdabiao/sellersprite-rpa-skills",

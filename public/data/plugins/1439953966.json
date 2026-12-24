@@ -21,7 +21,7 @@
   {
     "id": "1439953966-autopilot",
     "name": "autopilot",
-    "description": "name: autopilot",
+    "description": "Use when the user wants Claude to act as their assistant and pick up their work on its own — `/autopilot [--root <dir>] [--every <interval>] [--max <n>] [--no-slack] [--dry-run]`, \"autopilot\", \"jadi asistenku\", \"kerjakan antrian issue-ku\", \"ambil issue yang ready\", \"kerjain issue yang di-assign ke aku\", \"cek mention slack-ku dan balas\", \"jalan terus selama laptop nyala\". It watches issues per repo rule, review requests and Slack mentions across the user's clones and hands each to its own session. Not for one known task (that is `deliver`) or one known PR (`pr-review` / `recheck`).",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1439953966-deliver",
     "name": "deliver",
-    "description": "name: deliver",
+    "description": "Use when the user hands over one task to be finished end to end with real E2E proof, locally and again on dev after merge — `/deliver <task |",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1439953966-feature-map",
     "name": "feature-map",
-    "description": "name: feature-map",
+    "description": "Use when a repo needs a feature map for `deliver` before its first run, or more features added to it — `/feature-map [feature ...]`, \"buat feature map\", \"petakan fitur repo ini\", \"seed feature map\", \"tambahkan fitur X ke feature map\". Not for updating an entry after a task (`deliver` does that from its own E2E run).",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1439953966-learned",
     "name": "learned",
-    "description": "name: learned",
+    "description": "Extract and persist learnings, corrections, and patterns from the current session to memory. Invoke immediately after any user correction or rejected suggestion, after validation of a non-obvious choice, when the user says \"remember this\" / \"catat ini\", when a new preference, tool, workflow, or project decision surfaces, or at session end via /learned.",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1439953966-merged",
     "name": "merged",
-    "description": "name: merged",
+    "description": "Use when a pull request has just been merged and the local checkout still carries its leftovers — the user says \"sudah ku merge, cleanup\", \"PR-nya sudah merge, bersihin\", \"cleanup branch\", \"post-merge cleanup\", or types `/merged [PR number | branch ...] [--close-issues | --keep-issues] [--dry-run]`, also for several PRs at once (\"keduanya sudah merge\"). Also use right after a hotfix PR to main is merged, when dev may need a back-merge check, and when a merged PR's `Closes",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1439953966-orchestrate",
     "name": "orchestrate",
-    "description": "name: orchestrate",
+    "description": "Use when one or more implementation plans are ready and the user wants them built in separate builder sessions while this session stays the coordinator — types `/orchestrate [plan path ...] [--contract <path>] [--opus]`, or says \"orchestrate ini\", \"kerjakan plan 1\", \"jalankan plan ini di session lain\", \"handoff ke builder\", \"session ini planner/parent, buat child-nya\", \"task cross repo\", \"BE dan FE sekaligus\", \"kerjakan di 2 repo\", \"jadi parent untuk ini\". Especially use it for cross-repo work (backend + frontend, service + client) where several repos must agree on one API contract. Not for writing the plans (writing-plans) and not for interval loops (/loop).",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1439953966-pr-review",
     "name": "pr-review",
-    "description": "name: pr-review",
+    "description": "Use when reviewing a teammate's pull request for the first time — `/pr-review <PR>`, \"review PR",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1439953966-recheck",
     "name": "recheck",
-    "description": "name: recheck",
+    "description": "Re-review a pull request after the author pushed fix commits, in any language or stack. Use this whenever someone asks to re-check, re-review, re-verify, or \"look again\" at a PR that already has review comments — `/recheck <PR>`, \"cek ulang PR",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1439953966-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Use when the user wants to cut a new version release of a JS/TS project or a Claude Code plugin — types /release <major|minor|patch>, or asks variations of \"release patch\", \"rilis versi baru\", \"bump version lalu buat PR release\", \"naikin versi minor\", or says a release PR was merged and the GitHub release / CHANGELOG is still pending.",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1439953966-review-queue",
     "name": "review-queue",
-    "description": "name: review-queue",
+    "description": "Use when the user wants every pull request that requests their review handled, each in its own session — `/review-queue [--team] [--root <dir>] [--comment] [--every <interval>]`, \"cek PR yang minta review ke aku\", \"cek tiap 30 menit PR yang request review\", \"review semua PR yang request ke aku\", \"ada PR apa aja yang nunggu review-ku\", \"review queue\", \"kerjakan antrian review\", \"review requested PRs\". Not for one known PR (that is `/pr-review` or `/recheck` directly).",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1439953966-shipit",
     "name": "shipit",
-    "description": "name: shipit",
+    "description": "Use when the user wants current changes turned into a PR — types `/shipit [base] [--issue N] [--draft] [--auto-fix] [--reviewed]`, or asks variations of \"commit dan push lalu buat PR\", \"buat branch baru base dev, push, PR target dev\", \"ship ini\", \"ship sekalian auto-fix\". Covers the full branch → commit → push → PR cycle.",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1439953966-visual-qa",
     "name": "visual-qa",
-    "description": "name: visual-qa",
+    "description": "Use when a branch changed web UI and the result must be checked as rendered pixels at several viewport widths before a PR — `/visual-qa [base] [--url <base URL>] [--routes <path,...>] [--no-fix]`, \"cek UI-nya di semua viewport\", \"screenshot dulu sebelum PR\", \"visual QA\", \"cek layout mobile dan desktop\", \"UI-nya mepet / rusak di layar lain\", or when `shipit` reaches its visual gate. Not for Expo / React Native screens (use `impeccable` audit there) and not for a design critique of taste.",
     "version": "1.0.0",
     "author": "zahidakhyar",
     "repository": "https://github.com/zahidakhyar/skills",

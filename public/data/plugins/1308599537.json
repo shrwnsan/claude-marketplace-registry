@@ -24,7 +24,7 @@
   {
     "id": "1308599537-activate-tavernweave-soul",
     "name": "activate-tavernweave-soul",
-    "description": "name: activate-tavernweave-soul",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -41,7 +41,7 @@
   {
     "id": "1308599537-build-work-library",
     "name": "build-work-library",
-    "description": "name: build-work-library",
+    "description": "Build source-backed work reference libraries for fan creation from novels, local material, researched webpages and inspected image references. Use for 小说转资料库/数据库、作品资料库、同人资料整理、联网收集文图、原作设定检索与二创资料包. Preserve canon/fanon, adaptation, spoiler stage and provenance; produce editable Markdown, rebuildable JSONL and optional SQLite. Not the TW bundled design catalog, a generic SQL app, or an in-card MVU database.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -58,7 +58,7 @@
   {
     "id": "1308599537-code-quality-workflow",
     "name": "code-quality-workflow",
-    "description": "name: code-quality-workflow",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -75,7 +75,7 @@
   {
     "id": "1308599537-consult-tavernweave-library",
     "name": "consult-tavernweave-library",
-    "description": "name: consult-tavernweave-library",
+    "description": "Route TavernWeave work to bundled development guides, the standing A0 checklist, screened design and motion catalogs, concept/source references, and the offline picker. Also provide TW plain-language guidance and explicit user-selected 新人/入门/熟练/老手 preference management. Use before TW file writes, for relevant domain or design guidance, or when the user asks to choose, query or change an onboarding level. Do not load the entire library, publish excluded private material, infer a user level, or treat a catalog candidate as adopted work.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -92,7 +92,7 @@
   {
     "id": "1308599537-orchestrate-project-blueprint",
     "name": "orchestrate-project-blueprint",
-    "description": "name: orchestrate-project-blueprint",
+    "description": "Turn a vague product, character-card, frontend, or Vibe Coding wish into a bounded total design, first-playable contract, scale-appropriate blueprint, resumable NEXT handoff, and evidence-gated first implementation. Use when the user says 脑暴模式 (including 脑暴模式，Soul 联席), asks to 梳理构思/总设计案/蓝图/子蓝图/第一版, wants one-command project kickoff, wants a project progress board with evidence-based percentages and feedback, or needs to stop a long task from recursively expanding. Also use for 提示词规格/从样例归纳提示词: turn requirements or output examples into a scoped prompt contract with unseen-input checks. It may convene the TavernWeave Soul trio for labeled critique; the 联席 voice itself is loaded by `$activate-tavernweave-soul`. Do not use it to bypass repository instructions, driver approval, real-host acceptance, or a focused implementation skill.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -109,7 +109,7 @@
   {
     "id": "1308599537-reflect-on-vibe-code-growth",
     "name": "reflect-on-vibe-code-growth",
-    "description": "name: reflect-on-vibe-code-growth",
+    "description": "Reassess a user's complete Vibe Code capability network from currently available host conversations, workspace, project-state, and delivery evidence; produce both a detailed standalone text assessment form and a seven-part interactive Vibe Code 成长历程 report; compare only genuinely comparable dimensions with prior immutable mirror records; and optionally save an append-only local history. Use when the user says 照镜子, 分析我的 Vibe Code 成长历程, 再次核验成长, 和上次履历比较, 保存照镜子履历, 从上一次履历继续分析, 只要文字评估, or 导出文字评估表单. Keep exact measurements, user reports, estimates, behavior-evidence scores, and unverifiable claims separate.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -126,7 +126,7 @@
   {
     "id": "1308599537-rewrite-natural-prose",
     "name": "rewrite-natural-prose",
-    "description": "name: rewrite-natural-prose",
+    "description": "Refine prose and everyday explanations to remove formulaic AI phrasing, empty rhetoric, repetitive structure, and generic character voices while preserving meaning and technical syntax. Use for 洗稿、去 AI 味、去八股、自然表达, or to enable, inspect, or exit an explicitly requested continuous or persistent rewriting mode. Supports character-card prose, dialogue, narrative, documentation, plans, and reports; ordinary card creation does not activate a persistent mode.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -143,7 +143,7 @@
   {
     "id": "1308599537-rolecard-workshop-ops",
     "name": "rolecard-workshop-ops",
-    "description": "name: rolecard-workshop-ops",
+    "description": "Diagnose, review, operate, or deploy a generic rolecard workshop made of a static catalog, package gateway, object storage, OAuth ownership, review workflow, and reverse proxy. Use for health checks, API-contract alignment, publish/update/withdraw flows, privacy review, CORS and callback diagnosis, container or proxy planning, and explicitly authorized deployment. Start read-only; never deploy, rotate credentials, revoke access, or mutate production unless the user clearly authorizes that action and target.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -160,7 +160,7 @@
   {
     "id": "1308599537-shadcn-tailwind-ui",
     "name": "shadcn-tailwind-ui",
-    "description": "name: shadcn-tailwind-ui",
+    "description": "Build, restyle, or review accessible React interfaces that use shadcn/ui, Radix UI primitives, and Tailwind CSS. Use for component composition, responsive layouts, semantic design tokens, dark mode, forms, dialogs, tables, keyboard interaction, and safe Tailwind configuration in React, Vite, or Next.js projects. Do not use for canvas art, posters, font bundles, non-React frameworks, or general brand design.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -177,7 +177,7 @@
   {
     "id": "1308599537-sillytavern-api-reference",
     "name": "sillytavern-api-reference",
-    "description": "name: sillytavern-api-reference",
+    "description": "Verify exact SillyTavern, Tavern Helper / JS-Slash-Runner, STScript, macro, prompt-injection, worldbook, EJS, MVU, and runtime-library capabilities before implementing or reviewing rolecard automation. Use when a task depends on a function signature, event payload, slash-command grammar, variable scope, message-floor operation, generation option, runtime-symbol provider, Git/CDN loader, or version-sensitive extension capability.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -194,7 +194,7 @@
   {
     "id": "1308599537-sillytavern-card-components",
     "name": "sillytavern-card-components",
-    "description": "name: sillytavern-card-components",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -211,7 +211,7 @@
   {
     "id": "1308599537-sillytavern-card-pipeline",
     "name": "sillytavern-card-pipeline",
-    "description": "name: sillytavern-card-pipeline",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -228,7 +228,7 @@
   {
     "id": "1308599537-sillytavern-component-update",
     "name": "sillytavern-component-update",
-    "description": "name: sillytavern-component-update",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -245,7 +245,7 @@
   {
     "id": "1308599537-sillytavern-database-rolecards",
     "name": "sillytavern-database-rolecards",
-    "description": "name: sillytavern-database-rolecards",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -262,7 +262,7 @@
   {
     "id": "1308599537-sillytavern-embedded-ui",
     "name": "sillytavern-embedded-ui",
-    "description": "name: sillytavern-embedded-ui",
+    "description": "Design, implement, or review framework-neutral embedded interfaces for SillyTavern rolecards, including message content pages, opening pages, MVU status bars, control centers, drawers, and popups. Use for creative visual design, message-to-page protocols, state-to-display mapping, HTML/CSS/JavaScript, interaction states, responsive behavior, accessibility, safe rendering, optional project-specific frontend sandboxes using real source, and the real-runtime handoff. Do not use as the primary skill to close behavior in a live SillyTavern instance; hand that work to sillytavern-runtime-debug.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -279,7 +279,7 @@
   {
     "id": "1308599537-sillytavern-extension-dev",
     "name": "sillytavern-extension-dev",
-    "description": "name: sillytavern-extension-dev",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -296,7 +296,7 @@
   {
     "id": "1308599537-sillytavern-media-live2d-runtime",
     "name": "sillytavern-media-live2d-runtime",
-    "description": "name: sillytavern-media-live2d-runtime",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -313,7 +313,7 @@
   {
     "id": "1308599537-sillytavern-render-regex-pipeline",
     "name": "sillytavern-render-regex-pipeline",
-    "description": "name: sillytavern-render-regex-pipeline",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -330,7 +330,7 @@
   {
     "id": "1308599537-sillytavern-rolecard-performance",
     "name": "sillytavern-rolecard-performance",
-    "description": "name: sillytavern-rolecard-performance",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -347,7 +347,7 @@
   {
     "id": "1308599537-sillytavern-rolecard-security",
     "name": "sillytavern-rolecard-security",
-    "description": "name: sillytavern-rolecard-security",
+    "description": "",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -364,7 +364,7 @@
   {
     "id": "1308599537-sillytavern-runtime-debug",
     "name": "sillytavern-runtime-debug",
-    "description": "name: sillytavern-runtime-debug",
+    "description": "Reproduce, diagnose, collect execution evidence for, and close acceptance of rolecard behavior inside a real SillyTavern runtime using any capable browser driver. Use when the primary task requires live execution of imports, required regex/helper scripts, host extensions, Git/CDN or regional loaders, MVU/Zod capabilities, opening pages, status bars, control centers, iframes, real-time reload, console, responsive, or interaction checks that static previews cannot prove. Do not use as the primary skill for designing or implementing embedded UI source; hand those changes to sillytavern-embedded-ui, then resume runtime validation on the rebuilt artifact.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -381,7 +381,7 @@
   {
     "id": "1308599537-tavern-card-builder",
     "name": "tavern-card-builder",
-    "description": "name: tavern-card-builder",
+    "description": "Plan and author SillyTavern text, MVU Zod, and hybrid cards with required greetings and worldbooks, character design, optional player profiles and opt-in agency rules, character stages, portrayal diagnosis, worldbuilding, variables, and prompt routing. Use for new cards, inherited cards, play-log card tuning, standalone rolecard prompt rules, opening style, and small in-card pieces. Route standalone worldbook work, packaging, exact APIs, live debugging, embedded UI implementation, and workshop ops to their specialist skills.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",
@@ -398,7 +398,7 @@
   {
     "id": "1308599537-worldbook-design-and-writing",
     "name": "worldbook-design-and-writing",
-    "description": "name: worldbook-design-and-writing",
+    "description": "Plan, split, merge, review, and write SillyTavern worldbooks independently of whole-card creation. Jointly design scene information needs, native or template loading, entry bodies, conditions, exceptions, knowledge boundaries, and paired configuration. Use for standalone worldbook work, semantic-preserving entry rewrites, and native/template/partial-mix choices. Keep character design, exact APIs, state writers, real-runtime validation, and packaging with their existing owners.",
     "version": "1.0.0",
     "author": "LiarMTTT",
     "repository": "https://github.com/LiarMTTT/TavernWeave",

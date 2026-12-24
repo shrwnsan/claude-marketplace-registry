@@ -25,7 +25,7 @@
   {
     "id": "1200293499-abuse-cases",
     "name": "abuse-cases",
-    "description": "name: abuse-cases",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -42,7 +42,7 @@
   {
     "id": "1200293499-analyze-threats",
     "name": "analyze-threats",
-    "description": "name: analyze-threats",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -59,7 +59,7 @@
   {
     "id": "1200293499-ask-threat-model",
     "name": "ask-threat-model",
-    "description": "name: ask-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -76,7 +76,7 @@
   {
     "id": "1200293499-audit-security-requirements",
     "name": "audit-security-requirements",
-    "description": "name: audit-security-requirements",
+    "description": "Audit the current repository against a security requirements catalog and verify whether each requirement is implemented. Requirement IDs follow your catalog's own naming scheme (e.g. SEC-CSP-1, SCG-HARDENXML, or anything your YAML defines); tagging code with those IDs is optional and not required. Prints open requirements to the conversation with color-coded status and concise evidence. Optionally saves Markdown/PDF reports. With --json or --gate it also persists a deterministic structured verdict (.requirements-audit.json) and can act as a CI gate.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -93,7 +93,7 @@
   {
     "id": "1200293499-authnz-review",
     "name": "authnz-review",
-    "description": "name: authnz-review",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -110,7 +110,7 @@
   {
     "id": "1200293499-check-permissions",
     "name": "check-permissions",
-    "description": "name: check-permissions",
+    "description": "Preflight the Claude Code permission allow-list for the AppSec plugin. Reports which Bash/Write/Edit/Read rules from data/required-permissions.yaml are missing from the user's settings.json, so unattended /appsec-advisor:appsec-analyzer runs do not block on prompts. Read-only by default; --update merges missing entries into a chosen scope.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -127,7 +127,7 @@
   {
     "id": "1200293499-clean-run-state",
     "name": "clean-run-state",
-    "description": "name: clean-run-state",
+    "description": "Remove stale run-state files left behind by a crashed or abruptly terminated threat-model assessment. Refuses to clean when an active run is still holding the lock. Use when the Claude Code UI shows the threat-modeling skill as \"scanning\" forever after a session crash.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -144,7 +144,7 @@
   {
     "id": "1200293499-create-threat-model",
     "name": "create-threat-model",
-    "description": "name: create-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -161,7 +161,7 @@
   {
     "id": "1200293499-create-threat-model2",
     "name": "create-threat-model2",
-    "description": "name: create-threat-model2",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -178,7 +178,7 @@
   {
     "id": "1200293499-diagnose-bundle",
     "name": "diagnose-bundle",
-    "description": "name: diagnose-bundle",
+    "description": "Maintainer/dev skill that triages an anonymised diagnostic bundle (appsec-diag-*.tgz, produced by scripts/runtime/diagnostic_bundle.py) a user sent after a pipeline failure. Runs the deterministic inspect, then cross-references the plugin source (scripts/, compact runtimes, agents/, AGENTS.md) and known-bug history to produce a grounded root-cause hypothesis. Does NOT re-run the pipeline and never needs the user's repo.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -195,7 +195,7 @@
   {
     "id": "1200293499-diagnose-run",
     "name": "diagnose-run",
-    "description": "name: diagnose-run",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -212,7 +212,7 @@
   {
     "id": "1200293499-eval-threat-model",
     "name": "eval-threat-model",
-    "description": "name: eval-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -229,7 +229,7 @@
   {
     "id": "1200293499-export-threat-model",
     "name": "export-threat-model",
-    "description": "name: export-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -246,7 +246,7 @@
   {
     "id": "1200293499-fix-run-issues",
     "name": "fix-run-issues",
-    "description": "name: fix-run-issues",
+    "description": "Review recorded run issues using a validated diagnosis from the same run and present producer-level fixes with generic regression guidance. No automatic plugin edits are currently eligible.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -263,7 +263,7 @@
   {
     "id": "1200293499-help",
     "name": "help",
-    "description": "name: help",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -280,7 +280,7 @@
   {
     "id": "1200293499-install-baseline",
     "name": "install-baseline",
-    "description": "name: install-baseline",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -297,7 +297,7 @@
   {
     "id": "1200293499-internal-threat-analysis-kernel",
     "name": "internal-threat-analysis-kernel",
-    "description": "name: internal-threat-analysis-kernel",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -314,7 +314,7 @@
   {
     "id": "1200293499-publish-threat-model",
     "name": "publish-threat-model",
-    "description": "name: publish-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -331,7 +331,7 @@
   {
     "id": "1200293499-remove-baseline",
     "name": "remove-baseline",
-    "description": "name: remove-baseline",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -348,7 +348,7 @@
   {
     "id": "1200293499-repo-profile",
     "name": "repo-profile",
-    "description": "name: repo-profile",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -365,7 +365,7 @@
   {
     "id": "1200293499-report-error",
     "name": "report-error",
-    "description": "name: report-error",
+    "description": "Verify a suspected plugin defect locally, prepare a minimal anonymised GitHub issue, and publish only after the user reviews and explicitly approves its exact content. Also supports a local-only diagnostic bundle.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -382,7 +382,7 @@
   {
     "id": "1200293499-review-threat-model",
     "name": "review-threat-model",
-    "description": "name: review-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -399,7 +399,7 @@
   {
     "id": "1200293499-security-score",
     "name": "security-score",
-    "description": "name: security-score",
+    "description": "Deterministic quick Security Score (0-100) for a repository, computed from the scanner layer alone — no agents, no LLM, no threat model, nothing written into the target repository. Reports the score together with how many rules applied, the finding tally, and the weakest control domains. Use for a fast indication or a per-commit trend; it is not a risk rating and does not replace /appsec-advisor:appsec-analyzer.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -416,7 +416,7 @@
   {
     "id": "1200293499-setup-target",
     "name": "setup-target",
-    "description": "name: setup-target",
+    "description": "Write the required Claude Code permission allow-list into a target repository so that /appsec-advisor:appsec-analyzer runs without permission prompts. One-shot setup; idempotent.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -433,7 +433,7 @@
   {
     "id": "1200293499-show-threat-model",
     "name": "show-threat-model",
-    "description": "name: show-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -450,7 +450,7 @@
   {
     "id": "1200293499-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Read-only overview of the AppSec plugin — version, available features, last-run identity, and configuration sources. Does not analyze or modify anything.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -467,7 +467,7 @@
   {
     "id": "1200293499-threat-model-health",
     "name": "threat-model-health",
-    "description": "name: threat-model-health",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -484,7 +484,7 @@
   {
     "id": "1200293499-update-baseline",
     "name": "update-baseline",
-    "description": "name: update-baseline",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -501,7 +501,7 @@
   {
     "id": "1200293499-update-threat-model",
     "name": "update-threat-model",
-    "description": "name: update-threat-model",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -518,7 +518,7 @@
   {
     "id": "1200293499-verify-baseline",
     "name": "verify-baseline",
-    "description": "name: verify-baseline",
+    "description": "",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",
@@ -535,7 +535,7 @@
   {
     "id": "1200293499-verify-requirements",
     "name": "verify-requirements",
-    "description": "name: verify-requirements",
+    "description": "Help a developer check the code they just changed against their company security requirements — or, if none are configured, against a built-in best-practices baseline. Scopes to the current diff, dispatches the appsec-reviewer subagent to grade only the triggered requirements, and prints concrete, code-aware guidance (what to fix and how). Advisory by default; an opt-in --gate turns it into a CI/merge gate. Complements the full-repo audit-security-requirements skill.",
     "version": "1.0.0",
     "author": "appsec-foundry",
     "repository": "https://github.com/appsec-foundry/appsec-advisor",

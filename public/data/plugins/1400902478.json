@@ -2,7 +2,7 @@
   {
     "id": "1400902478-accounts",
     "name": "accounts",
-    "description": "name: accounts",
+    "description": "Let the tool apply on job boards that want an account (Workday today). Use when the user says /accounts or /account, with or without a subcommand (signin, password, browser, add, setup, clear, off, on, forget, gmail), \"Workday\", \"sign in for me\", \"why are Workday jobs skipped\", or asks about verification emails.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -19,7 +19,7 @@
   {
     "id": "1400902478-add-source",
     "name": "add-source",
-    "description": "name: add-source",
+    "description": "Add a job board or a public job list as a source the tool reads. Use when the user says /add-source, \"add this job board\", \"read jobs from this site\", or names a list or a company board that /discover does not cover yet. Inspects the site, writes the source in the shape of the shipped ones, tests it offline on a captured sample, runs one live query through the new source alone, and only then registers it.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -36,7 +36,7 @@
   {
     "id": "1400902478-apply",
     "name": "apply",
-    "description": "name: apply",
+    "description": "Apply to the queued jobs. Use when the user says /apply, \"start applying\", \"run the applier\", or asks to fill or submit applications from the queue. Fills each form in the runner's own Chrome window with JEV, page by page, hands what is left to Claude and verifies it. Ready forms stay open for the user; a form is sent only when the user asked for that.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -53,7 +53,7 @@
   {
     "id": "1400902478-daily",
     "name": "daily",
-    "description": "name: daily",
+    "description": "The daily run, which sends a few applications a day with nobody watching, inside the user's standing policy. Use when the user says /daily, with or without a subcommand (setup, dry, run, schedule, stop), \"run it every day\", \"automate this\", \"schedule it\", or asks about the daily limits or data/policy.json.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -70,7 +70,7 @@
   {
     "id": "1400902478-discover",
     "name": "discover",
-    "description": "name: discover",
+    "description": "Refresh the job queue without a browser. Use when the user says /discover, \"find jobs\", \"refresh the queue\", or before an /apply run when the queue is stale. Pulls every source, filters, rates with JEV, writes data/queue.json and applications/all.csv.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -87,7 +87,7 @@
   {
     "id": "1400902478-expand",
     "name": "expand",
-    "description": "name: expand",
+    "description": "Enrich the user's profile from the public sources they already link to (GitHub repositories, a portfolio site, published projects). Use when the user says /expand, \"add my GitHub projects to my profile\", or after /setup when the profile is thin. Proposes each discovered fact with its source; nothing is added without the user's yes.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -104,7 +104,7 @@
   {
     "id": "1400902478-inbox",
     "name": "inbox",
-    "description": "name: inbox",
+    "description": "Check the user's connected Gmail for replies to applications they sent (received, rejected, an assessment, an interview, an offer) and put them on the record. Use when the user says /inbox, \"did anyone reply\", \"check my email for responses\", or \"any interviews\".",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -121,7 +121,7 @@
   {
     "id": "1400902478-outreach",
     "name": "outreach",
-    "description": "name: outreach",
+    "description": "Find up to 3 people worth contacting about a queued job, from public pages, and write a short message to copy for each. Use when the user says /outreach, \"who should I message about this job\", \"write a DM for this role\", or wants to reach a hiring manager or recruiter directly. Nothing is sent.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -138,7 +138,7 @@
   {
     "id": "1400902478-profile",
     "name": "profile",
-    "description": "name: profile",
+    "description": "Check or change the candidate profile, the standing answers, the drafts and the voice guide. Use when the user says /profile, when a form answer looked wrong, or when their details changed. For a first run use /setup instead.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -155,7 +155,7 @@
   {
     "id": "1400902478-report",
     "name": "report",
-    "description": "name: report",
+    "description": "Open the user's dashboard, the main screen of the tool. Use when the user says /report, \"show me my applications\", \"how is the search going\", \"what needs me\", \"open the dashboard\", or wants to answer a form's question, change a status, or turn the daily run on or off without typing commands.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -172,7 +172,7 @@
   {
     "id": "1400902478-resume",
     "name": "resume",
-    "description": "name: resume",
+    "description": "Pick up the forms that wait for the user and settle the ones that were clicked but not confirmed. Use when the user says /resume, \"I typed the code\", \"I passed the check\", \"I signed in\", or after a run that said forms are waiting.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -189,7 +189,7 @@
   {
     "id": "1400902478-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "First-run setup, start to finish. Use when the user says /setup, \"set this up\", \"get me started\", \"help me use this\", hands you this repository for the first time, or when data/profile.json does not exist. Installs what is missing, builds the profile from the resume and a short interview, has the user add their own JEV key (TypeSafe or OpenRouter), finds jobs, rehearses, and stops for a \"go\" before anything is sent.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -206,7 +206,7 @@
   {
     "id": "1400902478-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Say where the job search stands in a few lines. Use when the user says /status, \"where am I\", \"what happened\", \"how many did I send\", \"what is waiting for me\", or \"what does this cost\".",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",
@@ -223,7 +223,7 @@
   {
     "id": "1400902478-tailor",
     "name": "tailor",
-    "description": "name: tailor",
+    "description": "Write a resume, and optionally a cover letter, for one or more queued jobs from the user's profile. Use when the user says /tailor, \"tailor my resume for this job\", \"write a cover letter for\", or wants the application to carry a resume written for the posting. Every claim is checked against the profile before the PDF is made.",
     "version": "1.0.0",
     "author": "qbeka",
     "repository": "https://github.com/qbeka/jev-job-search",

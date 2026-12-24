@@ -21,7 +21,7 @@
   {
     "id": "1253366230-dogfood",
     "name": "dogfood",
-    "description": "name: dogfood",
+    "description": "Dev-only, anti-hall repo (not part of the shipped plugin). Use in every anti-hall development session. The session that builds anti-hall also runs it - observe every anti-hall message, telemetry, engine health and bug signal, collect reports from other projects' running sessions, log every misfire with evidence, and drive fixes.",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",
@@ -38,7 +38,7 @@
   {
     "id": "1253366230-engine-debug",
     "name": "engine-debug",
-    "description": "name: engine-debug",
+    "description": "Dev-only, anti-hall repo (not part of the shipped plugin). Use when the ah-engine daemon or a hook misbehaves - high CPU, memory growth, a frozen or crashing daemon, slow hooks, a wrong decision - to find the cause with evidence before any fix, without touching the live daemon's state.",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",
@@ -55,7 +55,7 @@
   {
     "id": "1253366230-engine-lane",
     "name": "engine-lane",
-    "description": "name: engine-lane",
+    "description": "Develop, test and integrate a change to this repository's Rust engine or its verification pipeline.",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",
@@ -72,7 +72,7 @@
   {
     "id": "1253366230-gh-work",
     "name": "gh-work",
-    "description": "name: gh-work",
+    "description": "Dev-only, anti-hall repo (not part of the shipped plugin). Use when starting, picking, triaging, branching, opening a PR for, or closing any piece of anti-hall work - the issue -> branch -> PR -> merge lifecycle on GitHub and the \"anti-hall roadmap\" board, with exact gh commands and board field ids.",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",
@@ -89,7 +89,7 @@
   {
     "id": "1253366230-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Dev-only, anti-hall repo (not part of the shipped plugin). Use when cutting an anti-hall plugin release (v*) or an engine release (ah-engine-v*) - drives RELEASING.md step by step and adds the GitHub-side steps (milestone, release-drafter draft, immutable tags, Pages, CodeQL).",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",
@@ -106,7 +106,7 @@
   {
     "id": "1253366230-repo-hygiene",
     "name": "repo-hygiene",
-    "description": "name: repo-hygiene",
+    "description": "Dev-only, anti-hall repo (not part of the shipped plugin). Use before pushing, at release boundaries, or when git misbehaves - sweep merged branches and worktrees, clear a stale .git/index.lock safely, scrub private data from the public repo, run the docs-link hygiene tests.",
     "version": "1.0.0",
     "author": "Mohammed Talas",
     "repository": "https://github.com/talas9/anti-hall",

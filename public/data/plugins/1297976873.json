@@ -24,7 +24,7 @@
   {
     "id": "1297976873-configure",
     "name": "configure",
-    "description": "name: configure",
+    "description": "Set up dev-loop's capability-role tool profile — map `knowledge` (your domain wiki / MCP), `verify` (your project's test/build/lint/typecheck/QA command), `explore` (code search), `tacit` (past incidents), and `design` (Figma/visual spec) to the actual tools this environment has, then write ~/.claude/dev-loop/tools.json (global) or <repo>/.dev-loop/tools.json (per-repo). Use when asked to \"configure dev-loop\", \"set up tools\", \"map my wiki/test command\", or \"/dev-loop:configure\".",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -41,7 +41,7 @@
   {
     "id": "1297976873-graph-setup",
     "name": "graph-setup",
-    "description": "name: graph-setup",
+    "description": "Onboard a workspace of git repos onto the graphify code graph — detect or (with consent) install graphify, record the workspace roots in tools.json, build absent graphs with graphify update after one batch confirmation, and install graphify's post-commit/post-checkout hooks plus dev-loop's post-merge hook per repo. Use when asked to \"set up the code graph\", \"onboard the workspace\", \"install graphify\", \"graph setup\", or \"/dev-loop:graph-setup\".",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -58,7 +58,7 @@
   {
     "id": "1297976873-knowledge-flush",
     "name": "knowledge-flush",
-    "description": "name: knowledge-flush",
+    "description": "Drain queued ★ Insight candidates (harvested from your sessions) into the wiki as a reviewed PR. For each candidate it researches and verifies the best-practice against real sources, checks existing wiki layers for duplicates and links, decides the target layer/category (or justifies a new one), runs wiki-ingest, then opens ONE PR per flush for you to review and merge/reject. Never auto-merges. Use when asked to \"flush knowledge\", \"process the insight queue\", \"ingest what I learned\", or \"/dev-loop:knowledge-flush\".",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -75,7 +75,7 @@
   {
     "id": "1297976873-loop-implement",
     "name": "loop-implement",
-    "description": "name: loop-implement",
+    "description": "The single implementation loop. It plans via wiki-plan (step 2, required) into an ordered, wiki-navigated task list, then executes those tasks in order, each loading only its named wiki pages, writing tests first, getting an independent test-quality audit, and judging against done; on failure it reflects and retries (bounded). Use for a non-trivial task or feature. Skip typos, config values, and simple renames.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -92,7 +92,7 @@
   {
     "id": "1297976873-orchestrate",
     "name": "orchestrate",
-    "description": "name: orchestrate",
+    "description": "Orchestrate one natural-language goal into parallel tmux Claude Code sessions. It decomposes the goal (with your approval), plans each task with wiki-plan, implements and reviews, runs an integration test, and merges after your confirmation. Use to build a goal across multiple sessions. For a single task, use loop-implement instead.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -109,7 +109,7 @@
   {
     "id": "1297976873-wiki-ingest",
     "name": "wiki-ingest",
-    "description": "name: wiki-ingest",
+    "description": "Add one verified lesson or edge case to the bundled wiki. Route it to the right domain and category, merge into an existing page before creating a new one, and enforce sourcing and positive-guidance rules. Use when capturing a documented best practice or a production edge case.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -126,7 +126,7 @@
   {
     "id": "1297976873-wiki-lint",
     "name": "wiki-lint",
-    "description": "name: wiki-lint",
+    "description": "Health-check the bundled wiki. Detect unsourced claims, bare prohibitions, broken links, index and page trigger mismatches, vague qualifiers, oversized pages, stale dates, and model-era re-verification candidates, then fix them; reports a numeric health score (0-100). Use to keep the wiki healthy before drift compounds. Check 18 lists zero-citation pages from the optional usage telemetry as a review queue. Check 19 reports near-duplicate trigger pairs from the optional vector index.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -143,7 +143,7 @@
   {
     "id": "1297976873-wiki-plan",
     "name": "wiki-plan",
-    "description": "name: wiki-plan",
+    "description": "The fixed planning methodology for a capable model. Make every design decision grounded in a bundled wiki page (recording a decision-to-page map), then decompose the work into ordered, self-contained tasks, each naming the exact wiki pages that govern it. Runs as loop-implement step 2.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",
@@ -160,7 +160,7 @@
   {
     "id": "1297976873-wiki-query",
     "name": "wiki-query",
-    "description": "name: wiki-query",
+    "description": "Answer a development question from the wiki with citations, loading only the pages whose triggers match. If the answer required synthesis across multiple pages and the question is likely to recur, file the synthesis back as a new page so knowledge compounds.",
     "version": "1.0.0",
     "author": "choiyounggi",
     "repository": "https://github.com/choiyounggi/dev-loop",

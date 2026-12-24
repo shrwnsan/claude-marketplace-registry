@@ -21,7 +21,7 @@
   {
     "id": "1440630133-company-lists",
     "name": "company-lists",
-    "description": "name: company-lists",
+    "description": "Company search, company enrichment by domain and target account lists for B2B sales and ABM. b2bsearch--company-database-search filters 115M companies by country, industry, HQ city, founding year, headcount and last funding round, with a free count first; through call-actor, b2bsearch/lookalike-company-finder finds similar companies from seed domains and b2bsearch/domain-to-company returns the company card for a list of domains. Use for \"build a target account list\", \"how many SaaS companies are there in Germany\", \"Series A companies that raised this year\", \"lookalikes of our best customers\", \"add industry, size and funding to these domains\", \"firmographics for the accounts in HubSpot, Salesforce or Pipedrive\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -38,7 +38,7 @@
   {
     "id": "1440630133-decision-makers-and-emails",
     "name": "decision-makers-and-emails",
-    "description": "name: decision-makers-and-emails",
+    "description": "Decision makers, buying committee and email finder by company domain or name. b2bsearch--domain-to-decision-makers gives founders, C-level, VPs and directors at a website domain with the email that reaches them; b2bsearch--work-email-finder finds a work email from a name and a domain. Through call-actor, reverse email lookup (email in, person out), name to profile, a CSV of emails, profile URLs or names, the full staff list of a company and recent new hires. Use for \"who runs marketing at acme.com\", \"map the buying committee at this account\", \"get me the email of Jane Smith at acme.com\", \"who is behind this email\", \"enrich this CSV or HubSpot export\", \"who did they hire this quarter\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -55,7 +55,7 @@
   {
     "id": "1440630133-emails-and-phones",
     "name": "emails-and-phones",
-    "description": "name: emails-and-phones",
+    "description": "Email finder and phone number finder for people the user already has. b2bsearch--linkedin-email-finder and b2bsearch--linkedin-to-phone work by professional profile URL, b2bsearch--work-email-finder by name and company domain; through call-actor, b2bsearch/reverse-email-lookup, b2bsearch/email-to-phone, b2bsearch/name-to-phone and b2bsearch/profile-lookup cover contacts known by an email or a name. Use when the user pastes profile URLs, emails, names or a CRM export and asks for \"their emails\", \"phone numbers for this list\", \"mobile numbers for my call list\", \"who is behind this email\", \"fill in the missing phones in HubSpot\". Not for building a new list from filters (people-search or leads-with-emails).",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -72,7 +72,7 @@
   {
     "id": "1440630133-jobs-and-hiring-signals",
     "name": "jobs-and-hiring-signals",
-    "description": "name: jobs-and-hiring-signals",
+    "description": "Hiring signals and job postings as buying intent for B2B sales. b2bsearch--linkedin-job-search-api searches 50M+ postings by title, description keywords, technology, employer size, industry, seniority, salary and applicants, expired jobs included, with a free preview and breakdowns; b2bsearch/hiring-companies-finder (through call-actor) lists the employers behind a search, most open postings first, with hiring pace and the people to contact. Use for \"which companies are hiring SDRs\", \"who is growing a data team\", \"companies that mention HubSpot or Snowflake in job ads\", \"how many jobs match this search\", \"decision makers at companies that are hiring\", \"tech stack from job postings\". Not for finding a job or a candidate.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -89,7 +89,7 @@
   {
     "id": "1440630133-leads-with-emails",
     "name": "leads-with-emails",
-    "description": "name: leads-with-emails",
+    "description": "B2B lead generation with a live email on every row, with the b2bsearch--b2b-leads-finder tool. Job title, seniority, country, industry and company size in, an outreach-ready lead list out; people without an email are skipped free. Use for \"find me leads\", \"200 VPs of sales at US SaaS companies with emails\", \"a cold email list for our campaign\", \"leads for Instantly, Smartlead, HubSpot or Pipedrive\" (as a CSV to import), \"run my Apollo search without an Apollo seat\" (paste the Apollo URL), or leads with verified mobile numbers. For sizing a market or pulling people without contacts use people-search instead.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -106,7 +106,7 @@
   {
     "id": "1440630133-people-search",
     "name": "people-search",
-    "description": "name: people-search",
+    "description": "People search and ICP sizing for B2B prospecting, with the b2bsearch--people-database-search tool. Filters are job title, seniority, employer, company size, industry, past employer, city and tenure; counts and market breakdowns are free and rows are paid per person. Use for \"CTOs at fintechs in Germany\", \"ops leaders who left Stripe after 2023\", \"fractional CFOs in the UK\", \"how many people match our ICP\", \"TAM for this persona\", \"which countries have the most heads of RevOps\", \"everyone currently at these companies\" (set companyDomains). For a list with an email on every row use leads-with-emails.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -123,7 +123,7 @@
   {
     "id": "1440630133-prospecting-playbook",
     "name": "prospecting-playbook",
-    "description": "name: prospecting-playbook",
+    "description": "Start here for B2B prospecting, lead generation, account research or market sizing with the b2bsearch tools (\"find me leads\", \"build a prospect list\", \"who should we sell to\", \"how many X are there in Y\", \"decision makers at these companies\", \"companies hiring for Z\"). Routes the ask to the right tool, insists on the free count before any paid rows, sets the spend cap, tells a one-request tool (with its caps) from a tool that starts a run with a dataset, and names the Actor ids for the long tail reachable through call-actor. Read it before calling any b2bsearch tool for the first time in a conversation.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",
@@ -140,7 +140,7 @@
   {
     "id": "1440630133-ready-made-tasks",
     "name": "ready-made-tasks",
-    "description": "name: ready-made-tasks",
+    "description": "Tested inputs for 31 B2B data jobs on the b2bsearch Actors, each a public Apify task page: lead lists from an ideal customer profile, free market counts, mobile numbers and emails for people you already have, decision makers and teams at a list of companies, hiring and job-change signals, company lists by funding, recently funded startups with their founders, and cleaning sign-ups and CRM exports. Start from the closest job's input instead of building filters from scratch, run its free count or preview first, state the most the run can cost and run with a spend cap. Use for \\\"is there a ready task for this\\\", \\\"what input should I use\\\", \\\"show me an example\\\", or any ICP, lead or account request that matches a job in the index.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/full-icp-search",

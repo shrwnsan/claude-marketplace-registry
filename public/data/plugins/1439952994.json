@@ -21,7 +21,7 @@
   {
     "id": "1439952994-binary-anatomy",
     "name": "binary-anatomy",
-    "description": "name: binary-anatomy",
+    "description": "看穿任意二进制文件的真实格式与内部结构。当用户问\"这个文件打不开/是不是坏了\"、\"这是什么格式\"、\"文件头在哪\"、\"这两个文件差在哪\"、\"帮我看下这个 exe/dll/png/zip\"、\"what format is this file\"、\"is this file corrupted\"、\"why won't this file open\"时使用。只读解析，不修改目标文件。",
     "version": "1.0.0",
     "author": "HarryHeYu",
     "repository": "https://github.com/HarryHeYu/skills-arsenal",
@@ -38,7 +38,7 @@
   {
     "id": "1439952994-disk-whale",
     "name": "disk-whale",
-    "description": "name: disk-whale",
+    "description": "磁盘解剖——看清空间都被谁吃了。当用户问\"盘怎么又满了\"、\"这个目录谁吃的\"、\"node_modules 在哪\"、\"什么类型的文件占大头\"、\"帮我清理磁盘\"、\"删东西之前先帮我看看哪些能删\"、\"C 盘红色了帮我看看\"、\"what's eating my disk space\"、\"which folder is the biggest\"时使用。只分析，绝不删除。",
     "version": "1.0.0",
     "author": "HarryHeYu",
     "repository": "https://github.com/HarryHeYu/skills-arsenal",
@@ -55,7 +55,7 @@
   {
     "id": "1439952994-repo-archaeology",
     "name": "repo-archaeology",
-    "description": "name: repo-archaeology",
+    "description": "快速理解一个陌生代码库。当用户问\"这个仓库是干嘛的\"、\"核心代码在哪\"、\"最近在改什么\"、\"这个项目谁在维护\"、\"帮我看看这个 repo\"、\"where is the core code in this repo\"、\"what does this project do\"、\"who maintains this\"时使用。只读分析，不改动任何仓库文件。",
     "version": "1.0.0",
     "author": "HarryHeYu",
     "repository": "https://github.com/HarryHeYu/skills-arsenal",
@@ -72,7 +72,7 @@
   {
     "id": "1439952994-screen-ocr",
     "name": "screen-ocr",
-    "description": "name: screen-ocr",
+    "description": "读取用户给出的截图/图片文件，提取文字、表格转 Markdown、识别代码、公式转 LaTeX、解读报错。当用户说\"读一下这张截图\"、\"把这个表格截图转成 Markdown\"、\"这段报错截图什么意思\"、\"把图里的代码抠出来\"、\"OCR this screenshot\"、\"extract this table from the image\"时使用。只处理用户显式给出的图片文件，不做实时截屏。",
     "version": "1.0.0",
     "author": "HarryHeYu",
     "repository": "https://github.com/HarryHeYu/skills-arsenal",

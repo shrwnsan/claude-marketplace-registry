@@ -21,7 +21,7 @@
   {
     "id": "1295712140-coverage-check",
     "name": "coverage-check",
-    "description": "name: coverage-check",
+    "description": "Run the repo's unit tests with coverage and verify that every file touched in the current change keeps line, branch, and function coverage at or above 95%. Language- and framework-agnostic. Use before committing, before PR creation, or when the user asks about coverage.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -38,7 +38,7 @@
   {
     "id": "1295712140-create-pr",
     "name": "create-pr",
-    "description": "name: create-pr",
+    "description": "Create a branch, commit the work, and open a pull request for a completed user story, after all quality gates pass. Use when the user asks to open/create a PR or as the final step of the story workflow.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -55,7 +55,7 @@
   {
     "id": "1295712140-delegate-backlog",
     "name": "delegate-backlog",
-    "description": "name: delegate-backlog",
+    "description": "Delegate an approved backlog to the configured async provider so several stories are worked in parallel — one branch and PR per issue — then re-apply the kit's quality via pr-review/fix-pr. The provider is delegation.provider in the kit config (github-copilot or self-hosted-action). Verifies that provider (never fabricates a trigger, never falls through to the other one) and never auto-merges. Use when a PO/dev wants to fan a backlog out to an async agent.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -72,7 +72,7 @@
   {
     "id": "1295712140-dev-kit-setup",
     "name": "dev-kit-setup",
-    "description": "name: dev-kit-setup",
+    "description": "First-use bootstrap for the dev kit. Detects the team's issue tracker, discovers what it can via MCP/CLI, asks only what cannot be discovered, and persists the result to .claude/dev-kit.json in the consuming repo. Use when that file is missing, when the user asks to set up or reconfigure the kit, or when issue-fetch cannot resolve its configuration.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -89,7 +89,7 @@
   {
     "id": "1295712140-e2e-generate",
     "name": "e2e-generate",
-    "description": "name: e2e-generate",
+    "description": "Create or update end-to-end tests for a user-facing flow that changed, using whatever e2e framework the repo already uses. Use after implementing a user story that alters UI behavior, routing, forms, or API-driven views.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -106,7 +106,7 @@
   {
     "id": "1295712140-figma-fetch",
     "name": "figma-fetch",
-    "description": "name: figma-fetch",
+    "description": "Extract frame/component structure and all visible text from a Figma design URL. Use whenever a prompt or a fetched issue contains a figma.com/design or figma.com/file link.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -123,7 +123,7 @@
   {
     "id": "1295712140-fix-pr",
     "name": "fix-pr",
-    "description": "name: fix-pr",
+    "description": "Resolve the findings on an existing pull request - review comments, CI failures, and self-review findings - driving each to a decision (fix / defer to a tracked issue / discard), re-verifying the gates, replying to each reviewer, and watching for late feedback. The counterpart to pr-review that closes the loop.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -140,7 +140,7 @@
   {
     "id": "1295712140-follow-ups",
     "name": "follow-ups",
-    "description": "name: follow-ups",
+    "description": "Turn the loose ends a finished story leaves — out-of-scope notes, deferred review findings, deliberate TODOs — into tracked follow-up work items in the team's tracker, linked to the source story, after approval. Supports Jira, Linear, GitHub Issues, and Azure DevOps via adapters. Use at the end of a story, or when the user asks to track follow-ups.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -157,7 +157,7 @@
   {
     "id": "1295712140-guided-review",
     "name": "guided-review",
-    "description": "name: guided-review",
+    "description": "Prepare a human to review a pull request themselves - where to read first and why, what is safe to skim, how the change works, how to check it, and questions worth asking the author - with each pr-review finding pinned to the place it lives and the agent's verdict last, labelled as its opinion; then answer follow-up questions about the code. Never approves, posts, or submits a review verdict on the reviewer's behalf. Use when someone asks to walk them through a PR, what its critical parts are, how to review it, or to show them the flow of a change.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -174,7 +174,7 @@
   {
     "id": "1295712140-issue-fetch",
     "name": "issue-fetch",
-    "description": "name: issue-fetch",
+    "description": "Fetch a work item (summary, status, description, acceptance criteria, comments) from the team's issue tracker and display a clean summary. Supports Jira, Linear, GitHub Issues, and Azure DevOps via adapters. Use whenever a prompt contains an issue reference (e.g. PROJ-1234, ENG-42, #123) or the user asks to work on a user story.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -191,7 +191,7 @@
   {
     "id": "1295712140-issue-update",
     "name": "issue-update",
-    "description": "name: issue-update",
+    "description": "Update the work item after delivery - comment the PR link and a product-facing summary, and transition it to the team's review status. Supports Jira, Linear, GitHub Issues, and Azure DevOps via adapters. Use right after a PR is created for a story, or when the user asks to update/move a ticket.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -208,7 +208,7 @@
   {
     "id": "1295712140-knowledge-base",
     "name": "knowledge-base",
-    "description": "name: knowledge-base",
+    "description": "Keep the team's project decisions as one living knowledge base - one entry per decision, grouped by topic, superseded rather than duplicated, sanitized before every write. Reads related decisions into the plan and records new ones during a story. Markdown in the repo, Confluence, or any connected MCP server that can search and write documents. Use during work-story, after fix-pr, when the user says \"record this decision\", or to turn decision recording on or off.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -225,7 +225,7 @@
   {
     "id": "1295712140-plan-backlog",
     "name": "plan-backlog",
-    "description": "name: plan-backlog",
+    "description": "Turn an idea or description (in any format) into a well-formed backlog — epics, user stories with acceptance criteria, sub-tasks — and create it in the team's tracker after approval. Elaborates progressively (guided, the default) or in one shot (`--quick`). Supports Jira, Linear, GitHub Issues, and Azure DevOps via adapters. Use when a product owner wants to draft or create tickets from an idea, brief, or document.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -242,7 +242,7 @@
   {
     "id": "1295712140-plan-definition",
     "name": "plan-definition",
-    "description": "name: plan-definition",
+    "description": "Turn a spark (an idea, even a one-liner, in any format) into a clear product definition through a guided, Socratic discovery phase — frame the problem (users, outcome, metrics, constraints, non-goals), explore 2–4 directions with trade-offs, and produce an approved definition that then feeds plan-backlog. Facilitate, never decide. Use when a product owner wants to define a problem before breaking it into a backlog.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",
@@ -259,7 +259,7 @@
   {
     "id": "1295712140-pr-review",
     "name": "pr-review",
-    "description": "name: pr-review",
+    "description": "Structured review of a pull request or the current diff - correctness, contract drift, security, missing tests, coverage gate - producing classified findings and a verdict. Use when the user asks to review a PR or diff, or as the self-review step of the story workflow.",
     "version": "1.0.0",
     "author": "theam",
     "repository": "https://github.com/theam/claude-dev-kit",

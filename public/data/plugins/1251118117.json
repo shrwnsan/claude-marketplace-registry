@@ -21,7 +21,7 @@
   {
     "id": "1251118117-committing",
     "name": "committing",
-    "description": "name: committing",
+    "description": "Run the pre-commit and pre-push checklist of the owner's public GitHub repos. Use before every commit, push, or PR, even a one-line change or a plain \"push this\". Covers the Git and gh workflow (direct-to-main, conventional commits), comment pruning, and docs/CLAUDE.md/CHANGELOG upkeep.",
     "version": "1.0.0",
     "author": "qiaeru",
     "repository": "https://github.com/qiaeru/skills-github",
@@ -38,7 +38,7 @@
   {
     "id": "1251118117-releasing",
     "name": "releasing",
-    "description": "name: releasing",
+    "description": "Cut a new version of one of the owner's public GitHub repos. Use when the owner asks to publish, ship, tag, bump, or release a version (patch, minor, major). Promotes the CHANGELOG, commits, tags, and publishes the GitHub Release with gh, in the repo's language.",
     "version": "1.0.0",
     "author": "qiaeru",
     "repository": "https://github.com/qiaeru/skills-github",
@@ -55,7 +55,7 @@
   {
     "id": "1251118117-scaffolding-repos",
     "name": "scaffolding-repos",
-    "description": "name: scaffolding-repos",
+    "description": "Scaffold or refresh the generic files of the owner's public GitHub repos. Use when starting, normalizing, or auditing a repo's setup. Covers the .gitignore, the LF .gitattributes, a Keep a Changelog and SemVer CHANGELOG.md, and the GitHub security settings, with comments in the repo's language.",
     "version": "1.0.0",
     "author": "qiaeru",
     "repository": "https://github.com/qiaeru/skills-github",

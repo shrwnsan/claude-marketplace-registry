@@ -2,7 +2,7 @@
   {
     "id": "1423972871-kb-ingest",
     "name": "kb-ingest",
-    "description": "name: kb-ingest",
+    "description": "Files Office, PDF, mail, pictures and text into an evergreen Markdown library in a Google Drive folder. Intake (\"file these\", \"add to the knowledge base\", \"intake\", \"continue intake\", \"finish intake\", or uploads): files each item by the library spec, searchable at once; removes duplicates, spots new versions, large folders in batches. Consolidation (\"consolidate\"): adds key conclusions, updates the status card after review. Archive (\"archive old versions\", \"clean up duplicates\"): moves old copies after a preview. Health check (\"check the knowledge base\", \"health check\"): reports only. Init (\"get started with the knowledge base\", \"first time\", \"set up a knowledge base\", \"new library\", \"init\"). Quick-note filing (\"file my quick notes\", \"notes are filed\"). Use it for any filing or setup even without these words. Not for questions (kb-query) or saving one note (kb-note).",
     "version": "1.0.0",
     "author": "walkwithedi",
     "repository": "https://github.com/walkwithedi/drive-wiki",
@@ -19,7 +19,7 @@
   {
     "id": "1423972871-kb-note",
     "name": "kb-note",
-    "description": "name: kb-note",
+    "description": "Saves a small piece of information from the conversation into the user's knowledge base as a quick note, to be filed properly later by kb-ingest. Use when the user says \"note this\", \"save this\", \"add this to my knowledge base\", \"jot this down\" or similar, for example \"note this: send the draft plan to Alex by Friday\". Also saves a knowledge-base answer the user wants kept (\"save this answer\", \"archive this answer\") as an answer snapshot. Writes the user's words, key points and context to one new file in the library's quick-notes folder, replies with the file name and the key point, and when notes pile up suggests saying \"file my quick notes\". Only creates files, never changes existing ones. Use only when the user asks; never save on your own or ask whether to save. Requests aimed at the assistant's own memory (\"remember that\", \"from now on\") are not for this skill. Filing, archiving and health checks belong to kb-ingest; questions belong to kb-query.",
     "version": "1.0.0",
     "author": "walkwithedi",
     "repository": "https://github.com/walkwithedi/drive-wiki",
@@ -36,7 +36,7 @@
   {
     "id": "1423972871-kb-query",
     "name": "kb-query",
-    "description": "name: kb-query",
+    "description": "Answers questions from the user's own knowledge base of Markdown files in a Google Drive folder by searching it first, never from memory; each fact names its source file, and when nothing is found it says where it looked. Use when a question may be recorded there - what was agreed or decided, current values and limits, owners, dates, status, open items, terms, how something changed; personal records such as IDs, health, insurance, money, contracts, due dates; or whether some material is already filed. Examples: \"When is the launch date?\", \"Who owns Project Atlas?\". When the user has a knowledge base set up (a kb-libraries.json registry, KB_LIBRARIES, or libraries named in project instructions), check it before searching code or answering from general knowledge, even if the user does not say \"check my knowledge base\". Not for unrelated general questions. Read-only - intake, archive, health checks and setup belong to kb-ingest; saving notes belongs to kb-note.",
     "version": "1.0.0",
     "author": "walkwithedi",
     "repository": "https://github.com/walkwithedi/drive-wiki",

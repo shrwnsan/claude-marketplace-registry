@@ -21,7 +21,7 @@
   {
     "id": "1393016124-review-plan",
     "name": "review-plan",
-    "description": "name: review-plan",
+    "description": "Reviews an implementation plan against the repository's explicit rules before any code exists, by working out which files the plan will create or edit, collecting the rules that apply to those paths, and checking every step against them. Use when asked to review, check or sanity-check a plan, a design document or a task breakdown against project rules or conventions. Read-only; never edits the plan.",
     "version": "1.0.0",
     "author": "Cyrik",
     "repository": "https://github.com/Cyrik/rule-fairy",
@@ -38,7 +38,7 @@
   {
     "id": "1393016124-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Reviews a diff, branch or pull request against the repository's explicit rules (Cursor-style rule files plus AGENTS.md, CLAUDE.md and their relatives) and reports only violations a rule supports, with the rule quoted. Use when asked to review changes, a PR, a branch or uncommitted work for rule violations or rule compliance. Never edits code, commits, or posts a review.",
     "version": "1.0.0",
     "author": "Cyrik",
     "repository": "https://github.com/Cyrik/rule-fairy",

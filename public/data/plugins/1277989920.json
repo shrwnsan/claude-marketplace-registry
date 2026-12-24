@@ -21,7 +21,7 @@
   {
     "id": "1277989920-new-dcode-agent",
     "name": "new-dcode-agent",
-    "description": "name: new-dcode-agent",
+    "description": "Scaffold a new Deep Agents (LangChain) agent, a dcode CLI agent, or both, from one command. Use ONLY when the user explicitly runs /new-dcode-agent; never auto-trigger. It interviews the user (form, name, purpose, tools, model, safety), shows a spec, and on confirmation writes a self-contained agent into the user's current project (and/or a dcode CLI agent under ~/.deepagents). The agents it writes work with any OpenAI-compatible API via environment variables.",
     "version": "1.0.0",
     "author": "EliaAlberti",
     "repository": "https://github.com/EliaAlberti/dcode-agent-kit",

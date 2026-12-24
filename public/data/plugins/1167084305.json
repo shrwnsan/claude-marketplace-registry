@@ -21,7 +21,7 @@
   {
     "id": "1167084305-abstraction-quality",
     "name": "abstraction-quality",
-    "description": "name: abstraction-quality",
+    "description": "Evaluates whether abstractions provide a genuinely different way of thinking or are structurally shallow. Use when adjacent layers feel redundant, wrappers add boilerplate without depth, or an abstraction feels leaky. Not for a single module's interface-to-implementation ratio (use deep-modules) or information leakage across boundaries (use information-hiding).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -38,7 +38,7 @@
   {
     "id": "1167084305-code-evolution",
     "name": "code-evolution",
-    "description": "name: code-evolution",
+    "description": "Evaluates whether changes to existing code maintain or degrade design quality. Use when the user asks to review a diff or PR (for example before merging it), or asks about recently modified files, to judge whether each change looks designed-in or bolted-on. Not for scanning design smells (use red-flags) or assessing overall design investment (use strategic-mindset).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -55,7 +55,7 @@
   {
     "id": "1167084305-comments-docs",
     "name": "comments-docs",
-    "description": "name: comments-docs",
+    "description": "Reviews comment quality and documentation practices: the four comment types, comments-first workflow, and comment rot. Use when reviewing comments or docs, when comments just repeat the code, or when something is hard to describe in a sentence. Not for naming or code obviousness (use naming-obviousness).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -72,7 +72,7 @@
   {
     "id": "1167084305-complexity-recognition",
     "name": "complexity-recognition",
-    "description": "name: complexity-recognition",
+    "description": "Diagnoses whether complexity exists and where it comes from, using the three-symptom, two-root-cause framework. Use when code feels harder to work with than it should but the specific problem is unclear. Not for scanning known design smells (use red-flags) or evaluating a module's depth (use deep-modules).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -89,7 +89,7 @@
   {
     "id": "1167084305-deep-modules",
     "name": "deep-modules",
-    "description": "name: deep-modules",
+    "description": "Measures module depth: whether the interface is simple relative to the implementation behind it. Use when an interface has too many parameters or methods, many small classes each do too little, or methods just forward calls. Not for whether adjacent layers provide different abstractions (use abstraction-quality) or merging/splitting modules (use module-boundaries).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -106,7 +106,7 @@
   {
     "id": "1167084305-design-it-twice",
     "name": "design-it-twice",
-    "description": "name: design-it-twice",
+    "description": "Generates and compares at least two fundamentally different design alternatives on concrete criteria before committing. Use when the user asks to design something twice, or before committing to any significant design of classes, modules, APIs, or architecture. Also use when asked how to structure or architect a feature, or when writing the design or alternatives section of an RFC, design doc, or ADR. Not for judging strategic vs. tactical investment in existing code (use strategic-mindset) or whether a change degrades design (use code-evolution).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -123,7 +123,7 @@
   {
     "id": "1167084305-design-review",
     "name": "design-review",
-    "description": "name: design-review",
+    "description": "Orchestrates a structured design review, running the other skills as a diagnostic funnel from complexity triage to a full red-flags sweep. Use when the user asks for a comprehensive or prioritized design assessment of a file, module, or PR. Not for an open-ended \\\"anything off here?\\\" or \\\"take a look at this\\\" prompt that names no review goal (use red-flags), a plain diff review before merge or analyzing how code changed over time (use code-evolution), or applying one specific lens (use that skill directly).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -140,7 +140,7 @@
   {
     "id": "1167084305-diagnose",
     "name": "diagnose",
-    "description": "name: diagnose",
+    "description": "Routes a vague symptom or complaint to the most relevant Clairvoyance skill via a decision tree. Use when someone describes a problem but doesn't know which skill to reach for. Not for a comprehensive review (use design-review) or a checklist scan (use red-flags).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -157,7 +157,7 @@
   {
     "id": "1167084305-error-design",
     "name": "error-design",
-    "description": "name: error-design",
+    "description": "Reviews error handling and exception design, applying the \\\"define errors out of existence\\\" principle. Use when reviewing error handling, when a module throws too many exceptions, or when callers must handle errors they shouldn't need to know about. Not for general caller-burden complexity (use pull-complexity-down); this skill is specifically for exception and error-condition strategy.",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -174,7 +174,7 @@
   {
     "id": "1167084305-general-vs-special",
     "name": "general-vs-special",
-    "description": "name: general-vs-special",
+    "description": "Evaluates whether interfaces are appropriately general-purpose. Use when checking interface generality, when if-branches or parameters serve only one caller, or when getters/setters expose internal representation. Not for information leakage across boundaries (use information-hiding) or auditing configuration parameters (use pull-complexity-down).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -191,7 +191,7 @@
   {
     "id": "1167084305-information-hiding",
     "name": "information-hiding",
-    "description": "name: information-hiding",
+    "description": "Checks for information leakage across module boundaries, including temporal decomposition and false encapsulation. Use when modules change together, implementation details leak across boundaries, or structure follows execution order rather than knowledge ownership. Not for merge/split decisions (use module-boundaries) or interfaces over-specialized for one caller (use general-vs-special).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -208,7 +208,7 @@
   {
     "id": "1167084305-module-boundaries",
     "name": "module-boundaries",
-    "description": "name: module-boundaries",
+    "description": "Evaluates where module boundaries are drawn and whether modules should be merged or split. Use when deciding whether to combine or separate two modules, when modules are tightly coupled, or when a change to one forces changes to another. Not for depth within a single module (use deep-modules) or abstraction-layer quality (use abstraction-quality).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -225,7 +225,7 @@
   {
     "id": "1167084305-naming-obviousness",
     "name": "naming-obviousness",
-    "description": "name: naming-obviousness",
+    "description": "Reviews naming quality and code obviousness via the isolation test, scope-length principle, and consistency audit. Use when names feel vague, something is hard to name (a design signal, not a vocabulary problem), or behavior isn't obvious on first read. Not for comment quality or documentation (use comments-docs).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -242,7 +242,7 @@
   {
     "id": "1167084305-pull-complexity-down",
     "name": "pull-complexity-down",
-    "description": "name: pull-complexity-down",
+    "description": "Checks whether complexity is pushed to callers or absorbed by implementations — the direction complexity flows. Use when callers must do significant setup, handle errors the module could resolve, or configure things they don't understand. Not for module depth (use deep-modules), knowledge leakage (use information-hiding), or exception strategy once an error must surface (use error-design).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -259,7 +259,7 @@
   {
     "id": "1167084305-red-flags",
     "name": "red-flags",
-    "description": "name: red-flags",
+    "description": "Scans code against 17 design smells (the book's 14 named Red Flags plus 3 process-stage signals) and produces a structured diagnostic report. Use when the user asks for a red flags or design smell scan, asks to check code against a checklist, is evaluating unfamiliar code, or asks open-endedly whether anything is off in a named or pasted file, class, or function, or asks you to look it over. Not for a specific bug, error, or failing test the user has already identified. Not for a plain diff or PR review before merge, or whether a PR maintains design trajectory (use code-evolution for both), or diagnosing why code feels complex (use complexity-recognition).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",
@@ -276,7 +276,7 @@
   {
     "id": "1167084305-strategic-mindset",
     "name": "strategic-mindset",
-    "description": "name: strategic-mindset",
+    "description": "Assesses whether code reflects strategic or tactical thinking, including the 10-20% investment rule and tactical-tornado patterns. Use when evaluating design investment, when code was written under time pressure, or when working code consistently degrades the system. Not for judging whether a specific diff looks designed-in or bolted-on (use code-evolution).",
     "version": "1.0.0",
     "author": "codybrom",
     "repository": "https://github.com/codybrom/clairvoyance",

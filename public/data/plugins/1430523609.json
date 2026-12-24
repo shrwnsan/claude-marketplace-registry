@@ -21,7 +21,7 @@
   {
     "id": "1430523609-altair-market",
     "name": "altair-market",
-    "description": "name: altair-market",
+    "description": "Market breadth and factor indicator readings from altairworld.com's free public MCP server. Returns S&P 500, Nasdaq-100 and SOX breadth, sector breadth, recent breadth history, Nasdaq-100 constituent prices and daily moves, factor indicators and daily/weekly TD Sequential 9 for indices or an individual Yahoo Finance symbol, and signal changes since the previous session (alerts). Use for breadth, overbought/oversold rule readings, ticker indicators, indicator alerts or TD Sequential setups. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. No API key. Information only, not financial advice.",
     "version": "1.0.0",
     "author": "altair-world",
     "repository": "https://github.com/altair-world/altair-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1430523609-altair-research",
     "name": "altair-research",
-    "description": "name: altair-research",
+    "description": "AI research on US stocks and ETFs from altairworld.com's free public MCP server. Covers about 70 tickers, including SPY, QQQ, SOXX and XBI index ETFs (refreshed weekly) and stocks such as NVDA, AAPL, MSFT, TSLA, AVGO and META. AI models such as Claude, GPT and Gemini run the TradingAgents pipeline (the set varies by ticker and date); this skill returns each model's final rating, price target, confidence, horizon and summary, model disagreement and same-model rating changes. Use for outlook, rating, price target, bull or bear case, changes in AI research on a ticker or company, the broad market, Nasdaq, semiconductors or biotech. Not for live quotes, trades, brokerage actions, personal position sizing or buy/sell advice. No API key. Research for information only, not investment advice.",
     "version": "1.0.0",
     "author": "altair-world",
     "repository": "https://github.com/altair-world/altair-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1398817733-config",
     "name": "config",
-    "description": "name: config",
+    "description": "Show or change the project's hermy settings in .hermy.yml",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -38,7 +38,7 @@
   {
     "id": "1398817733-drop",
     "name": "drop",
-    "description": "name: drop",
+    "description": "Drop a claimed issue - remove its worktree and claim here, keep its branch, and take it out of In Progress in the tracker",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -55,7 +55,7 @@
   {
     "id": "1398817733-migrate",
     "name": "migrate",
-    "description": "name: migrate",
+    "description": "Bring the project's hermy config up to the current schema version, moving .coddy.yml or .claude/coddy.yml to .hermy.yml on the way",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -72,7 +72,7 @@
   {
     "id": "1398817733-next",
     "name": "next",
-    "description": "name: next",
+    "description": "Pick the next issue to work on",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -89,7 +89,7 @@
   {
     "id": "1398817733-onboard",
     "name": "onboard",
-    "description": "name: onboard",
+    "description": "Bring the current project into the hermy workflow by writing .hermy.yml",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -106,7 +106,7 @@
   {
     "id": "1398817733-refresh",
     "name": "refresh",
-    "description": "name: refresh",
+    "description": "Bring every claimed issue worktree up to date with the default branch after a merge, and verify each",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -123,7 +123,7 @@
   {
     "id": "1398817733-ship",
     "name": "ship",
-    "description": "name: ship",
+    "description": "Verify, commit, push and open a PR for an issue's worktree",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -140,7 +140,7 @@
   {
     "id": "1398817733-start",
     "name": "start",
-    "description": "name: start",
+    "description": "",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",
@@ -157,7 +157,7 @@
   {
     "id": "1398817733-triage",
     "name": "triage",
-    "description": "name: triage",
+    "description": "Turn review findings into tracker issues",
     "version": "1.0.0",
     "author": "mnsami",
     "repository": "https://github.com/mnsami/hermy",

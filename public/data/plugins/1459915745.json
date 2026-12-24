@@ -21,7 +21,7 @@
   {
     "id": "1459915745-autofit-qa",
     "name": "autofit-qa",
-    "description": "name: autofit-qa",
+    "description": "Test Autofit live in Claude Code, with whatever terminal tool the person uses (Rex, Herdr, tmux or another). Start a clean Claude Code with this checkout's plugin in a fullscreen pane per scenario, up to four to a tab, act as the user through the scenarios in qa/scenarios (setup questions, steering, approval, leakage, reports, the fullscreen sidebar) or an ad-hoc test the person describes, check what happens, and write a report that compares with earlier runs. Use when asked to QA, test interactively, or run the Autofit scenarios, e.g. \"/autofit-qa smoke\" or \"with Rex, test Autofit on Titanic with permissions off\".",
     "version": "1.0.0",
     "author": "PriorLabs",
     "repository": "https://github.com/PriorLabs/autofit",

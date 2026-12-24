@@ -21,7 +21,7 @@
   {
     "id": "1304781970-watch-prs",
     "name": "watch-prs",
-    "description": "name: watch-prs",
+    "description": "Use when driving a pull request through review to merge. Requests reviews from the native GitHub reviewers (Codex via an @codex mention, Copilot via a review request), reads their findings, works the fix → reply → resolve → re-request loop, and gates the merge on a clean signoff from the current head. No daemons, no local reviewer process.",
     "version": "1.0.0",
     "author": "p5ych0",
     "repository": "https://github.com/p5ych0/watch-pr-skill",

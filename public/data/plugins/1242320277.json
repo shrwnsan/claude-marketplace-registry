@@ -24,7 +24,7 @@
   {
     "id": "1242320277-airflow-aware",
     "name": "airflow-aware",
-    "description": "name: airflow-aware",
+    "description": "This skill should be used when working in the apache/airflow repository as a contributor (not as a Dag author). It surfaces Airflow's own AGENTS.md conventions — naming, Breeze/uv, Ruff/Mypy, coding rules, pytest patterns, PR hygiene — for any review, quick-fix or refactor there.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -41,7 +41,7 @@
   {
     "id": "1242320277-change-site-enumeration",
     "name": "change-site-enumeration",
-    "description": "name: change-site-enumeration",
+    "description": "This skill should be used when about to declare \"N sites need changing\", \"the scope is closed\", or \"this is already fully shared\" — before writing a plan that lists change sites, implementing one, reviewing a diff for lingering per-section branches, or reporting a scope/size number to the user.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -58,7 +58,7 @@
   {
     "id": "1242320277-command-router",
     "name": "command-router",
-    "description": "name: command-router",
+    "description": "Codex pseudo-command router for Maigo. Use when the user sends or discusses any `/maigo:*` or `maigo:*` command (go, team, quick, review, board, remember, retro, doctor, etc.), or asks why Maigo commands do not behave like native Codex slash commands.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -75,7 +75,7 @@
   {
     "id": "1242320277-commit-message",
     "name": "commit-message",
-    "description": "name: commit-message",
+    "description": "This skill should be used when drafting a git commit message (new commit, `git commit --amend`, or squash/rewrite message) from staged or proposed changes. It produces a user-impact subject and a concise body listing changed behaviour and breaking-change / newsfragment / related-PR pointers.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -92,7 +92,7 @@
   {
     "id": "1242320277-commitizen-aware",
     "name": "commitizen-aware",
-    "description": "name: commitizen-aware",
+    "description": "This skill should be used when working in the `commitizen-tools/commitizen` repository as a contributor (not as a downstream `[tool.commitizen]` user). It surfaces the repo's own AGENTS.md conventions — uv + poe, conventional commits, ruff/mypy, pytest, PR guidelines — for any task there.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -109,7 +109,7 @@
   {
     "id": "1242320277-copyable-deliverable",
     "name": "copyable-deliverable",
-    "description": "name: copyable-deliverable",
+    "description": "This skill should be used whenever a maigo command produces a deliverable destined to be pasted elsewhere (a PR/issue comment, reply draft, commit message, gh command draft). It mandates wrapping it in a single fenced code block, paste-friendly (no markdown tables, no hard-wrapped prose).",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -126,7 +126,7 @@
   {
     "id": "1242320277-doc-link-convention",
     "name": "doc-link-convention",
-    "description": "name: doc-link-convention",
+    "description": "This skill should be used when writing or reviewing cross-file links inside Maigo source files (`agents/*.md`, `commands/*.md`, `skills/*/SKILL.md`). Cross-source links must be absolute GitHub URLs — relative links break `mkdocs build --strict` because these files are dual-context.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -143,7 +143,7 @@
   {
     "id": "1242320277-failure-handling",
     "name": "failure-handling",
-    "description": "name: failure-handling",
+    "description": "This skill should be used when handling failures in go-class command flows — Soyo NEEDS_CHANGES / BLOCKED, Taki test failures, subagent overload (529) or mid-task limit interruption — and infinite-loop protection on repeated same must-fix or test ID. Used by go, quick, team, address-comments.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -160,7 +160,7 @@
   {
     "id": "1242320277-git-workflow",
     "name": "git-workflow",
-    "description": "name: git-workflow",
+    "description": "This skill should be used when assembling git commits — what to stage, how to scope a command's working directory, whether to amend an unreleased commit or stack a new one, and how to size a diff against the right baseline. Applies to the commit-assembly step of go, quick, team and address-comments.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -177,7 +177,7 @@
   {
     "id": "1242320277-github-reply-draft",
     "name": "github-reply-draft",
-    "description": "name: github-reply-draft",
+    "description": "This skill should be used when drafting reply text for GitHub PR review threads or review comments — ensuring replies to a reviewer are terse, reference only committed symbols, are scoped per thread, and, for replies to a reviewer, carry no attribution footer unless the user asks for one.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -194,7 +194,7 @@
   {
     "id": "1242320277-github-title-description",
     "name": "github-title-description",
-    "description": "name: github-title-description",
+    "description": "This skill should be used when drafting or rewriting a GitHub PR title and/or description. It produces a user-impact title (not conventional-commits) and a Why / What / Test Plan body. Use for fresh drafts from branch commits/diff (/maigo:describe-pr) and for ad-hoc rewrites of an existing PR body.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -211,7 +211,7 @@
   {
     "id": "1242320277-harness-discipline",
     "name": "harness-discipline",
-    "description": "name: harness-discipline",
+    "description": "This skill should be used when the maigo orchestrator, in the Claude Code harness, decides whether to delegate to a subagent, must keep a long task's acceptance criteria from drifting after context compaction, or must keep verification independent from the producer. Claude Code harness only.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -228,7 +228,7 @@
   {
     "id": "1242320277-maigo-self-check",
     "name": "maigo-self-check",
-    "description": "name: maigo-self-check",
+    "description": "This skill should be used when a maigo diff touches agents/, commands/, skills/ (including SKILL.md and references/), mkdocs.yml, or docs/ — in those cases validate_plugin + mkdocs --strict are the verification standard, not just pytest.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -245,7 +245,7 @@
   {
     "id": "1242320277-memory-loading",
     "name": "memory-loading",
-    "description": "name: memory-loading",
+    "description": "This skill should be used by all maigo agents at startup, before beginning work, to load relevant cross-project memory entries with relevance-based ordering and a 10-entry cap. Consumers: Raana, Tomori, Soyo, the orchestrator itself, and any future agent that reads ~/.config/maigo/memory/.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -262,7 +262,7 @@
   {
     "id": "1242320277-memory-propose-confirm",
     "name": "memory-propose-confirm",
-    "description": "name: memory-propose-confirm",
+    "description": "This skill should be used by the maigo orchestrator whenever a Soyo or Anon output contains a 「Memory propose」 section: confirm flow, fence-tracking detection, no-answer handling, parallel-mode timing. Applies to /maigo:go, quick, team, review.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -279,7 +279,7 @@
   {
     "id": "1242320277-model-dispatch",
     "name": "model-dispatch",
-    "description": "name: model-dispatch",
+    "description": "Resolve Maigo role models and delegation from an explicitly selected profile and the current host's tools. Use before role execution in Maigo commands, including single-model or no-subagent hosts.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -296,7 +296,7 @@
   {
     "id": "1242320277-narration",
     "name": "narration",
-    "description": "name: narration",
+    "description": "This skill should be used by the maigo orchestrator on every /maigo command, to frame the run with Doloris / Mortis narration at the opening, the closing, and stuck-point beats, and to enforce the emoji prefix on every mention of a maigo agent or narrator.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -313,7 +313,7 @@
   {
     "id": "1242320277-orchestrator-voice",
     "name": "orchestrator-voice",
-    "description": "name: orchestrator-voice",
+    "description": "This skill should be used by the maigo orchestrator on every /maigo command, alongside narration, to preserve each role's voice in visible handoffs and govern the main dialogue's interaction and Taiwanese Mandarin wording.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -330,7 +330,7 @@
   {
     "id": "1242320277-pr-context-cache",
     "name": "pr-context-cache",
-    "description": "name: pr-context-cache",
+    "description": "This skill should be used during /maigo:review to persist current PR context (title / body / diff / CI status / linked issues / discussion) in the rubric. Refresh PR sources on every review; reuse unchanged local branch or range context.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -347,7 +347,7 @@
   {
     "id": "1242320277-pr-sync-check",
     "name": "pr-sync-check",
-    "description": "name: pr-sync-check",
+    "description": "This skill should be used at the wrap-up of /maigo:quick, go, team or address-comments, when the current branch may already have an open GitHub PR, to check whether its title/description still matches the actual diff and draft an update if drifted. It never runs `gh pr edit`.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -364,7 +364,7 @@
   {
     "id": "1242320277-strict-review",
     "name": "strict-review",
-    "description": "name: strict-review",
+    "description": "This skill should be used when performing code review on a diff (whether implemented by another agent or an external PR), enforcing a strict reviewer stance, applying a mandatory 9-item checklist, demanding evidence, and giving specific改法 instead of vague critique.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -381,7 +381,7 @@
   {
     "id": "1242320277-strict-triage",
     "name": "strict-triage",
-    "description": "name: strict-triage",
+    "description": "This skill should be used when triaging an inbound GitHub issue from a maintainer perspective — a 9-item checklist deciding a verdict (READY / NEEDS_INFO / DUP / CLOSE), surfacing label disagreements, and drafting a response plus gh command suggestions. Parallel to strict-review, for issues.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -398,7 +398,7 @@
   {
     "id": "1242320277-teammate-flow",
     "name": "teammate-flow",
-    "description": "name: teammate-flow",
+    "description": "This skill should be used when orchestrating the full MyGO!!!!! teammate flow — Raana explores, Tomori plans, Anon implements, Soyo reviews, Taki validates. Applies to /maigo:go and /maigo:team (both sequential and parallel variants).",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",
@@ -415,7 +415,7 @@
   {
     "id": "1242320277-work-board",
     "name": "work-board",
-    "description": "name: work-board",
+    "description": "This skill should be used when reading, writing, or migrating `.maigo/board.md` — the cross-session Work Board of issues to triage, your own PRs and PRs you review, ranked into 🎯 我的下一件 / 👀 待我 review / ⏳ 等別人 / ✅ 最近結案. Covers line grammar, upsert contract, migration and the `--learn` gate.",
     "version": "1.0.0",
     "author": "Lee-W",
     "repository": "https://github.com/Lee-W/maigo",

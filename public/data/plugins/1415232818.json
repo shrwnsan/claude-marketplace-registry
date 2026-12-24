@@ -21,7 +21,7 @@
   {
     "id": "1415232818-bubble-review",
     "name": "bubble-review",
-    "description": "name: bubble-review",
+    "description": "Review a change at a stated depth (glance, delta, standard, full bubble) from a scratch copy, and give a PASS or FAIL verdict with REQUIRED, SHOULD and NOTE findings across nine bubble categories. Use when asked to review a diff, branch or tip.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -38,7 +38,7 @@
   {
     "id": "1415232818-cleanup",
     "name": "cleanup",
-    "description": "name: cleanup",
+    "description": "Full owner cleanup of a hivehouse run: preview what the manifest recorded, remove it on the owner's word, and report free disk before and after. It clears disk only: stale notes and long handoffs are tidy's. Use when the owner types /hivehouse:cleanup after or during a run.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -55,7 +55,7 @@
   {
     "id": "1415232818-doc-updater",
     "name": "doc-updater",
-    "description": "name: doc-updater",
+    "description": "Analyzes code changes (staged, diff from main, or full codebase) and scans all documentation for staleness. Identifies outdated docs, presents a batch update proposal for approval, then applies all approved changes. It checks docs against code: a team's own stale notes, rulings and handoffs are tidy's. Use when you want to ensure docs stay in sync with code changes.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -72,7 +72,7 @@
   {
     "id": "1415232818-gate",
     "name": "gate",
-    "description": "name: gate",
+    "description": "Run the project's gate into a log file, verify every step's result line and the commit rules, and refuse to call anything green without the log. Use before landing or handing back work, and when verifying a builder's gate log.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -89,7 +89,7 @@
   {
     "id": "1415232818-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Write a handoff so a fresh session with no memory can resume the work: constraints first, then state and next steps. Use when ending a session, when an agent reaches the rotation threshold, or when transferring work to another agent.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -106,7 +106,7 @@
   {
     "id": "1415232818-hub",
     "name": "hub",
-    "description": "name: hub",
+    "description": "Be the owner's hub, the one assistant in their work folder that knows every project, hands each task to that project's orchestrator, wakes orchestrators a restart stopped, carries the owner's words both ways and reports back. Use when the session-start note says this session is the hub, or when the owner types /hivehouse:hub.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -123,7 +123,7 @@
   {
     "id": "1415232818-overnight",
     "name": "overnight",
-    "description": "name: overnight",
+    "description": "Run a queue of work unattended on this machine or a named remote host, with a team of Claude sessions, a heartbeat and a morning report. Use when the owner types /hivehouse:overnight.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -140,7 +140,7 @@
   {
     "id": "1415232818-review-plan",
     "name": "review-plan",
-    "description": "name: review-plan",
+    "description": "Reviews an existing implementation plan for correctness, completeness, and safety before execution. Validates referenced files/functions exist, checks for missing steps, wrong code paths, architectural violations, and risks to existing functionality.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -157,7 +157,7 @@
   {
     "id": "1415232818-start",
     "name": "start",
-    "description": "name: start",
+    "description": "Run a feature or task with a team of Claude sessions in tmux, from planning through review, gates and cleanup. Use when the owner types /hivehouse:start followed by a task.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",
@@ -174,7 +174,7 @@
   {
     "id": "1415232818-tidy",
     "name": "tidy",
-    "description": "name: tidy",
+    "description": "Tidy the written state of the hub or a team: stale notes, plans and lists, rulings a newer one replaced, handoffs over their cap. Shows everything first. Not cleanup (disk and worktrees) or doc-updater (docs against code). Use when the owner asks to tidy.",
     "version": "1.0.0",
     "author": "Cleveland-RD",
     "repository": "https://github.com/Cleveland-RD/hivehouse",

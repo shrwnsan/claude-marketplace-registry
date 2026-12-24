@@ -21,7 +21,7 @@
   {
     "id": "1445460382-call-lists",
     "name": "call-lists",
-    "description": "name: call-lists",
+    "description": "Build a cold calling list of B2B leads with phone numbers. b2bsearch--b2b-leads-with-phones returns leads with a verified mobile number and a live email on every row (people without both are skipped free); b2bsearch--linkedin-to-phone adds numbers to leads the user already has (profile URLs, emails or \"name, domain\" lines in, misses free); the includePhones switch of b2bsearch/b2b-leads-finder (through call-actor) adds numbers where they are on record. Numbers are US-centric. Use for \"leads with phone numbers\", \"a call list of US founders\", \"mobile numbers for these 40 leads\", \"direct dials for my shortlist\", \"who can my SDRs call\". Size first with the free count; expect far fewer leads than the count.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/phone-number-finder",
@@ -38,7 +38,7 @@
   {
     "id": "1445460382-phone-numbers",
     "name": "phone-numbers",
-    "description": "name: phone-numbers",
+    "description": "Find mobile phone numbers for people by profile URL, by email address, by name and company domain, or by GitHub / X / Facebook handle. One phone lookup takes profile URLs, emails and \"Jane Smith, acme.com\" lines in one list (up to 20,000 per run); b2bsearch--email-to-phone and b2bsearch--name-to-phone are the narrow routes; b2bsearch/social-handle-lookup with contacts covers handles through call-actor. Numbers are mostly US; the skill states the README hit rates and the cost before the run, and how namesakes are handled. Use for \"phone number finder\", \"mobile number lookup\", \"find the cell phone for these profiles\", \"direct dials for this list\", \"phone number from an email\", \"find a phone number by name and company\", \"who on this list can I call\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/phone-number-finder",
@@ -55,7 +55,7 @@
   {
     "id": "1445460382-ready-made-tasks",
     "name": "ready-made-tasks",
-    "description": "name: ready-made-tasks",
+    "description": "Tested inputs for five phone jobs, each a public Apify task page: US sales leaders with a mobile number and a live email on every row, mobile numbers from profile URLs, numbers for CRM contacts that have only an email, companies hiring account executives with the sales leaders behind the hire, and a CRM export enriched with emails and phones. Use when the user wants a call list, direct dials or mobile numbers for people they already have.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/phone-number-finder",

@@ -21,7 +21,7 @@
   {
     "id": "1403225810-st-build",
     "name": "st-build",
-    "description": "name: st-build",
+    "description": "Full-lane Build phase. Run the build loop over tasks.md - test first, build, verify, commit per task; a debug try after 2 failed tries; review each story.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -38,7 +38,7 @@
   {
     "id": "1403225810-st-check",
     "name": "st-check",
-    "description": "name: st-check",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -55,7 +55,7 @@
   {
     "id": "1403225810-st-close",
     "name": "st-close",
-    "description": "name: st-close",
+    "description": "Full-lane Close phase. Start st-close for drift fixes, an optional gap report, lessons, and the shortcut list; update the docs graph; push only on the user's \"push\".",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -72,7 +72,7 @@
   {
     "id": "1403225810-st-constitution",
     "name": "st-constitution",
-    "description": "name: st-constitution",
+    "description": "Create or amend the project rules in .stratum/constitution.md from the user's words, with a version bump and sync report.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -89,7 +89,7 @@
   {
     "id": "1403225810-st-define",
     "name": "st-define",
-    "description": "name: st-define",
+    "description": "Full-lane Define phase. Grill the user, write the feature spec, clarify gaps, and stop at the gate \"user agrees the spec\".",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -106,7 +106,7 @@
   {
     "id": "1403225810-st-fast",
     "name": "st-fast",
-    "description": "name: st-fast",
+    "description": "Run a change through Stratum's Fast lane: short change plan, one gate, test-first build, st-review, commit, drift fix and shortcut list.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -123,7 +123,7 @@
   {
     "id": "1403225810-st-frontend-design",
     "name": "st-frontend-design",
-    "description": "name: st-frontend-design",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -140,7 +140,7 @@
   {
     "id": "1403225810-st-full",
     "name": "st-full",
-    "description": "name: st-full",
+    "description": "Run a task through Stratum's Full lane (Define, Plan, Inspect, Build, Close) without lane selection.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -157,7 +157,7 @@
   {
     "id": "1403225810-st-graphify",
     "name": "st-graphify",
-    "description": "name: st-graphify",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -174,7 +174,7 @@
   {
     "id": "1403225810-st-grill",
     "name": "st-grill",
-    "description": "name: st-grill",
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -191,7 +191,7 @@
   {
     "id": "1403225810-st-handoff",
     "name": "st-handoff",
-    "description": "name: st-handoff",
+    "description": "Write the session handoff to .stratum/handoff.md so the next session starts where this one stopped. Run at the end of a session or when the user says they are done. Mid-session it runs in a background fork; when the user says they are done or is ending the session it runs in the main session.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -208,7 +208,7 @@
   {
     "id": "1403225810-st-impeccable",
     "name": "st-impeccable",
-    "description": "name: st-impeccable",
+    "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -225,7 +225,7 @@
   {
     "id": "1403225810-st-init",
     "name": "st-init",
-    "description": "name: st-init",
+    "description": "Set up Stratum in a project: .stratum data files, specs folder, AGENTS.md and CLAUDE.md pointers, the constitution (grilled), statusline, graphify hook, and a tool check.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -242,7 +242,7 @@
   {
     "id": "1403225810-st-issues",
     "name": "st-issues",
-    "description": "name: st-issues",
+    "description": "Turn the current feature's tasks.md into GitHub issues on the repo's own GitHub remote, skipping tasks that already have one.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -259,7 +259,7 @@
   {
     "id": "1403225810-st-plan",
     "name": "st-plan",
-    "description": "name: st-plan",
+    "description": "Full-lane Plan phase. Start the st-plan subagent for plan and tasks, and grill the user on its open decisions.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -276,7 +276,7 @@
   {
     "id": "1403225810-st-ponytail-audit",
     "name": "st-ponytail-audit",
-    "description": "name: st-ponytail-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -293,7 +293,7 @@
   {
     "id": "1403225810-st-ponytail-debt",
     "name": "st-ponytail-debt",
-    "description": "name: st-ponytail-debt",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -310,7 +310,7 @@
   {
     "id": "1403225810-st-ponytail-gain",
     "name": "st-ponytail-gain",
-    "description": "name: st-ponytail-gain",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -327,7 +327,7 @@
   {
     "id": "1403225810-st-ponytail-help",
     "name": "st-ponytail-help",
-    "description": "name: st-ponytail-help",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -344,7 +344,7 @@
   {
     "id": "1403225810-st-ponytail-review",
     "name": "st-ponytail-review",
-    "description": "name: st-ponytail-review",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -361,7 +361,7 @@
   {
     "id": "1403225810-st-ponytail",
     "name": "st-ponytail",
-    "description": "name: st-ponytail",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -378,7 +378,7 @@
   {
     "id": "1403225810-st-pr",
     "name": "st-pr",
-    "description": "name: st-pr",
+    "description": "Open a pull request for the current branch. Facts from git and the feature's spec, one gate, then a draft PR that becomes ready when CI passes.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -395,7 +395,7 @@
   {
     "id": "1403225810-st-quick",
     "name": "st-quick",
-    "description": "name: st-quick",
+    "description": "Run a one-file, low-risk edit (text, typo, one-file visual fix) through Stratum's Quick lane with no gate.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -412,7 +412,7 @@
   {
     "id": "1403225810-st-shape",
     "name": "st-shape",
-    "description": "name: st-shape",
+    "description": "Set the statusline segment shape for this project to arrow, rounded, slanted, blocks, or flat.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -429,7 +429,7 @@
   {
     "id": "1403225810-st-status",
     "name": "st-status",
-    "description": "name: st-status",
+    "description": "Show where Stratum work stands: feature, phase, lane, tasks done, git guard options, next gate, missing tools, duplicate installs, days since the last upstream sync, and model overrides.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -446,7 +446,7 @@
   {
     "id": "1403225810-st-sync",
     "name": "st-sync",
-    "description": "name: st-sync",
+    "description": "Maintainer only. In the Stratum repo, list each upstream change since the pinned commit in vendor.lock, draft the ports into Stratum's forks, and wait for review. Run monthly.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -463,7 +463,7 @@
   {
     "id": "1403225810-st-template",
     "name": "st-template",
-    "description": "name: st-template",
+    "description": "",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -480,7 +480,7 @@
   {
     "id": "1403225810-st-theme",
     "name": "st-theme",
-    "description": "name: st-theme",
+    "description": "Set the color theme of the statusline, Token Weather line included, for this project to rose-pine, nord, tokyo-night, gruvbox, dark, light, or custom.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -497,7 +497,7 @@
   {
     "id": "1403225810-st-ui-ux",
     "name": "st-ui-ux",
-    "description": "name: st-ui-ux",
+    "description": "Deprecated: kept only for Flutter (.dart) screen tasks in the st-build agent's step 5. Load it only when a Stratum agent step says to or the user names it. UI/UX design intelligence for web, mobile, and desktop.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",
@@ -514,7 +514,7 @@
   {
     "id": "1403225810-st",
     "name": "st",
-    "description": "name: st",
+    "description": "Stratum main entry. Takes a task in plain words, picks the lane (Full, Fast, Quick, Design) by impact area, says which in one line, and runs it as the orchestrator.",
     "version": "1.0.0",
     "author": "HyuseCS",
     "repository": "https://github.com/HyuseCS/stratum",

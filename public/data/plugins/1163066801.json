@@ -21,7 +21,7 @@
   {
     "id": "1163066801-analyze",
     "name": "analyze",
-    "description": "name: analyze",
+    "description": "Run a comprehensive multi-agent crypto analysis with phased execution. Usage: /analyze BTC or /analyze ETH SOL",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -38,7 +38,7 @@
   {
     "id": "1163066801-close-trade",
     "name": "close-trade",
-    "description": "name: close-trade",
+    "description": "Close an open trade and run post-mortem analysis. Usage: /close-trade trade_001 or /close-trade trade_001 at 98500",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -55,7 +55,7 @@
   {
     "id": "1163066801-create",
     "name": "create",
-    "description": "name: create",
+    "description": "Extend the system by creating new MCP servers, agents, or skills. Usage: /create a DeFi protocol tracker or /create an agent for macro analysis",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -72,7 +72,7 @@
   {
     "id": "1163066801-monitor",
     "name": "monitor",
-    "description": "name: monitor",
+    "description": "Autonomous monitoring loop. Checks open trades against SL/TP levels, closes trades that hit targets, evaluates expired predictions, and generates periodic summaries. Run via cron for full autonomy. Usage: /monitor",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -89,7 +89,7 @@
   {
     "id": "1163066801-portfolio",
     "name": "portfolio",
-    "description": "name: portfolio",
+    "description": "View current portfolio status, open trades, and performance stats. Usage: /portfolio",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -106,7 +106,7 @@
   {
     "id": "1163066801-quick",
     "name": "quick",
-    "description": "name: quick",
+    "description": "Quick single-agent market check. Usage: /quick BTC or /quick ETH",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -123,7 +123,7 @@
   {
     "id": "1163066801-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "First-time setup for Crypto Trading Desk. Detects your environment, installs dependencies, and verifies everything works. Run this once after installing the plugin.",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",
@@ -140,7 +140,7 @@
   {
     "id": "1163066801-validate-predictions",
     "name": "validate-predictions",
-    "description": "name: validate-predictions",
+    "description": "Review and validate pending predictions against current market data. Usage: /validate-predictions",
     "version": "1.0.0",
     "author": "hugoguerrap",
     "repository": "https://github.com/hugoguerrap/crypto-claude-desk",

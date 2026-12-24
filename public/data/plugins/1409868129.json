@@ -21,7 +21,7 @@
   {
     "id": "1409868129-crew-handoff",
     "name": "crew-handoff",
-    "description": "name: crew-handoff",
+    "description": "Sets up session handoff files (STATUS.md, tasks.json, PROGRESS.md and a start/end routine in CLAUDE.md) so a new Claude Code session picks up where the last one stopped. Use when the user accepts crew-chief's handoff offer, or asks to set up handoff, progress, or status files for this project. Never overwrites existing files.",
     "version": "1.0.0",
     "author": "aykyusuf",
     "repository": "https://github.com/aykyusuf/crew-chief",
@@ -38,7 +38,7 @@
   {
     "id": "1409868129-crew-mode",
     "name": "crew-mode",
-    "description": "name: crew-mode",
+    "description": "Switches crew-chief's delegation mode for the rest of the session: auto (route by difficulty), solo (main session does everything, no subagents), or delegate (hand every independent piece to a tier).",
     "version": "1.0.0",
     "author": "aykyusuf",
     "repository": "https://github.com/aykyusuf/crew-chief",
@@ -55,7 +55,7 @@
   {
     "id": "1409868129-crew-routing",
     "name": "crew-routing",
-    "description": "name: crew-routing",
+    "description": "Decides who should do a piece of work and how: the main session or a tiered subagent (Haiku, Sonnet, Opus) at which effort, and which orchestration mechanism fits (subagent, fork, background session, /loop, Monitor, dynamic workflow, agent team, routine). Use before delegating or spawning agents, before parallelising work, when waiting on CI, logs, or deploys, when a task keeps failing at one tier, or when the user says things like \\\"do it yourself\\\", \\\"use agents\\\", \\\"give this to Sonnet\\\", \\\"use a cheaper model\\\", or \\\"run this in parallel\\\".",
     "version": "1.0.0",
     "author": "aykyusuf",
     "repository": "https://github.com/aykyusuf/crew-chief",
@@ -72,7 +72,7 @@
   {
     "id": "1409868129-crew-setup",
     "name": "crew-setup",
-    "description": "name: crew-setup",
+    "description": "Installs crew-chief's tiered agents, read-only guard, and routing policy into the current project's .claude/ directory and CLAUDE.md, for use without the plugin (for example after npx skills add). Optionally adds session handoff files.",
     "version": "1.0.0",
     "author": "aykyusuf",
     "repository": "https://github.com/aykyusuf/crew-chief",

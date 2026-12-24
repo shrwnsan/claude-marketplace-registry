@@ -59,7 +59,7 @@
   {
     "id": "1429158194-domain-modeling",
     "name": "domain-modeling",
-    "description": "name: domain-modeling",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -76,7 +76,7 @@
   {
     "id": "1429158194-eng-agent-discipline",
     "name": "eng-agent-discipline",
-    "description": "name: eng-agent-discipline",
+    "description": "Use for every coding-agent task, and when writing briefs, reports, READY messages, docs or handoffs. Quote the ask, stay in owned files, cite sources for claims, verify yourself before claiming done, report with evidence.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -93,7 +93,7 @@
   {
     "id": "1429158194-eng-ci-git",
     "name": "eng-ci-git",
-    "description": "name: eng-ci-git",
+    "description": "Use when a change touches CI, build, typecheck, merges and rebases, branches and worktrees, release trains, exported signatures or renames. Gate the merged tree, find every caller, resolve conflicts by reading them.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -110,7 +110,7 @@
   {
     "id": "1429158194-eng-concurrency",
     "name": "eng-concurrency",
-    "description": "name: eng-concurrency",
+    "description": "Use when a change touches queues, background jobs, webhooks, retries, cron, sync, locks, approvals or anything that can run twice, late, in parallel or not at all. Commit point, idempotency key, one retry owner.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -127,7 +127,7 @@
   {
     "id": "1429158194-eng-copy",
     "name": "eng-copy",
-    "description": "name: eng-copy",
+    "description": "Use when writing or changing user-facing text: labels, headings, empty states, notifications, emails, onboarding, consent and terms, names of features. Fewer words, the user's words, standard patterns.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -144,7 +144,7 @@
   {
     "id": "1429158194-eng-data-privacy",
     "name": "eng-data-privacy",
-    "description": "name: eng-data-privacy",
+    "description": "Use when a change touches migrations, schema, personal data, erasure, tenant isolation, ACLs, provenance of stored content, or undo of merges. Immutable history, idempotent DDL, every person table in the erasure plan.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -161,7 +161,7 @@
   {
     "id": "1429158194-eng-data-quality",
     "name": "eng-data-quality",
-    "description": "name: eng-data-quality",
+    "description": "Use when a change touches ingestion, ETL and pipelines, extraction, embeddings, uploads, connectors, dedupe, thresholds or nightly batch jobs. Screen input, keep unknowns, check each stage's output, alert on yield.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -178,7 +178,7 @@
   {
     "id": "1429158194-eng-deploy-config",
     "name": "eng-deploy-config",
-    "description": "name: eng-deploy-config",
+    "description": "Use when a change touches environment variables, feature flags, config files, deploy order, staging or production settings, cron schedules, domains and redirects, or removes a feature. Defaults on, env validated at start, deploy order written.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -195,7 +195,7 @@
   {
     "id": "1429158194-eng-eval-testing",
     "name": "eng-eval-testing",
-    "description": "name: eng-eval-testing",
+    "description": "Use for every change that claims to work: tests, evals, benchmarks, A/B comparisons, READY claims, LLM judges, flaky tests. The oracle is written before the code and checked by something other than the agent that wrote it.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -212,7 +212,7 @@
   {
     "id": "1429158194-eng-i18n-a11y",
     "name": "eng-i18n-a11y",
-    "description": "name: eng-i18n-a11y",
+    "description": "Use when a change touches user-visible text, locale or language choice, dates and time zones, error messages, catalogs, contrast or screen readers. Resolve language, zone and contrast from their source, never guess them.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -229,7 +229,7 @@
   {
     "id": "1429158194-eng-interaction",
     "name": "eng-interaction",
-    "description": "name: eng-interaction",
+    "description": "Use when a change touches scrolling, overlays and modals, mobile viewport, keyboard and focus, layout shift, hydration, URL or state races, or click and tap targets. Write the state machine, test on a real phone width.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -246,7 +246,7 @@
   {
     "id": "1429158194-eng-llm-app",
     "name": "eng-llm-app",
-    "description": "name: eng-llm-app",
+    "description": "Use when a change touches a product agent loop, prompts, tools given to a model, classifiers, compaction, consent and approval flows, or model output shown to users. Fix the root cause in the loop, give the model whole data, prove with live turns.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -263,7 +263,7 @@
   {
     "id": "1429158194-eng-llm-cost",
     "name": "eng-llm-cost",
-    "description": "name: eng-llm-cost",
+    "description": "Use when a change adds or moves a paid model call, an embedding or OCR or speech call, a trigger that fans out, a nightly or bulk job, caching, usage metering, quotas, keys or a benchmark run. Worst-case cost first, metered client only, gates fail closed; suggests cache layout, TTL and batch tactics with their sources.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -280,7 +280,7 @@
   {
     "id": "1429158194-eng-llm-prompting",
     "name": "eng-llm-prompting",
-    "description": "name: eng-llm-prompting",
+    "description": "Use when a change writes or reorders a prompt, system prompt, few-shot examples, a long-document or RAG prompt, a tool list, a compaction summary, a prefill, or an LLM judge or eval. Lays the prompt out for answer quality and cache together, and proves a change with a held-out A/B.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -297,7 +297,7 @@
   {
     "id": "1429158194-eng-machine",
     "name": "eng-machine",
-    "description": "name: eng-machine",
+    "description": "Use when a change or a run starts servers, builds, browsers, installs, polls or fans out agents, or the machine is slow, swapping or crashed. Admission control, bounded lifetimes, kill what you start.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -314,7 +314,7 @@
   {
     "id": "1429158194-eng-performance",
     "name": "eng-performance",
-    "description": "name: eng-performance",
+    "description": "Use when a change touches page load, a click that waits, server latency, an agent turn's wall time, logging volume or caching, or someone says slow or laggy. Budgets first, measured on the built app.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -331,7 +331,7 @@
   {
     "id": "1429158194-eng-security",
     "name": "eng-security",
-    "description": "name: eng-security",
+    "description": "Use when a change touches auth, sessions, permissions and roles, tenant data access, redirects, OAuth, webhooks, regex on input, logs of errors, exposed ports, or secrets. Ownership checked on every object, deny by default, nothing secret leaves.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -348,7 +348,7 @@
   {
     "id": "1429158194-eng-ui-visual",
     "name": "eng-ui-visual",
-    "description": "name: eng-ui-visual",
+    "description": "Use when building or restyling a screen, modal, card, theme, icon, logo, generated document or image. Reference first, tokens only, both themes rendered and compared before anyone is asked to look.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -365,7 +365,7 @@
   {
     "id": "1429158194-grill-me",
     "name": "grill-me",
-    "description": "name: grill-me",
+    "description": "A relentless interview to sharpen a plan or design.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -382,7 +382,7 @@
   {
     "id": "1429158194-grilling",
     "name": "grilling",
-    "description": "name: grilling",
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -399,7 +399,7 @@
   {
     "id": "1429158194-machine-memory",
     "name": "machine-memory",
-    "description": "name: machine-memory",
+    "description": "Use when the dev machine's RAM runs high (80%+ used, swapping, OOM, a frozen PC), before a train build or on each watch tick, or when someone asks who or what is eating memory or CPU, why the machine was slow at some time, or to keep optimizing what runs on it. Maps memory with mem-map (private bytes, per-agent attribution, WSL/Docker, orphans, lock slots), names the leak pattern, frees memory safely and reports the cause; reads the continuous performance log (CPU and RAM by process name and agent, spikes, waste patterns, a static panel) and runs the optimize loop (alternatives benchmarked interleaved, adopted only when faster and lighter, recorded in a ledger).",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -416,7 +416,7 @@
   {
     "id": "1429158194-optimize",
     "name": "optimize",
-    "description": "name: optimize",
+    "description": "Use when the web app feels slow or laggy, a page or tab loads slowly, a click takes long, or someone asks to optimize, profile, speed up or measure performance: page load time, Core Web Vitals (LCP, INP, TTFB, FCP, TBT), long tasks, the API request waterfall, caching, bundle size or first-load JS. Measures the production build and the staging deploy, ranks the costs, fixes the top ones and proves each fix with interleaved A/B runs and statistics (Hodges-Lehmann interval, Cliff's delta).",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -433,7 +433,7 @@
   {
     "id": "1429158194-preflight",
     "name": "preflight",
-    "description": "name: preflight",
+    "description": "Use before the first edit of a feature, refactor, new flow, migration, auth, money or paid-model change (/preflight, a train worker's first step, or when the jstack hook finds no .agent/preflight.md). Class first: a hotfix or quick fix writes one line. Else quote the ask, tier the risk, load the packs, write budgets, runnable checks and a scope fence.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -450,7 +450,7 @@
   {
     "id": "1429158194-prototype",
     "name": "prototype",
-    "description": "name: prototype",
+    "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -467,7 +467,7 @@
   {
     "id": "1429158194-research",
     "name": "research",
-    "description": "name: research",
+    "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -484,7 +484,7 @@
   {
     "id": "1429158194-setup-matt-pocock-skills",
     "name": "setup-matt-pocock-skills",
-    "description": "name: setup-matt-pocock-skills",
+    "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -501,7 +501,7 @@
   {
     "id": "1429158194-train-compound",
     "name": "train-compound",
-    "description": "name: train-compound",
+    "description": "Use when the owner types /train-compound or wants many ready branches accumulated into ONE release to {{INTEGRATION_BRANCH}} instead of shipping train by train. Builds a compound integration branch on a fresh {{INTEGRATION_BRANCH}}, boards every READY branch into it with a typecheck and a deploy check after each, keeps the individual PRs complete, and opens one PR to {{INTEGRATION_BRANCH}} that merges only when the owner says to release it.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -518,7 +518,7 @@
   {
     "id": "1429158194-train-queue",
     "name": "train-queue",
-    "description": "name: train-queue",
+    "description": "Use when the owner types /train-queue or asks what the merge train merged, what ships next, or what each parallel agent is doing. Prints one read-only status board: trains merged and live on {{INTEGRATION_BRANCH}}, the train in flight, the queue (ready, held and why), and every running agent's current job, read from GitHub, the heavy slot, the orchestrator's queue file and the agent list.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -535,7 +535,7 @@
   {
     "id": "1429158194-train",
     "name": "train",
-    "description": "name: train",
+    "description": "Use when the owner types /train, or when two or more branches from parallel AI coding agents (each in its own git worktree) must reach {{INTEGRATION_BRANCH}}: batch them into a merge train instead of one PR per branch. One orchestrator merges every ready branch onto a fresh {{INTEGRATION_BRANCH}}, runs one typecheck and one build, opens one PR, merges only on green checks and waits for the deploy. Also for builds or typechecks that run out of RAM or crash the machine when several agents build at once (machine-wide heavy-job lock, server_wait). Says when NOT to use a train (a single branch ships as its own PR).",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",
@@ -552,7 +552,7 @@
   {
     "id": "1429158194-wayfinder",
     "name": "wayfinder",
-    "description": "name: wayfinder",
+    "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
     "version": "1.0.0",
     "author": "jayjayholic",
     "repository": "https://github.com/jayjayholic/jstack",

@@ -21,7 +21,7 @@
   {
     "id": "1347240495-rumo-agent-collaboration",
     "name": "rumo-agent-collaboration",
-    "description": "name: rumo-agent-collaboration",
+    "description": "Use when the user asks to delegate, transfer, or relay implementation, research, design, or open-ended product evaluation to another agent CLI or model (\"交给 pi 执行\", \"ask Codex to evaluate our product\"), use Orca for collaboration, or resume a recorded run. Code reviews and implementation audits, including named-model second opinions, belong to rumo-review alone. Use rumo-handoff for handoff documents or taking over another session yourself, and rumo-plan for task breakdown. A plain request for this client's native subagents needs no collaboration skill. Without a request for another executor, answer locally.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1347240495-rumo-clarify",
     "name": "rumo-clarify",
-    "description": "name: rumo-clarify",
+    "description": "Use before implementing a request whose goal, scope, acceptance criteria, or a risky decision is still unclear, such as a vague feature ask, an open-ended change, or a task touching data, permissions, deletion, or external publication without a stated target. Group the questions that can be answered now, with recommendations; follow up only for newly exposed consequential decisions, or explore deeper when the user asks. Do not use when the request is already specific, for pure questions, or for reviews.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1347240495-rumo-coding-guidelines",
     "name": "rumo-coding-guidelines",
-    "description": "name: rumo-coding-guidelines",
+    "description": "Use when writing, fixing, or refactoring code in a software repository, as the baseline discipline alongside more specific skills. Ground every edit in the real code path, do only the requested work and what it necessarily implies, avoid speculative abstraction and drive-by edits, apply the risk gate to changes touching money, auth, data, interfaces, or other high-risk areas, and close with verification. Do not use alone for review-only, diagnosis-only, or question-answering requests.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1347240495-rumo-database-change-safety",
     "name": "rumo-database-change-safety",
-    "description": "name: rumo-database-change-safety",
+    "description": "Use when planning, reviewing, generating, testing, or executing any write to an application database, including schema migrations, new columns, backfills, data repairs, cleanup, resets, destructive SQL, restores, and rollback. Start read-only, identify the exact database and application versions, require explicit authorization before changing any existing or persistent database, and prove backup, compatibility, bounded effects, and rollback readiness. Use rumo-debug instead for purely read-only database diagnosis.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1347240495-rumo-debug",
     "name": "rumo-debug",
-    "description": "name: rumo-debug",
+    "description": "Use when investigating a software defect, failing test, flaky behavior, remote-environment anomaly, or unexplained UI or API behavior. Reproduce, localize, and prove the cause with an evidence chain across source, runtime, data, middleware, deployment, and client boundaries; stay read-only unless the request also asks for the fix. Do not use for planned database writes or for reviewing a diff.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1347240495-rumo-explain",
     "name": "rumo-explain",
-    "description": "name: rumo-explain",
+    "description": "Use when the user asks how code in the current repository works, such as a function, subsystem, data flow, or feature, why it was built or changed that way, or wants it walked through before changing or reviewing it (\"讲讲 X 是怎么工作的\", \"为什么这么设计\", \"这块代码在干什么\"). Answer read-only from the code and its history, in plain words, smallest complete answer first. Do not use for general concept questions with no repository code, for a defect or unexpected behavior (use rumo-debug), for reviewing a diff (use rumo-review), or for resuming earlier work (use rumo-handoff).",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1347240495-rumo-filesystem-safety",
     "name": "rumo-filesystem-safety",
-    "description": "name: rumo-filesystem-safety",
+    "description": "Use when writing or reviewing a cleanup script, even one that will not run now, or when about to delete or bulk-clean files or directories. Covers scheduled cleanup, recursive or wildcard removal, git clean or reset --hard that discards working-tree content, purging build outputs or caches, and deleting untracked or ignored content. Scale review to the blast radius; writing a script never authorizes executing it. Do not use for database data cleanup (use rumo-database-change-safety) or source-file removal within a requested refactor.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1347240495-rumo-frontend",
     "name": "rumo-frontend",
-    "description": "name: rumo-frontend",
+    "description": "Use when building, refactoring, or designing frontend pages and components, including a new interface with no existing pattern to follow or a request to improve visual quality or accessibility; starting or troubleshooting a local frontend development server (package scripts, backend proxy, ports, certificates, micro-frontends); or capturing browser evidence such as screenshots or a short GIF when explicitly asked. Do not capture persistent visual evidence merely because frontend code changed, and do not use to diagnose broken behavior in an existing page without a fix request (use rumo-debug).",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1347240495-rumo-git-commit",
     "name": "rumo-git-commit",
-    "description": "name: rumo-git-commit",
+    "description": "Use when the user explicitly asks to commit, tag, release, push, clean up history, land a worktree or feature branch, open or update a pull request, or watch or fix the CI checks of an open pull request. Follow repository conventions for branch selection, commit language, message format, verification, and release versioning. Do not use merely because work is finished; without an explicit request, stop after rumo-verify.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1347240495-rumo-handoff",
     "name": "rumo-handoff",
-    "description": "name: rumo-handoff",
+    "description": "Use when the user asks to wrap up (\"收尾\"), hand off, pause, or package a task so another session, agent, or client can continue it, or when a session must pick up work that is not in the current conversation, such as a new session asking for current progress, the next step, or where a topic stands (\"看一下当前项目\", \"汇报一下当前进度\", \"下一步做什么\", \"接着上次做\", \"回忆一下 X 做到哪了\") or continuing another agent's session. Do not use when the current conversation already holds the answer, such as \"接下来做什么\" in the middle of ongoing work, or for a plain end-of-task summary.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1347240495-rumo-interface",
     "name": "rumo-interface",
-    "description": "name: rumo-interface",
+    "description": "Use when adding, changing, deprecating, or reviewing anything another process, version, or product reads or writes, such as an HTTP/JSON endpoint or OpenAPI contract, DTO, event or queue message, protocol, configuration field, database representation, persisted file, or export. Trace every producer and consumer, define old/new compatibility and rollout order, and for HTTP routes also cover authentication, authorization, idempotency, rate limits, pagination, and response cost. Do not use for purely internal refactors with no external reader.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1347240495-rumo-lifecycle-safety",
     "name": "rumo-lifecycle-safety",
-    "description": "name: rumo-lifecycle-safety",
+    "description": "Use when implementing, fixing, or reviewing asynchronous or long-lived behavior involving background tasks, thread pools, scheduled jobs, message-queue consumers such as Kafka, terminal sessions, subprocesses, retries, cancellation, timeouts, shutdown, or resource cleanup. Establish explicit ownership and state transitions, make retry and disposal safe, and verify failure and restart paths instead of only the successful call. Do not use for installing or operating a service on a host (use rumo-remote-ops) or for synchronous code with no background work.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1347240495-rumo-plan",
     "name": "rumo-plan",
-    "description": "name: rumo-plan",
+    "description": "Use when turning an agreed multi-step or cross-module task into a short spec and verifiable task breakdown before implementation, when executing an agreed plan task by task, or when creating or maintaining a durable engineering decision record (ADR) for a cross-module contract, data or wire format, permission model or security policy, lifecycle rule, deployment, migration, or rollback. Do not use for single-file fixes or mechanical edits, and do not write a duplicate record for a choice an existing record already owns (update or supersede it instead); settle unclear goals with rumo-clarify first.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1347240495-rumo-project-profile",
     "name": "rumo-project-profile",
-    "description": "name: rumo-project-profile",
+    "description": "Resolve and validate optional private project profiles for other Rumo skills. Use when a workflow needs project-specific repository, frontend, backend, runtime, data, document, or credential configuration that the current repository does not provide, or when creating or checking a profile. Do not use for ordinary repository discovery.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1347240495-rumo-prose",
     "name": "rumo-prose",
-    "description": "name: rumo-prose",
+    "description": "Use when writing, reviewing, or trimming prose in a software repository, including Markdown, code and test comments, JavaDoc/JSDoc, diagnostics, logs, API errors, configuration descriptions, UI strings, prompts, and agent-facing files such as SKILL.md, AGENTS.md, and CLAUDE.md. Keep every behavior and failure fact while removing repetition, narration, and session residue. Do not use for formal Word delivery documents.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1347240495-rumo-reflect",
     "name": "rumo-reflect",
-    "description": "name: rumo-reflect",
+    "description": "Use only when the user explicitly asks to reflect on or learn from the current session (\"reflect\", \"复盘一下\", \"what should the skills learn from this\"), asks which mistakes agents keep repeating in this repository (\"这个仓库老出什么错\"), or accepts an offer to review the session. Find recurring mistakes, corrections, and skipped rules in the conversation or recent repository history, propose the strongest place to fix each (structure, a check, a pinned test, skill text, or project instructions), and let the user decide every item; nothing changes without approval. Not for progress updates or handoff documents (rumo-handoff), end-of-task summaries, or daily reports.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1347240495-rumo-remote-ops",
     "name": "rumo-remote-ops",
-    "description": "name: rumo-remote-ops",
+    "description": "Use when querying or changing a remote Linux host over SSH, installing, configuring, upgrading, or removing a systemd or Docker Compose service, planning or performing host configuration or service-data backups and restores, or planning a bounded deployment of selected application artifacts to an existing development or test environment from a project profile. Verify target and authorization, protect access, prepare recovery before changes, and reconcile uncertain execution before retrying. Do not use for database writes; use rumo-database-change-safety instead.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1347240495-rumo-research",
     "name": "rumo-research",
-    "description": "name: rumo-research",
+    "description": "Use for technical research, technology comparisons, tool or dependency selection, and feasibility investigations that need evidence from documentation, source code, or experiments before choosing an approach. Includes requests to investigate alternatives or check whether a capability fits a project. Not for simple factual questions, explaining existing repository code (rumo-explain), diagnosing a defect (rumo-debug), reviewing implementation (rumo-review), or planning an already chosen approach (rumo-plan). Delegate research through rumo-agent-collaboration only when the user requests another executor.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1347240495-rumo-review",
     "name": "rumo-review",
-    "description": "name: rumo-review",
+    "description": "Use for a read-only code review of uncommitted changes, a branch diff, or a commit; named-scope implementation audits; multi-model code review panels or code second opinions through agent CLIs (\"多模型评审\"); an explicitly requested review-fix-repeat loop until no blocking findings remain; an explicitly requested simplification audit; or addressing review feedback from someone else. For delegating research, design, or open-ended product evaluation, use rumo-agent-collaboration. Do not use for pre-handoff checks; use rumo-verify instead.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1347240495-rumo-setup",
     "name": "rumo-setup",
-    "description": "name: rumo-setup",
+    "description": "Use when the user runs rumo-setup, asks to configure or change which agent CLIs, models, and reasoning efforts the Rumo skills use for multi-model review or default delegation (\"配置 agent\", \"把评审换成 grok\", \"思考强度改成 high\"), or when a Rumo script reports that agents are not configured. Probes every chosen lane with one tiny read-only turn before saving. Do not use to delegate a task now (use rumo-agent-collaboration) or to configure project profiles (use rumo-project-profile).",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1347240495-rumo-test",
     "name": "rumo-test",
-    "description": "name: rumo-test",
+    "description": "Use when planning, writing, or assessing tests for a behavior change, including whether existing tests are enough, which evidence layers (unit, integration, browser, artifact, deployment, field) to use, and test-driven development. Do not use to find the root cause of an existing defect (use rumo-debug) or to check an already finished diff before handoff (use rumo-verify).",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1347240495-rumo-verify",
     "name": "rumo-verify",
-    "description": "name: rumo-verify",
+    "description": "Use before claiming work is done, marking it ready, committing for handoff, or pushing, and when asked to verify a change; establish the exact change scope, run the smallest sufficient checks, and report only commands actually run. Also use to add, review, or diagnose a repository CI check, static verifier, pre-commit rule, or aggregate test entry point, and to create or maintain a project's verification recipe for launching, driving, and proving its real features. Never commits, pushes, or deploys; not for test planning (rumo-test) or semantic review (rumo-review). For failing checks on an open pull request, use rumo-git-commit instead.",
     "version": "1.0.0",
     "author": "rumoii",
     "repository": "https://github.com/rumoii/rumo-engineering-skills",

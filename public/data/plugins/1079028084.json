@@ -21,7 +21,7 @@
   {
     "id": "1079028084-financereport",
     "name": "FinanceReport",
-    "description": "name: finance-report",
+    "description": "Generate institutional-quality PDF analysis reports for stocks and ETFs. USE WHEN user mentions generate report, create pdf, stock analysis, ticker report, watchlist analysis, OR regenerate reports. Includes VGT-style headers, embedded charts, portfolio sizing, and Perplexity sentiment integration.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -38,7 +38,7 @@
   {
     "id": "1079028084-montecarlo",
     "name": "MonteCarlo",
-    "description": "name: monte-carlo",
+    "description": "Run Monte Carlo simulations for Finance Guru portfolio strategy. USE WHEN user mentions monte carlo OR run simulation OR stress test portfolio OR probability analysis OR income projections OR margin safety analysis. Supports a 4-layer portfolio (Growth, Income, Hedge, GOOGL) with operator-supplied starting values.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -55,7 +55,7 @@
   {
     "id": "1079028084-portfoliosyncing",
     "name": "PortfolioSyncing",
-    "description": "name: portfolio-syncing",
+    "description": "Refresh positions and balances from SnapTrade into family_office.db, then validate the snapshot. Reads live positions, cost basis, SPAXX, and margin from the DB (never a stale CSV). USE WHEN user mentions sync portfolio OR update positions OR portfolio-sync OR refresh positions OR downloaded from Fidelity.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -72,7 +72,7 @@
   {
     "id": "1079028084-transactionsyncing",
     "name": "TransactionSyncing",
-    "description": "name: transaction-syncing",
+    "description": "Refresh investment activities and card/bank expenses into family_office.db, then review spending. Investment activities come from the DB transactions table (SnapTrade); debit-card and bank spending comes from the DB bank_transactions table (SimpleFIN), auto-categorized. Sync-first so nothing is stale. USE WHEN user mentions \"sync transactions\", \"transaction history\", \"expense tracker\", \"categorize spending\", OR \"update expenses\".",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -89,7 +89,7 @@
   {
     "id": "1079028084-compliance-scan",
     "name": "compliance-scan",
-    "description": "name: compliance-scan",
+    "description": "Privacy and security compliance scanner for the Finance Guru repo. Catches API tokens, account numbers, dispatcher URLs, owner-name leaks, untracked sensitive files, and gitignore gaps before they reach GitHub. Use this skill whenever the user says \"compliance scan\", \"is this safe to push\", \"scan for PII\", \"secrets check\", \"pre-commit security\", \"pre-push security\", \"check for leaks\", \"PRIVACY.md compliance\", \"audit privacy\", \"any leaks\", \"check before push\", or wants a sanity check before `git push`. Also run it proactively after editing PRIVACY.md, after creating any new file under `.claude/skills/`, `notebooks/`, `fin-guru-private/`, or `scripts/qa/`, and any time the user adds a new credential, deploy URL, or webhook. Privacy and security are non-negotiable in this repo — when in doubt, run it.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -106,7 +106,7 @@
   {
     "id": "1079028084-dividend-tracking",
     "name": "dividend-tracking",
-    "description": "name: dividend-tracking",
+    "description": "Refresh the local DB, then read and analyze DIVIDEND rows from family_office.db for Layer 2 income tracking. Sync-first so dividend income is never stale; symbol resolution for null tickers is handled in the activities sync. Triggers on sync dividends, update dividends, dividend tracker, layer 2 income, or monthly dividend analysis.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -123,7 +123,7 @@
   {
     "id": "1079028084-fin-core",
     "name": "fin-core",
-    "description": "name: fin-core",
+    "description": "",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -140,7 +140,7 @@
   {
     "id": "1079028084-fin-guru-checklist",
     "name": "fin-guru-checklist",
-    "description": "name: fin-guru-checklist",
+    "description": "Run a pass or fail checklist from fin-guru/checklists/ against a deliverable, such as the margin strategy, dividend framework, or cash-flow policy checklist. Use when a deliverable needs a final quality gate or the owner asks whether an analysis is complete. Not for a full compliance review with ITC risk (use fin-guru-compliance-review).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -157,7 +157,7 @@
   {
     "id": "1079028084-fin-guru-compliance-review",
     "name": "fin-guru-compliance-review",
-    "description": "name: fin-guru-compliance-review",
+    "description": "Compliance review of a Finance Guru deliverable or a proposed position. Checks disclaimers, source citations, and risk disclosures, and runs the ITC market-implied risk check with decision rules DR-1 to DR-5. Use when an analysis or buy ticket is about to be final, or when the owner asks whether a position passes risk review. Not for scanning the repository for secrets or PII before a push (use compliance-scan).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -174,7 +174,7 @@
   {
     "id": "1079028084-fin-guru-create-doc",
     "name": "fin-guru-create-doc",
-    "description": "name: fin-guru-create-doc",
+    "description": "Write a Finance Guru document from a template in fin-guru/templates/, such as an analysis report, buy ticket, compliance memo, Excel model spec, presentation, or onboarding report. Use when finished analysis must become a dated file in analysis/ or tickets/. Not for the analysis itself (use fin-guru-quant-analysis or fin-guru-research) or a PDF ticker report (use finance-report).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -191,7 +191,7 @@
   {
     "id": "1079028084-fin-guru-learner-profile",
     "name": "fin-guru-learner-profile",
-    "description": "name: fin-guru-learner-profile",
+    "description": "Build or update the owner's learner profile for teaching and onboarding, covering literacy level, learning preferences, risk tolerance, goals, time limits, and ADHD-friendly pacing. Use when the owner starts learning sessions, asks to be taught a concept from scratch, or wants the teaching pace changed. Not for the instance setup itself (use instance-onboarding).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -208,7 +208,7 @@
   {
     "id": "1079028084-fin-guru-output-contract",
     "name": "fin-guru-output-contract",
-    "description": "name: fin-guru-output-contract",
+    "description": "The six-part shape of every Finance Guru analysis answer: bottom line, a numbers table that names the source command, assumptions and gaps, confidence, evidence, and the disclaimer. Use when you write an analysis, a review, a strategy, a lesson, an onboarding update, or a merged answer. Not for filling a document template (use fin-guru-create-doc) or running the calculators (use fin-guru-quant-analysis).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -225,7 +225,7 @@
   {
     "id": "1079028084-fin-guru-quant-analysis",
     "name": "fin-guru-quant-analysis",
-    "description": "name: fin-guru-quant-analysis",
+    "description": "Quantitative analysis of tickers or the portfolio through the engine's calculators. Covers risk metrics (VaR, CVaR, Sharpe, Sortino, drawdown, beta), momentum, volatility regime, correlation, factor models, backtests, and portfolio optimization. Use when the owner asks how risky a holding is, wants risk or return statistics, compares tickers on risk, asks for an optimal allocation, or wants a strategy backtested. Not for news and catalysts (use fin-guru-research) or buy and sell decisions (use fin-guru-strategize).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -242,7 +242,7 @@
   {
     "id": "1079028084-fin-guru-research",
     "name": "fin-guru-research",
-    "description": "name: fin-guru-research",
+    "description": "Market research on a ticker, sector, or theme with dated sources, plus technical screening through the screener, moving-average, momentum, and volatility calculators. Use when the owner asks what is happening with a company, wants catalysts, risks, sector context, or a competitor comparison, or wants a screen for setups. Not for risk statistics (use fin-guru-quant-analysis) or position sizing (use fin-guru-strategize).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -259,7 +259,7 @@
   {
     "id": "1079028084-fin-guru-strategize",
     "name": "fin-guru-strategize",
-    "description": "name: fin-guru-strategize",
+    "description": "Turn research and quantitative results into a portfolio strategy with allocation changes, entry timing, position sizing, margin and dividend tactics, and an implementation plan with triggers. Use when the owner asks what to buy, sell, trim, or rotate, how much to put into a position, or how to deploy monthly income across portfolio layers. Not for raw risk numbers (use fin-guru-quant-analysis) or a margin dashboard update (use margin-management).",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -276,7 +276,7 @@
   {
     "id": "1079028084-instance-onboarding",
     "name": "instance-onboarding",
-    "description": "name: instance-onboarding",
+    "description": "Scaffold a private Finance Guru instance, complete its profile, add a broker CSV, and perform the first local database readout. Use after installing the finance-guru plugin.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -293,7 +293,7 @@
   {
     "id": "1079028084-margin-management",
     "name": "margin-management",
-    "description": "name: margin-management",
+    "description": "Monitor the margin-living strategy from the live DB snapshot. Refreshes the local database first, then reads margin balance, interest costs, dividend coverage ratio, and portfolio-to-margin thresholds. Triggers safety alerts for large draws and gives time-based scaling recommendations. Use when updating margin, balances, coverage ratio, or margin strategy analysis.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",
@@ -310,7 +310,7 @@
   {
     "id": "1079028084-retirement-syncing",
     "name": "retirement-syncing",
-    "description": "name: retirement-syncing",
+    "description": "Parse and report retirement holdings from Vanguard and Fidelity CSV exports. CSV-only by design — the Vanguard IRAs and Fidelity 401k are not connected in SnapTrade, so there is no live/DB path yet and no persistent destination. Triggers on sync retirement, update retirement, vanguard sync, 401k update, IRA sync, or working with imports/retirement/ files.",
     "version": "1.0.0",
     "author": "AojdevStudio",
     "repository": "https://github.com/AojdevStudio/Finance-Guru",

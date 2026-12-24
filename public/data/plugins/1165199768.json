@@ -21,7 +21,7 @@
   {
     "id": "1165199768-add-analytics-instrumentation",
     "name": "add-analytics-instrumentation",
-    "description": "name: add-analytics-instrumentation",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1165199768-agents-schema",
     "name": "agents-schema",
-    "description": "name: agents-schema",
+    "description": "Publish and read warehouse metadata through dbt Labs' Agents Schema (the AGENTS schema inside Snowflake, Databricks or BigQuery, written by the agents-schema CLI from a dbt manifest, LookML, Omni, OSI, Sigma and markdown skills). Activates when the user mentions Agents Schema, agents_schema, AGENTS.ROOT, the agents-schema CLI or its GitHub workflows, warehouse-delivered skills, or asks how an AI agent should find governed context for a warehouse. Used by /wire:agents_schema-generate, -validate and -review, and for ad-hoc work against an AGENTS schema.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -55,7 +55,7 @@
   {
     "id": "1165199768-airbyte",
     "name": "airbyte",
-    "description": "name: airbyte",
+    "description": "Skill for managing Airbyte connections and data ingestion via the Airbyte Agent MCP server at mcp.airbyte.ai. Activates when the user mentions Airbyte, an Airbyte connection, Airbyte source / destination, or wants to audit / build / migrate an Airbyte deployment. Distinguishes between the hosted Agent MCP (for AI agents using connectors) and managing an existing Airbyte Cloud / OSS workspace.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -72,7 +72,7 @@
   {
     "id": "1165199768-analyze-account-health",
     "name": "analyze-account-health",
-    "description": "name: analyze-account-health",
+    "description": "Summarizes B2B account health by analyzing usage patterns, engagement trends, risk signals, and expansion opportunities. Use for customer success reviews, renewal preparation, QBRs, or account prioritization.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -89,7 +89,7 @@
   {
     "id": "1165199768-analyze-ai-topics",
     "name": "analyze-ai-topics",
-    "description": "name: analyze-ai-topics",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -106,7 +106,7 @@
   {
     "id": "1165199768-analyze-chart",
     "name": "analyze-chart",
-    "description": "name: analyze-chart",
+    "description": "Performs deep analysis of a specific Amplitude chart to explain trends, anomalies, and likely drivers. Use when a metric looks unusual, investigating a spike or drop, or understanding the \"why\" behind numbers.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -123,7 +123,7 @@
   {
     "id": "1165199768-analyze-dashboard",
     "name": "analyze-dashboard",
-    "description": "name: analyze-dashboard",
+    "description": "Deeply analyze Amplitude dashboards by analyzing key charts, surfacing top areas for concern and takeaways, identify anomalies, then explain changes using customer feedback trends",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -140,7 +140,7 @@
   {
     "id": "1165199768-analyze-experiment",
     "name": "analyze-experiment",
-    "description": "name: analyze-experiments",
+    "description": "Designs A/B tests with proper metrics and variants, analyzes running or completed experiments, and interprets results with statistical rigor. Use when setting up experiments, checking experiment status, analyzing results, or making ship decisions.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -157,7 +157,7 @@
   {
     "id": "1165199768-analyze-feedback",
     "name": "analyze-feedback",
-    "description": "name: analyze-feedback",
+    "description": "Synthesizes customer feedback into actionable themes including feature requests, bugs, pain points, and praise. Use when planning product roadmap, understanding user sentiment, investigating specific issues, or preparing voice-of-customer reports.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -174,7 +174,7 @@
   {
     "id": "1165199768-bigquery-basics",
     "name": "bigquery-basics",
-    "description": "name: bigquery-basics",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -191,7 +191,7 @@
   {
     "id": "1165199768-cloud-run-basics",
     "name": "cloud-run-basics",
-    "description": "name: cloud-run-basics",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -208,7 +208,7 @@
   {
     "id": "1165199768-compare-user-journeys",
     "name": "compare-user-journeys",
-    "description": "name: compare-user-journeys",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -225,7 +225,7 @@
   {
     "id": "1165199768-coupler-io",
     "name": "coupler-io",
-    "description": "name: coupler-io",
+    "description": "Skill for managing Coupler.io dataflows (ingestion and reverse ETL) via the Coupler.io MCP server. Activates when the user mentions Coupler.io, a Coupler dataflow, importing from a SaaS tool to a warehouse or vice versa, or asks questions about data already pulled into Coupler.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -242,7 +242,7 @@
   {
     "id": "1165199768-create-chart",
     "name": "create-chart",
-    "description": "name: create-chart",
+    "description": "Creates Amplitude charts from natural language descriptions, handling event selection, filters, groupings, and visualization choices. Use when you know what you want to measure but prefer not to build the chart manually.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -259,7 +259,7 @@
   {
     "id": "1165199768-create-dashboard",
     "name": "create-dashboard",
-    "description": "name: create-dashboard",
+    "description": "Builds comprehensive Amplitude dashboards from requirements or goals, organizing charts into logical sections with appropriate layouts. Use when creating a complete dashboard from scratch or assembling existing charts into a cohesive view.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -276,7 +276,7 @@
   {
     "id": "1165199768-cube",
     "name": "cube",
-    "description": "name: cube",
+    "description": "Cube.dev semantic-layer modeling — cubes, views, dimensions, measures, joins, segments, and pre-aggregations via YAML or JavaScript, plus Cube's MCP server for querying a live deployment. Activates for Cube data model development, Cube MCP server integration, or any engagement where the semantic layer is (or will be) Cube rather than LookML or Omni's model. Encodes Rittman Analytics' own Cube modeling conventions and coding standards — the canonical reference for how RA builds cubes, not just how Cube itself works.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -293,7 +293,7 @@
   {
     "id": "1165199768-dagster",
     "name": "dagster",
-    "description": "name: dagster",
+    "description": "Proactive skill for building Dagster orchestration layers. Auto-activates when creating or modifying Dagster assets, schedules, sensors, or components, or when working on the orchestration artifact in a Wire project. Covers the assets-first pattern, dagster-dbt integration, automation (schedules, sensors, declarative automation), the component framework, and CLI usage (dg dev, dg launch, dg check, dg scaffold).",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -310,7 +310,7 @@
   {
     "id": "1165199768-daily-brief",
     "name": "daily-brief",
-    "description": "name: daily-brief",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -327,7 +327,7 @@
   {
     "id": "1165199768-dbt-analytics-qa",
     "name": "dbt-analytics-qa",
-    "description": "name: dbt-analytics-qa",
+    "description": "Proactive skill for answering business analytics questions using dbt's Semantic Layer, Discovery API, or direct SQL. Auto-activates when a user asks a data or metrics question against a dbt project (e.g. \"What were total sales last quarter?\", \"Show me top customers by revenue\"). Uses a 4-level escalation — Semantic Layer first, modified compiled SQL, model discovery, manifest analysis. Always exhausts all options before saying \"cannot answer.\"",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -344,7 +344,7 @@
   {
     "id": "1165199768-dbt-dag",
     "name": "dbt-dag",
-    "description": "name: dbt-dag",
+    "description": "Proactive skill for generating Mermaid flowchart diagrams of dbt model lineage. Auto-activates when a user asks to visualise dbt model dependencies, create a lineage diagram, or show the dbt DAG. Uses MCP get_lineage tools first, then manifest.json parsing, then direct code parsing as fallbacks. Produces colour-coded diagrams matching Wire's naming conventions.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -361,7 +361,7 @@
   {
     "id": "1165199768-dbt-development",
     "name": "dbt-development",
-    "description": "name: dbt-development",
+    "description": "Proactive skill for validating dbt models against coding conventions. Auto-activates when creating, reviewing, or refactoring dbt models in staging, integration, or warehouse layers, and when writing base models, snapshots, seeds, macros or source declarations. Validates naming, SQL structure, field conventions, testing coverage, and documentation on new and changed code. Supports project-specific convention overrides, recorded form rulings, and sqlfluff integration.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -378,7 +378,7 @@
   {
     "id": "1165199768-dbt-fusion",
     "name": "dbt-fusion",
-    "description": "name: dbt-fusion",
+    "description": "Proactive skill for triaging and fixing dbt Core → dbt Fusion migration errors. Auto-activates when a user mentions Fusion, dbt-autofix, MiniJinja errors, or dbt-core deprecation warnings. Classifies errors into 4 categories (auto-fixable, guided, needs input, blocked) and guides progressive resolution. Distinct from dbt-migration skill which covers cross-platform migrations (BigQuery/Snowflake/Databricks).",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -395,7 +395,7 @@
   {
     "id": "1165199768-dbt-mcp-server",
     "name": "dbt-mcp-server",
-    "description": "name: dbt-mcp-server",
+    "description": "Proactive skill for setting up and configuring the dbt MCP server for use with Claude Code and Claude Desktop. Auto-activates when a user asks about connecting Claude to dbt, setting up dbt MCP, or accessing dbt Semantic Layer or Discovery API from Claude. Covers local vs remote server modes, credential handling, and Wire project setup.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -412,7 +412,7 @@
   {
     "id": "1165199768-dbt-migration",
     "name": "dbt-migration",
-    "description": "name: dbt-migration",
+    "description": "Proactive skill for migrating dbt projects between data platforms (BigQuery, Snowflake, Databricks) or upgrading between dbt versions. Auto-activates when working on warehouse migrations, platform switches, or dbt version upgrades. Provides systematic workflow with validation at each step.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -429,7 +429,7 @@
   {
     "id": "1165199768-dbt-semantic-layer",
     "name": "dbt-semantic-layer",
-    "description": "name: dbt-semantic-layer",
+    "description": "Proactive skill for building dbt Semantic Layer with MetricFlow. Auto-activates when working with semantic models, metrics, entities, or dimensions in dbt. Covers both latest (dbt Core 1.12+/Fusion) and legacy (1.6-1.11) spec formats. Distinct from LookML — this skill covers MetricFlow/dbt Semantic Layer only.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -446,7 +446,7 @@
   {
     "id": "1165199768-dbt-to-smml",
     "name": "dbt-to-smml",
-    "description": "name: dbt-to-smml",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -463,7 +463,7 @@
   {
     "id": "1165199768-dbt-troubleshooting",
     "name": "dbt-troubleshooting",
-    "description": "name: dbt-troubleshooting",
+    "description": "Proactive skill for diagnosing dbt job failures and test errors. Auto-activates when encountering dbt errors, failed jobs, compilation issues, or test failures. Provides systematic diagnosis workflow with error classification, investigation steps, and resolution patterns.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -480,7 +480,7 @@
   {
     "id": "1165199768-dbt-unit-testing",
     "name": "dbt-unit-testing",
-    "description": "name: dbt-unit-testing",
+    "description": "Proactive skill for creating dbt unit tests. Auto-activates when working with dbt model testing, mock inputs/outputs, or transformation validation. Covers the Model-Inputs-Outputs pattern, format selection (dict/CSV/SQL), BigQuery-specific caveats, and production deployment guidance.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -497,7 +497,7 @@
   {
     "id": "1165199768-dbtcharts",
     "name": "dbtcharts",
-    "description": "name: dbtcharts",
+    "description": "Author, validate and render dbt Charts boards (dashboards as YAML in a dbt project, rendered by the dct CLI). Activates when the user mentions dbt Charts, dbtcharts, dct, a board file under charts/, or asks for a dashboard over dbt models where the release's reporting tool is dbt Charts. Used by /wire:dbtcharts-generate, -validate and -review, and for ad-hoc board work.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -514,7 +514,7 @@
   {
     "id": "1165199768-debug-replay",
     "name": "debug-replay",
-    "description": "name: debug-replay",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -531,7 +531,7 @@
   {
     "id": "1165199768-diagnose-errors",
     "name": "diagnose-errors",
-    "description": "name: diagnose-errors",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -548,7 +548,7 @@
   {
     "id": "1165199768-diff-intake",
     "name": "diff-intake",
-    "description": "name: diff-intake",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -565,7 +565,7 @@
   {
     "id": "1165199768-dignified-python",
     "name": "dignified-python",
-    "description": "name: dignified-python",
+    "description": "Production Python quality skill. Auto-activates when writing, reviewing, or refactoring Python code. Enforces modern type syntax, LBYL exception handling, pathlib for file operations, and clean module design. Particularly relevant for Dagster asset code, pipeline ingestion scripts, and utility code in Wire projects.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -582,7 +582,7 @@
   {
     "id": "1165199768-discover-analytics-patterns",
     "name": "discover-analytics-patterns",
-    "description": "name: discover-analytics-patterns",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -599,7 +599,7 @@
   {
     "id": "1165199768-discover-event-surfaces",
     "name": "discover-event-surfaces",
-    "description": "name: discover-event-surfaces",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -616,7 +616,7 @@
   {
     "id": "1165199768-discover-opportunities",
     "name": "discover-opportunities",
-    "description": "name: discover-opportunities",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -633,7 +633,7 @@
   {
     "id": "1165199768-droughty",
     "name": "droughty",
-    "description": "name: droughty",
+    "description": "Droughty schema-introspection toolkit — use when working with Droughty commands, profile/project configuration, LookML generation from warehouse schemas, dbt test generation, DBML diagrams, field documentation, or data quality reports",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -650,7 +650,7 @@
   {
     "id": "1165199768-engagement-context",
     "name": "engagement-context",
-    "description": "name: Engagement Context",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -667,7 +667,7 @@
   {
     "id": "1165199768-engagement-status-report",
     "name": "engagement-status-report",
-    "description": "name: engagement-status-report",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -684,7 +684,7 @@
   {
     "id": "1165199768-fathom-sync",
     "name": "fathom-sync",
-    "description": "name: Fathom Sync",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -701,7 +701,7 @@
   {
     "id": "1165199768-fivetran",
     "name": "fivetran",
-    "description": "name: fivetran",
+    "description": "Skill for managing Fivetran data pipelines via the Fivetran MCP Server. Activates when the user wants to list, create, modify, sync, or monitor Fivetran connections, destinations, transformations, webhooks, or groups. Covers all 78 tools exposed by the MCP server.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -718,7 +718,7 @@
   {
     "id": "1165199768-gcloud",
     "name": "gcloud",
-    "description": "name: gcloud",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -735,7 +735,7 @@
   {
     "id": "1165199768-google-cloud-recipe-auth",
     "name": "google-cloud-recipe-auth",
-    "description": "name: google-cloud-recipe-auth",
+    "description": "Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and best practices for secure access.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -752,7 +752,7 @@
   {
     "id": "1165199768-google-cloud-waf-cost-optimization",
     "name": "google-cloud-waf-cost-optimization",
-    "description": "name: google-cloud-waf-cost-optimization",
+    "description": "Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use this skill to evaluate a workload, identify cost requirements and constraints, and provide actionable recommendations for build, deploy, and manage the workload cost-efficiently in Google Cloud.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -769,7 +769,7 @@
   {
     "id": "1165199768-google-cloud-waf-security",
     "name": "google-cloud-waf-security",
-    "description": "name: google-cloud-waf-security",
+    "description": "Generates security-focused guidance for Google Cloud workloads based on the design principles and recommendations in the Google Cloud Well-Architected Framework (WAF). Use this skill to evaluate a workload, identify security requirements, and provide actionable recommendations for IAM, network security, data protection, and operational security.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -786,7 +786,7 @@
   {
     "id": "1165199768-hightouch",
     "name": "hightouch",
-    "description": "name: hightouch",
+    "description": "Skill for auditing, migrating, and working with Hightouch reverse ETL syncs. Auto-activates when cataloging Hightouch syncs, migrating warehouse targets for an existing Hightouch deployment, or assessing the impact of a source warehouse migration on downstream Hightouch activation. Covers the Hightouch REST API, all sync types (object, event, audience, journey), the Lightning sync engine, and Customer Studio.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -803,7 +803,7 @@
   {
     "id": "1165199768-instrument-events",
     "name": "instrument-events",
-    "description": "name: instrument-events",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -820,7 +820,7 @@
   {
     "id": "1165199768-investigate-ai-session",
     "name": "investigate-ai-session",
-    "description": "name: investigate-ai-session",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -837,7 +837,7 @@
   {
     "id": "1165199768-looker-dashboard-mockup",
     "name": "looker-dashboard-mockup",
-    "description": "name: looker-dashboard-mockup",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -871,7 +871,7 @@
   {
     "id": "1165199768-lookml-content-authoring",
     "name": "lookml-content-authoring",
-    "description": "name: lookml-content-authoring",
+    "description": "Activates when creating or modifying LookML views, explores, and dashboards directly on the local filesystem",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -888,7 +888,7 @@
   {
     "id": "1165199768-metabase",
     "name": "metabase",
-    "description": "name: metabase",
+    "description": "Connect to a Metabase instance and enumerate its collections, dashboards, cards/questions (with SQL), database connections, and permission groups. Activates for Metabase audits, reporting-layer migrations (moving Metabase to a new warehouse, or replacing Metabase with Looker on the experimental metabase_to_looker pair of bi_migration), or any work that reads or repoints Metabase content. Wraps the upstream metabase/agent-skills.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -905,7 +905,7 @@
   {
     "id": "1165199768-monitor-ai-quality",
     "name": "monitor-ai-quality",
-    "description": "name: monitor-ai-quality",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -922,7 +922,7 @@
   {
     "id": "1165199768-monitor-experiments",
     "name": "monitor-experiments",
-    "description": "name: monitor-experiments",
+    "description": "Monitors all active and recently completed experiments across Amplitude projects, triages them by importance, then runs deep analysis and reporting on the most impactful ones. Use when the user asks to \"check on experiments\", \"experiment status\", \"experiment review\", \"what experiments are running\", or wants a periodic experiment health report.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -939,7 +939,7 @@
   {
     "id": "1165199768-monitor-reliability",
     "name": "monitor-reliability",
-    "description": "name: monitor-reliability",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -956,7 +956,7 @@
   {
     "id": "1165199768-omni",
     "name": "omni",
-    "description": "name: omni",
+    "description": "Connect to an Omni Analytics instance and work with its semantic model, dashboards, content, and admin surfaces via the Omni CLI. Activates for Omni audits, reporting-layer migrations (moving Omni to a new warehouse, Looker to Omni, or replacing Omni with Looker on the experimental omni_to_looker pair of bi_migration), semantic-layer work where the client's BI tool is Omni, or any work that reads or repoints Omni content. Wraps the official exploreomni/omni-agent-skills.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -973,7 +973,7 @@
   {
     "id": "1165199768-project-review",
     "name": "project-review",
-    "description": "name: project-review",
+    "description": "Skill for generating a Wire Framework usage review for an engagement. Activates when the user asks to review Wire usage, audit how Wire was used on a project, or generate a project review. Reads only the engagement repository — git history, `.wire/releases/*/status.md` and the full execution log including its outcome, attribution, invocation, duration, token and cost columns where present — and needs no external service, account or telemetry. Produces a structured review document in `.wire/reviews/`.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -990,7 +990,7 @@
   {
     "id": "1165199768-release-director",
     "name": "release-director",
-    "description": "name: Release Director",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1007,7 +1007,7 @@
   {
     "id": "1165199768-replay-ux-audit",
     "name": "replay-ux-audit",
-    "description": "name: replay-ux-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1024,7 +1024,7 @@
   {
     "id": "1165199768-research",
     "name": "research",
-    "description": "name: Research Persistence",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1041,7 +1041,7 @@
   {
     "id": "1165199768-review-agent-insights",
     "name": "review-agent-insights",
-    "description": "name: review-agent-insights",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1058,7 +1058,7 @@
   {
     "id": "1165199768-rudderstack",
     "name": "rudderstack",
-    "description": "name: rudderstack",
+    "description": "Skill for managing RudderStack ingestion sources, destinations, tracking plans, and data catalog via the hosted RudderStack MCP server at mcp.rudderstack.com. Activates when the user mentions RudderStack, an event tracking plan, instrumentation, data catalog management, or RudderStack CLI / Terraform / Typer workflows.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1075,7 +1075,7 @@
   {
     "id": "1165199768-segment",
     "name": "segment",
-    "description": "name: segment",
+    "description": "Skill for working with Twilio Segment as an event-tracking ingestion source. Activates when the user mentions Segment, the Segment Public API, tracking plans, sources, destinations, or event taxonomy in the Segment sense. Uses the Segment Public API directly (no MCP server) — bearer-token REST.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1092,7 +1092,7 @@
   {
     "id": "1165199768-smml-semantic-modeling",
     "name": "smml-semantic-modeling",
-    "description": "name: smml-semantic-modeling",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1109,7 +1109,7 @@
   {
     "id": "1165199768-snowflake-development",
     "name": "snowflake-development",
-    "description": "name: snowflake-development",
+    "description": "Proactive skill for working with Snowflake. Auto-activates when querying, designing, or auditing Snowflake objects, running migrations, assessing AI-readiness, or using the Snowflake MCP server. Covers SQL conventions, object management, performance patterns, dynamic tables, streams, tasks, and data quality assessment.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1126,7 +1126,7 @@
   {
     "id": "1165199768-snowflake-semantic-views",
     "name": "snowflake-semantic-views",
-    "description": "name: snowflake-semantic-views",
+    "description": "Skill for creating, altering, validating, auditing, and debugging Snowflake semantic views for Cortex Analyst. Auto-activates when the user wants to build or maintain a Snowflake semantic layer, run Cortex Analyst, or validate verified queries. Covers SQL DDL workflow, YAML workflow, FastGen, and VQR validation.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1143,7 +1143,7 @@
   {
     "id": "1165199768-taxonomy",
     "name": "taxonomy",
-    "description": "name: taxonomy",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1160,7 +1160,7 @@
   {
     "id": "1165199768-technical-writing",
     "name": "technical-writing",
-    "description": "name: technical-writing",
+    "description": "House writing standards for all written output produced for Rittman Analytics. Applies whenever you write a report, review, status update, findings document, assessment, summary, email, Slack post, Confluence page, PR description, commit body, README, or any prose an internal or client reader will read. Enforces a plain, direct, professional technical register, evidence-first structure, and a fixed list of forbidden constructions. Use when writing a document, drafting a report, producing a review, writing up findings, preparing a client update, or summarising analysis.",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1177,7 +1177,7 @@
   {
     "id": "1165199768-weekly-brief",
     "name": "weekly-brief",
-    "description": "name: weekly-brief",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1194,7 +1194,7 @@
   {
     "id": "1165199768-wire-release",
     "name": "wire-release",
-    "description": "name: wire-release",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",
@@ -1211,7 +1211,7 @@
   {
     "id": "1165199768-wire-usage-analysis",
     "name": "wire-usage-analysis",
-    "description": "name: wire-usage-analysis",
+    "description": "",
     "version": "1.0.0",
     "author": "rittmananalytics",
     "repository": "https://github.com/rittmananalytics/wire-plugin",

@@ -21,7 +21,7 @@
   {
     "id": "1232275182-benchmark",
     "name": "benchmark",
-    "description": "name: benchmark",
+    "description": "Run a fixed canary feature through the pipeline and record objective metrics (turns, tool errors, tokens, time) to compare against a baseline after a pipeline change. Invoke manually before/after editing a skill, a model-routing choice, or a gate/review rule.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -38,7 +38,7 @@
   {
     "id": "1232275182-bugfix",
     "name": "bugfix",
-    "description": "name: bugfix",
+    "description": "Fix a reported bug with a regression test. Invoke with a bug description and reproduction steps.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -55,7 +55,7 @@
   {
     "id": "1232275182-design",
     "name": "design",
-    "description": "name: design",
+    "description": "Establish and maintain the visual design language as enforceable Swift tokens. Invoke with no args to bootstrap the design system from existing views, or with a pattern name to extend it before a feature introduces a new visual pattern.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -72,7 +72,7 @@
   {
     "id": "1232275182-deterministic-pr-gates",
     "name": "deterministic-pr-gates",
-    "description": "name: deterministic-pr-gates",
+    "description": "Run deterministic, scriptable pre-PR verification gates (build, full test suite, coverage threshold, branch naming, changelog presence, force-unwrap/duplication heuristics, project-specific architecture/layer rules via grep, and gate integrity) before a PR is opened or before a human reviewer looks at the diff. Use when a user asks whether a branch is ready for a PR, what to check before opening one, whether a docs-only or config-only branch can skip the build and tests, how to report skipped checks, or wants pre-merge verification that doesn't depend on an LLM's subjective judgment. Also use when someone proposes weakening a check to get green: disabling or deleting a test, lowering a coverage threshold, or editing a gates or CI file on a feature branch. Works standalone in any project, no other skill or pipeline required.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -89,7 +89,7 @@
   {
     "id": "1232275182-feature",
     "name": "feature",
-    "description": "name: feature",
+    "description": "Implement an approved plan task by task, with tests and commits. Invoke after a plan is approved, passing the plan document's path.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -106,7 +106,7 @@
   {
     "id": "1232275182-gates",
     "name": "gates",
-    "description": "name: gates",
+    "description": "Verify a feature branch meets all pre-PR criteria (build, tests, coverage, gate integrity, and more) before opening the pull request. Invoke at the end of a feature session, passing the branch name.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -123,7 +123,7 @@
   {
     "id": "1232275182-parallel-review",
     "name": "parallel-review",
-    "description": "name: parallel-review",
+    "description": "Catch architecture-compliance and line-level issues on a feature branch before the PR is opened, by running Gates' Gate 10 checks, Review's design/code-quality checklists, and a code-review pass against the branch diff ahead of time. Invoke manually after a feature completes and before gates.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -140,7 +140,7 @@
   {
     "id": "1232275182-pipeline-review",
     "name": "pipeline-review",
-    "description": "name: pipeline-review",
+    "description": "Audit the agent pipeline itself for drift, staleness, gaps, and inefficiencies, producing a severity-rated report. Runs automatically after every release and on a weekly schedule; can also be invoked manually.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -157,7 +157,7 @@
   {
     "id": "1232275182-plan",
     "name": "plan",
-    "description": "name: plan",
+    "description": "Turn an approved design spec into a concrete, task-by-task implementation plan. Invoke after a spec is approved, passing the spec document's path.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -174,7 +174,7 @@
   {
     "id": "1232275182-pr-followup",
     "name": "pr-followup",
-    "description": "name: pr-followup",
+    "description": "Run the review chain for the PR's lane immediately after a PR is opened: /review alone for a pipeline PR, the built-in code-review then /review for an app PR, nothing for docs, release and sync PRs. Invoke right after a PR is created, or manually against an existing PR.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -191,7 +191,7 @@
   {
     "id": "1232275182-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Prepare and tag a release — pre-flight checks, version bump, CHANGELOG, and tag. Invoke with a version number.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -208,7 +208,7 @@
   {
     "id": "1232275182-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Review a PR for design compliance and code quality, and verify that gates actually ran by re-running its deterministic checks at the PR HEAD SHA rather than trusting the pasted summary. Invoke when a PR is opened, passing the PR number or branch name.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -225,7 +225,7 @@
   {
     "id": "1232275182-spec",
     "name": "spec",
-    "description": "name: spec",
+    "description": "Turn a feature idea into a full, approved design spec. Invoke with a feature idea in natural language.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -242,7 +242,7 @@
   {
     "id": "1232275182-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Reconstruct where work stands in the pipeline so any session can resume without guessing. Invoke at the start of a session or after a gap between sessions.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -259,7 +259,7 @@
   {
     "id": "1232275182-sync-workflow",
     "name": "sync-workflow",
-    "description": "name: sync-workflow",
+    "description": "Sync the pragma template repo so it stays consistent with a project's current conventions (build commands, branch strategy, agent conventions). Invoke manually after any change to those.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -276,7 +276,7 @@
   {
     "id": "1232275182-test",
     "name": "test",
-    "description": "name: test",
+    "description": "Audit a feature branch for coverage gaps and fill them before /gates. Invoke after /feature finishes and before /gates, passing the branch name.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",
@@ -293,7 +293,7 @@
   {
     "id": "1232275182-trim-context",
     "name": "trim-context",
-    "description": "name: trim-context",
+    "description": "Audit and reduce always-on token costs in the project's instruction files. Invoke manually after completing any plan.",
     "version": "1.0.0",
     "author": "akshaypimprikar",
     "repository": "https://github.com/akshaypimprikar/pragma",

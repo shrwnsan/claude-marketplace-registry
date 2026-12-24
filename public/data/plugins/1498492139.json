@@ -21,7 +21,7 @@
   {
     "id": "1498492139-senior-fde-brd",
     "name": "senior-fde-brd",
-    "description": "name: senior-fde-brd",
+    "description": "Generate a stakeholder-ready Business Requirements Document (docs/BRD.md) with numbered REQ-XX scope IDs from discovery and recon findings. Use after senior-fde-recon or senior-fde-discover. Do NOT use for low-level API schemas or database tables.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -38,7 +38,7 @@
   {
     "id": "1498492139-senior-fde-codify",
     "name": "senior-fde-codify",
-    "description": "name: senior-fde-codify",
+    "description": "Harvest reusable assets from the engagement (skills, templates, patterns, product-feedback tickets) into docs/CODIFY.md so the next deployment starts further ahead. Use as the final step after senior-fde-rollout stabilises. Do NOT use mid-engagement or before production is live.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -55,7 +55,7 @@
   {
     "id": "1498492139-senior-fde-discover",
     "name": "senior-fde-discover",
-    "description": "name: senior-fde-discover",
+    "description": "Conduct structured Senior FDE customer discovery from raw meeting notes, transcripts, or problem statements to produce docs/DISCOVERY.md. Use when starting a new client deployment or running \"senior-fde-discover\". Do NOT use for general code refactoring or bug fixes.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -72,7 +72,7 @@
   {
     "id": "1498492139-senior-fde-enable",
     "name": "senior-fde-enable",
-    "description": "name: senior-fde-enable",
+    "description": "Produce docs/ENABLEMENT.md — a customer training plan with role-based curriculum, hands-on labs, and competency checks that transfers ownership from the FDE team to the customer's own engineers. Use in parallel with senior-fde-rollout. Do NOT use before HANDOFF.md exists.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -89,7 +89,7 @@
   {
     "id": "1498492139-senior-fde-eval-design",
     "name": "senior-fde-eval-design",
-    "description": "name: senior-fde-eval-design",
+    "description": "Design an eval harness and rubric (docs/EVALS.md) with golden task set, graders, and pass thresholds BEFORE building the MVP. Use between senior-fde-plan and senior-fde-mvp when the deliverable is an LLM, agent, or ML prediction system. Do NOT use for deterministic CRUD services where unit tests suffice.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -106,7 +106,7 @@
   {
     "id": "1498492139-senior-fde-eval",
     "name": "senior-fde-eval",
-    "description": "name: senior-fde-eval",
+    "description": "Test whether each senior-fde skill triggers accurately on target prompts and does NOT over-trigger on unrelated coding or support requests. Use when adding or renaming a skill, editing any SKILL.md description, or before shipping a release. Do NOT use to grade MVP runtime behavior (that is senior-fde-verify).",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -123,7 +123,7 @@
   {
     "id": "1498492139-senior-fde-handoff",
     "name": "senior-fde-handoff",
-    "description": "name: senior-fde-handoff",
+    "description": "Package a client-ready deliverable brief, 3-minute live demo script, and production hardening runbook in docs/HANDOFF.md. Use after senior-fde-verify passes. Do NOT run before docs/VERIFICATION.md exists.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -140,7 +140,7 @@
   {
     "id": "1498492139-senior-fde-mvp",
     "name": "senior-fde-mvp",
-    "description": "name: senior-fde-mvp",
+    "description": "Enforce deterministic spec validation and execute docs/PLAN.md wave-by-wave to scaffold a runnable vertical-slice MVP inside mvp/. Use after senior-fde-plan. Do NOT run before docs/PLAN.md exists.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -157,7 +157,7 @@
   {
     "id": "1498492139-senior-fde-plan",
     "name": "senior-fde-plan",
-    "description": "name: senior-fde-plan",
+    "description": "Decompose docs/SRD.md and docs/uml/ into an atomic, wave-ordered implementation plan (docs/PLAN.md) sized for fresh-context execution. Use after senior-fde-uml before writing any code in mvp/. Do NOT skip this step.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -174,7 +174,7 @@
   {
     "id": "1498492139-senior-fde-recon",
     "name": "senior-fde-recon",
-    "description": "name: senior-fde-recon",
+    "description": "Inspect an existing customer codebase, telemetry schema, or ERP API sandbox to document semantic asset ontology and integration quirks in docs/RECON.md. Use after senior-fde-discover when existing repos, data schemas, or API constraints exist. Do NOT use for pure greenfield prompts with no external systems.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -191,7 +191,7 @@
   {
     "id": "1498492139-senior-fde-rollout",
     "name": "senior-fde-rollout",
-    "description": "name: senior-fde-rollout",
+    "description": "Plan the staged production rollout, monitoring dashboards, on-call rotation, and incident-response runbook in docs/ROLLOUT.md. Use after senior-fde-handoff when the customer moves from pilot to production. Do NOT use during pilot or before VERIFICATION.md passes.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -208,7 +208,7 @@
   {
     "id": "1498492139-senior-fde-srd",
     "name": "senior-fde-srd",
-    "description": "name: senior-fde-srd",
+    "description": "Translate docs/BRD.md into a Software Requirements Document (docs/SRD.md) covering traceability, mathematical/domain models, API contracts, and governed deployment rules. Use after senior-fde-brd. Do NOT use for CSS or frontend layout work.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -225,7 +225,7 @@
   {
     "id": "1498492139-senior-fde-uml",
     "name": "senior-fde-uml",
-    "description": "name: senior-fde-uml",
+    "description": "Generate validated Mermaid UML diagrams (Use Case, Data Model, and Sequence/Activity Flow) in docs/uml/ from docs/BRD.md and docs/SRD.md. Use after senior-fde-srd. Do NOT scaffold mvp/ from this skill; always route to senior-fde-plan next.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -242,7 +242,7 @@
   {
     "id": "1498492139-senior-fde-verify",
     "name": "senior-fde-verify",
-    "description": "name: senior-fde-verify",
+    "description": "Execute multi-step simulation safety checks and eval tests against every REQ-XX and SYS-XX to produce docs/VERIFICATION.md before completion. Use after senior-fde-mvp. Do NOT mark requirements complete without runtime proof.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",
@@ -259,7 +259,7 @@
   {
     "id": "1498492139-using-senior-fde",
     "name": "using-senior-fde",
-    "description": "name: using-senior-fde",
+    "description": "Entry router and phase state manager for Senior Forward Deployed Engineer (Senior FDE) engagements. Use whenever a user starts a new deployment, mentions \"senior-fde\", \"FDE\", \"discovery to MVP\", \"BRD\", \"SRD\", or asks to build a custom solution before specifications exist. Do NOT use for general code refactoring, bug fixes, or writing application code before the spec gate passes.",
     "version": "1.0.0",
     "author": "Harrypatria",
     "repository": "https://github.com/Harrypatria/senior-fde",

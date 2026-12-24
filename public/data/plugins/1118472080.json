@@ -2,7 +2,7 @@
   {
     "id": "1118472080-council-execution",
     "name": "council-execution",
-    "description": "name: council-execution",
+    "description": "Executes council queries by running the query pipeline across selected AI providers (Gemini, OpenAI, Grok, Perplexity), displaying formatted responses verbatim, and generating a synthesis of consensus, divergence, and recommendations. Invoked by the ask command during standard (non-agent) council queries.",
     "version": "1.0.0",
     "author": "hex",
     "repository": "https://github.com/hex/claude-council",
@@ -19,7 +19,7 @@
   {
     "id": "1118472080-deep-execution",
     "name": "deep-execution",
-    "description": "name: deep-execution",
+    "description": "Executes agent-enhanced council queries as one Workflow of parallel Claude analyst agents that each query a provider, evaluate response quality, ask follow-up questions, and return a schema-enforced analysis with confidence ratings and blind spot analysis. Invoked when the --agents flag is used or when complex architectural decisions are detected.",
     "version": "1.0.0",
     "author": "hex",
     "repository": "https://github.com/hex/claude-council",
@@ -36,7 +36,7 @@
   {
     "id": "1118472080-local-council-execution",
     "name": "local-council-execution",
-    "description": "name: local-council-execution",
+    "description": "Runs a local council when no external AI providers are configured. Spawns N independent Claude subagents (one per role, blind to each other) that each answer the question from a single assigned lens, then synthesizes their perspectives. Invoked by the ask command via --local, or when the user accepts the local-council offer after no providers are found. This is a same-model (Claude-only) panel, not a cross-vendor council.",
     "version": "1.0.0",
     "author": "hex",
     "repository": "https://github.com/hex/claude-council",
@@ -53,7 +53,7 @@
   {
     "id": "1118472080-provider-integration",
     "name": "provider-integration",
-    "description": "name: provider-integration",
+    "description": "Adds new AI providers to claude-council, configures provider API settings, troubleshoots provider connections, and documents the provider script interface. Covers creating provider shell scripts, setting API keys, and validating connectivity. Triggers on \"add provider\", \"new AI agent\", \"provider not working\", \"API configuration\", or \"extend council\".",
     "version": "1.0.0",
     "author": "hex",
     "repository": "https://github.com/hex/claude-council",

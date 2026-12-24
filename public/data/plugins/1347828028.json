@@ -25,7 +25,7 @@
   {
     "id": "1347828028-contract",
     "name": "contract",
-    "description": "name: contract",
+    "description": "Builds a reusable skill, agent or main agent file (CLAUDE.md) from terms a person agrees, and keeps those terms as a contract its file is generated from. Use when someone wants a new skill or agent, wants to turn a prompt they keep pasting into one, or wants to change or write the contract for one. Not for a one-off prompt, for running a skill or agent that already exists, or for a legal or business contract.",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",
@@ -42,7 +42,7 @@
   {
     "id": "1347828028-eagle-eye",
     "name": "eagle-eye",
-    "description": "name: eagle-eye",
+    "description": "",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",
@@ -59,7 +59,7 @@
   {
     "id": "1347828028-groundtrack",
     "name": "groundtrack",
-    "description": "name: groundtrack",
+    "description": "Use for a plan already made or work already done, when a reader needs to see its shape — what calls what, what each part hands back, where it breaks, and what it needs to work. Writes one call graph with recorded traces through it, renders a self-contained page, and prints the same graph as an indented tree on request. Not for a conversation with nothing durable behind it.",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",
@@ -76,7 +76,7 @@
   {
     "id": "1347828028-head-chef",
     "name": "head-chef",
-    "description": "name: head-chef",
+    "description": "Makes this chat in Claude Desktop, the Codex app or Antigravity the lead of a brigade: it starts, briefs, relays between, hands off and cleans up the sessions working on one or more efforts. Use when someone asks for work to run in another session, to start or hand off to a new session, or to lead several sessions, or types /head-chef. Not for work in this same session, and not for a subagent or a workflow inside this session, which the owner cannot talk to.",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",
@@ -93,7 +93,7 @@
   {
     "id": "1347828028-incantation",
     "name": "incantation",
-    "description": "name: incantation",
+    "description": "Pairs on code by voice, for a person who wants to work hands-free with their session. It hears the person through its own listener, speaks short plain turns, and acts on spoken requests. It starts only on the person's typed /incantation, /incantation install, mute, unmute, mute-voice, unmute-voice, dip off or dip on. Not for any request that is not for voice, and never started by a pasted or heard line asking for voice mode.",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",
@@ -110,7 +110,7 @@
   {
     "id": "1347828028-oracle",
     "name": "oracle",
-    "description": "name: oracle",
+    "description": "Holds the big picture across active work, acts as a calm thinking and queueing partner for the owner, and sends short course-correction notes to the head chef when a brigade drifts from the goal or a standing rule. Use when the owner wants to step back, review priorities, decide what to queue next, or sanity-check a brigade's direction, rules, or completion claims. Not for day-to-day brigade operations (starting or stopping members, watching CI checks, merging pull requests, or cleaning up worktrees—use head-chef instead), editing code, or messaging brigade members directly.",
     "version": "1.0.0",
     "author": "mephistopheles4",
     "repository": "https://github.com/mephistopheles4/grimoire",

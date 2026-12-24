@@ -21,7 +21,7 @@
   {
     "id": "1111774767-adr",
     "name": "adr",
-    "description": "name: adr",
+    "description": "Document architectural decisions in standardized ADR format. This skill should be used when making significant technical decisions, choosing between approaches, establishing patterns, or when other skills (create-plan, implement-plan, brainstorm) identify decisions that need documentation. Triggers on \"document decision\", \"create ADR\", \"architectural decision\", or automatically when invoked by other skills during planning and implementation.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -38,7 +38,7 @@
   {
     "id": "1111774767-adversarial-reviewer",
     "name": "adversarial-reviewer",
-    "description": "name: adversarial-reviewer",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -55,7 +55,7 @@
   {
     "id": "1111774767-agent-creator",
     "name": "agent-creator",
-    "description": "name: agent-creator",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -72,7 +72,7 @@
   {
     "id": "1111774767-brainstorm",
     "name": "brainstorm",
-    "description": "name: brainstorm",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -89,7 +89,7 @@
   {
     "id": "1111774767-code-quality-audit",
     "name": "code-quality-audit",
-    "description": "name: code-quality-audit",
+    "description": "Run code quality audits covering test coverage, cyclomatic complexity, module sizes, dependency structure (cycles, fan-in/out), and mutation testing. Produces a prioritized report and acts as a quality gate. Use whenever the user wants to audit code quality, check coverage, find complex or oversized modules, detect dependency cycles, run mutation tests, assess technical debt, or gate a phase on quality thresholds. Triggers on \"audit code quality\", \"check coverage\", \"run mutation testing\", \"find complex modules\", \"check for cycles\", \"/code-quality-audit\", or automatically before marking an implementation phase complete.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -106,7 +106,7 @@
   {
     "id": "1111774767-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -123,7 +123,7 @@
   {
     "id": "1111774767-codebase-audit",
     "name": "codebase-audit",
-    "description": "name: codebase-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -140,7 +140,7 @@
   {
     "id": "1111774767-codebase-research",
     "name": "codebase-research",
-    "description": "name: codebase-research",
+    "description": "Orchestrates comprehensive codebase research by decomposing user queries into parallel sub-agent tasks and synthesizing findings. This skill should be used when users ask questions about how code works, where functionality exists, how components interact, or need comprehensive documentation of existing implementations. It focuses exclusively on documenting and explaining the codebase as it exists today.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -157,7 +157,7 @@
   {
     "id": "1111774767-context-saver",
     "name": "context-saver",
-    "description": "name: context-saver",
+    "description": "Write the current session's in-flight work state to a human-readable handoff doc on disk (docs/context/CONTEXT-{topic}.md) so a future chat session — or another person — can pick up exactly where this one stops. Distinct from Claude Code's built-in memory system, which captures long-lived facts and preferences; this skill captures **active session context** (what's being built right now, which files are mid-edit, what's been tried, what's next). Use when the user says \"save context\", \"checkpoint\", \"save progress\", \"preserve state\", \"save before I step away\", \"dump this so I can continue tomorrow\", or before ending a long session with incomplete work. Optimizes for correctness, completeness, minimal size, and trajectory preservation.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -174,7 +174,7 @@
   {
     "id": "1111774767-continuous-learning",
     "name": "continuous-learning",
-    "description": "name: continuous-learning",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -191,7 +191,7 @@
   {
     "id": "1111774767-create-plan",
     "name": "create-plan",
-    "description": "name: create-plan",
+    "description": "Create detailed implementation plans through interactive research and iteration. This skill should be used when creating new implementation plans, designing feature specifications, planning technical work, or when the user asks to plan an implementation. Triggers on requests like \"create a plan\", \"plan the implementation\", \"design how to implement\", or when given a feature/task that needs structured planning before implementation.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -208,7 +208,7 @@
   {
     "id": "1111774767-design-language",
     "name": "design-language",
-    "description": "name: design-language",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -225,7 +225,7 @@
   {
     "id": "1111774767-e2e-testing",
     "name": "e2e-testing",
-    "description": "name: e2e-testing",
+    "description": "Comprehensive E2E testing skill using Playwright MCP for systematic web application testing. This skill should be used when users need to test web-based systems end-to-end, set up test regimes, run exploratory tests, or analyze test history. Triggers on requests like \"test my webapp\", \"set up E2E tests\", \"run the tests\", \"what's been flaky\", or when validating web application functionality. The skill observes and reports only - it never fixes issues. Supports three modes - setup (create test regime), run (execute tests), and report (analyze results).",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -242,7 +242,7 @@
   {
     "id": "1111774767-eval-harness",
     "name": "eval-harness",
-    "description": "name: eval-harness",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -259,7 +259,7 @@
   {
     "id": "1111774767-grumpy-reviewer",
     "name": "grumpy-reviewer",
-    "description": "name: grumpy-reviewer",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -276,7 +276,7 @@
   {
     "id": "1111774767-implement-phase",
     "name": "implement-phase",
-    "description": "name: implement-phase",
+    "description": "Execute a single phase from an implementation plan with all quality gates. This skill is the unit of work for implement-plan, handling implementation, verification, code review, ADR compliance, and plan synchronization for ONE phase. Triggers when implement-plan delegates a phase, or manually with \"/implement-phase\" and a phase reference.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -293,7 +293,7 @@
   {
     "id": "1111774767-implement-plan",
     "name": "implement-plan",
-    "description": "name: implement-plan",
+    "description": "Orchestrate the execution of complete implementation plans, delegating each phase to implement-phase skill. This skill manages the full plan lifecycle including phase sequencing, user confirmation between phases, and overall progress tracking. Triggers on \"implement the plan\", \"execute the implementation plan\", or when given a path to a plan file.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -310,7 +310,7 @@
   {
     "id": "1111774767-iterate-plan",
     "name": "iterate-plan",
-    "description": "name: iterate-plan",
+    "description": "Update existing implementation plans through user feedback with thorough research and validation. Also migrates old checkbox-based plans to the new Task tools system. This skill should be used when iterating on implementation plans, updating plans based on new requirements, refining technical approaches in existing plans, migrating old plans to Task tools, or when the user wants to modify a previously created plan file. Triggers on requests like \"update the plan\", \"change the implementation approach\", \"iterate on this plan\", \"migrate to new system\", or when feedback is provided about an existing plan document.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -327,7 +327,7 @@
   {
     "id": "1111774767-prompt-generator",
     "name": "prompt-generator",
-    "description": "name: prompt-generator",
+    "description": "Generate implementation prompts for phase-based project execution using an orchestration pattern. Use when users request prompts for implementing project phases, need orchestration prompts for multi-step implementations, ask for \"/prompt\", \"generate prompt\", \"create implementation prompt\", or want to create structured implementation instructions for subagent delegation. Outputs the prompt to chat and saves to docs/prompts folder.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -344,7 +344,7 @@
   {
     "id": "1111774767-security-review",
     "name": "security-review",
-    "description": "name: security-review",
+    "description": "Comprehensive security audit for code changes. Use this skill when implementing authentication, authorization, user input handling, API endpoints, secrets/credentials, payment features, or file uploads. Provides security checklists, vulnerability patterns, and remediation guidance. Integrates with implement-phase and tt-implement-phase as a security quality gate. Invoked as devflow:security-review; Claude Code's built-in /security-review is a different review of the pending branch changes.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -361,7 +361,7 @@
   {
     "id": "1111774767-ship-issue",
     "name": "ship-issue",
-    "description": "name: ship-issue",
+    "description": "One-command issue-to-merge pipeline orchestrator. Drives a GitHub issue through nine stages (preflight, plan, implement, review, ci, cloud_review, deploy, e2e, logs) with two human gates, persisting all run state to files so a crashed or interrupted run resumes losslessly. Triggers on \"/ship-issue\" with an issue number or URL. User-invoked only.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -378,7 +378,7 @@
   {
     "id": "1111774767-skill-visualizer",
     "name": "skill-visualizer",
-    "description": "name: skill-visualizer",
+    "description": "Generate interactive HTML visualizations of the skills collection, codebase structure, or dependency graphs. Uses D3.js for interactive visualization with collapsible nodes, color-coded categories, and hover details. Triggers on \"visualize skills\", \"generate skill map\", \"codebase visualization\", or \"show skill dependencies\".",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -395,7 +395,7 @@
   {
     "id": "1111774767-strategic-compact",
     "name": "strategic-compact",
-    "description": "name: strategic-compact",
+    "description": "Suggest context compaction at optimal logical boundaries — between phases, after a research burst, after a debugging session ends — rather than waiting for the automatic compaction threshold to hit mid-task. Use when the user asks whether to compact, mentions context is getting long, wants to checkpoint before a big task, or when you notice the session is approaching a natural transition where compacting would preserve the next phase's context. Complements (doesn't replace) Claude Code's built-in auto-compaction. Triggers on \"/strategic-compact\", \"should I compact\", \"when should I clear context\", \"getting long\", or proactively at phase boundaries and session transitions.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -412,7 +412,7 @@
   {
     "id": "1111774767-tt-create-build-loop",
     "name": "tt-create-build-loop",
-    "description": "name: tt-create-build-loop",
+    "description": "Writes a project's unattended build-loop prompt, `prompts/autonomous-build-loop.md`, which a dynamic `/loop` re-reads every iteration to plan, implement and verify TaskTracker phases under a zero-error phase gate, with a human-only queue and a per-phase cost ledger. Detects what it can (repo, visibility, stack, gate and CI commands, docs and ADRs, memory, lessons, the TaskTracker project and its phases), asks only what it can't (owner, decision precedence, sibling repos, production, standing authority, human-only work, machine quirks), creates the human-queue and cost-ledger phases only if missing, optionally installs the bundled token-usage tooling, and fills a template whose rules each carry the incident that taught them. Use when the user wants to set up an autonomous build loop, create or regenerate the loop prompt, or make a project build itself overnight. It writes the loop and does not run it; tt-workflow-run drives a measured workflow run instead, and tt-implement-phase runs a single phase.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -429,7 +429,7 @@
   {
     "id": "1111774767-tt-create-plan",
     "name": "tt-create-plan",
-    "description": "name: tt-create-plan",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -446,7 +446,7 @@
   {
     "id": "1111774767-tt-implement-phase",
     "name": "tt-implement-phase",
-    "description": "name: tt-implement-phase",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -463,7 +463,7 @@
   {
     "id": "1111774767-tt-implement-plan",
     "name": "tt-implement-plan",
-    "description": "name: tt-implement-plan",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -480,7 +480,7 @@
   {
     "id": "1111774767-tt-workflow-audit",
     "name": "tt-workflow-audit",
-    "description": "name: tt-workflow-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -497,7 +497,7 @@
   {
     "id": "1111774767-tt-workflow-build",
     "name": "tt-workflow-build",
-    "description": "name: tt-workflow-build",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -514,7 +514,7 @@
   {
     "id": "1111774767-tt-workflow-run",
     "name": "tt-workflow-run",
-    "description": "name: tt-workflow-run",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -531,7 +531,7 @@
   {
     "id": "1111774767-user-story",
     "name": "user-story",
-    "description": "name: user-story",
+    "description": "Generate hierarchical user stories (epics, features, tasks) with formal Given/When/Then acceptance criteria. Works from brainstorm output or standalone. Produces structured requirements that feed directly into create-plan. Triggers on \"create user stories\", \"write stories\", \"define requirements\", \"user story\", or when presenting features that need requirements decomposition.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -548,7 +548,7 @@
   {
     "id": "1111774767-verification-loop",
     "name": "verification-loop",
-    "description": "name: verification-loop",
+    "description": "Comprehensive 6-check verification framework for validating implementation quality across build, types, lint, tests, security, and diff review. This skill ensures code meets all quality gates before phase completion. Triggers on \"verify implementation\", \"run verification\", \"/verification-loop\", or automatically as part of implement-phase Step 2.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -565,7 +565,7 @@
   {
     "id": "1111774767-video-explainer",
     "name": "video-explainer",
-    "description": "name: video-explainer",
+    "description": "Turn a video (YouTube or any yt-dlp URL, or a local file) into a self-contained HTML explainer page whose diagrams are built in pure CSS (flows, timelines, charts, comparisons, cycles, layers), adding screenshots only where the video's own visuals are the point. Uses the watch plugin to download the video, sample frames and pull the transcript, then genuinely looks at the frames. Use this whenever someone wants a video explained, summarized or broken down as a web page, visual notes, an explainer, a one-pager, study notes or a diagram-based summary, e.g. \"make an HTML page explaining this YouTube video\", \"turn this talk into visual notes\", \"explain this video with diagrams\", \"I don't have time to watch this, give me a page I can skim\", even if they don't say HTML or CSS. For a quick question about a video, use /watch directly instead.",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",
@@ -582,7 +582,7 @@
   {
     "id": "1111774767-workflow-guide",
     "name": "workflow-guide",
-    "description": "name: workflow-guide",
+    "description": "",
     "version": "1.0.0",
     "author": "mhylle",
     "repository": "https://github.com/mhylle/claude-skills-collection",

@@ -2,7 +2,7 @@
   {
     "id": "1498205340-async-mailbox-dispatch",
     "name": "async-mailbox-dispatch",
-    "description": "name: async-mailbox-dispatch",
+    "description": "本機與雲端多 AI 代理的「多信箱（六箱）非同步派工協議」與「單一資料地圖」治理技能。不需寫複雜 API，透過雲端硬碟共享收發資料夾（01-inbox / 02-outbox）跨平台派工、嚴格隔離品牌／專案權限，並用唯一一張資料地圖防止檔案散落。",
     "version": "1.0.0",
     "author": "chaoglay1101-del",
     "repository": "https://github.com/chaoglay1101-del/multi-agent-handoff-kit",
@@ -19,7 +19,7 @@
   {
     "id": "1498205340-evidence-first-review",
     "name": "evidence-first-review",
-    "description": "name: evidence-first-review",
+    "description": "有憑據調研、架構評審與遇阻排查技能。強制區分「已查證／推論／[無據]」、附來源分級、結論收口為最多 3 條可落地動作，並在遇阻時執行 STOP 三層排查。",
     "version": "1.0.0",
     "author": "chaoglay1101-del",
     "repository": "https://github.com/chaoglay1101-del/multi-agent-handoff-kit",
@@ -36,7 +36,7 @@
   {
     "id": "1498205340-multi-agent-handoff",
     "name": "multi-agent-handoff",
-    "description": "name: multi-agent-handoff",
+    "description": "在多 AI 代理協作（Claude Code、Codex、Gemini、Cursor）中建立與讀取標準交接檔。於多步驟任務開工、撞額度、切換模型、遇阻或交回人類前觸發，確保下一個代理無縫接手且不越權。",
     "version": "1.0.0",
     "author": "chaoglay1101-del",
     "repository": "https://github.com/chaoglay1101-del/multi-agent-handoff-kit",

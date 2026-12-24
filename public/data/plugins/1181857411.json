@@ -24,7 +24,7 @@
   {
     "id": "1181857411-ascii",
     "name": "ascii",
-    "description": "name: ascii",
+    "description": "Draw a quick text diagram directly in the conversation. Use for a simple visual of a sequence, flow, layout, hierarchy or comparison with up to about ten parts. For structures with many parts use excalidraw; for anything that moves or changes step by step use demo.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -41,7 +41,7 @@
   {
     "id": "1181857411-challenge",
     "name": "challenge",
-    "description": "name: challenge",
+    "description": "Give the student one short hands-on exercise on a topic they have been taught, wait for their attempt, then evaluate it and record the result. Use when they ask for practice, an exercise or a task, or when an idea they understand in words needs applying.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -58,7 +58,7 @@
   {
     "id": "1181857411-compare",
     "name": "compare",
-    "description": "name: compare",
+    "description": "Build a side-by-side comparison of two ideas, with a table, when to use which, and the usual confusions. Use when the student asks for the difference between two things, mixes two ideas up, or has to choose between them.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -75,7 +75,7 @@
   {
     "id": "1181857411-demo",
     "name": "demo",
-    "description": "name: demo",
+    "description": "Build an animated, step-by-step visual lesson as one self-contained HTML file that opens in any browser and works offline. Use when an idea is about something moving or changing over time, such as a protocol exchange, an algorithm trace, a state machine or data flowing through a pipeline. For a still picture use ascii or excalidraw.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -92,7 +92,7 @@
   {
     "id": "1181857411-excalidraw",
     "name": "excalidraw",
-    "description": "name: excalidraw",
+    "description": "Build an editable diagram file for a structure with many parts, such as a system architecture, a layered design, a data structure or a detailed flow. Use when a picture needs five or more connected parts or the student wants to rearrange and annotate it. For a quick sketch in the conversation use ascii; for anything that moves use demo.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -109,7 +109,7 @@
   {
     "id": "1181857411-explain",
     "name": "explain",
-    "description": "name: explain",
+    "description": "Explain an idea in levels, from a one-sentence version a five-year-old could follow up to the precise technical one. Use whenever a new concept needs explaining during a lesson, when the student asks \"what is\", \"how does\" or \"why\", and when they ask for it simpler, deeper, with an example, or \"like I'm five\".",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -126,7 +126,7 @@
   {
     "id": "1181857411-flashcards",
     "name": "flashcards",
-    "description": "name: flashcards",
+    "description": "Make study cards from topics the student has already been taught, save them for review sessions, and export them as Markdown and an Anki-importable file. Use when they ask for flashcards, cards, or something to study from on their own.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -143,7 +143,7 @@
   {
     "id": "1181857411-progress",
     "name": "progress",
-    "description": "name: progress",
+    "description": "Show the student what they know, what is weak, what is due for review, open misunderstandings and progress toward their goals. Use when they ask how they are doing, what they have learned, what to review, or what to do next.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -160,7 +160,7 @@
   {
     "id": "1181857411-quiz-me",
     "name": "quiz-me",
-    "description": "name: quiz-me",
+    "description": "Quiz the student on topics they have already been taught, one question at a time, and record the result. Use when they ask to be quizzed, tested or checked, or when a topic is due for review and they agreed to review it. Not for material that has not been taught yet.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -177,7 +177,7 @@
   {
     "id": "1181857411-research",
     "name": "research",
-    "description": "name: research",
+    "description": "Turn a goal into a study plan with real, checked resources and save it as a checklist. Use when the student has a project, exam or subject in mind and asks what to learn, where to start, or for a plan. Pass the goal, any deadline and any constraints as the argument; this skill runs on its own and cannot ask the student questions.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -194,7 +194,7 @@
   {
     "id": "1181857411-reset-progress",
     "name": "reset-progress",
-    "description": "name: reset-progress",
+    "description": "Clear the student's saved learning progress by moving it into a dated archive, after showing exactly what is affected and getting a typed confirmation. Use only when the student clearly asks to erase, reset, wipe or start over with their saved progress.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -211,7 +211,7 @@
   {
     "id": "1181857411-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Run a short recall session with the student's review cards, one card at a time, spaced by how well they remembered. Use when cards are due, when the student asks to review, revise or practise recall, or wants a warm-up before new material.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -228,7 +228,7 @@
   {
     "id": "1181857411-roadmap",
     "name": "roadmap",
-    "description": "name: roadmap",
+    "description": "Draw the whole learning path toward a goal as a diagram, with each topic coloured by how well the student knows it and a marker for where they are now. Use when they ask for a roadmap, the big picture, how far along they are, or what comes after the current topic. Pass the goal, any deadline and any constraints as the argument; this skill runs on its own and cannot ask the student questions.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -245,7 +245,7 @@
   {
     "id": "1181857411-save-progress",
     "name": "save-progress",
-    "description": "name: save-progress",
+    "description": "Load this in any turn before running the teacher plugin's save helper or reading the plugin's own files; it is what allows exactly those two things. Also use it when the student says \"save this\" or asks whether their progress is saved, and whenever learning happened in the conversation that is not recorded yet.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -262,7 +262,7 @@
   {
     "id": "1181857411-start-learning",
     "name": "start-learning",
-    "description": "name: start-learning",
+    "description": "Set up or refresh a learning folder. Use when the person says they want to learn, study, practise, be taught or prepare for an exam and this folder is not yet a learning folder, when they want to change what they study here or their preferences, or when the session notes say the folder was set up by an earlier version. None of this plugin's skills can be typed as a slash command: never tell the person to type one; when they ask for something a skill covers, use the skill yourself.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -279,7 +279,7 @@
   {
     "id": "1181857411-summary",
     "name": "summary",
-    "description": "name: summary",
+    "description": "Close a lesson with a short recap, save anything not yet saved, and say what comes next time. Use when the student says they are done, finished for today, or leaving.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",
@@ -296,7 +296,7 @@
   {
     "id": "1181857411-teach-back",
     "name": "teach-back",
-    "description": "name: teach-back",
+    "description": "Have the student explain a topic back in their own words as if teaching a beginner, then find the gaps. Use when they say they understand something and you want to confirm it, before marking a topic as deeply understood, or when they ask to practise explaining.",
     "version": "1.0.0",
     "author": "yarikleto",
     "repository": "https://github.com/yarikleto/claude-teacher-plugin",

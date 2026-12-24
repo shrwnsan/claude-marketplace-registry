@@ -21,7 +21,7 @@
   {
     "id": "1127505234-afk",
     "name": "afk",
-    "description": "name: afk",
+    "description": "Use when the user says '/afk', 'afk', 'going to bed', 'I'm going to sleep', 'work autonomously', 'work on this overnight', 'don't ask me questions', 'while I'm away', or 'do whatever you think is best'. NOT for questions about overnight returns, rates or anything financial; NOT for asking how the mode works.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -38,7 +38,7 @@
   {
     "id": "1127505234-ai-anti-patterns",
     "name": "ai-anti-patterns",
-    "description": "name: ai-anti-patterns",
+    "description": "Reference guide for AI writing anti-patterns and corpus-gated tic tables — load when asking what counts as an AI tell, reviewing mannered prose rules, or checking the Wikipedia/scored-tics constraints. Preloaded into writing agents via prose-rules*. NEGATIVE ROUTING: to actually scan or revise a draft so it sounds less AI-written ('de-AI this', 'make it sound human', 'remove the AI-isms', 'this reads like ChatGPT'), use de-ai-revise instead; judging whether text WAS AI-written is nobody's job here.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -55,7 +55,7 @@
   {
     "id": "1127505234-audit-viewer",
     "name": "audit-viewer",
-    "description": "name: audit-viewer",
+    "description": "Use when the user asks to 'publish audit findings for review', 'publish the cite-check results', 'share findings with coauthors', 'open the audit viewer', 'review cite-check findings', 'review provenance findings', 'coauthor review of cite-check or provenance findings', 'read back review marks', 'pull reviewer marks', 'build a fix list', or 'collect coauthor judgments' on an existing audit run. NEGATIVE ROUTING: running the audit itself is cite-check (citation verification) or batch-router's verify_provenance.py (extraction provenance), not this skill.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -72,7 +72,7 @@
   {
     "id": "1127505234-batch-router",
     "name": "batch-router",
-    "description": "name: batch-router",
+    "description": "Use when the user says 'bulk LLM job', 'batch job', 'submit a batch job', 'run this prompt over all the documents', 'process thousands of PDFs', 'extract fields from every filing', 'code each filing', 'label / annotate these documents', 'hand-code these', 'have agents read each document', 'which batch provider', 'cheapest way to run this over N rows', 'spend my API credits', 'Claude or OpenAI or Gemini for this batch', or needs any per-row LLM extraction, classification or enrichment over many inputs.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -89,7 +89,7 @@
   {
     "id": "1127505234-bib-manage",
     "name": "bib-manage",
-    "description": "name: bib-manage",
+    "description": "ALWAYS use when a manuscript's BIBLIOGRAPHY is the thing being fixed: linking bib entries to their PDFs ('which sources am I missing a PDF for'), a PDF that is the wrong document or version ('this is the preprint, not the published version'), wrong or model-extracted metadata ('reconcile my bib against Paperpile'), or missing page ranges and DOIs ('backfill the page ranges'). Use proactively before any pincite run — pincite resolves footnotes through `file = {...}` and silently skips entries that lack one. NEGATIVE ROUTING: the page number inside a footnote is pincite, but whether that footnote's PDF is the version of record or the wrong document is THIS skill, mid-pincite-run included; whether a cited source exists or says what the footnote claims is cite-check; Bluebook FORM is bluebook; finding or downloading a paper is fetch-paper or paperpile.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -106,7 +106,7 @@
   {
     "id": "1127505234-blaw-edgar-search",
     "name": "blaw-edgar-search",
-    "description": "name: blaw-edgar-search",
+    "description": "Use when the user wants to search SEC filings or exhibits on Bloomberg Law — 'search EDGAR on Bloomberg Law', 'BLAW EDGAR search', 'find exhibits with this clause', 'which 8-Ks attach a consulting agreement', 'pull the Bloomberg Law results list', 'capture the BLAW results' — or needs exhibit-level phrase search with proximity operators that the SEC and WRDS full-text routes handle badly.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -123,7 +123,7 @@
   {
     "id": "1127505234-bluebook",
     "name": "bluebook",
-    "description": "name: bluebook",
+    "description": "ALWAYS use for ANY legal citation question or manuscript footnote audit, even if the user never says 'Bluebook' - 'cite this case', 'how do I cite a statute', 'is this footnote formatted right', 'id. or supra here', 'cite a law review article', 'what signal goes here', 'format these footnotes', 'short form for this cite', 'block quote this', 'where does the ellipsis go', 'is this quote altered right', 'audit footnotes', 'check Bluebook formatting', 'run footnote audit', 'bluebook audit', or writing, checking, or auditing citations and footnotes in a legal manuscript. NOT for rendering these rules in Typst (use docx-typst) and NOT for checking whether sources support claims (use cite-check).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -140,7 +140,7 @@
   {
     "id": "1127505234-cite-check",
     "name": "cite-check",
-    "description": "name: cite-check",
+    "description": "ALWAYS use when a draft's citations need checking against what the sources actually say OR whether cited references exist — 'check citations', 'check my cites', 'verify cites', 'verify my sources', 'are my cites real', 'did I make this cite up', 'fact-check the footnotes', 'cite-check', 'run citation review', 'are my citations grounded', 'does this source actually support that claim', 'does source X support claim Y', 'what does source X say about Y', 'check this quote against the source', 'did I cite that right', 'make sure the cites hold up before I send this'. Use proactively before a draft goes out. NOT for Bluebook formatting (use bluebook).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -157,7 +157,7 @@
   {
     "id": "1127505234-claude-batch",
     "name": "claude-batch",
-    "description": "name: claude-batch",
+    "description": "Use when the user says 'Claude batch', 'Anthropic batch', 'Message Batches API', 'submit a Claude batch', 'run this through the Claude API in bulk', 'use my Ultra API credits', 'spend the Claude credit before it expires', 'which Claude org has credit', or when batch-router picked an Anthropic account.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -174,7 +174,7 @@
   {
     "id": "1127505234-court-dockets",
     "name": "court-dockets",
-    "description": "name: court-dockets",
+    "description": "This skill should be used when the user asks to \"get the complaint PDFs\", \"harvest court documents\", \"pull the docket\", \"download the opinions\", \"get filings from Lex Machina\", \"Docket Alarm\", \"Bloomberg Law docket\", \"Delaware Chancery filings\", \"who filed this case\", or needs court filings, docket entries or written decisions out of a commercial legal database.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -191,7 +191,7 @@
   {
     "id": "1127505234-courtlistener",
     "name": "courtlistener",
-    "description": "name: courtlistener",
+    "description": "Use when the user says 'CourtListener', 'Free Law Project', 'RECAP', 'PACER data', 'court opinions', 'get the opinion text', 'federal dockets', 'delch', 'Delaware Chancery opinions', 'state court opinions', 'demand futility opinions', 'judicial financial disclosures', 'oral arguments', or needs case law, dockets or opinion full text for empirical legal research. Also use when someone assumes CourtListener is federal-only, or hits a token or human-verification wall on it.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -208,7 +208,7 @@
   {
     "id": "1127505234-crsp-lseg-splice",
     "name": "crsp-lseg-splice",
-    "description": "name: crsp-lseg-splice",
+    "description": "Use when \"CRSP is stale / out of date\", \"CRSP only goes through December\", \"my panel ends in December\", \"why do my returns stop\", \"extend CRSP to today\", \"fill forward CRSP with LSEG\", \"current stock prices for my CRSP panel\", \"up-to-date returns for permnos\", \"splice CRSP and LSEG\", \"CUSIP to RIC for a CRSP universe\", \"backfill the CRSP gap\", or any request to carry a CRSP daily/monthly stock series past CRSP''s last data date using LSEG/Refinitiv. Use proactively whenever a CRSP panel has to reach a date after CRSP''s annual cutoff, even if the user never mentions LSEG — CRSP returns a short panel without erroring, and a naive concat fabricates the seam return. NEGATIVE ROUTING: a CRSP query that stays inside CRSP''s coverage, or CIZ table and column names, is crsp-v2; LSEG session, quota, entitlement or general symbology questions are lseg-data; raw WRDS PostgreSQL access and connection patterns are wrds — this skill covers only the join between CRSP and LSEG.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -225,7 +225,7 @@
   {
     "id": "1127505234-crsp-v2",
     "name": "crsp-v2",
-    "description": "name: crsp-v2",
+    "description": "Use when \"CRSP CIZ\", \"CRSP v2\", \"CRSP flat file format 2.0\", \"crsp.dsf_v2 / msf_v2\", \"StkDlySecurityData\", \"StkMthSecurityData\", \"StkSecurityInfoHist\", \"stocknames_v2\", \"DlyRet / MthRet / DlyPrc / MthPrc\", \"SHRCD or EXCHCD equivalent in new CRSP\", \"SIZ to CIZ migration\", \"CRSP data after 2024\", \"CRSP delisting returns\", \"CRSP cumulative adjustment factors\", \"CRSP index INDNO / INDFAM\", or any CRSP stock/index query where the legacy SIZ column names no longer exist.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -242,7 +242,7 @@
   {
     "id": "1127505234-data-context",
     "name": "data-context",
-    "description": "name: data-context",
+    "description": "This skill should be used when the user asks to 'set up data analysis for our database', 'extract tribal knowledge about dataset', 'generate data skill', 'document this dataset', 'what does this column mean', 'create data dictionary', 'help me understand this data schema', 'capture domain knowledge about our data', or needs to create a reusable data context skill from dataset expertise.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -259,7 +259,7 @@
   {
     "id": "1127505234-de-ai-revise",
     "name": "de-ai-revise",
-    "description": "name: de-ai-revise",
+    "description": "ALWAYS use when prose needs to stop sounding machine-written — 'de-AI this', 'make it sound less like AI', 'this reads like ChatGPT wrote it', 'remove the AI-isms', 'de-tic this draft', 'humanize the prose', 'fix the AI writing tells', 'less AI-sounding', 'this doesn't sound like me', 'too many em-dashes and tricolons', 'it reads robotic', 'just flag the AI tells in this'. Use as the standard AI-prose pass before any draft ships, even if the user only says 'clean up the writing'. NEGATIVE ROUTING: this is the skill that EDITS the draft, and it runs detect-only on the same scorers when asked to scan rather than fix; reading the tic tables or asking what counts as an AI tell is ai-anti-patterns; validating a candidate phrase against the human corpus or adding a linter rule is ai-tic; grading a whole draft against the domain register and prose-quality rules is the writing-reviewer agent; judging whether text WAS AI-written is nobody's job here — this renders no verdict on authorship.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -276,7 +276,7 @@
   {
     "id": "1127505234-deep-research",
     "name": "deep-research",
-    "description": "name: deep-research",
+    "description": "ALWAYS load before attempting a broad web-grounded research report - \"deep research this\", \"do a deep dive on X\", \"comprehensive research on X\", \"thorough investigation of X\", \"write me a research report on X\", \"everything you can find about X\", \"I need background on this industry/market/regulation\", \"the academic sources came up empty, look wider\". Use even when the user never says \"deep research\" but wants a synthesized multi-source report. NOT for finding academic papers or citations - use the research skill first; this is the paid last resort.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -293,7 +293,7 @@
   {
     "id": "1127505234-dev",
     "name": "dev",
-    "description": "name: dev",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -310,7 +310,7 @@
   {
     "id": "1127505234-dewey",
     "name": "dewey",
-    "description": "name: dewey",
+    "description": "Use when \"query Dewey Data\", \"deweydata.io\", \"SafeGraph places/patterns/spend\", \"Advan foot traffic\", \"POI / points of interest\", \"mobility data\", \"dataplor\", \"Veraset\", \"PassBy\", \"crypto/Bitcoin ATM locations\", \"GovFiles\", \"business entity / Secretary of State registry data\", \"OpenCorporates bulk data or entity status\", \"LinkUp job postings\", \"job-postings panel\", \"Exchange Data International / EDI\", \"WCA / RCAN corporate actions\", \"global corporate actions (dividends, splits, mergers, tenders)\", or any pull from the Dewey Data academic marketplace (UVA/NYU Platform Subscription) via the deweypy/deweydatapy client, DuckDB, or the Dewey MCP server.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -327,7 +327,7 @@
   {
     "id": "1127505234-docx-render",
     "name": "docx-render",
-    "description": "name: docx-render",
+    "description": "Use when an EXISTING .docx, .doc, .pptx or .xlsx has to become a PDF or PNG — 'convert docx to pdf', 'docx to pdf', 'render this Word doc', 'word to pdf', 'export docx as pdf', 'make a pdf of this docx', 'pdf from the docx', 'render the document to PDF', 'the PDF has the wrong page count', 'why did the layout reflow'. Use proactively before handing any Word document to a human as a PDF, and INSTEAD OF hand-rolling soffice/libreoffice, even when no one says 'render'. NEGATIVE ROUTING: NOT for editing docx content (use the generic 'docx' skill), NOT for building a docx from markdown (use 'law-review-docx' for Bluebook footnotes or 'law-econ-docx' for author-date), NOT for building one from a Typst source (use 'docx-typst'), NOT for a damaged docx (use 'docx-repair').",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -344,7 +344,7 @@
   {
     "id": "1127505234-docx-repair",
     "name": "docx-repair",
-    "description": "name: docx-repair",
+    "description": "Use to REPAIR a .docx damaged by a Google Docs or Word Online round-trip — the package/XML wiring, the footnote markup, leftover content controls, and heading styling. Triggers: 'Word won't open the docx / says it's corrupt', 'Google Docs export broken', 'fix the customXML error', 'phantom blank page', 'repair this docx'; AND 'footnotes broken after Google Docs', 'supra notes wrong after coauthor edits', 'author note shows 1 2 3 not star dagger', 'footnote numbering starts at the wrong number', 'separator line missing', 'doubled footnote marks (**, ††)'; AND 'boxes around text after Google Docs', 'heading text isn't styled as a heading', 'blank/empty heading lines'; AND 'clean up Google Docs XML cruft', 'strip redundant run formatting' — or converting hardcoded 'supra note N' cross-references to auto-updating NOTEREF fields. Any OOXML-level repair on a .docx edited in a cloud editor, even if the user never says 'OOXML'. NOT for building a docx from markdown (law-review-docx) or exporting to PDF (docx-render).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -361,7 +361,7 @@
   {
     "id": "1127505234-docx-typst",
     "name": "docx-typst",
-    "description": "name: docx-typst",
+    "description": "Use to BUILD a Word document from a TYPST source, CONVERT a Word manuscript into Typst, or bring a returned .docx back into the repo. Triggers: 'build the docx from the typ', 'typst to Word', 'send them a Word version of this paper', 'I have a Word manuscript, give me Typst', 'move my paper off Word', 'start a Typst repo from this Word draft', 'my coauthor sent back the docx', 'reconcile their edits with my source', 'merge the docx changes back', 'what did they change in the Word file', 'pull the comments out of the docx', 'get their comments from the Google Doc', 'is this file canonical', 'the source and the docx have diverged'. ALSO owns TYPST CITATION RENDERING: 'render Bluebook citations in Typst', 'supra note numbering', 'my supra notes point at the wrong footnote', 'Id. and supra in typst', 'small-caps reporters in typst', 'hayagriva cannot do Bluebook'. NOT 'law-review-docx' or 'law-econ-docx' (docx from MARKDOWN), NOT 'docx-repair' (OOXML damage), NOT 'docx-render' (docx to PDF only).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -378,7 +378,7 @@
   {
     "id": "1127505234-ds-rules",
     "name": "ds-rules",
-    "description": "name: ds-rules",
+    "description": "The DS constraints C1-C6, V1-V9, A1-A6, E1-E7 as binding rule statements. Preloaded by the ds and ds-reviewer agents; load it before any data, table or figure work that is not running inside one.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -395,7 +395,7 @@
   {
     "id": "1127505234-ds",
     "name": "ds",
-    "description": "name: ds",
+    "description": "ALWAYS use for ANY substantive empirical task whose output is a dataset, table, figure or number - \\\"analyze this data\\\", \\\"build the panel\\\", \\\"merge these datasets\\\", \\\"run the regression\\\", \\\"profile this dataset\\\", \\\"clean this file up for analysis\\\", \\\"make me a summary table\\\", \\\"pull the data and check X\\\", \\\"replicate this paper's table 2\\\", \\\"build the ETL pipeline\\\", \\\"/ds\\\". Use proactively even when the user asks casually and never says \\\"analysis\\\". NEGATIVE ROUTING: grading empirical work that already exists is the ds-reviewer agent; writing the results up as prose is writing-econ; spreadsheet file mechanics - reading, writing or reformatting an .xlsx - is xlsx, while building, merging or modelling the dataset inside it is ds; a one-line lookup against a file already in hand is answered inline, since this skill runs a full clarify/plan/dispatch/human-review lifecycle.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -412,7 +412,7 @@
   {
     "id": "1127505234-edgar",
     "name": "edgar",
-    "description": "name: edgar",
+    "description": "ALWAYS use for anything from SEC EDGAR or SEC.gov, and before writing code that fetches or parses it - 'pull SEC filings', 'download the 10-Ks', '10-K / 10-Q / 8-K / DEF 14A / S-1 text', 'filing text', 'get the exhibits', 'charters and bylaws', 'agreements from filings', 'EX-3.1 / EX-10', 'list a company's filings', 'search inside filings', 'EDGAR full-text search', 'wrds_forms', 'build a filing parser', 'get the rules release PDF', 'proposing/adopting release', 'SEC company facts', any sec.gov or data.sec.gov URL, or a 403 from sec.gov. NEGATIVE ROUTING: parsed WRDS datasets (Compustat, CRSP, ISS, Thomson 13F and insider tables, SDC) go to wrds.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -429,7 +429,7 @@
   {
     "id": "1127505234-elide-case",
     "name": "elide-case",
-    "description": "name: elide-case",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -446,7 +446,7 @@
   {
     "id": "1127505234-expert-production",
     "name": "expert-production",
-    "description": "name: expert-production",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -463,7 +463,7 @@
   {
     "id": "1127505234-expert-report-docx",
     "name": "expert-report-docx",
-    "description": "name: expert-report-docx",
+    "description": "Use this skill to BUILD the served Word file of an EXPERT REPORT for litigation from markdown drafts — page-1 court caption, numbered paragraphs, Bluebook supra/Id./hereinafter footnotes. Triggers: 'build the expert report docx', 'export the report to Word', 'rebuttal report Word file', 'surrebuttal docx', 'make the served version of the expert report', 'the expert report caption looks wrong', 'the footnotes in the report docx look off'. NEGATIVE ROUTING: NOT 'law-review-docx' (law review articles: title page, TOC, Bluebook law-review CSL), NOT 'law-econ-docx' (author-date manuscripts for JLE/JLS/JLEO), NOT 'docx-typst' (source is Typst, not markdown), NOT the generic 'docx' skill (edits docx content), NOT 'docx-render' (renders an existing docx to PDF/PNG only).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -480,7 +480,7 @@
   {
     "id": "1127505234-farm-out",
     "name": "farm-out",
-    "description": "name: farm-out",
+    "description": "Run ALL delegated agent work through the CLIProxyAPI wrappers. Use INSTEAD OF the Agent tool, subagents, the Workflow tool, and in-session agent teams — for any \\\"delegate this\\\", \\\"run these in parallel\\\", \\\"fan out\\\", \\\"have an agent review/investigate/search\\\", \\\"use a subagent\\\", \\\"spawn a team\\\", \\\"get a second opinion\\\", \\\"run this workflow script\\\", or any task you were about to hand to a background agent. Also use for explicit mentions of cliproxy, codex-code, gemini-code, claude-code, farm out, or delegating work to another model. NEGATIVE ROUTING: anything phrased as a new, background, separate or companion SESSION — 'spawn an agent', 'spawn a background claude', 'kick off claude in <dir>' — belongs to agent-spawn, which fires first and carries this work inside its prompt; messaging a session that already exists is agent-msg; designing, repairing or auditing a workflow is workflow-creator; and a `work`, dev or ds dispatch goes through work-dispatch.sh, never a hand-written farm.sh --workflow line.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -497,7 +497,7 @@
   {
     "id": "1127505234-fuzzy-name-matching",
     "name": "fuzzy-name-matching",
-    "description": "name: fuzzy-name-matching",
+    "description": "Use when linking or deduping datasets by entity NAME because no shared key exists — 'fuzzy match', 'fuzzy name matching', 'entity resolution', 'record linkage', 'match company or person names', 'match these on the firm name', 'just merge these on company name', 'dedupe entity names', 'name-based join', 'these two files have no common id', or any use of char n-gram TF-IDF, cosine similarity on names, `sparse_dot_topn`, or RapidFuzz at scale. Use proactively whenever a join is about to be keyed on a name string, even if the user never says 'fuzzy'. NEGATIVE ROUTING: identifier bridging that a real link table already covers (gvkey ↔ permno via CCM, cik ↔ gvkey via wciklink) is the wrds skill — come here only for identifiers that genuinely do not cross vendors; the surrounding merge, sample-coverage and pipeline work is ds, not this skill.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -514,7 +514,7 @@
   {
     "id": "1127505234-gemini-vertex",
     "name": "gemini-vertex",
-    "description": "name: gemini-vertex",
+    "description": "Use when the user says 'gemini batch', 'Gemini Batch API', 'Vertex AI', 'Gemini on Vertex', 'Cloud Flex', 'upload files to Gemini', 'flex', 'flex tier', 'Interactions API', 'cheap async Gemini', 'grounded lookups at scale', 'Google Search grounding in bulk', or when batch-router picked Gemini — large-scale Gemini extraction, classification or enrichment through Cloud Batch, or a few documents (≤10) through Cloud Flex.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -531,7 +531,7 @@
   {
     "id": "1127505234-general-docx",
     "name": "general-docx",
-    "description": "name: general-docx",
+    "description": "Use to BUILD a Word file from markdown for general-register prose: comment letter, memo, board memo, white paper (writing Domain general). Triggers: 'Word version of the memo', 'comment letter docx', 'board memo in Word', 'make the PDF of this letter'. NEGATIVE ROUTING: NOT law-review-docx (Bluebook footnotes), NOT law-econ-docx (author-date manuscripts), NOT expert-report-docx, NOT docx-render (renders an existing docx).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -548,7 +548,7 @@
   {
     "id": "1127505234-grind",
     "name": "grind",
-    "description": "name: grind",
+    "description": "Use when work has to keep going with NO session alive — \\\"run this in a loop overnight\\\", \\\"grind loop\\\", \\\"start the loop and go to bed\\\", \\\"keep iterating until the check passes without me\\\", \\\"a fresh agent every iteration\\\", \\\"loop on this for days\\\", \\\"the orchestrator session is burning tokens on status reports\\\", \\\"wake it only when the grid job lands\\\", \\\"what has the loop done so far\\\", \\\"stop the loop\\\", \\\"it keeps re-diagnosing the same dead item\\\". Use proactively when a hill-climb needs many cheap passes over hours or days and each pass costs more to supervise than to run. NEGATIVE ROUTING: a stopping condition for a session that stays ALIVE — a Stop-hook hold, a cron heartbeat, an overnight brief — is the work hold; one delegated piece of work handed to another model and waited on is farm-out; starting a persistent interactive session is agent-spawn. This skill owns the out-of-session loop, the append-only journal that is its whole memory, and the shell gate that decides when a model call is worth spending.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -565,7 +565,7 @@
   {
     "id": "1127505234-headline-card",
     "name": "headline-card",
-    "description": "name: headline-card",
+    "description": "Use this skill when the user asks to add news headline cards, 'Last Week Tonight'-style cards, headline slides, news quote slides, or media quote cards to a Typst presentation. Also use when the user wants to modify existing headline cards (add/remove cards, change quotes, swap logos, fix layout issues). Trigger on: 'add a headline', 'news card', 'LWT card', 'headline slide', 'quote card', 'media quote', 'add a quote from [publication]'.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -582,7 +582,7 @@
   {
     "id": "1127505234-hpc",
     "name": "hpc",
-    "description": "name: hpc",
+    "description": "Use when submitting jobs to UVA HPC (Rivanna/Afton), writing Slurm scripts (sbatch/srun/squeue), converting SGE to Slurm, running compute on any Slurm-managed cluster, or building WRDS data pipelines with polars on HPC. Triggers: 'submit to HPC', 'sbatch', 'squeue', 'slurm job', 'run on Rivanna', 'run on Afton', 'HPC array job', 'convert SGE to Slurm', 'polars on HPC', 'WRDS from HPC'.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -599,7 +599,7 @@
   {
     "id": "1127505234-jev-rules",
     "name": "jev-rules",
-    "description": "name: jev-rules",
+    "description": "Use when a written rule should become a Jev rule check, or an existing one misbehaves — \"turn this rule into a Jev rule\", \"add a rule check\", \"make this a Jev check\", \"calibrate this rule\", \"why does my rule not separate\", \"my rule fires on accepted work\", \"my rule never blocks\", \"the violating case scores 0.6\", \"park this rule\", \"wire this rule\", \"unwire it\", \"add a rule set for <workflow>\", \"add a real case for this rule\". Use proactively whenever a reviewer or lens keeps re-judging the same checkable rule, even if the user never says Jev. NEGATIVE ROUTING: running the existing rules over a change is rule-check.ts inside the workflow, not this skill; whether a phrase is an AI tic is ai-tic; a skill or workflow edit that only consumes rule checks is skill-creator or workflow-creator.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -616,7 +616,7 @@
   {
     "id": "1127505234-jupytext",
     "name": "jupytext",
-    "description": "name: jupytext",
+    "description": "ALWAYS use before touching a notebook as text or running one headlessly - \"convert this notebook to a .py\", \"turn this script into a notebook\", \"get this ipynb into git\", \"the notebook diffs are unreadable\", \"keep the .py and .ipynb in sync\", \"run this notebook end to end\", \"execute the notebook with these parameters\", \"papermill\", \"jupytext\", \"add an R/Stata/SAS kernel\", \"share data between kernels\". Use even when the user only says \"just run the notebook\" - never claim a notebook ran without executing and inspecting it.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -633,7 +633,7 @@
   {
     "id": "1127505234-law-econ-docx",
     "name": "law-econ-docx",
-    "description": "name: law-econ-docx",
+    "description": "Use this skill to BUILD a Word manuscript from LAW AND ECONOMICS markdown — author-date citations plus a reference list, double spaced throughout, Latin Modern typography — for the Journal of Law and Economics, Journal of Legal Studies, JLEO, ALER, or an econ-flavored job market paper. Triggers: 'build the L&E paper', 'law and economics Word template', 'JLE submission docx', 'Journal of Legal Studies format', 'JLEO manuscript', 'author-date Word document', 'econ job market paper in Word', 'Chicago author-date docx', 'make the submission docx for JLE'. NEGATIVE ROUTING: NOT 'law-review-docx' (Bluebook footnotes, TOC and small caps — different citation model), NOT 'docx-typst' (source is Typst, not markdown), NOT the generic 'docx' skill (edits docx content), NOT 'docx-render' (renders an existing docx to PDF/PNG only).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -650,7 +650,7 @@
   {
     "id": "1127505234-law-review-docx",
     "name": "law-review-docx",
-    "description": "name: law-review-docx",
+    "description": "Use this skill to BUILD a formatted Word document from LAW REVIEW / legal MARKDOWN drafts — Bluebook footnotes, TOC, small caps, styled tables and vector figures. Triggers: 'build the law review document', 'make the Word version of my article', 'turn my markdown draft into Word', 'export the article to docx', 'compile/finalize the draft', 'make the submission docx for the law review', 'apply the law review template', 'the figure is blank in Word', 'fix the widows in the compiled PDF'. Use proactively once a legal markdown draft is finished and a Word file is implied but unnamed. NEGATIVE ROUTING: NOT 'law-econ-docx' (author-date citations plus a reference list, for JLE/JLS/JLEO/ALER — different citation model), NOT 'docx-typst' (source is Typst, not markdown), NOT the generic 'docx' skill (edits docx content), NOT 'docx-render' (renders an existing docx to PDF/PNG only), NOT 'docx-repair' (fixes a cloud-editor-damaged docx).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -667,7 +667,7 @@
   {
     "id": "1127505234-lexis",
     "name": "lexis",
-    "description": "name: lexis",
+    "description": "Use when the user says 'Lexis Public Records', 'Secretary of State entity status via Lexis', 'corporate filings', 'is this company revoked / in good standing in Nevada', 'judgments and liens', 'UCC lookup', 'Lexis bankruptcy search', 'FEIN lookup', or 'locate a business'. Also use when the user says 'get this case from Lexis', 'pull it off Lexis+', 'export the opinion from Nexis', or names Lexis/Lexis+/Nexis/Protege as a case-retrieval source. NEGATIVE ROUTING: news archive search (Lexis+ News, Factiva) goes to workflows:news-search; case and opinion retrieval is NOT implemented here — use workflows:westlaw; Delaware entity status is not available on Lexis at all.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -684,7 +684,7 @@
   {
     "id": "1127505234-look-at",
     "name": "look-at",
-    "description": "name: look-at",
+    "description": "Use when the user asks to 'look at', 'analyze', 'describe', 'extract from', or 'what's in' media files like PDFs, images, diagrams, screenshots, or charts. Triggers include: 'what does this image show', 'extract the table from this PDF', 'describe this diagram', 'what's in this screenshot', 'analyze this chart', 'read this image', 'get text from this PDF', 'summarize this document', or requests for specific data extraction from visual or document files. Use for interpreted content, not literal file reading (Read tool).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -701,7 +701,7 @@
   {
     "id": "1127505234-lseg-data",
     "name": "lseg-data",
-    "description": "name: lseg-data",
+    "description": "Use when \"query LSEG/Refinitiv\", \"fundamentals or market data from LSEG\", \"ESG scores\", \"management guidance / guidance reports / GR\", \"RIC/ISIN symbology\", \"corporate governance or activism (poison pills, campaigns)\", \"M&A or IPO deals\", \"syndicated loans or project finance\", \"PE/VC investments\", \"joint ventures\", \"municipal bonds\", \"Lipper fund details\", \"stock screening (fscreen)\", \"Refinitiv news\", \"Workspace web client\", \"Codebook\", or any use of the `lseg.data` Python API. (academic loan/PE data: prefer the wrds skill.)",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -718,7 +718,7 @@
   {
     "id": "1127505234-marimo",
     "name": "marimo",
-    "description": "name: marimo",
+    "description": "ALWAYS load before editing ANY .py file that contains @app.cell or marimo.App — 'edit this notebook', 'add a cell', 'fix the notebook', 'why is this cell not updating', 'my notebook won't run', 'convert this ipynb to marimo', 'turn my Jupyter notebook into marimo', 'start a notebook', 'export the notebook to HTML', 'run marimo', 'the cell says variable already defined', 'marimo edit', 'add Lens', 'address my selections', 'I selected this chart', 'walk me through this notebook'. Use even when the user just says 'the notebook' — hand-editing a marimo file breaks its cell signatures and DAG.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -735,7 +735,7 @@
   {
     "id": "1127505234-news-search",
     "name": "news-search",
-    "description": "name: news-search",
+    "description": "Use when the user says 'search Factiva', 'Factiva', 'Lexis news', 'Lexis+ News', 'news archive search', 'find press releases about a CEO change', 'who preceded the CEO', or 'newspaper coverage of a company'. NEGATIVE ROUTING: Lexis Public Records (entity status, liens, judgments) goes to workflows:lexis; case law goes to workflows:westlaw.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -752,7 +752,7 @@
   {
     "id": "1127505234-nlm",
     "name": "nlm",
-    "description": "name: nlm",
+    "description": "ALWAYS use for ANY NotebookLM work - \"make me a notebook on X\", \"create a notebook\", \"add this PDF/source to the notebook\", \"what notebooks do I have\", \"make a podcast/audio overview of these\", \"generate a video overview\", \"study guide\", \"briefing doc\", \"FAQ from these sources\", \"outline from the notebook\", \"slide deck from these sources\", \"ask my notebook about X\", \"summarize the sources in there\", or any mention of NotebookLM or `nlm`. Use even when the user says \"make a podcast of these papers\" without naming NotebookLM. NOT for open-web research reports - use deep-research instead.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -769,7 +769,7 @@
   {
     "id": "1127505234-notebook-debug",
     "name": "notebook-debug",
-    "description": "name: notebook-debug",
+    "description": "ALWAYS use when an executed notebook has to be checked or has gone wrong - \"debug this notebook\", \"why did the notebook fail\", \"which cell errored\", \"read the traceback from the ipynb\", \"the notebook ran but the output looks wrong\", \"did all the cells run\", \"papermill/jupytext/marimo execution failed\", \"inspect the notebook outputs\". Use proactively before claiming any .ipynb executed successfully — never assert a notebook works without checking its outputs for tracebacks.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -786,7 +786,7 @@
   {
     "id": "1127505234-npx-ownership-panel",
     "name": "npx-ownership-panel",
-    "description": "name: npx-ownership-panel",
+    "description": "ALWAYS use before building anything that joins proxy votes to ownership — 'build the N-PX panel', 'proxy voting panel', 'how did index funds vote on this item', 'passive vs active voting', 'fund-level votes with ownership attached', 'voting by block', 'link ISS funds to CRSP', 'risk.voteanalysis_npx', 'N-PX votes by meeting/agenda item', 'institutional ownership per proposal', '13F or S12 holdings joined to votes', 'build the ownership panel'. Use proactively instead of writing a local pipeline — the panel already exists end-to-end on the WRDS grid. NEGATIVE ROUTING: querying the underlying ISS, Thomson or 13F tables directly, WRDS connection patterns, and the data-defect reference are the wrds skill; generic data building, merging and profiling with no proxy-vote leg is ds — this skill owns the assembled panel and its DAG, not raw table access.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -803,7 +803,7 @@
   {
     "id": "1127505234-openai-batch",
     "name": "openai-batch",
-    "description": "name: openai-batch",
+    "description": "Use when the user says 'OpenAI batch', 'GPT batch', 'OpenAI Batch API', 'submit an OpenAI batch', 'run this through GPT in bulk', 'use my ChatGPT Pro API credits', or when batch-router picked the OpenAI account.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -820,7 +820,7 @@
   {
     "id": "1127505234-paperpile",
     "name": "paperpile",
-    "description": "name: paperpile",
+    "description": "Use when the user asks to \"add paper\", \"paperpile add\", \"fetch PDF for\", \"find and add\", \"search paperpile\", \"find in paperpile\", \"paperpile search\", \"label paper\", \"trash paper\", \"download paper\", \"paperpile index\", \"edit paper metadata\", \"update paper title\", \"fix paper author\", \"paperpile edit\", \"find PDF online\", \"search google for PDF\", \"resolve PDF\", \"fetch PDF for citation\", \"get full-text for DOI\", \"resolve cite to PDF\", or any request to manage their Paperpile library or resolve a citation to a local PDF.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -837,7 +837,7 @@
   {
     "id": "1127505234-pattern-capture",
     "name": "pattern-capture",
-    "description": "name: pattern-capture",
+    "description": "This skill should be used when the user asks to 'find repeated feedback', 'what do I keep correcting', 'capture this pattern', 'DRY my prompting', 'stop repeating myself', 'turn this into a check', 'automate this correction', or when the same type of feedback has been given 3+ times across sessions.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -854,7 +854,7 @@
   {
     "id": "1127505234-permacc",
     "name": "permacc",
-    "description": "name: permacc",
+    "description": "ALWAYS use when URLs in a manuscript need permanent archived copies — 'perma these links', 'archive the URLs in my footnotes', 'add perma links', 'the journal wants perma.cc cites', 'make sure these links don't rot', 'archive this site before it changes', 'snapshot these URLs', 'perma.cc', or when cite-checking a draft with web sources. ALSO use when perma returns 'you've reached your usage limit' despite an institutional account, or when asking which perma folder an account may archive into.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -871,7 +871,7 @@
   {
     "id": "1127505234-pincite",
     "name": "pincite",
-    "description": "name: pincite",
+    "description": "ALWAYS use when a law review manuscript's footnotes need page numbers, or when a page number already in one looks wrong — 'add pincites', 'pincite this draft', 'the editors want pin cites', 'my footnotes have no page cites', 'check my pincites', 'what page does this source say that'. HAND REVIEW: 'review my pincites by hand', 'show me each footnote with its PDF', 'let me enter the page numbers myself', 'apply the pincites I entered'. STATUS: 'what's left to pincite', 'how many pin-cites are left'. WRONG PIN: 'the page number is wrong', 'this pin is off by a page', 'this pincite points at preprint pagination'. Use proactively before any law review submission whose footnotes carry bare cites. NEGATIVE ROUTING: whether a PDF is the version of record, a preprint or proof, or the wrong document entirely is bib-manage — hand off rather than pinning against it, even mid-run; whether a cited source exists or says anything at all is cite-check; Bluebook FORM of a citation is bluebook; archiving URLs is permacc.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -888,7 +888,7 @@
   {
     "id": "1127505234-plugin-creator",
     "name": "plugin-creator",
-    "description": "name: plugin-creator",
+    "description": "This skill should be used when the user asks to 'create a plugin', 'scaffold a plugin', 'set up plugin structure', 'new plugin', 'edit the plugin manifest', 'wire plugin hooks', 'validate plugin structure', 'audit my plugin's enforcement', or needs plugin-level work spanning multiple components. Use proactively whenever plugin.json, marketplace.json or hooks/hooks.json is being edited, even if the user never says 'plugin'. NEGATIVE ROUTING: never invoke plugin-dev:create-plugin, plugin-dev:plugin-structure or plugin-dev:plugin-validator directly — this skill is the wrapper that adds the enforcement audit they lack. Creating or editing a single skill, even inside a plugin, goes to skill-creator; designing, repairing or auditing a multi-phase workflow goes to workflow-creator.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -905,7 +905,7 @@
   {
     "id": "1127505234-prose-rules-econ",
     "name": "prose-rules-econ",
-    "description": "name: prose-rules-econ",
+    "description": "The writing-econ agent's rule skills (writing-general, writing-econ, ai-anti-patterns) loaded through one skill on either launch path. Named by that agent's skills: and initialPrompt:; the registers themselves are agent-internal.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -922,7 +922,7 @@
   {
     "id": "1127505234-prose-rules-legal",
     "name": "prose-rules-legal",
-    "description": "name: prose-rules-legal",
+    "description": "The writing-legal agent's rule skills (writing-general, writing-legal, ai-anti-patterns) loaded through one skill on either launch path. Named by that agent's skills: and initialPrompt:; the registers themselves are agent-internal.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -939,7 +939,7 @@
   {
     "id": "1127505234-prose-rules-review",
     "name": "prose-rules-review",
-    "description": "name: prose-rules-review",
+    "description": "The writing-reviewer agent's rule skills (writing-general, writing-legal, writing-econ, ai-anti-patterns) loaded through one skill on either launch path. Named by that agent's skills: and initialPrompt:; the registers themselves are agent-internal.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -956,7 +956,7 @@
   {
     "id": "1127505234-prose-rules",
     "name": "prose-rules",
-    "description": "name: prose-rules",
+    "description": "The writing agent's rule skills (writing-general, ai-anti-patterns) loaded through one skill on either launch path. Named by that agent's skills: and initialPrompt:; the registers themselves are agent-internal.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -973,7 +973,7 @@
   {
     "id": "1127505234-readwise",
     "name": "readwise",
-    "description": "name: readwise",
+    "description": "ALWAYS use for ANY query or operation against the user''s own Readwise / Reader library — \"search Readwise\", \"find highlights\", \"what did I highlight about X\", \"get quotes from my reading\", \"search my annotations\", \"find that thing I saved about Y\", \"pull the full text of that article\", \"what do my notes say on this\", \"ask readwise\", \"summarize my reading on X\", \"add to reader\", \"save this article\", \"what''s in my reading inbox\", \"archive/tag/delete from Reader\", \"prune reader\", \"clean up readwise\", \"add tagged documents to notebook\". Use even when the user never says \"Readwise\" but is asking about something they read or saved. NOT for web or academic search — this covers only their curated library.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -990,7 +990,7 @@
   {
     "id": "1127505234-replicate-paper",
     "name": "replicate-paper",
-    "description": "name: replicate-paper",
+    "description": "Use when a published empirical finance or accounting result has to be reproduced from data — 'replicate Table 2 of X', 'does this paper replicate', 'reproduce their main result', 'can we get their coefficient', 'our estimate doesn't match the paper', 'grind this replication', 'run an in-design search on this paper', 'apply the AGK rule to X', 'search inside their design until it hits or the leads run out', 'is this hit fragile'. Use proactively whenever a task compares our estimate to a printed coefficient, even if the user never says 'replicate'. NEGATIVE ROUTING: packaging work for a court or expert production is expert-production; building a dataset or model with no published target is ds; the bare out-of-session loop mechanics are grind.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1007,7 +1007,7 @@
   {
     "id": "1127505234-research",
     "name": "research",
-    "description": "name: research",
+    "description": "ALWAYS use for ANY request to find academic papers or run the scholar/consensus CLIs - \"find papers on X\", \"what does the literature say about X\", \"is there research on this\", \"who has written about X\", \"find me cites for this claim\", \"literature search\", \"any papers in the journals I like\", \"top journals only\", \"recent work on X\", \"has anyone studied this\", \"search Google Scholar\", \"search Consensus\", \"get BibTeX\", \"find RCT papers\", \"systematic reviews / meta-analyses of X\", \"filter by journal quartile\", \"papers in these specific journals\". Use proactively before answering an empirical or doctrinal question from memory, and never run scholar/consensus/paperpile by hand in sequence - this skill parallelizes them (and carries targeted CLI references for single-source Consensus filters and Google Scholar BibTeX/auth). NOT for open-web report writing (deep-research).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1024,7 +1024,7 @@
   {
     "id": "1127505234-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Use when the user says \\\"set up workflows\\\", \\\"workflows setup\\\", \\\"is workflows installed correctly\\\", \\\"verify my install\\\", \\\"check the workflows install\\\", \\\"why isn't my agent's guidance loading\\\", \\\"my agent dispatch got denied\\\", \\\"/setup\\\", or asks whether this plugin's agents, their preloaded skills and the main-thread guard's allowlist actually resolve on this machine. Use proactively right after installing or updating the plugin — a preload that fails to resolve is logged to the debug log only, and the run reads exactly as if it had loaded. Machine-level and idempotent; offers one optional user-tier plansDirectory write, always behind a question. NEGATIVE ROUTING: setting up a course's teaching plugin is teaching:setup and checking the Codex CLI is codex:setup; actually upgrading to a newer plugin version is plugin-update — this skill only checks what is installed, it never installs.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1041,7 +1041,7 @@
   {
     "id": "1127505234-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "This skill should be used when the user asks to 'create a skill', 'improve a skill', 'edit a skill', 'add a skill to a plugin', 'add enforcement patterns', 'add Iron Laws or fact rows', 'fix a skill description', 'audit skill enforcement', or needs to substantially create or edit any SKILL.md file — including a single skill inside a plugin. Use plugin-creator only for plugin-level work (manifest, hooks wiring, multi-component scaffolding).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1058,7 +1058,7 @@
   {
     "id": "1127505234-tuicr",
     "name": "tuicr",
-    "description": "name: tuicr",
+    "description": "Review a GitHub/GitLab PR, commit range, working tree, or file in the tuicr TUI — and read the user's annotations back out of the session — or answer questions about tuicr usage and config. Use when the user says \\\"tuicr\\\", \\\"tuicr pr <N>\\\", \\\"review this PR\\\", \\\"review PR #N\\\", \\\"review with tuicr\\\", \\\"code review TUI\\\", \\\"review the working tree\\\", \\\"tuicr all files\\\", \\\"tuicr <file>\\\", \\\"address my tuicr annotations\\\", \\\"read my tuicr review\\\", \\\"what did I annotate in tuicr\\\", \\\"tuicr config\\\", \\\"tuicr keybindings\\\". Use proactively when a finished change needs the user's eyes before it ships, even if they never say \\\"tuicr\\\". NEGATIVE ROUTING: inside a running /work, /dev, /writing or /workshop loop, human review is that workflow's own phase — follow it rather than starting a bare tuicr session; and when the user wants CLAUDE to find the problems rather than annotate them themselves, that is /code-review or /security-review, not this skill.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1075,7 +1075,7 @@
   {
     "id": "1127505234-ui-json-capture",
     "name": "ui-json-capture",
-    "description": "name: ui-json-capture",
+    "description": "Use when the user asks to 'scrape Lex Machina', 'capture Bloomberg Law results', 'get all the search results', 'export more than the row cap', 'the export only gives me 1,000', 'pull the whole docket', 'grab every page of results', 'capture the JSON behind this page', 'page through this site and save the data', or wants the full result set out of an authenticated research UI (Lex Machina, Bloomberg Law, Westlaw, Docket Alarm, UniCourt) whose export is capped or absent. Also use when a site's results are clearly JSON-backed but there is no documented API.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1092,7 +1092,7 @@
   {
     "id": "1127505234-using-skills",
     "name": "using-skills",
-    "description": "name: using-skills",
+    "description": "Injected verbatim into every session by hooks/session-start.ts. Nothing triggers on this description — both invocation paths are off below.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1109,7 +1109,7 @@
   {
     "id": "1127505234-visual-mockup",
     "name": "visual-mockup",
-    "description": "name: visual-mockup",
+    "description": "This skill should be used when the user asks to 'mockup the layout', 'sketch the diagram', 'show me the layout before coding', 'draft the positions', 'quick visual of the layout', 'matplotlib mockup', 'interactive mockup', 'drag and drop layout', 'draw a rough layout', 'prototype the diagram', 'let me arrange the nodes', 'mockup the chart before CeTZ', or when you're about to write a diagram with 4+ nodes or a CeTZ chart and want to confirm the visual with the user first.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1126,7 +1126,7 @@
   {
     "id": "1127505234-visual-verify",
     "name": "visual-verify",
-    "description": "name: visual-verify",
+    "description": "This skill should be used when the user asks to 'verify visual output', 'check how it looks', 'render and review', 'visual verify', 'check the slide', 'does this look right', or when any task produces rendered visual output (slides, charts, documents, UI).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1143,7 +1143,7 @@
   {
     "id": "1127505234-web-scraping",
     "name": "web-scraping",
-    "description": "name: web-scraping",
+    "description": "Use when \"scrape this site at scale\", \"fetch N thousand pages\", \"how many workers should this scraper use\", \"am I hammering this server\", \"we're getting 429s / blocked / CAPTCHAs\", \"should we use a proxy\", \"Zyte\", \"ScrapingBee\", \"Web Unlocker\", \"residential proxy\", \"rotate proxies\", \"scrape with Web Unlocker\", \"query Bright Data\", \"Bright Data datasets\", \"Bright Data Web Archive / Wayback alternative\", \"FINRA BrokerCheck data\", \"SEC IAPD / adviserinfo data\", \"Investment Adviser Public Disclosure\", \"broker/adviser disclosure snapshots\", \"LinkedIn/Crunchbase/Glassdoor company or people dataset\", or any use of the Bright Data API (datasets/list, Web Archive search/dump, Web Unlocker zones).",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1160,7 +1160,7 @@
   {
     "id": "1127505234-westlaw",
     "name": "westlaw",
-    "description": "name: westlaw",
+    "description": "Use when the user says 'get this case from Westlaw', 'export the case as Word', 'download the opinion', 'pull 87 F.3d 536', 'I need the Westlaw version', 'get me the real text of this case', or 'the OCR is garbled, get the publisher text'. NEGATIVE ROUTING: excerpting an opinion already in hand into a course reading is workflows:elide-case; free case law with no subscription is workflows:courtlistener. This skill only retrieves and exports from Westlaw.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1177,7 +1177,7 @@
   {
     "id": "1127505234-work",
     "name": "work",
-    "description": "name: work",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1194,7 +1194,7 @@
   {
     "id": "1127505234-workflow-creator",
     "name": "workflow-creator",
-    "description": "name: workflow-creator",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1211,7 +1211,7 @@
   {
     "id": "1127505234-workshop",
     "name": "workshop",
-    "description": "name: workshop",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1228,7 +1228,7 @@
   {
     "id": "1127505234-wrds",
     "name": "wrds",
-    "description": "name: wrds",
+    "description": "Use when \"query WRDS\", \"access Compustat/CRSP/ExecuComp/Capital IQ\", \"Form 4 insider data\", \"Form 144 proposed insider sales (Thomson)\", \"13F institutional ownership (Thomson)\", \"13D/13G blockholders\", \"ISS governance/compensation/voting/directors\", \"proxy advisor recommendations\", \"shareholder proposals / 14a-8\", \"TAQ intraday/NBBO\", \"SDC M&A or new issues\", \"DealScan syndicated loans\", \"PitchBook PE/VC deals\", \"FISD corporate bonds\", \"municipal bonds / muni trades / MSRB RTRS / SDC municipals\", \"Form D/ADV\", \"fund formation\", \"FJC court data\", \"linking datasets / join keys (gvkey-permno via CCM, cik-gvkey via wciklink, DealScan-Compustat)\", or any WRDS PostgreSQL query or SAS ETL on the WRDS grid (qsub/qsas/SGE). NEGATIVE ROUTING: EDGAR filings, filing text and filing parsers go to edgar.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1245,7 +1245,7 @@
   {
     "id": "1127505234-writing-econ",
     "name": "writing-econ",
-    "description": "name: writing-econ",
+    "description": "ALWAYS load BEFORE drafting, revising or grading FINANCE or ACCOUNTING journal prose — 'write the paper', 'draft the introduction of my JF submission', 'revise Section 3', 'polish the job-market paper', 'does this read like a finance paper', 'tighten the abstract', 'is this well written for JFE/RFS/JAR/TAR', 'should I write we find or the paper shows', 'do I cross-reference by Section or Part', 'is agents jargon'. Covers Journal of Finance, JFE, RFS, Journal of Accounting Research, The Accounting Review, JAE, CAR, RAST, and the working and job-market papers aimed at them. This skill carries ONLY what is additional to the base register: load `writing-general` alongside it — the diction, tic, vindicated-phrase and formatting rules live there and are assumed here. Do NOT load this for a law review article or legal scholarship (use `writing-legal`) or for a comment letter, memo, brief or professional email (`writing-general` alone) — importing a finance rule into either of those makes the prose worse.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1262,7 +1262,7 @@
   {
     "id": "1127505234-writing-general",
     "name": "writing-general",
-    "description": "name: writing-general",
+    "description": "ALWAYS load BEFORE writing or revising any serious prose a human will read — 'write the memo', 'draft the comment letter', 'draft this section', 'polish the brief', 'revise this email', 'tighten the introduction', 'is this well written', 'review my prose', 'fix the writing here', 'make this sound less like AI', 'should I say we or the paper'. This is the BASE register: the Strunk-derived diction rules, the prohibited-construction tic table, the vindicated phrases and the formatting rules that hold for every domain, plus the register for prose that is neither a law review article nor a journal submission (comment letters, memos, briefs, white papers, board memoranda, professional email). For a T14 law review article or legal scholarship carrying footnotes, load `writing-legal` ALONGSIDE this one; for a finance or accounting journal submission or job-market paper, load `writing-econ` alongside this one — those two carry only what is ADDITIONAL to this base and are useless without it.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1279,7 +1279,7 @@
   {
     "id": "1127505234-writing-legal",
     "name": "writing-legal",
-    "description": "name: writing-legal",
+    "description": "ALWAYS load BEFORE drafting, revising or grading LAW REVIEW prose — 'write the article', 'draft this Part', 'revise my note', 'polish the law review piece', 'does this sound like a law review article', 'edit my seminar paper', 'is this Part well written', 'should I write This Article or This paper', 'do I cross-reference by Part or Section', 'how do I transition between Parts', 'the sections don't connect', 'is pursuant to legalese'. Covers T14 flagship articles, student notes, seminar papers and any legal scholarship carrying footnotes and Bluebook short forms. This skill carries ONLY what is additional to the base register: load `writing-general` alongside it — the diction, tic, vindicated-phrase and formatting rules live there and are assumed here. Do NOT load this for a finance or accounting journal submission (use `writing-econ`) or for a comment letter, memo, brief or professional email (`writing-general` alone) — importing a law review rule into either of those makes the prose worse.",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",
@@ -1296,7 +1296,7 @@
   {
     "id": "1127505234-writing",
     "name": "writing",
-    "description": "name: writing",
+    "description": "",
     "version": "1.0.0",
     "author": "edwinhu",
     "repository": "https://github.com/edwinhu/workflows",

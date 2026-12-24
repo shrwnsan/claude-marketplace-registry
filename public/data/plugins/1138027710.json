@@ -21,7 +21,7 @@
   {
     "id": "1138027710-migrate-to-rsbuild",
     "name": "migrate-to-rsbuild",
-    "description": "name: migrate-to-rsbuild",
+    "description": "Migrate webpack, Vite, create-react-app (CRA/CRACO), or Vue CLI projects to Rsbuild.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1138027710-migrate-to-rslib",
     "name": "migrate-to-rslib",
-    "description": "name: migrate-to-rslib",
+    "description": "Migrate tsc or tsup library projects to Rslib.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1138027710-migrate-to-rslint",
     "name": "migrate-to-rslint",
-    "description": "name: migrate-to-rslint",
+    "description": "Migrate ESLint flat config or Oxlint to Rslint, preserving rule options, file scopes, and plugins while updating lint scripts, editor settings, and inline directives.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1138027710-migrate-to-rstest",
     "name": "migrate-to-rstest",
-    "description": "name: migrate-to-rstest",
+    "description": "Migrate Jest, Vitest, or Playwright Test to Rstest while preserving test discovery, assertions, mocks, snapshots, and coverage.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1138027710-rsbuild-best-practices",
     "name": "rsbuild-best-practices",
-    "description": "name: rsbuild-best-practices",
+    "description": "Configure, review, or troubleshoot Rsbuild applications, including build/dev commands, assets, type checking, and bundle optimization.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1138027710-rsbuild-v2-upgrade",
     "name": "rsbuild-v2-upgrade",
-    "description": "name: rsbuild-v2-upgrade",
+    "description": "Use when upgrading a Rsbuild 1.x project to v2, including dependency and configuration updates.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1138027710-rsdoctor-analysis",
     "name": "rsdoctor-analysis",
-    "description": "name: rsdoctor-analysis",
+    "description": "Use when analyzing Rspack/Webpack bundles from local `rsdoctor-data.json` and producing evidence-based optimization recommendations.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1138027710-rsdoctor-v2-upgrade",
     "name": "rsdoctor-v2-upgrade",
-    "description": "name: rsdoctor-v2-upgrade",
+    "description": "Upgrade Rspack projects from Rsdoctor 1.x to 2.0. Use when replacing legacy Rsdoctor packages, converting Rsdoctor setup to ESM, updating removed or deprecated options, moving MCP workflows to Agent CLI, or validating Node.js and Rspack compatibility for an Rsdoctor 2.0 upgrade.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1138027710-rslib-best-practices",
     "name": "rslib-best-practices",
-    "description": "name: rslib-best-practices",
+    "description": "Configure, review, or troubleshoot Rslib library builds, output formats, declarations, dependency handling, and integrations.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1138027710-rslib-modern-package",
     "name": "rslib-modern-package",
-    "description": "name: rslib-modern-package",
+    "description": "Design, modernize, or review JS/TS npm packages using an opinionated Rslib baseline for ESM, exports, types, dependencies, and release readiness.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1138027710-rspack-best-practices",
     "name": "rspack-best-practices",
-    "description": "name: rspack-best-practices",
+    "description": "Configure, review, or troubleshoot Rspack builds, including loaders, CSS, assets, type checking, bundle optimization, and profiling.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1138027710-rspack-debugging",
     "name": "rspack-debugging",
-    "description": "name: rspack-debugging",
+    "description": "Debug native Rspack crashes, segmentation faults, deadlocks, or stuck builds with LLDB and matching debug symbols.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1138027710-rspack-split-chunks",
     "name": "rspack-split-chunks",
-    "description": "name: rspack-split-chunks",
+    "description": "Diagnose or tune Rspack splitChunks for duplicate modules, route over-fetching, cache groups, caching, or oversized chunks.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1138027710-rspack-tracing",
     "name": "rspack-tracing",
-    "description": "name: rspack-tracing",
+    "description": "Capture or analyze Rspack build traces to locate slow compiler phases, plugins, loaders, or the last events before a build failure.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1138027710-rspack-v2-upgrade",
     "name": "rspack-v2-upgrade",
-    "description": "name: rspack-v2-upgrade",
+    "description": "Use when upgrading a Rspack 1.x project to v2, including dependency and configuration updates.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1138027710-rspress-best-practices",
     "name": "rspress-best-practices",
-    "description": "name: rspress-best-practices",
+    "description": "Configure, review, or troubleshoot Rspress v2 sites, including content conventions, navigation, MDX, assets, search, and deployment.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1138027710-rspress-custom-theme",
     "name": "rspress-custom-theme",
-    "description": "name: rspress-custom-theme",
+    "description": "Customize Rspress v2 themes with CSS variables, class overrides, Layout slots, icons, or component ejection.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1138027710-rspress-description-generator",
     "name": "rspress-description-generator",
-    "description": "name: rspress-description-generator",
+    "description": "Generate missing description frontmatter for Rspress Markdown/MDX pages, including new docs pages and site-wide SEO metadata updates.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1138027710-rspress-docs-generator",
     "name": "rspress-docs-generator",
-    "description": "name: rspress-docs-generator",
+    "description": "Create a Rspress v2 docs site or maintain existing Rspress v2 documentation for project changes.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1138027710-rspress-v2-upgrade",
     "name": "rspress-v2-upgrade",
-    "description": "name: rspress-v2-upgrade",
+    "description": "Migrate Rspress projects from v1 to v2. Use when a user asks to upgrade Rspress, follow the v1-to-v2 guide, update configs/themes, or validate the upgrade.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1138027710-rstest-best-practices",
     "name": "rstest-best-practices",
-    "description": "name: rstest-best-practices",
+    "description": "Set up, write, or review Rstest tests and configuration, including environments, mocks, snapshots, coverage, CI, and worker pool performance tuning.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1138027710-rstest-debugging",
     "name": "rstest-debugging",
-    "description": "name: rstest-debugging",
+    "description": "Diagnose Rstest startup, build, runtime, logging, memory, or performance problems using traces and comparable measurements.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",
@@ -395,7 +395,7 @@
   {
     "id": "1138027710-storybook-rsbuild",
     "name": "storybook-rsbuild",
-    "description": "name: storybook-rsbuild",
+    "description": "Set up or migrate Storybook to Rsbuild, configure rsbuildFinal, or integrate with Rslib, Modern.js, or Rspack.",
     "version": "1.0.0",
     "author": "RstackJS",
     "repository": "https://github.com/rstackjs/agent-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1200545219-audit-search",
     "name": "audit-search",
-    "description": "name: audit-search",
+    "description": "Search the AxonFlow audit trail for recent tool executions, policy decisions, and PII detections — use to answer \"what happened recently?\" or to gather compliance evidence",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1200545219-axonflow-status",
     "name": "axonflow-status",
-    "description": "name: axonflow-status",
+    "description": "Show AxonFlow plugin status — client_id (formerly tenant_id), endpoint, config file paths, and where to upgrade to Hosted Starter",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -55,7 +55,7 @@
   {
     "id": "1200545219-create-override",
     "name": "create-override",
-    "description": "name: create-override",
+    "description": "Create a governed session override for a policy that would otherwise deny — mandatory justification, server-clamped TTL, blocked for critical-risk policies",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -72,7 +72,7 @@
   {
     "id": "1200545219-explain-decision",
     "name": "explain-decision",
-    "description": "name: explain-decision",
+    "description": "Fetch the full reasoning behind an AxonFlow policy decision — matched policies, risk level, override availability, recent hit count",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -89,7 +89,7 @@
   {
     "id": "1200545219-list-overrides",
     "name": "list-overrides",
-    "description": "name: list-overrides",
+    "description": "List active session overrides scoped to the caller's tenant — useful for auditing dangling overrides or confirming an override is in effect before retrying",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -106,7 +106,7 @@
   {
     "id": "1200545219-list-recent-decisions",
     "name": "list-recent-decisions",
-    "description": "name: list-recent-decisions",
+    "description": "Surface the user's recent AxonFlow governance decisions — answers \"what just got blocked\", \"show me my recent denials\", or feeds a decision-history forensic flow",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",
@@ -123,7 +123,7 @@
   {
     "id": "1200545219-revoke-override",
     "name": "revoke-override",
-    "description": "name: revoke-override",
+    "description": "Revoke a previously-created AxonFlow session override — emits an audit event and ensures subsequent policy evaluations no longer consult it",
     "version": "1.0.0",
     "author": "AxonFlow",
     "repository": "https://github.com/getaxonflow/axonflow-claude-plugin",

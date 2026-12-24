@@ -21,7 +21,7 @@
   {
     "id": "1073713558-ai-act-screening",
     "name": "ai-act-screening",
-    "description": "name: ai-act-screening",
+    "description": "Preliminary EU AI Act screening of a GAIK Solution Configuration Wizard solution pack. It proposes, never blocks. The wizard offers it after Phase 12; also use when the user asks for an AI Act check, risk classification or compliance screening of a wizard pack or GAIK use case.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -38,7 +38,7 @@
   {
     "id": "1073713558-build-software-component",
     "name": "build-software-component",
-    "description": "name: build-software-component",
+    "description": "",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -55,7 +55,7 @@
   {
     "id": "1073713558-component-check",
     "name": "component-check",
-    "description": "name: component-check",
+    "description": "Runs gaik's schema generator (flat, nested-list and two-list schemas, every field type, date formats and defaults), extractor, vision extractor, RAG pipeline (embedder, in-memory vector store, retriever, answer generator with citations), tabular agent and vision parser on synthetic invoices (Finnish and English text, a PDF, a scanned PNG and a CSV) with one or more providers (Azure, OpenAI, Google, Vertex, CSC Aitta, Anthropic, Anthropic on Foundry), checks each output against expected fields, types, values, numbers, citations and text, can have a subscription CLI (Claude Code, Codex or Antigravity) judge every output without an API key, and compares a run with an earlier one. Also gives the browser steps for the same checks on the deployed demo's schema-generator, extractor and vision-extractor pages. Use before tagging a gaik release, after a change to the extractor, schema generator, vision extractor, RAG components, tabular agent, vision parser or LLM layer, to compare providers or models, or for \"testaa komponentit\", \"aja komponenttitestit\", \"toimiiko extractor eri malleilla\", \"check the components before a release\". Manual and local; the same runner also runs in the live-smoke workflow. The release certification gate is scripts/release_check.py, not this skill.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -72,7 +72,7 @@
   {
     "id": "1073713558-create-evaluations",
     "name": "create-evaluations",
-    "description": "name: create-evaluations",
+    "description": "",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -89,7 +89,7 @@
   {
     "id": "1073713558-create-usecase-description",
     "name": "create-usecase-description",
-    "description": "name: create-usecase-description",
+    "description": "",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -106,7 +106,7 @@
   {
     "id": "1073713558-gaik-add-examples",
     "name": "gaik-add-examples",
-    "description": "name: gaik-add-examples",
+    "description": "",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -123,7 +123,7 @@
   {
     "id": "1073713558-gaik-sync",
     "name": "gaik-sync",
-    "description": "name: gaik-sync",
+    "description": "Audits the GAIK Solution Wizard's component registry, reference cards, and SKILL.md guidance against the installed gaik package, then proposes and applies the updates needed to keep them in sync. Use after changing gaik components (new component, renamed constructor/method, changed options, removed component, new install extra, new module) or after bumping the gaik version. Runs a deterministic introspection scan, classifies each finding, and edits only after you approve a change table. Taking a gaik release into the Solution Wizard v2 fork is the wizard-upstream-sync skill.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -140,7 +140,7 @@
   {
     "id": "1073713558-solution-wizard",
     "name": "solution-wizard",
-    "description": "name: solution-wizard",
+    "description": "GAIK Solution Configuration Wizard. Guides the user from a natural-language use-case description to a validated executable blueprint (JSON), a Mermaid workflow diagram, a standards-based BPMN 2.0 visual blueprint, a runnable PoC, and a use-case documentation suite. Collects the complete requirement set with a completeness gate, reasons about each component's behaviour-changing options, selects GAIK components, and validates everything. Use when someone describes a business problem or use case and wants a GAIK solution, blueprint or PoC designed for it.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -157,7 +157,7 @@
   {
     "id": "1073713558-wizard-upstream-sync",
     "name": "wizard-upstream-sync",
-    "description": "name: wizard-upstream-sync",
+    "description": "Takes upstream GAIK-project/gaik-toolkit changes (a gaik release, Solution Wizard registry or guidance updates, backend fixes) into the Solution Wizard v2 fork NCF-public/gaik-toolkit-configuration-wizard-v2 as one checked pull request to develop. Lists the upstream commits since the last sync and what each touches, flags gaik public-surface, extras and pin changes and the files the fork would inherit, predicts merge conflicts, runs the gaik-sync audit and the wizard's tests in a separate worktree, and drafts the PR and its review note. Use whenever a new gaik version or other upstream backend change should reach wizard v2, when asked what upstream has that the wizard lacks, or for \"tuo gaikin muutokset wizardiin\", \"synkkaa upstream wizard v2:een\", \"gaik 0.8.x wizardiin\". Keeping the registry in step with gaik inside one repository is the gaik-sync skill; reviewing pull requests is not this skill.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",
@@ -174,7 +174,7 @@
   {
     "id": "1073713558-wizard-usecase-run",
     "name": "wizard-usecase-run",
-    "description": "name: wizard-usecase-run",
+    "description": "Walks a set of different use cases (document extraction, RAG, audio, classification, report writing, questions over tabular data) through a running Solution Wizard v2 with the real agent and checks the result of each - the components chosen, the gates, the generated PoC package and optionally its test run - plus what a tester tries by hand, such as a reload during a reply, reopening a gate, asking for a change after approval, writing in another language and ending the session. Use when asked to test the wizard with several use cases, to check that a change to the wizard API, the agent prompt or the skill still produces working sessions end to end, or for \"aja wizardin use caset\", \"testaa wizard eri use caseilla\", \"run the use case set\". Also use it to save a session at each gate and restore one, so a later phase can be tried without starting over (\"hyppää vaiheeseen\", \"snapshot\", \"tallenna vaihe\"). Local and manual; it is not part of CI. For the web app's own behaviour use its Playwright specs.",
     "version": "1.0.0",
     "author": "GAIK-project",
     "repository": "https://github.com/GAIK-project/gaik-toolkit",

@@ -21,7 +21,7 @@
   {
     "id": "1284636294-brainstorm",
     "name": "brainstorm",
-    "description": "description: \"Run the AIPG brainstorm workflow, which writes one fully committed variation per lens for a human to pick or combine, with no AI verdict. Use only when the user explicitly asks for the A",
+    "description": "Run the AIPG brainstorm workflow, which writes one fully committed variation per lens for a human to pick or combine, with no AI verdict. Use only when the user explicitly asks for the AIPG brainstorm workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -38,7 +38,7 @@
   {
     "id": "1284636294-debug",
     "name": "debug",
-    "description": "description: \"Run the AIPG debug workflow, which reviews a repo or change for production defects and then fixes the triaged issue files with develop's fix mode. Use only when the user explicitly asks ",
+    "description": "Run the AIPG debug workflow, which reviews a repo or change for production defects and then fixes the triaged issue files with develop's fix mode. Use only when the user explicitly asks for the AIPG debug workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -55,7 +55,7 @@
   {
     "id": "1284636294-decide",
     "name": "decide",
-    "description": "description: \"Run the AIPG decide workflow, which runs a bounded chain of investigators that find and improve the options, ranks the options in one weighted matrix and has a final reviewer verify the ",
+    "description": "Run the AIPG decide workflow, which runs a bounded chain of investigators that find and improve the options, ranks the options in one weighted matrix and has a final reviewer verify the ranking. Use only when the user explicitly asks for the AIPG decide workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -72,7 +72,7 @@
   {
     "id": "1284636294-develop",
     "name": "develop",
-    "description": "description: \"Run the AIPG develop workflow, which builds the todo blocks of approved plan files in feature, section and fix modes, then lands the accepted work on the current branch, staged or commit",
+    "description": "Run the AIPG develop workflow, which builds the todo blocks of approved plan files in feature, section and fix modes, then lands the accepted work on the current branch, staged or committed. It also works the project's backlog with the user. Use only when the user explicitly asks for the AIPG develop workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -89,7 +89,7 @@
   {
     "id": "1284636294-docs",
     "name": "docs",
-    "description": "description: \"Run the AIPG docs workflow, which copies the docs a project builds against verbatim from the web, repos or local files. It then scrubs the captured web pages and curates and indexes the ",
+    "description": "Run the AIPG docs workflow, which copies the docs a project builds against verbatim from the web, repos or local files. It then scrubs the captured web pages and curates and indexes the set into a working folder. Use only when the user explicitly asks for the AIPG docs workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -106,7 +106,7 @@
   {
     "id": "1284636294-enhance",
     "name": "enhance",
-    "description": "description: \"Run the AIPG enhance workflow, which audits a working system read-only through lenses and returns verified proposals scored by impact for the user to triage. Nothing is applied. Use only",
+    "description": "Run the AIPG enhance workflow, which audits a working system read-only through lenses and returns verified proposals scored by impact for the user to triage. Nothing is applied. Use only when the user explicitly asks for the AIPG enhance workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -123,7 +123,7 @@
   {
     "id": "1284636294-investigate",
     "name": "investigate",
-    "description": "description: \"Run the AIPG investigate workflow, which finds an answer that already exists and qualifies it against fixed pass/fail criteria, until nothing qualifying is left unsearched. Use only when",
+    "description": "Run the AIPG investigate workflow, which finds an answer that already exists and qualifies it against fixed pass/fail criteria, until nothing qualifying is left unsearched. Use only when the user explicitly asks for the AIPG investigate workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",
@@ -140,7 +140,7 @@
   {
     "id": "1284636294-refine",
     "name": "refine",
-    "description": "description: \"Run the AIPG refine workflow, which converges a plan file before develop builds it. A read-only critic under a fixed defect bar and a minimal-fold editor alternate until one round is cle",
+    "description": "Run the AIPG refine workflow, which converges a plan file before develop builds it. A read-only critic under a fixed defect bar and a minimal-fold editor alternate until one round is clean. Use only when the user explicitly asks for the AIPG refine workflow.",
     "version": "1.0.0",
     "author": "Blakeem",
     "repository": "https://github.com/Blakeem/aipromptguide-workflows",

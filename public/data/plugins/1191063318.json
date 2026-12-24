@@ -21,7 +21,7 @@
   {
     "id": "1191063318-bluesky-post",
     "name": "bluesky-post",
-    "description": "name: bluesky-post",
+    "description": "Use when the user wants to post or schedule to Bluesky through Publora. Handles the 300-character cap, auto-detected hashtags and links, up to 4 images, and videos. Alt text cannot be set through the API. Needs a Bluesky app password, never the main password. Not for Mastodon (use social-post).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1191063318-instagram-post",
     "name": "instagram-post",
-    "description": "name: instagram-post",
+    "description": "Use when the user wants to post or schedule to Instagram through Publora: a single image, a 2-10 image carousel, a Reel or a Story. Requires a Business account and an image or video; text-only posts are rejected by the API. Not for Threads (use threads-post).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1191063318-linkedin-analytics",
     "name": "linkedin-analytics",
-    "description": "name: linkedin-analytics",
+    "description": "Analyze LinkedIn performance and manage engagement through Publora. Use when the user asks how a LinkedIn post or account performed (impressions, reach, reactions, comments, reshares, follower growth) or wants to react, comment, reshare or resolve an @mention. Not for creating posts (use linkedin-post).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1191063318-linkedin-post",
     "name": "linkedin-post",
-    "description": "name: linkedin-post",
+    "description": "Use when the user wants to publish or schedule a LinkedIn post through Publora: text, a multi-image grid, a video, a PDF document, or @mentions. Not for analytics, reactions, comments or reshares (use linkedin-analytics), and not for other platforms.",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1191063318-social-post",
     "name": "social-post",
-    "description": "name: social-post",
+    "description": "Use when the user wants to post or schedule to YouTube, a Facebook Page or Mastodon through Publora. YouTube needs a video on every post, Facebook publishes to Pages only, Mastodon caps at 500 characters. Not for the platforms that have their own skill.",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1191063318-telegram-post",
     "name": "telegram-post",
-    "description": "name: telegram-post",
+    "description": "Use when the user wants to post or schedule to a Telegram channel or group through Publora, using a bot. Covers Telegram markdown, silent delivery, link previews and forward protection. Bot API caps media captions at 1,024 characters and videos at 50 MB. Not for other platforms (each has its own skill).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1191063318-threads-post",
     "name": "threads-post",
-    "description": "name: threads-post",
+    "description": "Create and schedule Threads posts, multi-part chains, image carousels and reply control via Publora MCP. Use when the user wants to post to Meta's Threads, including long content that Publora splits into a connected chain of replies past 500 characters. Not for Instagram (use instagram-post) or X threads (use x-post).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1191063318-tiktok-post",
     "name": "tiktok-post",
-    "description": "name: tiktok-post",
+    "description": "Use when the user wants to upload or schedule a TikTok video through Publora, with privacy, comment, duet, stitch and commercial-disclosure settings. Video runs 3 seconds to 10 minutes at 23+ FPS; carousels take up to 35 images. Unaudited apps can publish private videos only. Not for Reels (use instagram-post).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1191063318-x-post",
     "name": "x-post",
-    "description": "name: x-post",
+    "description": "Use when the user wants to post or schedule to X (Twitter) through Publora, including threads auto-split past 280 characters, up to 4 images, or a video up to 140 seconds. X needs a paid Publora plan. Not for Threads or Bluesky (each has its own skill).",
     "version": "1.0.0",
     "author": "Publora",
     "repository": "https://github.com/publora/skills",

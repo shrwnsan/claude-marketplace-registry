@@ -2,7 +2,7 @@
   {
     "id": "1181120145-ask-claude",
     "name": "ask-claude",
-    "description": "name: ask-claude",
+    "description": "Recommend the best way to have Claude do something, checked against Anthropic's current docs, then write the prompt and run it once approved. Use when someone asks how they should prompt you, what the best way to ask for something is, or which Claude feature fits a job (CLAUDE.md, skill, hook, subagent, workflow, plan mode, /goal, MCP, headless, the API), even if they don't name a feature.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -19,7 +19,7 @@
   {
     "id": "1181120145-commit",
     "name": "commit",
-    "description": "name: commit",
+    "description": "Commit the current changes as atomic commits, recording risks, tradeoffs, and alternatives considered.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -36,7 +36,7 @@
   {
     "id": "1181120145-diff-explainer",
     "name": "diff-explainer",
-    "description": "name: diff-explainer",
+    "description": "Builds a shareable HTML walkthrough of the current changes, highlighting risks, tradeoffs, and alternatives considered.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -53,7 +53,7 @@
   {
     "id": "1181120145-domain-model",
     "name": "domain-model",
-    "description": "name: domain-model",
+    "description": "Turn a described business process into a domain model. Use when someone walks through how their business works and asks for a domain model, or for the concepts and rules hiding in it. Not for questions about how to build something in code, like STI versus a polymorphic association, schema design, or which class owns what.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -70,7 +70,7 @@
   {
     "id": "1181120145-implement-with-tdd",
     "name": "implement-with-tdd",
-    "description": "name: implement-with-tdd",
+    "description": "Implement a SPEC, plan, or feature  outside-in, with TDD.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -87,7 +87,7 @@
   {
     "id": "1181120145-multi-lens-review",
     "name": "multi-lens-review",
-    "description": "name: multi-lens-review",
+    "description": "Review a change for defects, then against its spec, its codebase's conventions, the domains trying to emerge from it, and whatever still depends on what it replaced.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -104,7 +104,7 @@
   {
     "id": "1181120145-plain-english",
     "name": "plain-english",
-    "description": "name: plain-english",
+    "description": "Explain something to someone who knows nothing about it.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -121,7 +121,7 @@
   {
     "id": "1181120145-pr",
     "name": "pr",
-    "description": "name: pr",
+    "description": "Open a draft pull request with a description you write and sign, and post the risks you find as line notes.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -138,7 +138,7 @@
   {
     "id": "1181120145-preparatory-refactor",
     "name": "preparatory-refactor",
-    "description": "name: preparatory-refactor",
+    "description": "Identify opportunities to introduce a refactor that would make a feature easy to implement.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -155,7 +155,7 @@
   {
     "id": "1181120145-risk-score",
     "name": "risk-score",
-    "description": "name: risk-score",
+    "description": "Score how risky a pull request or branch is with fixed rules, and reply with the result as JSON. Use when asked how risky a PR, branch, or diff is, or to gate CI on PR risk.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -172,7 +172,7 @@
   {
     "id": "1181120145-rubber-duck",
     "name": "rubber-duck",
-    "description": "name: rubber-duck",
+    "description": "Start a rubber duck session. Use when someone says \"rubber duck\" or asks to talk through code, a change, or a design, even if they also ask for your verdict.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -189,7 +189,7 @@
   {
     "id": "1181120145-ship",
     "name": "ship",
-    "description": "name: ship",
+    "description": "",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -206,7 +206,7 @@
   {
     "id": "1181120145-slice",
     "name": "slice",
-    "description": "name: slice",
+    "description": "Cut a feature or idea down to one full-stack slice.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -223,7 +223,7 @@
   {
     "id": "1181120145-trace",
     "name": "trace",
-    "description": "name: trace",
+    "description": "Run a scenario and record what actually happened.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -240,7 +240,7 @@
   {
     "id": "1181120145-understand",
     "name": "understand",
-    "description": "name: understand",
+    "description": "Use the Socratic method to understand something. Use when someone asks for help understanding, learning, or getting up to speed on how part of their app works, or will work, before they change, review, debug, or build it: a feature, PR, ticket, file, or something not built yet. Not for a direct question that wants a direct answer.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",
@@ -257,7 +257,7 @@
   {
     "id": "1181120145-visualize",
     "name": "visualize",
-    "description": "name: visualize",
+    "description": "Draw how part of the code behaves, or how a change affects it, as one picture product and engineering can both read. Use when asked to sketch, draw, diagram, map out, or lay out rules, hand-offs, or stages, or to show someone who doesn't read code how something works or what a branch changes.",
     "version": "1.0.0",
     "author": "thoughtbot",
     "repository": "https://github.com/thoughtbot/the-process",

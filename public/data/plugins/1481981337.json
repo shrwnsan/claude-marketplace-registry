@@ -21,7 +21,7 @@
   {
     "id": "1481981337-claude-upgrade-audit",
     "name": "claude-upgrade-audit",
-    "description": "name: claude-upgrade-audit",
+    "description": "Audit a project's Claude setup after a new Claude model or Claude Code release. Researches official Anthropic sources (model docs, prompting and migration guides, Claude Code changelog, announcements) and official plus team YouTube channels, then checks CLAUDE.md, settings.json, rules, subagents, skills, hooks, workflows and org/user instructions line by line, and answers in chat with sourced proposals and ready-to-paste new files. Also flags leaked secrets, over-broad or redundant permission rules and stale command/path references in that config. Use this whenever someone mentions a new Claude model (e.g. \"Opus 5.6 is out\", \"we switched to Sonnet X\"), asks whether their CLAUDE.md or settings are still needed or up to date, wants to know which new settings, modes or features are worth turning on after an update, or asks to \"clean up\" or \"modernize\" their Claude configuration, even if they don't say \"audit\".",
     "version": "1.0.0",
     "author": "nbomers",
     "repository": "https://github.com/nbomers/claude-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1481981337-merge-train",
     "name": "merge-train",
-    "description": "name: merge-train",
+    "description": "Merge several open pull requests one after another without breaking each other - one PR at a time, keep the CI runner free for it, wait for its CI, merge, only then the next. Use whenever someone asks to merge the open PRs, to \"land\", \"clean up\" or \"finish\" several PRs, even if they don't say how.",
     "version": "1.0.0",
     "author": "nbomers",
     "repository": "https://github.com/nbomers/claude-skills",

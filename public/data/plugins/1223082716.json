@@ -2,7 +2,7 @@
   {
     "id": "1223082716-ai-api-test-skill",
     "name": "ai-api-test-skill",
-    "description": "name: api-test-E10",
+    "description": "当前 test-automation 项目内置的接口自动化编写 skill，物理位置 `.claude/skills/api-test-E10/`。用于在 `\\test-automation\\E10自动化\\接口自动化测试` 中新增、维护、补齐、迁移接口测试方法与 pytest 用例。触发场景包括：新增接口方法、新增接口测试用例、参考 Java Controller 源码或 Jacoco 报告补齐未覆盖接口、维护已有接口方法与用例、补齐参数化、修复接口断言、按指定位置插入代码、按 URL 查重复实现、处理 UTF-8 中文编码、执行 pytest 并根据真实报错循环修复直到通过。运行时产物统一放在项目根 `api_test_dwp_temp/` 目录下。",
     "version": "1.0.0",
     "author": "buer2233",
     "repository": "https://github.com/buer2233/ai-api-test-skill",

@@ -2,7 +2,7 @@
   {
     "id": "1469008613--template",
     "name": "_template",
-    "description": "name: skill-name-here",
+    "description": "One sentence on when Claude should use this skill. Be specific about the trigger.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1469008613-business-loop",
     "name": "business-loop",
-    "description": "name: business-loop",
+    "description": "Turn a business ask (GTM plan, financial model, pricing tool, investor or live deck, content calendar, report, proposal, or an unfamiliar business task) into a finished deliverable that is ready to use, by writing an acceptance contract first, then building, verifying, challenging, rendering and inspecting the real file until every check passes with evidence. Stands alone from a plain request; reads a Business Intent Brief from the strategy skill if one exists. Use for \"run the business loop\", \"build me a GTM plan / financial model / deck and make it solid\", \"take this business work to done\". Not for choosing a direction (strategy).",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1469008613-chart",
     "name": "chart",
-    "description": "name: chart",
+    "description": "Make honest, readable charts, metrics and dashboards. Pick the right chart for the point, label it directly, use accessible colors, and check it before handing back. Use only when the user types /chart or $chart.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1469008613-design",
     "name": "design",
-    "description": "name: design",
+    "description": "Apply a consistent, high-quality design approach (taste, hierarchy, restraint, brand) to any UI, page, mockup or visual HTML output. Use only when the user types /design or $design.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -70,7 +70,7 @@
   {
     "id": "1469008613-deslop",
     "name": "deslop",
-    "description": "name: deslop",
+    "description": "Remove AI-writing patterns from any text (reports, docs, READMEs, web copy, resumes, emails, posts) without changing facts. Use when asked to de-slop, humanize, clean up, or make text sound less AI-written, or as the final pass of another writing skill.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -87,7 +87,7 @@
   {
     "id": "1469008613-explore",
     "name": "explore",
-    "description": "name: explore",
+    "description": "Research standout examples, write 6 to 8 design concepts to shortlist, then build, critique and compare the shortlist so the user can pick a direction or mix features. Use only when the user types /explore or $explore.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -104,7 +104,7 @@
   {
     "id": "1469008613-flow-ux",
     "name": "flow-ux",
-    "description": "name: flow-ux",
+    "description": "Review a user flow (sign-up, checkout, setup, a form, navigation) by actually walking through it, then rank the problems by severity with a screenshot for each, and fix them on request. Use only when the user types /flow-ux or $flow-ux.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -121,7 +121,7 @@
   {
     "id": "1469008613-intent-brief",
     "name": "intent-brief",
-    "description": "name: intent-brief",
+    "description": "Run a short interview that turns what the user wants into a one-page intent brief (outcome, why, done-when gates, hard limits) an AI can execute against without being told how. Use when the user wants to hand work to an agent or a do-check-repeat loop, says \"get out of the AI's way\", \"define the intent\", \"what does done look like\", or wants a lighter alternative to Grill Me / a full plan.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -138,7 +138,7 @@
   {
     "id": "1469008613-my-voice",
     "name": "my-voice",
-    "description": "name: my-voice",
+    "description": "Writes emails, texts, posts, reports and applications that sound like the user, from a private voice profile built by interviewing them and reading their real writing. Use for \"/my-voice\", \"write this as me\", \"in my voice\", \"sound like me\", or to set up, test or improve the profile.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -155,7 +155,7 @@
   {
     "id": "1469008613-rate",
     "name": "rate",
-    "description": "name: rate",
+    "description": "Log whether the last skill output was right the first time, to a private file on this computer. Use only when the user types /rate or $rate, for example \"/rate y\" or \"/rate n too long\".",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -172,7 +172,7 @@
   {
     "id": "1469008613-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Review a code change by proving it works for a user, then fix what matters. Runs the app like a user (screenshots, video, logs), sends parallel reviewers (correctness, tests, security, user flow, plus any the repo defines), has a skeptic try to disprove each finding, scores them 0 to 10, fixes the important ones and re-checks until it can ship. Use for \"/review\", \"review this PR/branch/change\", one lens like \"/review security\", or \"/review setup\" to study an app and decide which reviews and end-to-end tests it needs.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -189,7 +189,7 @@
   {
     "id": "1469008613-skill-review",
     "name": "skill-review",
-    "description": "name: skill-review",
+    "description": "Check how the skills are doing and decide what to keep, fix or cut. Reads private usage history and lab test results, builds the Skill Health page, and turns misses into fixes. Use only when the user types /skill-review or $skill-review.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -206,7 +206,7 @@
   {
     "id": "1469008613-strategy",
     "name": "strategy",
-    "description": "name: strategy",
+    "description": "Decide where a business should go before building anything. Frames the decision, lays out 2 to 4 real options with their numbers and trade-offs against the owner's constraints, recommends one, and writes a one-page BUSINESS-INTENT.md (target, constraints, priorities, success metrics, deliverable gates) that business-loop can execute. Use for \"which market should we pursue\", \"help me decide our direction\", \"set the goal before the GTM plan\", or when a business ask has a consequential choice still open. Not for building the deliverable itself (business-loop).",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -223,7 +223,7 @@
   {
     "id": "1469008613-visualize",
     "name": "visualize",
-    "description": "name: visualize",
+    "description": "Turn a big output (status, research, a plan, a system, decisions) into one interactive HTML page with the answer first and every detail one click away. Build it when the user types /visualize or $visualize, or says yes to the offer. When your answer would be long (a report, research, a status across several items, a plan, a comparison) and the user didn't ask for a page, don't build it; end the answer with one line: \"Want this as a visual page? Say visualize.\"",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",
@@ -240,7 +240,7 @@
   {
     "id": "1469008613-work-loop",
     "name": "work-loop",
-    "description": "name: work-loop",
+    "description": "Take an INTENT.md and work, check, self-review and fix until every done item passes with real evidence, then hand back a branch plus a review handoff package. Use for big features or fundamental changes the user wants handed off and finished in full (\"run the work loop\", \"loop on this intent\", \"take this to done\"). Not for exploratory or taste-driven work such as UI style options.",
     "version": "1.0.0",
     "author": "jerahsiegal-source",
     "repository": "https://github.com/jerahsiegal-source/ai-implementation-skills",

@@ -2,7 +2,7 @@
   {
     "id": "1356701571-commands",
     "name": "commands",
-    "description": "name: commands",
+    "description": "Index of the twenty-eight project commands with brevity codes and one-line summaries; resolves HELP and MAN. Does not hold the behavioral rules; working-preferences is the source of truth for each command.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -19,7 +19,7 @@
   {
     "id": "1356701571-daily-dashboard",
     "name": "daily-dashboard",
-    "description": "name: daily-dashboard",
+    "description": "Open a working day; verify carry-over against the trees, then show project state, ranked todos, roadmap and pending decisions. Mirror of session-close, which writes what this reads; does not capture residue or start the work.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -36,7 +36,7 @@
   {
     "id": "1356701571-daily-review",
     "name": "daily-review",
-    "description": "name: daily-review",
+    "description": "Daily pass over the task board; empty the Inbox, check priorities, carry Doing forward, offer Verify for close, order Next and pick the Most Important Task. The person decides every move. Does not replace daily-dashboard, the state view.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -53,7 +53,7 @@
   {
     "id": "1356701571-document-standards",
     "name": "document-standards",
-    "description": "name: document-standards",
+    "description": "Writing and quality standards for any standalone document; dials, Content Read, pre-flight checklist, full anti-slop reference. Not for chat replies (see working-preferences) or technical document-type presets (see technical-documents).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -70,7 +70,7 @@
   {
     "id": "1356701571-house-preferences",
     "name": "house-preferences",
-    "description": "name: house-preferences",
+    "description": "The maintainer's own opinions layered on working-preferences; role framing, message structure, reply cost, the reasons behind the brevity code and context cadence. Optional; link-skills.sh --base omits it. Not the base rules (working-preferences).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -87,7 +87,7 @@
   {
     "id": "1356701571-jot",
     "name": "jot",
-    "description": "name: jot",
+    "description": "Agent-callable micro-capture at a clean boundary; appends one short marked entry of decisions, corrections and findings to the day's capture file. Costs about one reply. Does not replace or satisfy session-log or session-close.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -104,7 +104,7 @@
   {
     "id": "1356701571-merge-proxy",
     "name": "merge-proxy",
-    "description": "name: merge-proxy",
+    "description": "Person-invoked, session-scoped. The agent merges into a trunk and pushes on an internal or absent remote after stating the full plan and getting explicit approval. Never a public or internet remote, GitHub included. Not its record (session-close).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -121,7 +121,7 @@
   {
     "id": "1356701571-monthly-review",
     "name": "monthly-review",
-    "description": "name: monthly-review",
+    "description": "Monthly pass over the task board; adopt or reject Someday/Maybe items, recheck long-stalled Waiting tasks, choose archive candidates. The person decides every move. Run after that week's weekly-review, which it does not replace.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -138,7 +138,7 @@
   {
     "id": "1356701571-orient",
     "name": "orient",
-    "description": "name: orient",
+    "description": "Re-establish where things stand before acting; run the reorient tool, then check what moved, record-versus-tree drift and broken assumptions. Use after compaction, handoff or return. Not daily-dashboard, which opens a day and ranks work.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -155,7 +155,7 @@
   {
     "id": "1356701571-redaction-gate",
     "name": "redaction-gate",
-    "description": "name: redaction-gate",
+    "description": "Pre-publish redaction pass before content crosses a sensitivity tier outward (vendor API call, Git commit, repomix pack, cross-account handoff), against the local restricted corpus. Reports; never sends or clears. Not inbound.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -172,7 +172,7 @@
   {
     "id": "1356701571-session-close",
     "name": "session-close",
-    "description": "name: session-close",
+    "description": "Run the end-of-session capture procedure. Sweeps the session for reasoning, decisions, and near misses that exist nowhere on disk, then updates the standing files your manifest lists. Invoke before ending any working session. Not session-log.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -189,7 +189,7 @@
   {
     "id": "1356701571-session-log",
     "name": "session-log",
-    "description": "name: session-log",
+    "description": "User-requested capture before compaction or handoff, or as a first-run smoke test; one append-only pass of decisions, corrections, questions and findings, no verification or standing-file updates. Does not replace or satisfy session-close.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -206,7 +206,7 @@
   {
     "id": "1356701571-skill-creation",
     "name": "skill-creation",
-    "description": "name: skill-creation",
+    "description": "How to add a skill once the decision is made; naming, section shape, sizing, integration and pre-publish checklists. Not whether a need deserves a skill (see skill-discovery) or prose quality checks (see document-standards).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -223,7 +223,7 @@
   {
     "id": "1356701571-skill-discovery",
     "name": "skill-discovery",
-    "description": "name: skill-discovery",
+    "description": "How a recurring need is judged worth a skill, and how an existing skill is located. Not what a skill does once triggered (its own description) or how to structure a new skill file (see skill-creation).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -240,7 +240,7 @@
   {
     "id": "1356701571-surface-regimes",
     "name": "surface-regimes",
-    "description": "name: surface-regimes",
+    "description": "Which working-preferences and document mechanics are live in the session's regime (interactive, autonomous, programmatic), by capability; not the mechanics. Trigger on Cowork, Routine, headless, Agent SDK, raw API, CLI/IDE agents, a regime field.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -257,7 +257,7 @@
   {
     "id": "1356701571-technical-documents",
     "name": "technical-documents",
-    "description": "name: technical-documents",
+    "description": "Document-type presets and vocabulary for technical documents (runbooks, postmortems, ADRs, READMEs, handoffs, SOPs) for network admin and DevOps readers. Extends document-standards; does not redefine its dials, checklist or anti-slop references.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -274,7 +274,7 @@
   {
     "id": "1356701571-touch",
     "name": "touch",
-    "description": "name: touch",
+    "description": "Agent-callable single-fact update to a standing file right after the work it records; one queue status, flag or state line, plus a ledger line. Never moves, resolves, rewrites or runs checks. Does not replace or satisfy session-close.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -291,7 +291,7 @@
   {
     "id": "1356701571-weekly-review",
     "name": "weekly-review",
-    "description": "name: weekly-review",
+    "description": "Weekly pass over the task board; chase Waiting blockers, name carried Doing tasks, read Done against plan, schedule one important non-urgent task. The person decides every move. Run after a daily-review, which it does not replace.",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",
@@ -308,7 +308,7 @@
   {
     "id": "1356701571-working-preferences",
     "name": "working-preferences",
-    "description": "name: working-preferences",
+    "description": "Standing behavioral defaults, register, prohibitions, correction protocol and command vocabulary. Load for sustained interaction, judgment calls or multi-step work. Not for writing standalone documents (see document-standards).",
     "version": "1.0.0",
     "author": "AN0099",
     "repository": "https://github.com/AN0099/toothpaste-kit",

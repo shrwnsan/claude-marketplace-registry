@@ -21,7 +21,7 @@
   {
     "id": "1388577881-cli-verification",
     "name": "cli-verification",
-    "description": "name: cli-verification",
+    "description": "Verify caller ID delivery on a route with Open Voice Shield - check which countries are covered, run a CLI check that dials a number in the target country with a chosen caller ID and reports what arrived (match, modified, withheld, missing), and host a number to earn per check. Use when someone asks whether their caller ID is delivered intact, whether a vendor strips or rewrites CLI, or wants to enrol a number.",
     "version": "1.0.0",
     "author": "ajamous",
     "repository": "https://github.com/ajamous/open-voice-shield-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1388577881-fraud-review",
     "name": "fraud-review",
-    "description": "name: fraud-review",
+    "description": "Review analysed calls on Open Voice Shield - list calls scored block or review, read a call's verdict, red flags, transcript and PDF report, and act on the caller. Use when someone asks what was flagged overnight, why a call was blocked, what a caller said, or wants evidence for a complaint or a TCPA case.",
     "version": "1.0.0",
     "author": "ajamous",
     "repository": "https://github.com/ajamous/open-voice-shield-plugin",
@@ -55,7 +55,7 @@
   {
     "id": "1388577881-onboard",
     "name": "onboard",
-    "description": "name: onboard",
+    "description": "Set up an Open Voice Shield account end to end with the MCP tools - sign in, the destination calls go on to, routing, IP whitelist, webhook, alerts, then a test call the person confirms that proves a verdict comes back. Use when someone wants to connect their switch, carrier or PBX to Open Voice Shield, or asks how to get started with call fraud analysis on a SIP trunk.",
     "version": "1.0.0",
     "author": "ajamous",
     "repository": "https://github.com/ajamous/open-voice-shield-plugin",
@@ -72,7 +72,7 @@
   {
     "id": "1388577881-route-test",
     "name": "route-test",
-    "description": "name: route-test",
+    "description": "Test a vendor route or a destination through Open Voice Shield - request a test call the person confirms, read post-dial delay, answer delay, estimated MOS, jitter and packet loss per leg, and any false answer supervision (FAS) alert. Use when someone asks whether a route is good, whether a carrier is cheating with fake answer, or wants to check call quality on a SIP destination.",
     "version": "1.0.0",
     "author": "ajamous",
     "repository": "https://github.com/ajamous/open-voice-shield-plugin",

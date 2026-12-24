@@ -21,7 +21,7 @@
   {
     "id": "1302236535-audit-cuj",
     "name": "audit-cuj",
-    "description": "name: audit-cuj",
+    "description": "Verify a stored critical user journey by replaying it step by step against the running app, and report the exact step that broke as a cuj report in .ux/audits. Use for \"verify my CUJs\", \"do the journeys still work\", \"journey regression check\", \"which step broke\".",
     "version": "1.0.0",
     "author": "carlsz",
     "repository": "https://github.com/carlsz/ux-agent-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1302236535-render-report",
     "name": "render-report",
-    "description": "name: render-report",
+    "description": "Render existing .ux/audits reports into self-contained, offline HTML pages — findings as cards, the captured screenshots as an interactive walk-through flipbook, plus the roll-up dashboard and an index landing page. Use for \"render the report to HTML\", \"HTML view of the audit\", \"open the audit in a browser\", \"flipbook walkthrough\", \"make a shareable report page\".",
     "version": "1.0.0",
     "author": "carlsz",
     "repository": "https://github.com/carlsz/ux-agent-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1302236535-spec-cuj",
     "name": "spec-cuj",
-    "description": "name: spec-cuj",
+    "description": "Interview the user one question at a time to author critical user journeys, then store each as its own .ux/cujs file with actor, preconditions, numbered steps and expected outcomes, and regenerate the journey index in the host SPEC.md. Use for \"define a CUJ\", \"author journeys\", \"write our user journeys\", \"ux spec\".",
     "version": "1.0.0",
     "author": "carlsz",
     "repository": "https://github.com/carlsz/ux-agent-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1302236535-usability-audit",
     "name": "usability-audit",
-    "description": "name: usability-audit",
+    "description": "Run an expert heuristic usability evaluation of a host app and write a priority-ranked report to .ux/audits. Use for \"usability audit\", \"heuristic evaluation\", \"UX audit\", or \"usability review\".",
     "version": "1.0.0",
     "author": "carlsz",
     "repository": "https://github.com/carlsz/ux-agent-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1302236535-ux-audit",
     "name": "ux-audit",
-    "description": "name: ux-audit",
+    "description": "Suite roll-up — fan out to the default UX auditors (usability, accessibility, cuj) against one target, with web performance available opt-in, normalize all findings into the shared .ux/audits contract, and produce one combined roll-up ranked by priority (P0-P3), with no ship call. Use for \"full UX audit\", \"audit everything\", \"ux-audit\", \"go/no-go UX verdict\".",
     "version": "1.0.0",
     "author": "carlsz",
     "repository": "https://github.com/carlsz/ux-agent-skills",

@@ -2,7 +2,7 @@
   {
     "id": "1350485306-spam-filter-advisor",
     "name": "spam-filter-advisor",
-    "description": "name: spam-filter-advisor",
+    "description": "Analyze a folder of saved spam emails (.eml files) and recommend mail filter rules that catch them without eating legitimate mail. Use whenever someone has collected spam samples and wants help building filters, says their inbox is flooded with junk and they want rules to stop it, asks what patterns their spam shares, wants to know which keywords or sending IPs are safe to block, or wants help setting up rules in Apple Mail, Gmail, Outlook, or Thunderbird. Also when someone exports spam to a folder and asks \"what can I do about this\" without naming filters. Equally for tuning rules already in place — spam still slipping through, a filter catching real mail by mistake, asking why a message got flagged, or returning with a folder of misses and false alarms. Produces recommendations ranked by false-alarm risk with exact copy-paste strings, warns when the folder is contaminated with real mail, and can test existing rules to find which one misfired.",
     "version": "1.0.0",
     "author": "Samuellalight8026",
     "repository": "https://github.com/Samuellalight8026/spam-filter-advisor-skill",

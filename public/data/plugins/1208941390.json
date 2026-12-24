@@ -21,7 +21,7 @@
   {
     "id": "1208941390-impact-analysis",
     "name": "impact-analysis",
-    "description": "name: impact-analysis",
+    "description": "Trace the structural blast radius of a proposed or actual code change with ai-architect. Use for implementation planning, pull-request review, regression analysis, dependency checks, or identifying callers, importers, users, communities, and processes affected by a symbol or diff.",
     "version": "1.0.0",
     "author": "Clement Deust",
     "repository": "https://github.com/cdeust/ai-architect-mcp-codebase",
@@ -38,7 +38,7 @@
   {
     "id": "1208941390-understand-codebase",
     "name": "understand-codebase",
-    "description": "name: understand-codebase",
+    "description": "Build an evidence-backed map of an unfamiliar repository with the ai-architect code graph. Use before implementing a feature, debugging an unfamiliar subsystem, explaining architecture, or making structural claims about symbols and dependencies.",
     "version": "1.0.0",
     "author": "Clement Deust",
     "repository": "https://github.com/cdeust/ai-architect-mcp-codebase",
@@ -55,7 +55,7 @@
   {
     "id": "1208941390-validate-change-plan",
     "name": "validate-change-plan",
-    "description": "name: validate-change-plan",
+    "description": "Check whether a proposed implementation plan matches the current code graph. Use before coding or approving a plan that names files, symbols, dependencies, boundaries, or expected blast radius; this is structural plan validation, not full PRD or semantic correctness verification.",
     "version": "1.0.0",
     "author": "Clement Deust",
     "repository": "https://github.com/cdeust/ai-architect-mcp-codebase",

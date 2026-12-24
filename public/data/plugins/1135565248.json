@@ -2,7 +2,7 @@
   {
     "id": "1135565248-codebase-fact-check",
     "name": "codebase-fact-check",
-    "description": "name: codebase-fact-check",
+    "description": "When the user asks to research, review, audit, explain, or trace behavior in a codebase, repository, PR, or doc. This skill should trigger for phrases like \"基于 codebase\", \"从头梳理\", \"review\", \"audit\", \"看源码\", \"研究这份 codebase\", \"这个流程怎么跑\", or when a symptom may be explained by local source. It enforces source-backed findings, exact file/function references, and verification before claims.",
     "version": "1.0.0",
     "author": "kaichen",
     "repository": "https://github.com/kaichen/agent-skillset",
@@ -19,7 +19,7 @@
   {
     "id": "1135565248-discover-skills",
     "name": "discover-skills",
-    "description": "name: discover-skills",
+    "description": "Discover available Agent skills. Use when users ask \"what skills are available\", \"list skills\", \"show me skills\", or want to browse installed skill capabilities.",
     "version": "1.0.0",
     "author": "kaichen",
     "repository": "https://github.com/kaichen/agent-skillset",
@@ -36,7 +36,7 @@
   {
     "id": "1135565248-grok-search",
     "name": "grok-search",
-    "description": "name: grok-search",
+    "description": "Use Grok AI (grok.com) to search and research topics via browser automation. Triggers on \"use grok to search\", \"ask grok\", \"grok research\", \"search with grok\", or when user wants real-time X/Twitter data analysis, trending topics, or AI-powered web research.",
     "version": "1.0.0",
     "author": "kaichen",
     "repository": "https://github.com/kaichen/agent-skillset",
@@ -53,7 +53,7 @@
   {
     "id": "1135565248-herdr-orchestration",
     "name": "herdr-orchestration",
-    "description": "name: herdr-orchestration",
+    "description": "Use Herdr to orchestrate multi agents. Triggers on \"call agent via herdr\", \"lauch agents for\", \"启动 herdr codex\", \"呼叫 herdr codex\", or when user wants launch new agent.",
     "version": "1.0.0",
     "author": "kaichen",
     "repository": "https://github.com/kaichen/agent-skillset",

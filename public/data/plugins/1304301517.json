@@ -21,7 +21,7 @@
   {
     "id": "1304301517-scraping-avito",
     "name": "scraping-avito",
-    "description": "name: scraping-avito",
+    "description": "Use when Avito scraping BREAKS or when building/debugging the parsing engine itself — 403 «проблема с IP», 429 rate limits, firewallCaptcha, a blank JS page with no `catalog`, cookies expiring, IP rotation not helping, or when changing the cookie provider (spfa/own/playwright), rotate-until-clean, SSR redirect following, or loaderData extraction. For routine listing searches use the avito MCP tools instead.",
     "version": "1.0.0",
     "author": "evgenygurin",
     "repository": "https://github.com/evgenygurin/avito-mcp-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1304301517-using-avito-mcp",
     "name": "using-avito-mcp",
-    "description": "name: using-avito-mcp",
+    "description": "Use when the user needs Avito data — search listings, prices, item characteristics, monitoring new/cheaper items, price history, export or notifications — or when you are about to hand-write HTTP requests or ad-hoc scraping scripts for Avito. Points to the right avito MCP tool or sub-skill.",
     "version": "1.0.0",
     "author": "evgenygurin",
     "repository": "https://github.com/evgenygurin/avito-mcp-plugin",

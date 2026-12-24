@@ -21,7 +21,7 @@
   {
     "id": "1199582283-audit-writing-architecture",
     "name": "audit-writing-architecture",
-    "description": "name: audit-writing-architecture",
+    "description": "Audit technical and professional nonfiction with SOLID, DRY, YAGNI, paragraph contracts, and refactoring practices. Use when asked to review an article, essay, white paper, newsletter, documentation set, or similar nonfiction for structural cohesion, coupling, reader context, replaceable support, repetition, unnecessary material, or readiness to publish. Produce a read-only, prioritized architectural diagnosis unless the user explicitly asks for revision.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -38,7 +38,7 @@
   {
     "id": "1199582283-author-style-guide",
     "name": "author-style-guide",
-    "description": "name: author-style-guide",
+    "description": "Analyze an author's real writing samples, interview them about observed patterns and intended positioning, and create or update a personalized style guide for articles, newsletters, social posts, email, product writing, or thought leadership. Use when an author wants to define their voice, extract actionable core rules, distinguish audience or channel registers, document brand and product positioning, calibrate AI editing behavior, create author-style-guide.md, or give downstream writing agents a shared source of truth.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -55,7 +55,7 @@
   {
     "id": "1199582283-code-map",
     "name": "code-map",
-    "description": "name: code-map",
+    "description": "",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -72,7 +72,7 @@
   {
     "id": "1199582283-code-scorecard",
     "name": "code-scorecard",
-    "description": "name: code-scorecard",
+    "description": "",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -89,7 +89,7 @@
   {
     "id": "1199582283-cold-start-audit",
     "name": "cold-start-audit",
-    "description": "name: cold-start-audit",
+    "description": "Audit a standalone artifact for context its intended reader, operator, or AI collaborator needs but was never given. Use when asked whether an article, essay, specification, architecture decision, proposal, user story, runbook, prompt, instruction file, or similar artifact can stand on its own; when asked to run a cold-start review; or when looking for undefined terms, ambiguous referents, undeclared prerequisites, missing logical steps, required information hidden behind links, or irrelevant background. Produce a read-only, prioritized context-dependency diagnosis unless the user explicitly requests revision.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -106,7 +106,7 @@
   {
     "id": "1199582283-content-voice-audit",
     "name": "content-voice-audit",
-    "description": "name: content-voice-audit",
+    "description": "Run a read-only heuristic audit of Markdown blog posts, newsletters, essays, and thought-leadership content for formulaic cadence, weak evidence, generic significance, canned phrasing, repeated AI-pattern signals, and thin structure. Use when asked to run a content or slop audit, identify low-scoring pieces, rank editorial risks, or generate a content-quality report for one or more content directories.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -123,7 +123,7 @@
   {
     "id": "1199582283-content-voice-revision",
     "name": "content-voice-revision",
-    "description": "name: content-voice-revision",
+    "description": "Revise selected blog posts, newsletters, and thought-leadership content using findings from a content audit. Use when asked to fix named essays, improve the lowest-scoring content, reduce AI-sounding cadence, add evidence or receipts, or strengthen an argument without changing the author's voice. Work conversationally with the author to solicit missing evidence, nuance, and lived experience before substantive rewrites.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -140,7 +140,7 @@
   {
     "id": "1199582283-feature-writer",
     "name": "feature-writer",
-    "description": "name: feature-writer",
+    "description": "Guide a product owner through defining a feature — UI, backend, or full-stack. Conducts a structured interview that branches based on feature type, then produces a structured Feature document. Use when a PO wants to define a new feature, plan a screen flow, document an API, or describe a backend capability. Examples: \\\"let's define a new feature\\\", \\\"I want to plan a UI flow\\\", \\\"help me define an API feature\\\", \\\"plan a backend service\\\", \\\"/feature-writer\\\".",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -157,7 +157,7 @@
   {
     "id": "1199582283-root-cause",
     "name": "root-cause",
-    "description": "name: root-cause",
+    "description": "Systematically analyze bugs, failures, or unexpected behavior to identify root causes. Examines code, data, dependencies, and logs without proposing fixes, producing a structured analysis that surfaces assumptions, evidence, gaps, and the simplest path forward.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -174,7 +174,7 @@
   {
     "id": "1199582283-security-audit",
     "name": "security-audit",
-    "description": "name: security-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -191,7 +191,7 @@
   {
     "id": "1199582283-story-prefinement",
     "name": "story-prefinement",
-    "description": "name: story-prefinement",
+    "description": "Use when asked to evaluate, review, or score a story or bug for quality, readiness, or completeness - especially when a product owner wants feedback before refinement or sprint planning. Supports Jira, Azure DevOps, or pasted content.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -208,7 +208,7 @@
   {
     "id": "1199582283-story-splitter",
     "name": "story-splitter",
-    "description": "name: story-splitter",
+    "description": "Break a Feature into individual stories — one per user action, CRUD operation, or backend operation — and create each one interactively using the story-writer skill. Use after /feature-writer, or when given a Feature to decompose. Supports UI, backend, and full-stack features. Supports Jira and Azure DevOps. Examples: \"break this feature into stories\", \"split this feature into stories\", \"/story-splitter\".",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",
@@ -225,7 +225,7 @@
   {
     "id": "1199582283-story-writer",
     "name": "story-writer",
-    "description": "name: story-writer",
+    "description": "Use when a product manager or product owner wants to create a new story, bug, or task - guides them interactively through writing quality issues with proper acceptance criteria and technical details. Supports Jira and Azure DevOps.",
     "version": "1.0.0",
     "author": "sean-m-cooper",
     "repository": "https://github.com/sean-m-cooper/ai_tools",

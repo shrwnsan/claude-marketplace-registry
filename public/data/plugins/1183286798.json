@@ -21,7 +21,7 @@
   {
     "id": "1183286798-a11y-audit",
     "name": "a11y-audit",
-    "description": "name: a11y-audit",
+    "description": "Audit a UI or design against WCAG 2.2 AA/AAA and ARIA patterns, returning criterion-referenced findings with severity and specific fixes. Use when the user wants an accessibility check, contrast verification, keyboard/screen-reader review, or wants to confirm a component meets POUR.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1183286798-apply-aesthetic",
     "name": "apply-aesthetic",
-    "description": "name: apply-aesthetic",
+    "description": "Apply a visual direction, an archetype (high-end agency, editorial minimal, brutalist, soft-SaaS, dark-tech) or one of 2,144 named design systems (apple, linear-app, stripe, vercel, notion, material, shadcn, spotify, tesla…), by resolving it into the token system. Use when the user wants a specific look/vibe/brand feel, or asks to make a design feel premium/expensive/non-generic.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1183286798-brandkit",
     "name": "brandkit",
-    "description": "name: brandkit",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1183286798-critique",
     "name": "critique",
-    "description": "name: critique",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1183286798-data-dashboard",
     "name": "data-dashboard",
-    "description": "name: data-dashboard",
+    "description": "Build a dense, data-heavy screen - an analytics console or a trading terminal - with real charts drawn from tokens: candlestick, volume, depth, stacked area, waterfall, scatter, correlation matrix, donut, gauge, sparklines, heatmaps and order books. Use when the request is a dashboard, terminal, monitoring view, data console, or any screen whose job is to show many numbers at once. Covers the layout sequence, the SVG geometry, the accessibility contract per chart type, and the contrast traps that only appear in dark mode.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1183286798-design-code",
     "name": "design-code",
-    "description": "name: design-code",
+    "description": "Generate production-ready, accessible, token-driven component code for ANY framework (React+Tailwind, Next.js, SwiftUI, Vue, Svelte, Angular, Solid, Web Components/Lit, React Native, Flutter, Jetpack Compose, vanilla CSS, or CSS-in-JS). Use when the user wants working UI code for a component or screen in a specific stack.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1183286798-design-component",
     "name": "design-component",
-    "description": "name: design-component",
+    "description": "Design a UI component spec to the house quality bar (anatomy, variants, sizes, the 8 states, token mapping, and accessibility). Use when the user wants to design or document a component (button, input, tabs, toast, combobox, date picker, modal, etc.) at the spec level before or alongside code. For generating framework code, use design-code.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1183286798-design-doctrine",
     "name": "design-doctrine",
-    "description": "name: design-doctrine",
+    "description": "The house rules for ANY design or UI work - the verification protocol (run the gate, never claim a number), the absolute no-emoji rule, token by intent, one shared theme, the eight states, one thing leads, and output completeness. Load this FIRST whenever building, reviewing, or theming a screen, component, or token set. Installed as a plugin, this skill carries what CLAUDE.md carries in the repo.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1183286798-design-qa",
     "name": "design-qa",
-    "description": "name: design-qa",
+    "description": "Set up or run design QA gates for token + hardcoded-value lint, automated a11y (axe), contrast, visual regression across variants/states/themes/RTL, and the manual a11y checklist. Use when the user wants CI quality gates, to prevent design regressions, or to QA a component/screen before shipping.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1183286798-design-review",
     "name": "design-review",
-    "description": "name: design-review",
+    "description": "Review or audit a design/UI across 6 weighted dimensions with Nielsen's 10 heuristics and a prioritized findings table. Use when the user wants a design critique, quality score, heuristic evaluation, or audit of an existing screen, page, or product before/after build.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1183286798-design-screen",
     "name": "design-screen",
-    "description": "name: design-screen",
+    "description": "Design or build a page, screen, landing page, website, app or UI from a request - the whole job, end to end. Use this for \"design a landing page\", \"build a settings screen\", \"make me a website\", \"design the onboarding\", \"ออกแบบหน้าเว็บ\", \"ทำหน้า landing\", \"ออกแบบ UI\", \"ทำแอป\". It runs the pipeline no single skill covers: the house doctrine, a written Brief Inference so the result is not the statistical mean, a committed visual direction, tokens, build, the objective gates, then an adversarial critic. Hands off to data-dashboard for dense data screens, redesign for existing UI, and image-to-code when a reference image is given.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1183286798-design-tokens",
     "name": "design-tokens",
-    "description": "name: design-tokens",
+    "description": "Generate, extend, or audit design tokens in DTCG format with the 3-tier architecture (primitive → semantic → component). Use when the user wants a color palette, type scale, spacing/shadow/radius/motion tokens, multi-brand theming, or wants to validate token files. Covers colors, typography, spacing, shadows, borders, breakpoints, motion, gradients, opacity, blur, sizing, states, theming.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1183286798-figma-integration",
     "name": "figma-integration",
-    "description": "name: figma-integration",
+    "description": "Keep Figma and code in sync. Map the 3-tier DTCG tokens to Figma Variables (collections + modes), sync in either direction, use the Figma MCP when connected, and verify component parity (variants/states). Use when the user wants to push tokens/components to Figma, pull a design into code, set up token↔Variable sync, or check design-code drift.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1183286798-gate",
     "name": "gate",
-    "description": "name: gate",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1183286798-governance",
     "name": "governance",
-    "description": "name: governance",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1183286798-grill-me",
     "name": "grill-me",
-    "description": "name: grill-me",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1183286798-image-to-code",
     "name": "image-to-code",
-    "description": "name: image-to-code",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1183286798-migrate-design-system",
     "name": "migrate-design-system",
-    "description": "name: migrate-design-system",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1183286798-observe",
     "name": "observe",
-    "description": "name: observe",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1183286798-performance",
     "name": "performance",
-    "description": "name: performance",
+    "description": "Optimize UI performance against Core Web Vitals (LCP, INP, CLS) with loading/code-split strategy, layout-shift prevention, and animation performance rules. Use when the user wants to improve speed, fix jank or layout shift, hit Web Vitals budgets, or make a UI feel fast on low-end devices.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1183286798-prototype",
     "name": "prototype",
-    "description": "name: prototype",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1183286798-redesign",
     "name": "redesign",
-    "description": "name: redesign",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -395,7 +395,7 @@
   {
     "id": "1183286798-scaffold-project",
     "name": "scaffold-project",
-    "description": "name: scaffold-project",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -412,7 +412,7 @@
   {
     "id": "1183286798-ship",
     "name": "ship",
-    "description": "name: ship",
+    "description": "",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -429,7 +429,7 @@
   {
     "id": "1183286798-token-build",
     "name": "token-build",
-    "description": "name: token-build",
+    "description": "Set up or run the token build pipeline. Transform the DTCG tokens/*.json (source of truth) into platform artifacts (CSS variables, Tailwind @theme, JS/TS, iOS Asset Catalog, Android, Compose) with Style Dictionary / Tokens Studio / W3C DTCG export. Use when the user wants to generate platform theme files from tokens, wire token CI, or multi-platform token output.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",
@@ -446,7 +446,7 @@
   {
     "id": "1183286798-ux-writing",
     "name": "ux-writing",
-    "description": "name: ux-writing",
+    "description": "Write or review UI copy (buttons, errors, empty states, microcopy, notifications, labels) using the voice & tone system (clear, concise, useful, human, honest) with the what→why→how error formula and inclusive-language rules. Use when the user needs interface copy, error messages, empty-state text, or a copy review.",
     "version": "1.0.0",
     "author": "plugin87",
     "repository": "https://github.com/plugin87/ux-ui-agent-skills",

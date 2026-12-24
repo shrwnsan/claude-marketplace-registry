@@ -21,7 +21,7 @@
   {
     "id": "1277549098-microcms-docs",
     "name": "microcms-docs",
-    "description": "name: microcms-docs",
+    "description": "microCMSの公式開発者ドキュメント(document.microcms.io)を取得し、API仕様・制限・認証・クエリ・管理画面の操作手順を出典付きで確認する。最新の仕様確認や公式資料・コード例の参照が必要な場合に使用する。プロジェクトの設計・実装・改善はmicrocms-guide、Next.js固有の実装はmicrocms-nextjsを優先し、必要な仕様確認をこのSkillで補う。",
     "version": "1.0.0",
     "author": "microcmsio",
     "repository": "https://github.com/microcmsio/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1277549098-microcms-guide",
     "name": "microcms-guide",
-    "description": "name: microcms-guide",
+    "description": "microCMSの設計・実装・改善を公式情報に基づいて支援する。初期設定、コンテンツモデリング、Content API、microcms-js-sdk、画像API、転送量削減、プレビュー、Webhookの相談や、利用方法が未確定な依頼で使用する。Next.js固有のルーティング・キャッシュ実装はmicrocms-nextjsを優先する。",
     "version": "1.0.0",
     "author": "microcmsio",
     "repository": "https://github.com/microcmsio/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1277549098-microcms-nextjs",
     "name": "microcms-nextjs",
-    "description": "name: microcms-nextjs",
+    "description": "Next.jsとmicroCMSの連携を公式情報に基づいて実装・改善する。SDKセットアップ、App Routerのデータ取得・動的ルート、キャッシュ・ISR・Webhook、Draft Mode、next/imageの実装や不具合調査で使用する。フレームワーク非依存のAPI仕様・コンテンツ設計のみの相談はmicrocms-guideを優先する。",
     "version": "1.0.0",
     "author": "microcmsio",
     "repository": "https://github.com/microcmsio/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1277549098-microcms-wordpress-migration",
     "name": "microcms-wordpress-migration",
-    "description": "name: microcms-wordpress-migration",
+    "description": "WordPress から microCMS へコンテンツを移行するための手順書と品質チェック。構造の洗い出し、microCMS スキーマ設計、メディアのアップロードと URL 置換、リッチエディタ用 HTML 変換、案件ごとの移行スクリプト作成指針、件数・取りこぼし検証、リダイレクト表までを扱う。WordPress から microCMS への移行、WXR / WP REST API / ACF / カスタム投稿タイプ / Gutenberg / ショートコードを microCMS に持っていく話、WordPress コンテンツの一括登録・インポート、WordPress から microCMS への移行の見積もりや事前調査で使用する。フロントエンドの移行・実装は対象外。",
     "version": "1.0.0",
     "author": "microcmsio",
     "repository": "https://github.com/microcmsio/skills",

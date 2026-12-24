@@ -22,7 +22,7 @@
   {
     "id": "1279760665-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "Verify inherited claims before you build on them. Use when the previous consultant left, you are joining mid-project, or you inherit a half-done system. Separate verified facts from inherited claims; never route straight to build.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -40,7 +40,7 @@
   {
     "id": "1279760665-board-memo",
     "name": "board-memo",
-    "description": "name: board-memo",
+    "description": "Brief the board or executives on outcomes, risks and investment decisions. Use when the sponsor's boss needs a summary, a board update mentions the engagement, or you must justify continued investment.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -58,7 +58,7 @@
   {
     "id": "1279760665-brief",
     "name": "brief",
-    "description": "name: brief",
+    "description": "Interrogate a new customer brief into outcome, constraints and open questions. Use when you just got the brief, a kickoff or first meeting is coming, or an old or closed project is reopening. Do not repeat discovery already supplied.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -76,7 +76,7 @@
   {
     "id": "1279760665-build",
     "name": "build",
-    "description": "name: build",
+    "description": "Implement a scoped change and prove it through real entry points. Use when agreed behavior needs building in the customer's checkout, the first module or increment starts, or their tests must cover the change. Not for broken behavior or incidents.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -94,7 +94,7 @@
   {
     "id": "1279760665-business-case",
     "name": "business-case",
-    "description": "name: business-case",
+    "description": "Build an evidence-backed business case with explicit assumptions. Use when the sponsor needs justification for the next phase, you must defend budget or timeline, or a proof of concept produced a direction that needs funding.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -112,7 +112,7 @@
   {
     "id": "1279760665-connect",
     "name": "connect",
-    "description": "name: connect",
+    "description": "Connect or diagnose access to a notes, chat or document source. Use when you ask to connect Granola, Slack or Notion, ask \"what can you pull?\", or an expected source cannot be read. Needs no engagement record; credentials stay with the host.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -130,7 +130,7 @@
   {
     "id": "1279760665-dashboard",
     "name": "dashboard",
-    "description": "name: dashboard",
+    "description": "Show status and needed attention across your customer records. Use when you run several customers and ask \"where am I across everything?\" or want the portfolio view. Needs existing permitted records; does not create missing client histories.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -148,7 +148,7 @@
   {
     "id": "1279760665-debrief",
     "name": "debrief",
-    "description": "name: debrief",
+    "description": "Turn meeting notes into sourced decisions, changes and next actions. Use when you just left a call, you paste raw notes, a transcript or \"they said...\", or workshop and interview notes need capturing. Review record updates before saving.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -166,7 +166,7 @@
   {
     "id": "1279760665-debug",
     "name": "debug",
-    "description": "name: debug",
+    "description": "Find and repair the cause of a failure or wrong output. Use when something just broke or regressed, a connector returns unexpected output, or a failure will not reproduce yet. Follow incident authority for live mitigation.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -184,7 +184,7 @@
   {
     "id": "1279760665-demo-prep",
     "name": "demo-prep",
-    "description": "name: demo-prep",
+    "description": "Prepare a demo around a proven outcome, with rehearsal and fallback. Use when a demo or show-and-tell is booked, or an exec walkthrough is coming.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -202,7 +202,7 @@
   {
     "id": "1279760665-discover",
     "name": "discover",
-    "description": "name: discover",
+    "description": "Find the real problem behind the customer's request. Use when the brief feels wrong or unclear, the asked-for solution may miss the problem, or a change exposed an unmapped workflow, shadow process or unready data. Use before choosing a solution.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -220,7 +220,7 @@
   {
     "id": "1279760665-earn-trust",
     "name": "earn-trust",
-    "description": "name: earn-trust",
+    "description": "Plan how to earn access, credibility and permission to use AI. Use when you lack repo or environment access, the customer said \"let's start small\", or they said \"we don't trust AI-generated code\".",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -238,7 +238,7 @@
   {
     "id": "1279760665-evaluate",
     "name": "evaluate",
-    "description": "name: evaluate",
+    "description": "Test an AI workflow against representative cases and allowed actions. Use when a model, retrieval step or agent will act or judge for the customer, someone asks for a golden set or eval pack, or an AI release is about to expand. Tests do not grant release authority.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -256,7 +256,7 @@
   {
     "id": "1279760665-fde",
     "name": "fde",
-    "description": "name: fde",
+    "description": "Coordinates customer engagement work and keeps its record across sessions. Use when they name a client or stakeholder, or say @fde. Use when they paste meeting notes or ask what was agreed. Use when they run a POC, change the client's codebase, prove it on their staging, go live, or need evals before a model acts. Use when they prep a readout or trust shifts. Not for ordinary code edits in an unbound repo.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -274,7 +274,7 @@
   {
     "id": "1279760665-feedback",
     "name": "feedback",
-    "description": "name: feedback",
+    "description": "Turn a field lesson into a reusable pattern without customer details. Use when a technique worked and will apply again, you do the same thing on a second engagement, or closing surfaced a pattern worth keeping. Separate a hypothesis from a validated pattern.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -292,7 +292,7 @@
   {
     "id": "1279760665-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Transfer a deployment's operation with owners and a tested support path. Use when you are wrapping up, rotating off the engagement, or making yourself replaceable. Not merely code delivery.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -310,7 +310,7 @@
   {
     "id": "1279760665-ingest",
     "name": "ingest",
-    "description": "name: ingest",
+    "description": "Pull external sources into sourced, reviewable engagement updates. Use when you say \"make sure this customer is up to date\", want today's meeting notes and the sponsor's last email pulled, or a transcript is too big to paste. Applying updates needs a bound record and confirmation.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -328,7 +328,7 @@
   {
     "id": "1279760665-integrate",
     "name": "integrate",
-    "description": "name: integrate",
+    "description": "Build or change a customer-system integration and prove the boundary. Use when you connect a customer API, import or write back data, or an upstream service contract changes. Covers mapping, permissions, retries and reconciliation.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -346,7 +346,7 @@
   {
     "id": "1279760665-options",
     "name": "options",
-    "description": "name: options",
+    "description": "Compare real approaches and recommend one with costs and evidence. Use when someone asks \"what should we do?\", the team is stuck between approaches, or a fork needs the sponsor's decision. Not for implementation.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -364,7 +364,7 @@
   {
     "id": "1279760665-plan",
     "name": "plan",
-    "description": "name: plan",
+    "description": "Sequence an understood outcome into verifiable delivery slices. Use when scope is clear and the work needs breaking down, the sponsor asks how long or how much, or the engagement is a move from one platform to another.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -382,7 +382,7 @@
   {
     "id": "1279760665-poc",
     "name": "poc",
-    "description": "name: poc",
+    "description": "Run a bounded proof of concept that answers one killer question. Use when a direction needs validating before real build time, someone asks for a spike or prototype, or you must pick between use cases. Not a full rollout.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -400,7 +400,7 @@
   {
     "id": "1279760665-prioritize",
     "name": "prioritize",
-    "description": "name: prioritize",
+    "description": "Pick at most three priorities now and defer the rest. Use when twenty things are \"urgent\", the roadmap has more items than weeks, or competing teams want different things first.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -418,7 +418,7 @@
   {
     "id": "1279760665-qa",
     "name": "qa",
-    "description": "name: qa",
+    "description": "Exercise the delivered customer journey through the real interface. Use when a feature or fix was just built, when the customer needs browser or API acceptance evidence, or when failure paths are still untested.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -436,7 +436,7 @@
   {
     "id": "1279760665-readout",
     "name": "readout",
-    "description": "name: readout",
+    "description": "Write a sponsor update that separates promised, measured and accepted. Use when the weekly update is due, an exec asks \"where are we?\", or you need to send the sponsor something.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -454,7 +454,7 @@
   {
     "id": "1279760665-red-team",
     "name": "red-team",
-    "description": "name: red-team",
+    "description": "Stress-test a plan, brief or claim before a high-stakes moment. Use when you say \"red-team this\", \"poke holes\" or \"what am I missing\", or before a sponsor meeting, handoff or go-live.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -472,7 +472,7 @@
   {
     "id": "1279760665-rescue",
     "name": "rescue",
-    "description": "name: rescue",
+    "description": "Triage an outage, a trust slide or a wrong brief. Use when production is down, a stakeholder went quiet and confidence is slipping, or weeks into the build the brief proved wrong. Separate diagnosis from authorized production mitigation.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -490,7 +490,7 @@
   {
     "id": "1279760665-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Review a diff against what was agreed and its operational risk. Use when a pull request needs review, you ask \"is it safe?\" or \"does it match what we agreed?\", or the diff grew beyond its scope.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -508,7 +508,7 @@
   {
     "id": "1279760665-rollback",
     "name": "rollback",
-    "description": "name: rollback",
+    "description": "Rehearse the recovery path before a release depends on it. Use when someone says \"we can always revert\", a deploy is due within 48 hours, or a previous rollback failed or took too long. Follow the environment authority for any drill.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -526,7 +526,7 @@
   {
     "id": "1279760665-runbook",
     "name": "runbook",
-    "description": "name: runbook",
+    "description": "Write an operating runbook from the delivered system and verified procedures. Use when the engagement is ending, the customer team must operate without you, or a successor needs to diagnose and recover the system.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -544,7 +544,7 @@
   {
     "id": "1279760665-scope",
     "name": "scope",
-    "description": "name: scope",
+    "description": "Decide a new ask against agreed scope, trade-offs and ownership. Use when you hear \"also can you...\", a stakeholder adds requirements without moving the timeline, or the ask no longer matches the agreed success criteria.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -562,7 +562,7 @@
   {
     "id": "1279760665-score-use-cases",
     "name": "score-use-cases",
-    "description": "name: score-use-cases",
+    "description": "Rank competing use cases by value, feasibility and evidence. Use when the customer says \"we want to do everything\", several problems compete for one team, or you must recommend which problem to solve first.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -580,7 +580,7 @@
   {
     "id": "1279760665-ship",
     "name": "ship",
-    "description": "name: ship",
+    "description": "Release a verified increment within authority, with recovery and an owner. Use when an increment is ready to deploy, you are going live or widening a rollout, or you need a pre-flight check.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -598,7 +598,7 @@
   {
     "id": "1279760665-switch-clients",
     "name": "switch-clients",
-    "description": "name: switch-clients",
+    "description": "Switch customers without losing the next action or leaking context. Use when you juggle two or more customers, lose track while context-switching, or must decide which customer needs you next. Needs engagement records; one customer per write.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -616,7 +616,7 @@
   {
     "id": "1279760665-test-assumptions",
     "name": "test-assumptions",
-    "description": "name: test-assumptions",
+    "description": "Find and test the assumptions a confident plan rests on. Use when the brief feels too neat, someone says \"we just need...\" about a complex system, or discovery contradicts what the codebase shows.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -634,7 +634,7 @@
   {
     "id": "1279760665-what-breaks",
     "name": "what-breaks",
-    "description": "name: what-breaks",
+    "description": "Map the blast radius of a change before you touch it. Use when you ask \"what could go wrong?\", the change touches shared infrastructure such as auth, database or messaging, or the module is unfamiliar or high-churn.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",
@@ -652,7 +652,7 @@
   {
     "id": "1279760665-who-decides",
     "name": "who-decides",
-    "description": "name: who-decides",
+    "description": "Map who decides, who influences and who quietly blocks. Use when nobody can say who signs off, ownership is disputed, or a stakeholder changed or went quiet before a consequential decision.",
     "version": "1.0.0",
     "author": "suboss87",
     "repository": "https://github.com/suboss87/FDEOps",

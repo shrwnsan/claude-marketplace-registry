@@ -2,7 +2,7 @@
   {
     "id": "1226529435-agentic-skill-eval",
     "name": "agentic-skill-eval",
-    "description": "name: agentic-skill-eval",
+    "description": "Evaluates a skill library to identify which SKILL.md files would produce valuable autonomous agents when converted via /formula-create. Use when assessing a repository of skills for agent creation candidates, prioritizing which skills to convert to formulas, or auditing an existing agent roster for gaps.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -19,7 +19,7 @@
   {
     "id": "1226529435-architecture-diagram",
     "name": "architecture-diagram",
-    "description": "name: architecture-diagram",
+    "description": "",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -36,7 +36,7 @@
   {
     "id": "1226529435-architecture-docs",
     "name": "architecture-docs",
-    "description": "name: architecture-docs",
+    "description": "",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -53,7 +53,7 @@
   {
     "id": "1226529435-architecture-elevation",
     "name": "architecture-elevation",
-    "description": "name: architecture-elevation",
+    "description": "",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -70,7 +70,7 @@
   {
     "id": "1226529435-documentation-update",
     "name": "documentation-update",
-    "description": "name: documentation-update",
+    "description": "Audits a documentation file line-by-line against the actual codebase, proving every factual claim with source file and line number citations. Produces a structured evidence table, applies corrections for inaccuracies, then verifies corrections are themselves accurate. Use when a user asks to review, audit, refresh, or update a documentation file, or says a doc is outdated.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -87,7 +87,7 @@
   {
     "id": "1226529435-formula-create",
     "name": "formula-create",
-    "description": "name: formula-create",
+    "description": "",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -104,7 +104,7 @@
   {
     "id": "1226529435-github-issue",
     "name": "github-issue",
-    "description": "name: github-issue",
+    "description": "Creates well-documented GitHub issues (or rewrites the body of an existing one) from problems discussed in conversation. Investigates the codebase to map affected layers, files, and data flow, then writes up findings with an objective and measurable key results as the acceptance criteria — without prescribing fixes. Use when a conversation has identified a problem that needs a GitHub issue, when the user wants to document a bug or problem for an implementer, or when dispatching work. Triggers on \"create a GitHub issue\", \"write up an issue for this\", \"file a bug\", or \"document this problem\".",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -121,7 +121,7 @@
   {
     "id": "1226529435-improve-agent",
     "name": "improve-agent",
-    "description": "name: improve-agent",
+    "description": "Improve an agent's formula TOML based on post-execution learnings. Use after a formula run required manual intervention, produced incorrect artifacts, or left cleanup work for the operator. Classifies the failure type, scans for sibling vulnerabilities, selects the appropriate fix pattern, and surgically inserts corrective steps into the formula.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -138,7 +138,7 @@
   {
     "id": "1226529435-improve-solution",
     "name": "improve-solution",
-    "description": "name: improve-solution",
+    "description": "Propagates every decision, correction, and override from a solution-design conversation into design-doc.md and implementation_plan_outline.md so that every affected statement is rewritten to the current truth — consumable by agents with zero human interpretation — then spawns an independent /rootcause-review of the updated plan and closes the feedback loop. Use after any dialogue that changed a solution design, by running /improve-solution [path-to-design-dir].",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -155,7 +155,7 @@
   {
     "id": "1226529435-perfeval-agent",
     "name": "perfeval-agent",
-    "description": "name: perfeval-agent",
+    "description": "Measures where one agentfactory agent's wall clock and tokens go (per formula step, child agent, in-step sub-agent, wake and fidelity-gate evaluation), ranks the cost centres, and names the one lever with the largest measured saving, its controller, and the query that proves it after a change. On request it applies a formula-controlled lever under the formula-edit rules. Use when the user says \"/perfeval-agent <agent>\", \"why is <agent> slow\", \"where do the tokens go\", \"make <formula> faster or cheaper\", or \"find the slow steps\". It never auto-files an issue.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -172,7 +172,7 @@
   {
     "id": "1226529435-rapid-implement",
     "name": "rapid-implement",
-    "description": "name: rapid-implement",
+    "description": "Lean, adaptive implementation skill that classifies task complexity and scales process accordingly. Uses native Claude Code sub-agents and checkpoints for speed and token efficiency while maintaining quality gates.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -189,7 +189,7 @@
   {
     "id": "1226529435-rootcause-review",
     "name": "rootcause-review",
-    "description": "name: rootcause-review",
+    "description": "",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",
@@ -206,7 +206,7 @@
   {
     "id": "1226529435-six-sigma-challenge",
     "name": "six-sigma-challenge",
-    "description": "name: six-sigma-challenge",
+    "description": "Challenges the quality of any completed review or assessment to determine what would achieve six-sigma (99.9999%) quality outcome. Works with scored reviews (X/10), qualitative reviews (PASS/FAIL), or unstructured assessments. Identifies gaps, independently discovers missed issues, stress-tests each proposed improvement for feasibility including logical impossibilities, and appends a \"Six-Sigma Caveats\" section. Use when a review is less than perfect, when the user asks \"what would make this perfect,\" or after any quality gate completes.",
     "version": "1.0.0",
     "author": "stempeck",
     "repository": "https://github.com/stempeck/agentfactory",

@@ -2,7 +2,7 @@
   {
     "id": "1146738089-add-anydoc",
     "name": "add-anydoc",
-    "description": "name: add-anydoc",
+    "description": "Add local office-document-to-Markdown conversion to NanoClaw agent containers with the pinned Firecrawl AnyDoc CLI. Use when agents need to read attached Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, or text-based PDF files without uploading them to a hosted parser.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -19,7 +19,7 @@
   {
     "id": "1146738089-add-atomic-chat-tool",
     "name": "add-atomic-chat-tool",
-    "description": "name: add-atomic-chat-tool",
+    "description": "Add Atomic Chat MCP server so the container agent can call local models served by the Atomic Chat desktop app via its OpenAI-compatible API.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -36,7 +36,7 @@
   {
     "id": "1146738089-add-clidash",
     "name": "add-clidash",
-    "description": "name: add-clidash",
+    "description": "Add clidash — a zero-dependency, read-only web dashboard that derives its tabs and tables at runtime from any CLI that lists resources as JSON. Ships pre-wired for NanoClaw's ncl CLI (agent groups, sessions, channels, users, roles), plus message-activity charts, a log tail, and a read-only file viewer for group skills/CLAUDE.md/profiles.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -53,7 +53,7 @@
   {
     "id": "1146738089-add-codex",
     "name": "add-codex",
-    "description": "name: add-codex",
+    "description": "",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -70,7 +70,7 @@
   {
     "id": "1146738089-add-cursor",
     "name": "add-cursor",
-    "description": "name: add-cursor",
+    "description": "",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -87,7 +87,7 @@
   {
     "id": "1146738089-add-dashboard",
     "name": "add-dashboard",
-    "description": "name: add-dashboard",
+    "description": "Add a monitoring dashboard to NanoClaw. Installs @nanoco/nanoclaw-dashboard and a pusher that sends periodic JSON snapshots.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -104,7 +104,7 @@
   {
     "id": "1146738089-add-deltachat",
     "name": "add-deltachat",
-    "description": "name: add-deltachat",
+    "description": "Add DeltaChat channel integration via @deltachat/stdio-rpc-server. Native adapter — no Chat SDK bridge. Email-based messaging with end-to-end encryption.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -121,7 +121,7 @@
   {
     "id": "1146738089-add-dial-number",
     "name": "add-dial-number",
-    "description": "name: add-dial-number",
+    "description": "Add another phone number to an existing Dial channel — a second (or third) public line for the agent, so one NanoClaw install answers SMS and AI voice calls on multiple numbers. Use when Dial is already installed and the operator wants an additional number (e.g. a personal line plus a support line). Requires the Dial channel to already be installed (see /add-dial).",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -138,7 +138,7 @@
   {
     "id": "1146738089-add-dial-tool",
     "name": "add-dial-tool",
-    "description": "name: add-dial-tool",
+    "description": "Give chosen NanoClaw agents a real phone number as a container tool — the `dial` CLI baked into the agent image plus OneCLI credential injection for api.getdial.ai, attached only to the agents you pick, so they can send SMS, place AI voice calls, and receive verification codes from inside the sandbox. Independent of the Dial channel; idempotent; re-run to change which agents may use it. Use when the user wants agents to text, call, or run `dial …` from a chat, without wiring Dial as a messaging channel.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -155,7 +155,7 @@
   {
     "id": "1146738089-add-dial",
     "name": "add-dial",
-    "description": "name: add-dial",
+    "description": "Add Dial channel integration — a real phone number for SMS and AI voice calls via the Dial platform (getdial.ai). Native adapter — no Chat SDK bridge.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -172,7 +172,7 @@
   {
     "id": "1146738089-add-discord",
     "name": "add-discord",
-    "description": "name: add-discord",
+    "description": "Add Discord bot channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -189,7 +189,7 @@
   {
     "id": "1146738089-add-emacs",
     "name": "add-emacs",
-    "description": "name: add-emacs",
+    "description": "Add Emacs as a channel. Opens an interactive chat buffer and org-mode integration so you can talk to NanoClaw from within Emacs (Doom, Spacemacs, or vanilla). Local HTTP bridge — no bot token or external service needed.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -206,7 +206,7 @@
   {
     "id": "1146738089-add-gchat",
     "name": "add-gchat",
-    "description": "name: add-gchat",
+    "description": "Add Google Chat channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -223,7 +223,7 @@
   {
     "id": "1146738089-add-github",
     "name": "add-github",
-    "description": "name: add-github",
+    "description": "Add GitHub channel integration via Chat SDK. PR and issue comment threads as conversations.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -240,7 +240,7 @@
   {
     "id": "1146738089-add-imessage",
     "name": "add-imessage",
-    "description": "name: add-imessage",
+    "description": "Add iMessage to NanoClaw — one channel, two backends. Local (this Mac's chat.db via the Chat SDK bridge; macOS + Full Disk Access) or Hosted iMessage (via photon.codes — native spectrum-ts with a device-login wizard; any OS, no Mac relay). Triggers on \"add imessage\", \"connect imessage\", \"add photon\", \"imessage via photon\", \"native imessage\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -257,7 +257,7 @@
   {
     "id": "1146738089-add-iron-proxy",
     "name": "add-iron-proxy",
-    "description": "name: add-iron-proxy",
+    "description": "Install or refresh Iron Proxy and its official Iron Control web console for NanoClaw. Use when selecting the Iron gateway, adding its management UI, configuring credentials and grants, or restoring the proxy, approval bridge, and agent guidance.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -274,7 +274,7 @@
   {
     "id": "1146738089-add-karpathy-llm-wiki",
     "name": "add-karpathy-llm-wiki",
-    "description": "name: add-karpathy-llm-wiki",
+    "description": "Add a persistent wiki knowledge base to a NanoClaw group. Based on Karpathy's LLM Wiki pattern. Triggers on \"add wiki\", \"wiki\", \"knowledge base\", \"llm wiki\", \"karpathy wiki\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -291,7 +291,7 @@
   {
     "id": "1146738089-add-linear",
     "name": "add-linear",
-    "description": "name: add-linear",
+    "description": "Add Linear channel integration via Chat SDK. Issue comment threads as conversations.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -308,7 +308,7 @@
   {
     "id": "1146738089-add-macos-statusbar",
     "name": "add-macos-statusbar",
-    "description": "name: add-macos-statusbar",
+    "description": "Add a macOS menu bar status indicator for NanoClaw. Shows a bolt icon with a green/red dot indicating whether NanoClaw is running, with Start, Stop, and Restart controls. macOS only.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -325,7 +325,7 @@
   {
     "id": "1146738089-add-matrix",
     "name": "add-matrix",
-    "description": "name: add-matrix",
+    "description": "Add Matrix channel integration via Chat SDK. Works with any Matrix homeserver.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -342,7 +342,7 @@
   {
     "id": "1146738089-add-mattermost",
     "name": "add-mattermost",
-    "description": "name: add-mattermost",
+    "description": "Add a self-hosted or cloud Mattermost bot channel through the Chat SDK bridge, reusing a healthy server when available and linking to official server setup guidance when needed.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -359,7 +359,7 @@
   {
     "id": "1146738089-add-mnemon",
     "name": "add-mnemon",
-    "description": "name: add-mnemon",
+    "description": "Add persistent graph-based memory via mnemon. Agents recall past context before responding and remember insights after each turn.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -376,7 +376,7 @@
   {
     "id": "1146738089-add-ollama-provider",
     "name": "add-ollama-provider",
-    "description": "name: add-ollama-provider",
+    "description": "Route a NanoClaw agent group to a local Ollama model instead of the Anthropic API. Ollama speaks the Anthropic API natively (v1/messages), so no provider code changes are needed — just env var overrides and a model setting. Use when the user wants to run their agent locally, cut API costs, or experiment with open-weight models. See docs/ollama.md for background.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -393,7 +393,7 @@
   {
     "id": "1146738089-add-ollama-tool",
     "name": "add-ollama-tool",
-    "description": "name: add-ollama-tool",
+    "description": "Add Ollama MCP server so the container agent can call local models and optionally manage the Ollama model library.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -410,7 +410,7 @@
   {
     "id": "1146738089-add-onecli",
     "name": "add-onecli",
-    "description": "name: add-onecli",
+    "description": "Install or refresh OneCLI as NanoClaw's gateway provider. Use when setup selects OneCLI, an existing OneCLI-backed install is migrated to the gateway seam, or its runtime, approval bridge, setup, and agent guidance must be restored from the in-tree package.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -427,7 +427,7 @@
   {
     "id": "1146738089-add-opencode",
     "name": "add-opencode",
-    "description": "name: add-opencode",
+    "description": "",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -444,7 +444,7 @@
   {
     "id": "1146738089-add-resend",
     "name": "add-resend",
-    "description": "name: add-resend",
+    "description": "Add Resend (email) channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -461,7 +461,7 @@
   {
     "id": "1146738089-add-rtk",
     "name": "add-rtk",
-    "description": "name: add-rtk",
+    "description": "Install rtk token-compression proxy into agent containers. Routes Bash tool calls through rtk for 60–90% token savings on dev commands (git, cargo, pytest, docker, kubectl, etc.).",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -478,7 +478,7 @@
   {
     "id": "1146738089-add-signal",
     "name": "add-signal",
-    "description": "name: add-signal",
+    "description": "Add Signal channel integration via signal-cli device-link. Native adapter — no Chat SDK bridge.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -495,7 +495,7 @@
   {
     "id": "1146738089-add-slack",
     "name": "add-slack",
-    "description": "name: add-slack",
+    "description": "Add Slack channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -512,7 +512,7 @@
   {
     "id": "1146738089-add-tavily-tool",
     "name": "add-tavily-tool",
-    "description": "name: add-tavily-tool",
+    "description": "Add Tavily Search and Extract as keyless remote MCP tools for selected NanoClaw agent groups. Use when installing Tavily web search or URL extraction without an API key.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -529,7 +529,7 @@
   {
     "id": "1146738089-add-teams",
     "name": "add-teams",
-    "description": "name: add-teams",
+    "description": "Add Microsoft Teams channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -546,7 +546,7 @@
   {
     "id": "1146738089-add-telegram",
     "name": "add-telegram",
-    "description": "name: add-telegram",
+    "description": "Add Telegram channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -563,7 +563,7 @@
   {
     "id": "1146738089-add-vercel",
     "name": "add-vercel",
-    "description": "name: add-vercel",
+    "description": "Add Vercel deployment capability to NanoClaw agents. Installs the Vercel CLI in agent containers and sets up OneCLI credential injection for api.vercel.com. Use when the user wants agents to deploy web applications to Vercel.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -580,7 +580,7 @@
   {
     "id": "1146738089-add-webex",
     "name": "add-webex",
-    "description": "name: add-webex",
+    "description": "Add Webex channel integration via Chat SDK.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -597,7 +597,7 @@
   {
     "id": "1146738089-add-wechat",
     "name": "add-wechat",
-    "description": "name: add-wechat",
+    "description": "Add WeChat (personal) channel integration via Tencent's official iLink Bot API. Uses long-polling and QR scan — no webhook, no ToS risk, no paid token.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -614,7 +614,7 @@
   {
     "id": "1146738089-add-whatsapp-cloud",
     "name": "add-whatsapp-cloud",
-    "description": "name: add-whatsapp-cloud",
+    "description": "Add WhatsApp Business Cloud API channel via Chat SDK. Official Meta API.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -631,7 +631,7 @@
   {
     "id": "1146738089-add-whatsapp",
     "name": "add-whatsapp",
-    "description": "name: add-whatsapp",
+    "description": "Add WhatsApp channel via native Baileys adapter. Direct connection — no Chat SDK bridge. Uses QR code or pairing code for authentication.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -648,7 +648,7 @@
   {
     "id": "1146738089-customize",
     "name": "customize",
-    "description": "name: customize",
+    "description": "Add new capabilities or modify NanoClaw behavior. Use when user wants to add channels (Telegram, Slack, email input), change triggers, add integrations, modify the router, or make any other customizations. This is an interactive skill that asks questions to understand what the user wants.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -665,7 +665,7 @@
   {
     "id": "1146738089-debug",
     "name": "debug",
-    "description": "name: debug",
+    "description": "Debug container agent issues. Use when things aren't working, container fails, authentication problems, or to understand how the container system works. Covers logs, session DBs, mounts, and common issues.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -682,7 +682,7 @@
   {
     "id": "1146738089-init-first-agent",
     "name": "init-first-agent",
-    "description": "name: init-first-agent",
+    "description": "Walk the operator through wiring the first NanoClaw agent to a DM channel — resolve the operator's channel identity, select or create the agent, and trigger a welcome DM via the normal delivery path. Use after channel credentials are configured and the service is running.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -699,7 +699,7 @@
   {
     "id": "1146738089-learn",
     "name": "learn",
-    "description": "name: learn",
+    "description": "Distill a reusable skill from anything — a directory, a URL, pasted notes, or what you just did together — or refine an existing skill with new learnings. Use when the user says '/learn', 'learn this', 'turn this into a skill', 'capture this workflow', 'make a skill from <source>', or 'improve/update the <name> skill'. Produces or updates a .claude/skills/<name>/SKILL.md authored to NanoClaw's skill guidelines. (This CREATES or REFINES a skill from a source; it does not install existing skills from a registry.)",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -716,7 +716,7 @@
   {
     "id": "1146738089-manage-channels",
     "name": "manage-channels",
-    "description": "name: manage-channels",
+    "description": "Wire channels to agent groups, manage isolation levels, add new channel groups. Use after adding a channel, during setup, or standalone to reconfigure.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -733,7 +733,7 @@
   {
     "id": "1146738089-manage-mounts",
     "name": "manage-mounts",
-    "description": "name: manage-mounts",
+    "description": "Configure which host directories agent containers can access. View, add, or remove mount allowlist entries. Triggers on \"mounts\", \"mount allowlist\", \"agent access to directories\", \"container mounts\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -750,7 +750,7 @@
   {
     "id": "1146738089-migrate-from-openclaw",
     "name": "migrate-from-openclaw",
-    "description": "name: migrate-from-openclaw",
+    "description": "Migrate from OpenClaw to NanoClaw v2. Detects an existing OpenClaw installation, extracts identity, channel credentials, scheduled tasks, and other config, then guides interactive migration. Triggers on \"migrate from openclaw\", \"openclaw migration\", \"import from openclaw\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -767,7 +767,7 @@
   {
     "id": "1146738089-migrate-from-v1",
     "name": "migrate-from-v1",
-    "description": "name: migrate-from-v1",
+    "description": "Finish migrating a NanoClaw v1 install into v2. Run after `bash migrate-v2.sh` completes. Seeds the owner, migrates legacy memory, reconciles container configs, and helps port custom v1 code. Triggers on \"migrate from v1\", \"finish migration\", \"v1 migration\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -784,7 +784,7 @@
   {
     "id": "1146738089-migrate-memory",
     "name": "migrate-memory",
-    "description": "name: migrate-memory",
+    "description": "Migrate legacy NanoClaw and Claude-native memory into the shared memory tree and provider-neutral standing instructions. Run after an update reports the shared-memory breaking change, or when a group still has .seed.md, legacy CLAUDE.md/CLAUDE.local.md, Claude auto-memory, or an unindexed imported-agent-memory.md. Triggers on \"migrate memory\", \"legacy memory\", \"the agent forgot everything after the switch\".",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -801,7 +801,7 @@
   {
     "id": "1146738089-migrate-nanoclaw",
     "name": "migrate-nanoclaw",
-    "description": "name: migrate-nanoclaw",
+    "description": "Extracts user customizations from a fork, generates a replayable migration guide, and upgrades to upstream by reapplying customizations on a clean base. Replaces merge-based upgrades with intent-based migration.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -818,7 +818,7 @@
   {
     "id": "1146738089-migrate-slack-agents",
     "name": "migrate-slack-agents",
-    "description": "name: migrate-slack-agents",
+    "description": "Migrate a classic single-bot Slack install to one provisioned Slack app per existing agent group while preserving agent identities, workspaces, memory, and wiring behavior — or record the operator's choice to stay on classic, which remains supported. Use when /update-nanoclaw surfaces the Slack agents requirement, or standalone any time later.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -835,7 +835,7 @@
   {
     "id": "1146738089-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Run initial NanoClaw setup. Use when user wants to install NanoClaw, configure it, or go through first-time setup. Triggers on \"setup\", \"install\", \"configure nanoclaw\", or first-time setup requests.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -852,7 +852,7 @@
   {
     "id": "1146738089-slack-a2a-rooms",
     "name": "slack-a2a-rooms",
-    "description": "name: slack-a2a-rooms",
+    "description": "Agent-to-agent Slack rooms — a group DM (MPIM) holding a human plus two or more NanoClaw sibling bots, where each bot hears the room over its own Socket Mode connection. Registers the admission policy on the Slack channel's bot-inbound guard so bot-authored inbound is admitted only for rooms allowlisted in SLACK_A2A_ROOMS (re-attributed as slack:bot:<botId>, hop-limited via SLACK_A2A_MAX_HOPS), plus scripts/open-a2a-room.ts to open a room and register it.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -869,7 +869,7 @@
   {
     "id": "1146738089-slack-agent-flow",
     "name": "slack-agent-flow",
-    "description": "name: slack-agent-flow",
+    "description": "Let an existing Slack agent create new agents that arrive as their own Slack bots — provisioned app, operator DM, and a shared three-way room, hot-started without a host restart.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -886,7 +886,7 @@
   {
     "id": "1146738089-update-nanoclaw",
     "name": "update-nanoclaw",
-    "description": "name: update-nanoclaw",
+    "description": "Transactionally update a customized NanoClaw checkout from official upstream without exposing live mounted source, with fork-safe skill refresh, mutable-state snapshots, migration gates, exact-code upgrade markers, detected service restart, health verification, and automatic local rollback. Use for routine merge, rebase, or selective upstream updates.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",
@@ -903,7 +903,7 @@
   {
     "id": "1146738089-update-skills",
     "name": "update-skills",
-    "description": "name: update-skills",
+    "description": "Refresh installed NanoClaw channel and provider payloads (channels from their registry branch, providers from their skill payload) with fork-safe remote resolution and a blocking structured result. Use after updating NanoClaw or whenever installed channel/provider code may be stale.",
     "version": "1.0.0",
     "author": "nanocoai",
     "repository": "https://github.com/nanocoai/nanoclaw",

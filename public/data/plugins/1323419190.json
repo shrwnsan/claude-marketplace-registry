@@ -23,7 +23,7 @@
   {
     "id": "1323419190-ablate-ai-layer",
     "name": "ablate-ai-layer",
-    "description": "name: ablate-ai-layer",
+    "description": "Measure whether a repository's AI instructions still earn their place, by running the same real task many times with the layer intact and with it stripped, then grading every rule against what actually changed. Runs both arms itself in throwaway git worktrees and never touches the working tree. Agent-agnostic across CLAUDE.md, AGENTS.md, .claude/, .agents/, .cursor/rules, .clinerules, .windsurfrules and copilot-instructions. Use when the user wants to prune, audit, clean up, shrink or \"delete\" their CLAUDE.md, AGENTS.md, cursor rules, agent instructions or AI layer; when they ask whether their rules are still needed, whether their context is bloated, or what to cut; or when they mention ablating, ablation, or testing their agent without its instructions.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -40,7 +40,7 @@
   {
     "id": "1323419190-agent-browser",
     "name": "agent-browser",
-    "description": "name: agent-browser",
+    "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -57,7 +57,7 @@
   {
     "id": "1323419190-agent-config-audit",
     "name": "agent-config-audit",
-    "description": "name: agent-config-audit",
+    "description": "Read-only audit of everything a repository's coding-agent config can run on its own - Claude Code hooks, status lines and helper commands, MCP servers, Codex and Cursor hooks, Gemini CLI settings, VS Code folder-open tasks, plugin marketplaces, permission allow rules, MCP auto-approval, and skills that run inline shell - plus the project's dependencies (missing lockfiles, known-poisoned releases, code-running .pth files), secrets saved in settings.local.json or pasted into stored Claude Code and Codex conversations, and known-bad editor extensions. Explains each risky entry in plain words and how to fix it, and never prints secret values. Use when the user says \"audit my agent config\", \"what runs when I open this repo\", \"check my repos for malicious hooks\", \"is this repo safe to open\", before trusting or opening a cloned repo, after pulling changes to .claude, .mcp.json, .codex, .cursor or .vscode, or after a supply-chain incident.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -74,7 +74,7 @@
   {
     "id": "1323419190-ast-grep",
     "name": "ast-grep",
-    "description": "name: ast-grep",
+    "description": "Guide for writing ast-grep rules to perform structural code search and analysis. Use when users need to search codebases using Abstract Syntax Tree (AST) patterns, find specific code structures, or perform complex code queries that go beyond simple text search. This skill should be used when users ask to search for code patterns, find specific language constructs, or locate code with particular structural characteristics.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -91,7 +91,7 @@
   {
     "id": "1323419190-build-dark-factory",
     "name": "build-dark-factory",
-    "description": "name: build-dark-factory",
+    "description": "Take a PRD and build a dark factory around it - a repository that takes work in as an issue and ships validated code out with nobody at the keyboard - one component at a time, into the user's actual repo. Covers the five components in construction order - the guidance layer, the validation harness, the workflow-driven repo, deployment, and the trigger that makes it autonomous - and is agnostic about which coding agent runs underneath (Claude Code, Codex, Archon, the Agent SDK, Cline, Goose, Amp, Pi). It encodes the AI coding process the user already runs rather than replacing it. Requires a PRD as input and deliberately does not write one. Use when the user wants to build a dark factory, an autonomous or self-driving repository, a software factory, an agent that ships its own code, an unattended or overnight coding loop, or asks how to get to level 4 or level 5 of AI coding autonomy; and when they mention dark factory, lights-out coding, autonomous PRs, or a repo that maintains itself.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -108,7 +108,7 @@
   {
     "id": "1323419190-build-signal-engine",
     "name": "build-signal-engine",
-    "description": "name: build-signal-engine",
+    "description": "Build a personal signal engine from scratch - a system that reads every source someone cares about each day (changelogs and release notes, communities, feeds, videos, papers), makes a quick decision on every item, lets an LLM read only what survives, and delivers one short digest. Interviews the user first to pin down what they need to keep up with, the sources where it actually shows up, and the one question that decides what is worth their time, then builds it one stage at a time into their own repo, proving each stage on real data. Agnostic about the coding agent, the decision model and where the data comes from. Use when the user wants to keep up with AI or their field without doomscrolling, build an AI news digest, a daily briefing, a content engine, a research or competitor monitor, a changelog watcher, or \"something that reads everything and tells me what matters\"; and when they mention signal vs noise, an information diet, or falling behind.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -125,7 +125,7 @@
   {
     "id": "1323419190-drive-screen",
     "name": "drive-screen",
-    "description": "name: drive-screen",
+    "description": "Take real control of the desktop - list and focus windows, type, paste, click, scroll, and screenshot - on Windows, macOS or Linux, and drive other coding-agent sessions running in terminals. Use when asked to set up the screen or the day, open and arrange a set of apps or repos, prepare or run a live demo before recording, test a desktop application that has no headless harness, launch or steer a Claude Code session in another window, or capture what is on screen as evidence. Triggers on \"set up my screen\", \"get my demo ready\", \"drive the screen\", \"control my desktop\", \"open these repos and start\", \"test this desktop app\", \"run this on my machine and show me\". Not for browser automation, which has its own headless tooling.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -142,7 +142,7 @@
   {
     "id": "1323419190-edit-video",
     "name": "edit-video",
-    "description": "name: edit-video",
+    "description": "Edit talking-head footage into a finished video with a script-driven pipeline the agent can verify without watching. Takes one recording or a folder of numbered clips, cuts it tight (no dead air, no breaths, no clipped words), places cut points with forced alignment instead of trusting Whisper timestamps, removes pauses and slips inside takes, hides jump cuts with punch-ins and split edits, adds scene-change transitions to screen recordings, burns in word-highlighted captions, builds motion-graphics B-roll with HyperFrames, inserts finished segments such as an ad read, and exports a loudness-normalised, sync-checked MP4 plus an .srt. Works for vertical Shorts, Reels and LinkedIn, 16:9 YouTube, course lessons and workshops. Use when the user says \"edit this video\", \"cut these clips\", \"tighten this recording\", \"make a short from this\", \"add captions\", \"add B-roll\" or \"motion graphics\", \"stitch my screen recording\", \"insert this ad read\", or runs /edit-video.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -159,7 +159,7 @@
   {
     "id": "1323419190-hooks-create",
     "name": "hooks-create",
-    "description": "name: hooks-create",
+    "description": "Author a working Claude Code hook from a plain-English description of what it should guarantee or do. You describe the behavior (\"never let the agent edit my migrations\", \"don't stop until the tests pass\", \"log every command\"); this skill picks the right lifecycle event, writes the hook script, and wires it into .claude/settings.json. Use when you want a deterministic guarantee or automation in your AI Layer and don't want to write the hook by hand. The meta-tool for the hooks primitive.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -176,7 +176,7 @@
   {
     "id": "1323419190-opportunity-scan",
     "name": "opportunity-scan",
-    "description": "name: opportunity-scan",
+    "description": "Scan how you actually work with your coding agent and surface what to encode next. Point it at ONE run's artifacts to find what would have prevented a specific failure (the reactive loop — 'that went wrong, what should change in the AI layer?'), or at a window of session logs to find recurring patterns worth building (the proactive scan). Agent-agnostic. Outputs a shape-only HTML report. Use to evolve your system from real usage.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -193,7 +193,7 @@
   {
     "id": "1323419190-piv-commit",
     "name": "piv-commit",
-    "description": "name: piv-commit",
+    "description": "Creates a new git commit for all uncommitted changes with an atomic, conventionally-tagged message. Use when work is complete and ready to be committed.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -210,7 +210,7 @@
   {
     "id": "1323419190-piv-create-pr",
     "name": "piv-create-pr",
-    "description": "name: piv-create-pr",
+    "description": "Push the current feature branch and open a pull request, ready for review. Use after a ticket's implementation is committed on its own branch — it detects the base branch, pushes, opens the PR with a clear body (summary · what changed · validation status), and returns the URL to hand to a reviewer.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -227,7 +227,7 @@
   {
     "id": "1323419190-piv-fix-review-findings",
     "name": "piv-fix-review-findings",
-    "description": "name: piv-fix-review-findings",
+    "description": "Triage code-review findings (manual or AI), fix the ones you choose one at a time with tests, defer/log the rest, then validate — and if the work is on a PR, commit and push so the PR reflects the fixes. Use after a review has produced a list of issues or a review file.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -244,7 +244,7 @@
   {
     "id": "1323419190-piv-implement-issue",
     "name": "piv-implement-issue",
-    "description": "name: piv-implement-issue",
+    "description": "Implement the fix for a GitHub issue from its RCA artifact (created by piv-investigate-issue) — drift-check the plan, branch, implement, add regression tests, and validate. Use after the investigation artifact exists and you're ready to fix the issue.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -261,7 +261,7 @@
   {
     "id": "1323419190-piv-implement",
     "name": "piv-implement",
-    "description": "name: piv-implement",
+    "description": "Executes an implementation plan task-by-task with validation at every step. Use when you have a completed feature plan and want to implement it in one pass.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -278,7 +278,7 @@
   {
     "id": "1323419190-piv-investigate-issue",
     "name": "piv-investigate-issue",
-    "description": "name: piv-investigate-issue",
+    "description": "Investigate a GitHub issue — fan out parallel exploration, find the root cause (5 Whys, evidence-backed), and write a reviewable RCA artifact (then post a summary to the issue). The investigate step before piv-implement-issue. Use to diagnose a bug/issue before fixing it.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -295,7 +295,7 @@
   {
     "id": "1323419190-piv-plan-implementation",
     "name": "piv-plan-implementation",
-    "description": "name: piv-plan-implementation",
+    "description": "Creates a comprehensive, context-rich implementation plan through deep codebase analysis, a short clarifying interview, and external research. Accepts a tracker ticket (a Jira/Linear/GitHub key or URL, fetched from the tracker) or a free-form feature request. Use when you have a ticket or feature and need a one-pass-ready plan before writing any code.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -312,7 +312,7 @@
   {
     "id": "1323419190-piv-review-changes",
     "name": "piv-review-changes",
-    "description": "name: piv-review-changes",
+    "description": "Performs a technical code review of recently changed files for bugs, security issues, and standards compliance, then writes a report. Use before committing, as a pre-commit quality gate.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -329,7 +329,7 @@
   {
     "id": "1323419190-piv-review-pr",
     "name": "piv-review-pr",
-    "description": "name: piv-review-pr",
+    "description": "Full pull-request review — fetch the PR, run the project's validation, review the diff with fresh eyes (dispatching the code-reviewer agent), categorize issues by severity, post the review to GitHub (approve / request-changes / comment), and save a report. The agentic gate that runs on an open PR before a human approves. Use after piv-create-pr.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -346,7 +346,7 @@
   {
     "id": "1323419190-piv-run-full-loop",
     "name": "piv-run-full-loop",
-    "description": "name: piv-run-full-loop",
+    "description": "Autonomously develops a complete feature from priming through planning, execution, and commit by chaining the four core PIV-loop skills. Use when you want a full hands-off feature build from a single description.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -363,7 +363,7 @@
   {
     "id": "1323419190-piv-slice-epic",
     "name": "piv-slice-epic",
-    "description": "name: piv-slice-epic",
+    "description": "Slice an epic (with its architecture decisions) into PIV-sized tickets with a dependency graph, then create them in your tracker (Jira via the Atlassian MCP, or GitHub/Linear/local). Accepts the epic and its architecture as one doc or as an epic plus a separate linked architecture page. Turns a large strategic doc into the discrete units of work that the PIV loop consumes.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -380,7 +380,7 @@
   {
     "id": "1323419190-piv-validate",
     "name": "piv-validate",
-    "description": "name: piv-validate",
+    "description": "Runs this project's full validation suite — tests, type checks, and linting across every part of the stack — then reports overall health. Use before committing, before opening a PR, or after finishing a chunk of work to confirm zero regressions.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -397,7 +397,7 @@
   {
     "id": "1323419190-plan-architecture",
     "name": "plan-architecture",
-    "description": "name: plan-architecture",
+    "description": "Interactively explore HOW to approach an intent (a PRD, epic, brief, or free-form idea) and decide the high-level architecture — the approach, stack, libraries, data shape, and risks the intent left open. A working session with a CTO/staff-engineer advisor that asks questions, proposes 2–3 options with trade-offs, recommends a direction with reasoning, and flags what to de-risk with a spike. Produces a high-level architecture decision doc — a separate page linked to the epic in your tracker (Confluence/Jira), or folded into the PRD/epic, or a standalone doc — NOT a task-by-task implementation plan (that comes later, per ticket, with piv-plan-implementation).",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -414,7 +414,7 @@
   {
     "id": "1323419190-plan-create-prd",
     "name": "plan-create-prd",
-    "description": "name: plan-create-prd",
+    "description": "Interactive, problem-first PRD generator — interviews the user to surface the thesis (the problem, and WHY build it) and a falsifiable hypothesis, then writes a focused PRODUCT-level PRD (problem · evidence · hypothesis · users · MVP · success metrics · non-goals · open questions). Use at the start of a greenfield effort to discuss the product. A PRD is INTENT (what/why), never engineering decisions (how) — those are the `plan-architecture` skill's spec.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -431,7 +431,7 @@
   {
     "id": "1323419190-plan-create-stories",
     "name": "plan-create-stories",
-    "description": "name: plan-create-stories",
+    "description": "Decomposes a PRD into well-formed, engineer-ready tickets — Jira issues or GitHub issues. Use after a PRD exists, to turn its phases and user stories into a structured backlog. Works for a new codebase (MVP scope) or an existing one (epic scope).",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -448,7 +448,7 @@
   {
     "id": "1323419190-plan-with-priorities",
     "name": "plan-with-priorities",
-    "description": "name: plan-with-priorities",
+    "description": "Plan a product or technical decision by eliciting the user's priorities before recommending options. Use when the user wants help deciding what to build or which approach to take, especially when the goals or tradeoffs are unclear. Supports small spikes when the user needs to try alternatives before choosing.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -465,7 +465,7 @@
   {
     "id": "1323419190-prime-backend",
     "name": "prime-backend",
-    "description": "name: prime-backend",
+    "description": "Primes the agent with focused understanding of the backend portion of the codebase — API routes, services, data models, and database layer — without loading unrelated frontend code. Use at the start of a session when the work is scoped to API endpoints, business logic, or data access. Optionally pulls external task context from Jira issues and Confluence pages first.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -482,7 +482,7 @@
   {
     "id": "1323419190-prime-codebase",
     "name": "prime-codebase",
-    "description": "name: prime-codebase",
+    "description": "Primes the agent with deep codebase understanding by analyzing structure, documentation, and key files. Use when starting work on a codebase, at the beginning of a session, or when you need a fast orientation before planning or implementing. Optionally pulls external task context from Jira issues and Confluence pages first.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -499,7 +499,7 @@
   {
     "id": "1323419190-prime-frontend",
     "name": "prime-frontend",
-    "description": "name: prime-frontend",
+    "description": "Primes the agent with focused understanding of the frontend portion of the codebase — components, routing, state management, and styling — without loading unrelated backend code. Use at the start of a session when the work is scoped to UI or client-side features. Optionally pulls external task context from Jira issues and Confluence pages first.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -516,7 +516,7 @@
   {
     "id": "1323419190-rules-check-drift",
     "name": "rules-check-drift",
-    "description": "name: rules-check-drift",
+    "description": "Check whether your rules file (CLAUDE.md or AGENTS.md) still matches the codebase after recent changes — run before a merge, or fold into your code-review pass. Reports stale/now-false rules, drifted architecture-map entries, and any new invariant worth adding, each with the minimal edit. Advisory and anti-bloat: it keeps the rules file true, never longer than it needs to be.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -533,7 +533,7 @@
   {
     "id": "1323419190-rules-create-global",
     "name": "rules-create-global",
-    "description": "name: rules-create-global",
+    "description": "Set up your project's global rules, a lean and well-structured root CLAUDE.md (plus a starter .claude/), following the course methodology. Greenfield: pass your PRD and/or architecture-spec path and it derives rules from your engineering decisions (a PRD alone is product context). Brownfield: leave it blank to derive from your primed codebase (run /prime-codebase first), or pass a codebase-analysis doc for a large repo. Use when initializing or re-deriving the AI Layer's rules, onboarding a codebase, or replacing a generic /init output. The customizable replacement for /init.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -550,7 +550,7 @@
   {
     "id": "1323419190-second-brain-audit",
     "name": "second-brain-audit",
-    "description": "name: second-brain-audit",
+    "description": "Audit any second brain, notes folder, or agent memory for facts that have quietly stopped being true, then fix the worst one so it stops recurring. Works on a wiki, a single notes file, daily notes, or a non-markdown tool, and adapts the fix to whichever it finds. Checks every current-sounding claim in whatever the agent loads each session against the freshest evidence, and separates contradicted claims from unsupported ones. Use when an assistant gives an outdated answer, when notes or memory files may be stale, when a vault needs checking for contradictions, or when someone asks how to stop a second brain from rotting, mentions memory rot, or asks about state versus event.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -567,7 +567,7 @@
   {
     "id": "1323419190-second-brain-fix",
     "name": "second-brain-fix",
-    "description": "name: second-brain-fix",
+    "description": "Work through the findings from a second-brain audit in batches, correcting stale facts and converting locations onto the state/event schema, driven by the markdown file of findings the audit left behind. Use after running second-brain-audit, when someone wants to fix the rest of their notes rather than one page, when they ask how to take the audit forward, when they have a list of contradicted or unsupported claims to work through, or when a notes folder needs converting in bulk rather than one page at a time.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -584,7 +584,7 @@
   {
     "id": "1323419190-second-brain-prd",
     "name": "second-brain-prd",
-    "description": "name: second-brain-prd",
+    "description": "Generate a personalized, phased PRD for building an AI second brain in TypeScript from a filled-out requirements template. Memory, hooks, hybrid search, integrations, skills, a proactive heartbeat, chat, security and deployment, in build order. Use when the user wants to build a second brain, has filled out the requirements template, or says \"create my second brain PRD\", \"generate my PRD\", \"build my second brain plan\" or \"/second-brain-prd\".",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -601,7 +601,7 @@
   {
     "id": "1323419190-setup-ai-tutor",
     "name": "setup-ai-tutor",
-    "description": "name: setup-ai-tutor",
+    "description": "Sets up and starts the AI Tutor project locally (environment file, dependencies, database, migrations, and dev server). Use when standing up the AI Tutor for the first time on a new machine or after a fresh clone. This is sample-project specific; adapt it when you install the AI Layer into your own project.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -618,7 +618,7 @@
   {
     "id": "1323419190-skills-create",
     "name": "skills-create",
-    "description": "name: skills-create",
+    "description": "Author a new Claude Code skill the house way, or refactor a fat skill into a lean SKILL.md + references/. Use when you want to \"create a skill\", \"write a new skill\", \"turn a prompt or command into a skill\", \"split a skill into references\", \"trim a SKILL.md\", or invoke /skills-create. The meta-skill — a skill that builds skills.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -635,7 +635,7 @@
   {
     "id": "1323419190-system-evolution-review",
     "name": "system-evolution-review",
-    "description": "name: system-evolution-review",
+    "description": "Performs a meta-level review of how well an implementation followed its plan, classifying divergences and recommending AI-Layer improvements. Use after an execution report exists to find bugs in the process, not the code.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -652,7 +652,7 @@
   {
     "id": "1323419190-system-execution-report",
     "name": "system-execution-report",
-    "description": "name: system-execution-report",
+    "description": "Generates a structured implementation report reflecting on a just-completed feature — what was done, divergences, challenges. Use right after finishing an implementation, as the input to a system review.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -669,7 +669,7 @@
   {
     "id": "1323419190-worktree-create",
     "name": "worktree-create",
-    "description": "name: worktree-create",
+    "description": "Create one or more git worktrees for parallel development, each on its own branch with gitignored config copied in, dependencies installed, and a health check, by fanning out a setup subagent per worktree. Use when starting isolated parallel work, running several PIV loops at once, or when the user says \"set up worktrees\", \"create a worktree\", \"spin up parallel branches\", or invokes /worktree-create.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",
@@ -686,7 +686,7 @@
   {
     "id": "1323419190-worktree-merge",
     "name": "worktree-merge",
-    "description": "name: worktree-merge",
+    "description": "Integrate any number of feature branches from parallel worktrees through one safe integration branch, validating after each merge and running the project's full check suite before touching the main line. Use when parallel worktree development is done and the branches need to be merged, or when the user says \"merge my worktrees\", \"integrate these branches\", or invokes /worktree-merge.",
     "version": "1.0.0",
     "author": "Cole Medin",
     "repository": "https://github.com/coleam00/skills",

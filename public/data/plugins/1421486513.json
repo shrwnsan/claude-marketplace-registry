@@ -2,7 +2,7 @@
   {
     "id": "1421486513-analyze-off",
     "name": "analyze-off",
-    "description": "name: analyze-off",
+    "description": "Turns off automatic analysis.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -19,7 +19,7 @@
   {
     "id": "1421486513-analyze-on",
     "name": "analyze-on",
-    "description": "name: analyze-on",
+    "description": "Turns automatic analysis back on.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -36,7 +36,7 @@
   {
     "id": "1421486513-metric",
     "name": "metric",
-    "description": "name: metric",
+    "description": "Turns individual code metrics on or off for measurement.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -53,7 +53,7 @@
   {
     "id": "1421486513-pre-analyze",
     "name": "pre-analyze",
-    "description": "name: pre-analyze",
+    "description": "Analyzes only the changed sources with STATIC and shows a summary of the results.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -70,7 +70,7 @@
   {
     "id": "1421486513-report-generator",
     "name": "report-generator",
-    "description": "name: report-generator",
+    "description": "Sets whether a report is generated automatically when an analysis finishes.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -87,7 +87,7 @@
   {
     "id": "1421486513-report",
     "name": "report",
-    "description": "name: report",
+    "description": "Generates a new report and downloads it.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -104,7 +104,7 @@
   {
     "id": "1421486513-ruleset",
     "name": "ruleset",
-    "description": "name: ruleset",
+    "description": "Changes the ruleset applied to the project and the language used to display rules.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -121,7 +121,7 @@
   {
     "id": "1421486513-scope",
     "name": "scope",
-    "description": "name: scope",
+    "description": "Permanently excludes files, directories, or build modules from analysis.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -138,7 +138,7 @@
   {
     "id": "1421486513-statica-analyze-bootstrap",
     "name": "statica-analyze-bootstrap",
-    "description": "name: statica-analyze-bootstrap",
+    "description": "Read this when pre-analyze returns `code: NEEDS_BOOTSTRAP`, when `reason: BOOTSTRAP_IN_PROGRESS` says the bootstrap has not finished yet, or when the project is not yet connected to a STATIC workspace. It first splits by language (C/C++, or java, kotlin, python, csharp), then directs the steps in order: environment identification, confirming the original compiler, wrapper creation, substitution, capture verification, and server registration. It also covers finishing an interrupted bootstrap and reverting it. Per-environment compiler paths, substitution, and revert procedures are in environments.md in the same directory; procedures for languages other than C/C++ are in other-languages.md.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -155,7 +155,7 @@
   {
     "id": "1421486513-statica-analyze-overview",
     "name": "statica-analyze-overview",
-    "description": "name: statica-analyze-overview",
+    "description": "Read this before working on STATIC static analysis. Use it when you are about to use this plugin''s commands such as /statica:pre-analyze or /statica:upload, when you wonder why a [STATIC] summary or a bootstrap notice appeared by itself after a response, or when deciding whether to change code based on a defect STATIC reported. It explains this plugin''s scope and limits, its two entry points, and its prerequisites.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -172,7 +172,7 @@
   {
     "id": "1421486513-statica-toolchain-recovery",
     "name": "statica-toolchain-recovery",
-    "description": "name: statica-toolchain-recovery",
+    "description": "When asked for a STATIC C/C++ recovery or when an analysis error is found, verifies parser.conf recovery candidates with csa.exe on a copy, using the error folder already obtained, and automatically applies the verified Wrapper setting change. Server APIs, the UI, source changes, and rebuilds are out of scope.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -189,7 +189,7 @@
   {
     "id": "1421486513-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Shows this project''s STATIC status at a glance.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",
@@ -206,7 +206,7 @@
   {
     "id": "1421486513-upload",
     "name": "upload",
-    "description": "name: upload",
+    "description": "Analyzes the whole project and uploads it to the STATIC server.",
     "version": "1.0.0",
     "author": "SuresoftTechnologies",
     "repository": "https://github.com/SuresoftTechnologies/statica-plugin",

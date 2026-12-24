@@ -25,7 +25,7 @@
   {
     "id": "1188680670-memory",
     "name": "memory",
-    "description": "name: memory",
+    "description": "Run one lcm CLI command and show its output verbatim. Usage: /memory <command> [options]",
     "version": "1.0.0",
     "author": "lossless-claude",
     "repository": "https://github.com/lossless-claude/lcm",
@@ -42,7 +42,7 @@
   {
     "id": "1188680670-lcm-dogfood",
     "name": "lcm-dogfood",
-    "description": "name: lcm-dogfood",
+    "description": "Exercise a live lcm install (installed plugin, real summarizer, the user's own data) and report a scorecard. Usage: /lcm-dogfood [health|capture|import|compact|sensitive|mcp|integrity]",
     "version": "1.0.0",
     "author": "lossless-claude",
     "repository": "https://github.com/lossless-claude/lcm",

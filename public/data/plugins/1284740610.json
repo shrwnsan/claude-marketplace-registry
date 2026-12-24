@@ -21,7 +21,7 @@
   {
     "id": "1284740610-genbench",
     "name": "genbench",
-    "description": "name: genbench",
+    "description": "Run Vendo's buy-vs-build generation benchmark — generation time + accuracy of the real Vendo pipeline vs raw-Claude baselines (diy, claude-code) on JSON-defined worlds. Use when asked to benchmark generation, compare Vendo vs raw models, measure generation speed/cost, or add genbench worlds/cases.",
     "version": "1.0.0",
     "author": "runvendo",
     "repository": "https://github.com/runvendo/vendo",
@@ -38,7 +38,7 @@
   {
     "id": "1284740610-workbench",
     "name": "workbench",
-    "description": "name: workbench",
+    "description": "Iterating on the vendo() harness or screen agent interactively — running the harness workbench, watching harness internals live (steps, compaction, guard, loadout), hot-reload edit loops on @vendoai packages, debugging a turn. Cross-ref: use genbench to MEASURE a change; workbench to FEEL and debug it.",
     "version": "1.0.0",
     "author": "runvendo",
     "repository": "https://github.com/runvendo/vendo",

@@ -40,7 +40,7 @@
   {
     "id": "1362455054-blog-post",
     "name": "blog-post",
-    "description": "name: blog-post",
+    "description": "Use when writing, reviewing or publishing a post for the kraft-sdlc.dev blog (docsite/blog/), a release story such as \"What's new in X.Y\", or a copy for dev.to, Medium or another site. Covers what a post may claim, the draft-to-live process and canonical links; not prose style.",
     "version": "1.0.0",
     "author": "itsOmidKarami",
     "repository": "https://github.com/itsOmidKarami/kraft",
@@ -57,7 +57,7 @@
   {
     "id": "1362455054-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Cuts a Kraft release - a release candidate, a sweep of the installed rc, a fix loop until the sweep is clean, then the stable release on PyPI, GitHub, Homebrew, Open VSX and the VS Code Marketplace. Use when the maintainer asks to cut a release, start with an rc, or ship X.Y.Z.",
     "version": "1.0.0",
     "author": "itsOmidKarami",
     "repository": "https://github.com/itsOmidKarami/kraft",
@@ -74,7 +74,7 @@
   {
     "id": "1362455054-steward",
     "name": "steward",
-    "description": "name: steward",
+    "description": "Kraft's own rules for driving a pull request on itsOmidKarami/kraft to green - which checks to run before a push, how to regenerate generated files and lockfiles, how to answer each CI job, and what the description and labels must carry. Read by Claude Code sessions that drive or babysit a Kraft pull request, or a Kraft worker; not for writing the change itself.",
     "version": "1.0.0",
     "author": "itsOmidKarami",
     "repository": "https://github.com/itsOmidKarami/kraft",

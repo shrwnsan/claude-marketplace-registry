@@ -21,7 +21,7 @@
   {
     "id": "1288556845-axiomatic-induction",
     "name": "axiomatic-induction",
-    "description": "name: axiomatic-induction",
+    "description": "",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -38,7 +38,7 @@
   {
     "id": "1288556845-generate-pr",
     "name": "generate-pr",
-    "description": "name: generate-pr",
+    "description": "Generate a complete pull request when the user asks to create/open a PR, fill the PR template, or mentions \"/generate-pr\". Fills every section of .github/pull_request_template.md from the branch diff and commits, ticking only the boxes the evidence supports. Discovers the repository''s own branch flow rather than assuming one; aborts if a secret is in the diff; updates the open PR for the branch instead of opening a duplicate.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -55,7 +55,7 @@
   {
     "id": "1288556845-git-commit",
     "name": "git-commit",
-    "description": "name: git-commit",
+    "description": "Stage, write a Conventional Commits message from the actual diff, commit, and push. Use when the user asks to commit, save work to git, or mentions \\\"/git-commit\\\" or \\\"/commit\\\". Reads the diff rather than the conversation to pick type and scope, groups unrelated changes into separate commits, refuses to stage a secret, and pushes the branch that was just committed. Never opens a pull request — that is the generate-pr skill.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -72,7 +72,7 @@
   {
     "id": "1288556845-parallel-work",
     "name": "parallel-work",
-    "description": "name: parallel-work",
+    "description": "Rules for working in a repository where other Claude sessions are editing at the same time — no git writes, no process kills, strict scope, and verification narrowed or deferred so a test run cannot corrupt another session's. Use when the user says another session or agent is running in this codebase, asks to work in parallel mode, or mentions \\\"/parallel-work\\\".",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -89,7 +89,7 @@
   {
     "id": "1288556845-repo-hardening",
     "name": "repo-hardening",
-    "description": "name: repo-hardening",
+    "description": "Set a repository up so it cannot merge broken code and cannot quietly rot: continuous integration, automated dependency updates, a protected default branch, and the CI check made a required gate. Use when the user says \\\"/repo-hardening\\\", \\\"harden this repo\\\", \\\"set up CI\\\", \\\"protect main\\\", \\\"add branch protection\\\", \\\"enable Dependabot\\\", or when a project is about to become public or start deploying from its default branch. Ordering matters — a required status check can only be added after that check has run once.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -106,7 +106,7 @@
   {
     "id": "1288556845-security-audit",
     "name": "security-audit",
-    "description": "name: security-audit",
+    "description": "Audit a surface for security problems, score them honestly, and turn each into a task with a fix. Use before declaring work done, after wiring an integration, before a deploy handoff, or when the user says \\\"/security-audit\\\", \\\"check security\\\", \\\"audit this\\\", \\\"is this safe\\\". Builds the checklist from general application-security concerns plus the per-integration items in the integrations registry. Reports findings with severity, file:line and evidence; states which fixes it applied and which need a human decision; never prints secrets.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -123,7 +123,7 @@
   {
     "id": "1288556845-sources",
     "name": "sources",
-    "description": "name: sources",
+    "description": "Consult the project''s trusted-sources registry before searching the web or adding a dependency/tool, and ground every shown fact in a verified origin. Use when the user asks to search/research/look something up, find docs or an API signature, choose or add a dependency/library/tool, or mentions \"/sources\". Reads docs/SOURCES.md, prefers its Tier-1 trusted sources, version-pins to the project stack, vets any new dependency with the both-ends advisory check, records the decision, and flags anything un-corroborated as a conjecture. Never invents a citation, version, or stat; never adds an unvetted/typosquatted package.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -140,7 +140,7 @@
   {
     "id": "1288556845-test-gate",
     "name": "test-gate",
-    "description": "name: test-gate",
+    "description": "Run the full verification battery and block on red before any commit/PR. Use before committing, before claiming a task done, or when the user says \"run the tests\", \"is it green?\", \"verify before commit\", or mentions \"/test-gate\". Discovers the commands from CLAUDE.md and docs/TESTING.md, brings up hermetic Docker infra if a compose file exists, runs lint → typecheck → unit → property → contract → integration (→ e2e) fail-fast, reads the real output, and refuses to proceed on any failure. Reports what it ran and what it printed; never prints secrets from env or logs.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",
@@ -157,7 +157,7 @@
   {
     "id": "1288556845-todo",
     "name": "todo",
-    "description": "name: todo",
+    "description": "Maintain the project's master TODO — the internal backlog in docs/TODO.md and its dated archive docs/TODO-done.md. Use when adding/updating/sorting TODO items, marking something in-progress/implemented/verified/done, asking \\\"what should I do next\\\", or mentioning \\\"/todo\\\". Uses explicit status markers ([ ] not started, [~] in progress, [?] implemented-but-unverified, [x] done), a separate [P] priority marker, verification type (🤖 auto vs 🙋 needs-human), and exposure tags. Orders by priority → ease → dependency count. Archives a whole completed section into docs/TODO-done.md under today's real date — an [x] inside a section still in progress stays. Never invents a date.",
     "version": "1.0.0",
     "author": "gabrieldabbah",
     "repository": "https://github.com/gabrieldabbah/genesis",

@@ -21,7 +21,7 @@
   {
     "id": "1260041117-generate-explainer-html",
     "name": "generate-explainer-html",
-    "description": "name: generate-explainer-html",
+    "description": "turn core.yaml + view.yaml (the explainer's meaning + presentation strategy) — plus quiz.yaml when present — into a self-contained html bundle that helps users understand documents, repositories, pull requests, design notes, or specifications. the bundle has a light/dark shell whose right pane switches between multiple iframe view documents, and copyable prompt templates that ask a local-file-reading ai to add another switchable view. an interactive quiz tab (comprehension check with instant grading) is added by default unless the user explicitly declines. use when the user has (or wants) a core.yaml/view.yaml pair and wants a visual html explainer, or wants to add a new representation (table, worktree, cards, faq, beginner, engineer, pdm view, quiz, …) to an existing bundle. produce the yaml first with the generate-explainer-yaml skill.",
     "version": "1.0.0",
     "author": "hirokita117",
     "repository": "https://github.com/hirokita117/yaml-to-html-skill",
@@ -38,7 +38,7 @@
   {
     "id": "1260041117-generate-explainer-yaml",
     "name": "generate-explainer-yaml",
-    "description": "name: generate-explainer-yaml",
+    "description": "analyze a document, repository summary, pull request, README, design note, or specification and produce (or refine) the intermediate yaml files that drive the explainer pipeline — core.yaml (the semantic structure / meaning), view.yaml (the presentation strategy for a particular reader), and, by default, quiz.yaml (comprehension-check questions derived from core.yaml; skipped only when the user explicitly declines a quiz). use when the user wants to capture what a target means and how to show it before generating an html explainer, or wants to edit/reshape an existing core.yaml / view.yaml / quiz.yaml. the generate-explainer-html skill then turns these yaml files into a switchable, light/dark html bundle.",
     "version": "1.0.0",
     "author": "hirokita117",
     "repository": "https://github.com/hirokita117/yaml-to-html-skill",

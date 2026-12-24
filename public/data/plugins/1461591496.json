@@ -2,7 +2,7 @@
   {
     "id": "1461591496-add-issue",
     "name": "add-issue",
-    "description": "name: add-issue",
+    "description": "Add one issue to the repo's issue tracker from a short request, and ship it. Use when the user asks to open, add or create an issue, or starts the request with \"add idea\".",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -19,7 +19,7 @@
   {
     "id": "1461591496-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "One-shot quality audit of a repo or a folder. Finds bugs, security holes, scale problems, release risks, risky code without tests, slow paths, and code to delete, merge or split. Reports ranked findings, turns picked findings into issues, and changes no code.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -36,7 +36,7 @@
   {
     "id": "1461591496-commit-push",
     "name": "commit-push",
-    "description": "name: commit-push",
+    "description": "Commit and push changes, or publish a tag or a release. Use every time you commit, push or tag in any repo. Pass the changed paths, a one-line summary, and the commit message convention.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -53,7 +53,7 @@
   {
     "id": "1461591496-domain-modeling",
     "name": "domain-modeling",
-    "description": "name: domain-modeling",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -70,7 +70,7 @@
   {
     "id": "1461591496-grill-with-docs",
     "name": "grill-with-docs",
-    "description": "name: grill-with-docs",
+    "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -87,7 +87,7 @@
   {
     "id": "1461591496-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Write a handoff file so a new Claude Code session in the same repo can continue the work. Only the user starts this skill, with /handoff.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -104,7 +104,7 @@
   {
     "id": "1461591496-humanize",
     "name": "humanize",
-    "description": "name: humanize",
+    "description": "Write or improve any text that a human reads, for example a README, guide, ADR, spec, research note, PR description or GitHub comment. Use for new text or a rewrite. Not for skills, AGENTS.md or CLAUDE.md (use writing-for-agents).",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -121,7 +121,7 @@
   {
     "id": "1461591496-implement",
     "name": "implement",
-    "description": "name: implement",
+    "description": "Implement one issue, review it, close it and ship it. With 2 or more issue numbers, each issue gets its own session.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -138,7 +138,7 @@
   {
     "id": "1461591496-research",
     "name": "research",
-    "description": "name: research",
+    "description": "Investigate a question against high-trust primary sources and capture the findings as one Markdown file. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -155,7 +155,7 @@
   {
     "id": "1461591496-to-tickets",
     "name": "to-tickets",
-    "description": "name: to-tickets",
+    "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, written as one issue file per ticket.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -172,7 +172,7 @@
   {
     "id": "1461591496-workflow-review",
     "name": "workflow-review",
-    "description": "name: workflow-review",
+    "description": "Score the sessions in a time window and propose harness and workflow improvements.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",
@@ -189,7 +189,7 @@
   {
     "id": "1461591496-writing-for-agents",
     "name": "writing-for-agents",
-    "description": "name: writing-for-agents",
+    "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
     "version": "1.0.0",
     "author": "praisethebit",
     "repository": "https://github.com/praisethebit/skills",

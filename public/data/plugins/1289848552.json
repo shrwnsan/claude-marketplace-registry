@@ -21,7 +21,7 @@
   {
     "id": "1289848552-add-llm-evals",
     "name": "add-llm-evals",
-    "description": "name: add-llm-evals",
+    "description": "Use this when adding evaluation to an LLM/agent app - measuring output quality (correctness, faithfulness, relevance, safety) rather than just watching traces. Trigger on \"add evals\", \"test my prompt\", \"is my RAG accurate\", \"catch regressions\", \"score outputs\", or setting up an eval suite in CI. Covers offline (CI) and online (production LLM-as-a-judge) evaluation.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -38,7 +38,7 @@
   {
     "id": "1289848552-add-llm-fallbacks",
     "name": "add-llm-fallbacks",
-    "description": "name: add-llm-fallbacks",
+    "description": "Use this to make an LLM app resilient to provider failures, rate limits, timeouts, and outages. Trigger on \"handle LLM API errors\", \"add retries/fallbacks\", \"the app breaks when OpenAI is down\", \"rate limit errors\", \"make my LLM calls reliable\", \"timeout handling\". Add retries, timeouts, and model/provider fallbacks, and observe them so failures are visible.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -55,7 +55,7 @@
   {
     "id": "1289848552-add-llm-guardrails",
     "name": "add-llm-guardrails",
-    "description": "name: add-llm-guardrails",
+    "description": "Use this to add safety and security guardrails to an LLM/agent app - blocking prompt injection, PII leakage, jailbreaks, toxic output, off-topic responses, or invalid structured output. Trigger on \"add guardrails\", \"prevent prompt injection\", \"stop PII leaks\", \"validate the model's output\", \"make this safe for production\", especially for regulated/finance/enterprise use.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -72,7 +72,7 @@
   {
     "id": "1289848552-annotate-traces-for-review",
     "name": "annotate-traces-for-review",
-    "description": "name: annotate-traces-for-review",
+    "description": "Use this to set up human review and annotation of LLM traces, so people (often domain experts) can label outputs, do error analysis, and build a trustworthy golden dataset. Trigger on \"review my LLM outputs\", \"have an expert label these\", \"error analysis\", \"annotate traces\", \"build a golden dataset\", or when automated evals are not enough for a high-stakes or specialized domain. Looking at your data is the highest-ROI thing you can do.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -89,7 +89,7 @@
   {
     "id": "1289848552-build-eval-dataset",
     "name": "build-eval-dataset",
-    "description": "name: build-eval-dataset",
+    "description": "Use this to build a good evaluation dataset for an LLM app, the part everyone underestimates. Trigger on \"make an eval set\", \"what should I test my LLM on\", \"I don't have test data for my prompt\", \"build a golden dataset\", or before setting up evals. A great eval set beats a great metric; garbage-in means your evals lie to you.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -106,7 +106,7 @@
   {
     "id": "1289848552-check-answer-consistency",
     "name": "check-answer-consistency",
-    "description": "name: check-answer-consistency",
+    "description": "Use this to get a cheap, reference-free signal that an LLM answer might be made up, by sampling the same prompt a few times and measuring agreement. Trigger on \"is this answer reliable\", \"flag low-confidence answers\", \"cheap hallucination check\", \"confidence score without a ground truth\", \"self-consistency check\". Ships a runnable, tested scorer you can put inline or on sampled traffic.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -123,7 +123,7 @@
   {
     "id": "1289848552-choose-observability-stack",
     "name": "choose-observability-stack",
-    "description": "name: choose-observability-stack",
+    "description": "Use this to recommend an LLM observability / evaluation tool or stack for a specific situation. Trigger on \"which observability tool should I use\", \"compare Langfuse vs Phoenix vs LangSmith\", \"what's the best LLM monitoring for us\", or picking an eval/tracing/gateway tool given constraints (self-hosting, budget, compliance, existing stack). Ask about constraints, then recommend from the curated list - don't just name the most popular tool.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -140,7 +140,7 @@
   {
     "id": "1289848552-collect-user-feedback",
     "name": "collect-user-feedback",
-    "description": "name: collect-user-feedback",
+    "description": "Use this to capture user feedback on LLM outputs (thumbs up/down, edits, corrections, implicit signals) and feed it back into observability and evals. Trigger on \"add thumbs up/down\", \"collect feedback on responses\", \"how do I know if users like the answers\", \"improve from real usage\", \"human feedback loop\". Turn real user signal into your best source of eval data.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -157,7 +157,7 @@
   {
     "id": "1289848552-compare-llm-models",
     "name": "compare-llm-models",
-    "description": "name: compare-llm-models",
+    "description": "Use this to pick or switch the LLM behind a feature, based on evidence instead of hype or the newest release. Trigger on \"which model should I use\", \"is GPT/Claude/Gemini/Llama better for this\", \"should I switch models\", \"can a cheaper model do this\", \"compare models for my use case\". Evaluate on YOUR task, not on leaderboards alone.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -174,7 +174,7 @@
   {
     "id": "1289848552-debug-agent-from-traces",
     "name": "debug-agent-from-traces",
-    "description": "name: debug-agent-from-traces",
+    "description": "Use this to diagnose WHY an LLM agent or chain produced a wrong, empty, slow, or expensive result, by reading its observability trace. Trigger on \"my agent gave the wrong answer\", \"the chain returned nothing\", \"why is this so slow/expensive\", \"debug this trace/run\", or when a trace tree is available. Walk the span tree systematically instead of guessing.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -191,7 +191,7 @@
   {
     "id": "1289848552-detect-hallucinations",
     "name": "detect-hallucinations",
-    "description": "name: detect-hallucinations",
+    "description": "Use this to detect when an LLM is making things up, so you can flag or block confident-but-wrong answers before users see them. Trigger on \"detect hallucinations\", \"is the model making this up\", \"flag unreliable answers\", \"hallucination check\", \"confidence scoring for LLM output\", or hardening a RAG/QA system. Pick a method that matches whether you have reference context or not.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -208,7 +208,7 @@
   {
     "id": "1289848552-estimate-llm-cost",
     "name": "estimate-llm-cost",
-    "description": "name: estimate-llm-cost",
+    "description": "Use this to estimate what an LLM call or feature will cost, and to compare models on price, before or after shipping. Trigger on \"how much will this cost\", \"estimate my OpenAI/Anthropic bill\", \"is a cheaper model worth it\", \"cost of this prompt\", \"project my LLM spend\". Ships a runnable, tested calculator so the numbers are real, not hand-waved.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -225,7 +225,7 @@
   {
     "id": "1289848552-eval-driven-development",
     "name": "eval-driven-development",
-    "description": "name: eval-driven-development",
+    "description": "Use this to build or change an LLM feature the reliable way, by writing evals first and iterating against them, instead of tweaking prompts by vibes. Trigger on \"how do I improve this prompt\", \"my changes keep breaking other things\", \"how do I know if this is better\", \"iterate on my agent\", or any prompt/model/RAG change. This is test-driven development for LLMs.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -242,7 +242,7 @@
   {
     "id": "1289848552-instrument-llm-observability",
     "name": "instrument-llm-observability",
-    "description": "name: instrument-llm-observability",
+    "description": "Use this when adding tracing/observability to an LLM or AI-agent application - capturing prompts, tool calls, token usage, latency, and cost per step. Trigger whenever someone wants to \"add tracing\", \"instrument\", \"monitor\", \"see what my agent is doing\", or debug an LLM app in production. Prefer vendor-neutral OpenTelemetry unless a specific platform is already in use.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -259,7 +259,7 @@
   {
     "id": "1289848552-measure-agent-task-success",
     "name": "measure-agent-task-success",
-    "description": "name: measure-agent-task-success",
+    "description": "Use this to measure whether an AI agent actually completed its task end to end, not just whether individual LLM calls looked fine. Trigger on \"is my agent working\", \"measure agent success rate\", \"evaluate my agent\", \"how good is my agent\", \"agent completion rate\", or evaluating a multi-step/tool-using agent. Score the outcome of the whole task, plus the path it took.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -276,7 +276,7 @@
   {
     "id": "1289848552-monitor-rag-quality",
     "name": "monitor-rag-quality",
-    "description": "name: monitor-rag-quality",
+    "description": "Use this to measure and monitor the quality of a RAG (retrieval-augmented generation) pipeline - whether it retrieves the right context and answers faithfully. Trigger on \"my RAG gives wrong answers\", \"is my retrieval any good\", \"the chatbot makes things up\", \"evaluate my RAG\", \"improve RAG accuracy\". Diagnose whether the failure is in retrieval or generation - they need different fixes.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -293,7 +293,7 @@
   {
     "id": "1289848552-optimize-prompts",
     "name": "optimize-prompts",
-    "description": "name: optimize-prompts",
+    "description": "Use this to improve a prompt systematically instead of hand-tweaking it by feel. Trigger on \"optimize my prompt\", \"make this prompt better\", \"the prompt isn't working well\", \"auto-tune my prompt\", \"few-shot example selection\", or when prompt quality has plateaued. Optimize against an eval set with a method, and let the numbers pick the winner.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -310,7 +310,7 @@
   {
     "id": "1289848552-red-team-llm-app",
     "name": "red-team-llm-app",
-    "description": "name: red-team-llm-app",
+    "description": "Use this to adversarially test an LLM/agent app before attackers do - prompt injection, jailbreaks, data exfiltration, tool misuse, and unsafe output. Trigger on \"red team my LLM\", \"test for prompt injection\", \"is my agent secure\", \"jailbreak testing\", \"security review of my AI app\", especially before shipping anything customer-facing or with tools/data access. Test systematically against the known attack classes, not ad-hoc.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -327,7 +327,7 @@
   {
     "id": "1289848552-redact-pii-for-tracing",
     "name": "redact-pii-for-tracing",
-    "description": "name: redact-pii-for-tracing",
+    "description": "Use this when adding LLM observability to an app that handles sensitive data (finance, healthcare, PII) and you must NOT ship raw prompts/PII to a third-party tracing backend. Trigger on \"redact traces\", \"PII in observability\", \"can we self-host tracing for compliance\", \"GDPR/HIPAA/SOC2 and LLM logging\", or instrumenting a regulated app. Get observability without creating a data-leak.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -344,7 +344,7 @@
   {
     "id": "1289848552-reduce-llm-cost",
     "name": "reduce-llm-cost",
-    "description": "name: reduce-llm-cost",
+    "description": "Use this to cut the cost of an LLM app using observability data. Trigger on \"my OpenAI/Anthropic bill is too high\", \"reduce token usage\", \"the app is expensive\", \"optimize LLM cost\", \"why am I spending so much on the API\". Find the expensive spans first (measure), then apply the cheapest wins. Don't guess - the trace tells you where the money goes.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -361,7 +361,7 @@
   {
     "id": "1289848552-scrub-pii-from-text",
     "name": "scrub-pii-from-text",
-    "description": "name: scrub-pii-from-text",
+    "description": "Use this to strip PII (emails, credit cards, SSNs, phone numbers, IPs, IBANs) out of text before it is logged to a tracing backend or sent to a third-party model. Trigger on \"redact PII\", \"scrub sensitive data\", \"mask PII before logging\", \"don't send customer data to the tracing tool\", especially for finance/healthcare/regulated apps. Ships a runnable, tested scrubber with a Luhn check to cut false positives.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -378,7 +378,7 @@
   {
     "id": "1289848552-set-up-ab-testing",
     "name": "set-up-ab-testing",
-    "description": "name: set-up-ab-testing",
+    "description": "Use this to test an LLM change (new prompt, new model, new retrieval) on real traffic before rolling it out to everyone. Trigger on \"A/B test my prompt\", \"roll out a new model safely\", \"compare two prompts in production\", \"canary this change\", \"does this actually improve things for real users\". Measure impact on real users, gated, before a full switch.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -395,7 +395,7 @@
   {
     "id": "1289848552-set-up-drift-alerts",
     "name": "set-up-drift-alerts",
-    "description": "name: set-up-drift-alerts",
+    "description": "Use this to catch an LLM app silently getting worse in production - quality dropping, cost creeping up, inputs shifting away from what you tested. Trigger on \"monitor my LLM in production\", \"alert me when quality drops\", \"detect drift\", \"my app got worse and I didn't notice\", \"set up monitoring/alerting for my AI app\". Alert on the signals that actually move, not vanity metrics.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -412,7 +412,7 @@
   {
     "id": "1289848552-trace-based-testing",
     "name": "trace-based-testing",
-    "description": "name: trace-based-testing",
+    "description": "Use this to turn real production traces into a regression test suite, so bugs you saw once never come back. Trigger on \"turn traces into tests\", \"capture this bug as a test\", \"build tests from production data\", \"my eval set is out of date\", or after debugging a production incident. This is the loop that connects observability to evaluation.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -429,7 +429,7 @@
   {
     "id": "1289848552-trace-multi-agent-system",
     "name": "trace-multi-agent-system",
-    "description": "name: trace-multi-agent-system",
+    "description": "Use this to add observability to a multi-agent or agentic system (multiple agents, sub-agents, tool loops, handoffs). Trigger on \"trace my agents\", \"my agent crew is a black box\", \"which agent failed\", \"debug my LangGraph/CrewAI/AutoGen/agent workflow\", \"the agents loop forever\". Get a clear span tree across agents and tool calls so you can see who did what.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",
@@ -446,7 +446,7 @@
   {
     "id": "1289848552-validate-genai-spans",
     "name": "validate-genai-spans",
-    "description": "name: validate-genai-spans",
+    "description": "Use this to check that your LLM tracing actually emits complete, spec-compliant spans, so cost/latency/model dashboards downstream are not full of holes. Trigger on \"are my traces complete\", \"validate my instrumentation\", \"my spans are missing fields\", \"lint my OTel GenAI spans\", \"test my tracing\". Ships a runnable, tested validator you can drop into your instrumentation tests.",
     "version": "1.0.0",
     "author": "ContextJet-ai",
     "repository": "https://github.com/ContextJet-ai/awesome-llm-observability",

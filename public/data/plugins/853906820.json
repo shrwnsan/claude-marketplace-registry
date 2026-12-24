@@ -25,7 +25,7 @@
   {
     "id": "853906820-design",
     "name": "design",
-    "description": "name: design",
+    "description": "",
     "version": "1.0.0",
     "author": "ouestlabs",
     "repository": "https://github.com/ouestlabs/audio-ui",
@@ -42,7 +42,7 @@
   {
     "id": "853906820-web-audio",
     "name": "web-audio",
-    "description": "name: web-audio",
+    "description": "",
     "version": "1.0.0",
     "author": "ouestlabs",
     "repository": "https://github.com/ouestlabs/audio-ui",
@@ -59,7 +59,7 @@
   {
     "id": "853906820-add-registry-item",
     "name": "add-registry-item",
-    "description": "name: add-registry-item",
+    "description": "Add, change, rename or remove an item of the audio/ui shadcn registry in apps/www/src/registry (a block, a demo, a styled element over a primitive, a hook or a lib), and wire it into _registry.ts, categories, the generated manifests and the docs. Use for any work under registry/, even a one-line change to a block, because the generated JSON goes stale otherwise.",
     "version": "1.0.0",
     "author": "ouestlabs",
     "repository": "https://github.com/ouestlabs/audio-ui",
@@ -76,7 +76,7 @@
   {
     "id": "853906820-change-primitive",
     "name": "change-primitive",
-    "description": "name: change-primitive",
+    "description": "Change, fix or add a headless primitive or its logic: the behavior of a primitive and its adapters in the registry (React, Vue, Svelte, web), or the engine's modules (registry/lib/engine): props, parts, keyboard or pointer behavior, ARIA, scales, timeline or waveform math. Use for any edit under registry/primitives/ or lib/engine/, since each one needs tests and the matching docs.",
     "version": "1.0.0",
     "author": "ouestlabs",
     "repository": "https://github.com/ouestlabs/audio-ui",
@@ -93,7 +93,7 @@
   {
     "id": "853906820-film-component",
     "name": "film-component",
-    "description": "name: film-component",
+    "description": "Render a video of an audio/ui component with the Remotion app in apps/video (a new component, an updated one, the whole library, or the teaser), or add or fix a component's showcase. Use when the user asks for a video, a clip, a render or a teaser of a component.",
     "version": "1.0.0",
     "author": "ouestlabs",
     "repository": "https://github.com/ouestlabs/audio-ui",

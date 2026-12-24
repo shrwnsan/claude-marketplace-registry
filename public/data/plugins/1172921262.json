@@ -2,7 +2,7 @@
   {
     "id": "1172921262-linkedin",
     "name": "linkedin",
-    "description": "name: linkedin",
+    "description": "General-purpose LinkedIn automation – fetch profiles, search people and companies, send messages, manage connections, create posts, and more. Use when the user wants to interact with LinkedIn.",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1172921262-mapbox-odp-maps",
     "name": "mapbox-odp-maps",
-    "description": "description: Build interactive maps with Mapbox GL JS and ODP geodata in Next.js — covers setup, dynamic imports, CSS loading, geometry conversion, layer management, and common pitfalls",
+    "description": "Build interactive maps with Mapbox GL JS and ODP geodata in Next.js — covers setup, dynamic imports, CSS loading, geometry conversion, layer management, and common pitfalls",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1172921262-nmdc-explore",
     "name": "nmdc-explore",
-    "description": "description: Search and inspect datasets in the Norwegian Marine Data Centre (NMDC, metadata.nmdc.no) — natural-language queries by keyword, provider, geography, and period; dataset detail views with ",
+    "description": "Search and inspect datasets in the Norwegian Marine Data Centre (NMDC, metadata.nmdc.no) — natural-language queries by keyword, provider, geography, and period; dataset detail views with file lists and on-demand link/size probing; and feasibility advice for ingesting NMDC data into the Ocean Data Platform (ODP). Trigger when the user mentions NMDC, Norwegian Marine Data Centre, or asks about Norwegian or Nordic marine data sources by topic, place, or time.",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1172921262-odp-data-consume",
     "name": "odp-data-consume",
-    "description": "description: Consume, query, and download data from Ocean Data Platform (ODP) / HUB Ocean — covers the Python SDK, STAC API, tabular queries, file downloads, and spatial data reconstruction",
+    "description": "Consume, query, and download data from Ocean Data Platform (ODP) / HUB Ocean — covers the Python SDK, STAC API, tabular queries, file downloads, and spatial data reconstruction",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -70,7 +70,7 @@
   {
     "id": "1172921262-odp-data-exploration",
     "name": "odp-data-exploration",
-    "description": "description: Run a data-quality check on an unknown file (CSV, Parquet, JSON, GeoJSON, Shapefile, GeoTIFF, NetCDF, JPEG, GPX, …). Produces an inventory, syntactic checks, optional semantic checks, opt",
+    "description": "Run a data-quality check on an unknown file (CSV, Parquet, JSON, GeoJSON, Shapefile, GeoTIFF, NetCDF, JPEG, GPX, …). Produces an inventory, syntactic checks, optional semantic checks, optional mid-dataset protocol-change checks (sensor swaps, calibration shifts, changed measurement conventions), and pre-ingest advice for the Ocean Data Platform (ODP). Use when the user wants to understand, quality-check, or prepare a data file for visualisation or ingestion.",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -87,7 +87,7 @@
   {
     "id": "1172921262-odp-data-ingest",
     "name": "odp-data-ingest",
-    "description": "description: Ingest data into Ocean Data Platform (ODP) / HUB Ocean using the ODP Python SDK — covers datasets, file uploads, tabular data, and spatial data",
+    "description": "Ingest data into Ocean Data Platform (ODP) / HUB Ocean using the ODP Python SDK — covers datasets, file uploads, tabular data, and spatial data",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -104,7 +104,7 @@
   {
     "id": "1172921262-odp-dataset-scout",
     "name": "odp-dataset-scout",
-    "description": "description: Scout Ocean Data Platform (ODP) datasets for a study — find candidate datasets for a place, period, and set of themes (e.g. species observations, protected areas, fishing effort), verify ",
+    "description": "Scout Ocean Data Platform (ODP) datasets for a study — find candidate datasets for a place, period, and set of themes (e.g. species observations, protected areas, fishing effort), verify their metadata, and return a compact comparison table with IDs, links, licences, coverage, fields, provenance, and limitations, plus a proposed common study area and period. Discovery and metadata only — never downloads in bulk, modifies, or ingests. Trigger when the user asks which ODP datasets exist for a region or topic, wants a data inventory or feasibility check before an analysis or map, or asks about provenance, lineage, or coverage of ODP datasets.",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -121,7 +121,7 @@
   {
     "id": "1172921262-odp-stac-api",
     "name": "odp-stac-api",
-    "description": "description: Search for ocean data, marine datasets, and geospatial collections from Hub Ocean / Ocean Data Platform (ODP) using the STAC API",
+    "description": "Search for ocean data, marine datasets, and geospatial collections from Hub Ocean / Ocean Data Platform (ODP) using the STAC API",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -138,7 +138,7 @@
   {
     "id": "1172921262-scenario-analyst",
     "name": "scenario-analyst",
-    "description": "name: scenario-analyst",
+    "description": "Strategic scenario analysis pipeline (drivers, 2x2 scenarios, game theory, SWOT, no-regret investments, interactive HTML portal). Use when a strategist wants to understand how a signal, trend or initiative shapes an organization's position toward a time horizon, in a competitive market or in a collaborative setting such as a data commons or partnership network.",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",
@@ -155,7 +155,7 @@
   {
     "id": "1172921262-vannmiljo",
     "name": "vannmiljo",
-    "description": "description: Vannmiljo data pipeline — scrape water monitoring data from vannmiljo.miljodirektoratet.no, build GeoJSON, and ingest into ODP",
+    "description": "Vannmiljo data pipeline — scrape water monitoring data from vannmiljo.miljodirektoratet.no, build GeoJSON, and ingest into ODP",
     "version": "1.0.0",
     "author": "joevstaas",
     "repository": "https://github.com/joevstaas/awesome-claude-skills",

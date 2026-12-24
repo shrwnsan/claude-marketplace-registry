@@ -21,7 +21,7 @@
   {
     "id": "1200474378-artifact",
     "name": "artifact",
-    "description": "name: artifact",
+    "description": "Use when the user wants an HTML artifact — a report, a consultation page, a dashboard, any interactive page, or a quick throwaway page — built from the discussion or from `.context/` content: \"create an artifact for X\", \"make me an HTML report\", \"let''s discuss this in an artifact\", \"render X as HTML\", \"a simple artifact, just to test\"; or a change to an existing artifact page, even a visual one: \"add a section to this page\", \"its table overflows on mobile\". Sub-action: the `.context/` boards — backlog, plans progress, audit inventory, coverage matrix — render from a script at ~0 tokens. Always this skill, never the built-in Artifact publish tool: /aidex:artifact opens the page locally and never publishes unless asked. Not for: authoring markdown content (/aidex:plan, /aidex:backlog, /aidex:audit); screen mockups or state galleries (/aidex:ui-contract).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -38,7 +38,7 @@
   {
     "id": "1200474378-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "Use when the user wants to assess the state of a feature, flow, or module — a UX, security, performance, or accessibility audit; cataloging bugs, gaps, and opportunities; retesting open findings; escalating a finding to the backlog; or updating audit methodology. Fires on \"I want to do a UX / security / performance / accessibility audit\", \"before we ship I want to audit X\", \"audit the X flow or module\", \"catalog the state of X\", \"list bugs and gaps in X\", \"retest open findings\", \"register a finding under audit X\", \"escalate finding <id> to backlog\", and /aidex:audit commands. Not for: auditing the Claude Code setup itself like skills or MEMORY.md (/aidex:aidex); creating plans (/aidex:plan) or decisions (/aidex:decision); generic backlog items not from a finding (/aidex:backlog).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -55,7 +55,7 @@
   {
     "id": "1200474378-backlog",
     "name": "backlog",
-    "description": "name: backlog",
+    "description": "Use when the user wants to capture or defer something for later without acting on it now, or to work the existing backlog as a board. Fires on \"add to the backlog\", \"add to the backlog the idea of X\", \"park this for later\", \"defer this one\", \"shelve the X idea\", \"queue this for later\", \"track this for later\", \"we''ll do this later\", \"move finding <id> to the backlog\", \"show me the backlog\", \"list open backlog items\". Also owns the board itself, not just intake: \"triage the backlog\", \"sweep the open items\", \"do a backlog sweep\", \"define these items\", \"which of these are already done\", \"what can we close quickly\", \"run these as a work-list\", and /aidex:backlog commands. Not for: plans (/aidex:plan), decisions (/aidex:decision), references (/aidex:reference); auditing project state (/aidex:audit); ecosystem audits (/aidex:aidex).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -72,7 +72,7 @@
   {
     "id": "1200474378-bugfix",
     "name": "bugfix",
-    "description": "name: bugfix",
+    "description": "",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -89,7 +89,7 @@
   {
     "id": "1200474378-comm",
     "name": "comm",
-    "description": "name: comm",
+    "description": "Use when the user wants to log or draft a real communication with a person — capture an email/WhatsApp that was received, log a meeting or call that happened, or draft a message/email to send — as a written `.context/communications/` entry, kept in the communication''s native language. Fires on \"log this email\", \"save the email the client sent\", \"capture this WhatsApp from X\", \"record the call with X\", \"log the meeting with X\", \"draft an email to X\", \"write a reply to the client\", \"save this thread\", and /aidex:comm commands. Not for: capturing a stakeholder/product requirement to act on (/aidex:request); recording a decision/ADR (/aidex:decision); planning multi-step work (/aidex:plan); deferring an idea (/aidex:backlog); research notes (/aidex:research); references (/aidex:reference); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -106,7 +106,7 @@
   {
     "id": "1200474378-conventions",
     "name": "conventions",
-    "description": "name: conventions",
+    "description": "NOT auto-invoked. Shared documentation-canon hub for the aidex-* family — holds the .context/ convention references (references/*.md) that the single-purpose sibling skills delegate into. Routing — plan multi-step work → plan; record a decision/ADR → decision; capture a stakeholder/client request → request; investigate/research how something works → research; document a settled system reference → reference; defer/park an idea for later → backlog; capture/draft a communication received or to send → comm; check a skill against house conventions → skill. This skill is the canon home, not an entry point; the siblings are the entry points.",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -123,7 +123,7 @@
   {
     "id": "1200474378-coverage",
     "name": "coverage",
-    "description": "name: coverage",
+    "description": "Use when planning or placing tests rather than writing one — which layer a behaviour belongs in (\"unit or E2E for X\", \"component test or browser test\"), which tests to run for a change instead of the whole suite, when to extract a fixture, setting up an isolated disposable E2E environment, or the per-project testing profile and the stack pack it names (Django, Vue, Playwright, Payload, Svelte). Fires on \"which tests should I run\", \"run only the affected tests\", \"set up E2E for this project\", \"generate test-e2e.sh\", \"how do we test this stack\". Not for: writing or changing a test (/aidex:testing); running a coverage audit, the module map / coverage matrix, tracking a finding, or suite-speed measurement — all of that is audit''s test-coverage playbook.",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -140,7 +140,7 @@
   {
     "id": "1200474378-decision",
     "name": "decision",
-    "description": "name: decision",
+    "description": "Use when an architectural, technical, or product decision was made, by the user or relayed from a stakeholder, and belongs recorded as a written `.context/decisions/` ADR — what was chosen, why, the alternatives, and the consequences — so the team does not re-litigate it later. Fires on \"we decided X\", \"document this decision\", \"write an ADR\", \"record the decision to X\", \"log why we chose X\", \"we settled on X, write it up\", \"the DPO decided X\", even when the prompt only asks to update a backlog item. Not for: planning multi-step work (/aidex:plan); deferring or parking an idea for later (/aidex:backlog); capturing a stakeholder/client request (/aidex:request), research notes (/aidex:research), or a settled reference (/aidex:reference); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -157,7 +157,7 @@
   {
     "id": "1200474378-delegation-detail",
     "name": "delegation-detail",
-    "description": "name: delegation-detail",
+    "description": "Use before writing any Agent brief or deciding whether to delegate, split or fan out work - brief shape (files to read first, what you left alone), when delegating pays, unit cap, parallel launch, liveness of a running delegate, impl loop and review/browser gates before a commit.",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -174,7 +174,7 @@
   {
     "id": "1200474378-loop",
     "name": "loop",
-    "description": "name: loop",
+    "description": "Use when the user wants to design, scaffold, or choose an agentic LOOP that repeats one task until a check passes — iterate-until-green automation, a long-running unattended build, or picking which loop engine fits — landing as a written `.context/loops/` loop-spec (goal + verifiable stop condition + guardrails + chosen engine) before the loop runs. Fires on \"design a loop for X\", \"set up a loop to keep building until tests pass\", \"make a loop that iterates until green\", \"loop until the build is clean\", \"which loop should I use\". Not for: one-shot multi-agent fan-out across N different targets, which repeats nothing (/aidex:workflow); executing an existing loop right now (hand off to the ralph-loop plugin, /loop, or /goal); one-off tasks with no stop condition; planning multi-step work without a loop (/aidex:plan); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -191,7 +191,7 @@
   {
     "id": "1200474378-plan-exec",
     "name": "plan-exec",
-    "description": "name: plan-exec",
+    "description": "Use whenever the user asks to execute, implement, resume or continue a written plan — a `.context/plans/` document or any plan with checkboxes/phases — however small the phase looks, even a single-file edit: the plan''s checkboxes and Execution log are updated by this skill, so do not carry out the phase directly from the plan text. Fires on \"implement the plan\", \"execute plan X\", \"let''s execute the plan\", \"continue with phase Y\", \"resume the plan\", \"run phase 1 of the plan\", \"run the plan phase by phase\". Not for: creating the plan itself (/aidex:plan); one-shot tasks with no phases; bug fixes (/aidex:bugfix); pure refactors with no plan document.",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -208,7 +208,7 @@
   {
     "id": "1200474378-plan",
     "name": "plan",
-    "description": "name: plan",
+    "description": "Use when implementation work should become a written `.context/` plan before coding starts — either multi-phase work (a feature build, a migration, a refactor spanning backend/frontend/infra) or a single scoped change where only the file list and acceptance criteria need pinning down; a triage step picks which. Fires on \"create a plan for X\", \"let''s plan X\", \"I want to plan X\", \"we need to plan X\", \"plan the migration of X\", \"let''s build a multi-phase plan\", \"implement X minimally\", \"a small scoped change to X\", \"just the minimum to ship X\". Not for: fixing a bug or regression, which needs a failing test (/aidex:bugfix); deferring or parking an idea for later (/aidex:backlog); ADRs (/aidex:decision), requests (/aidex:request), research (/aidex:research), or references (/aidex:reference); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit); coding without a plan doc.",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -225,7 +225,7 @@
   {
     "id": "1200474378-reference",
     "name": "reference",
-    "description": "name: reference",
+    "description": "Use when the user wants to document how an existing, settled part of the system works as an evergreen `.context/references/` module — architecture, configuration, an operational runbook, a how-it-works guide. Fires on \"create a reference for X\", \"document how X works\", \"write up the X architecture\", \"document the X configuration\", \"write a runbook for X\", \"what is documented and what is missing\", \"are the docs out of date\", \"which references no longer match the code\", \"update the documentation\" (no topic named). Not for: planning multi-step work (/aidex:plan); recording a decision/ADR (/aidex:decision); capturing a stakeholder request (/aidex:request); investigating something not yet settled (/aidex:research); deferring/parking an idea (/aidex:backlog); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -242,7 +242,7 @@
   {
     "id": "1200474378-request",
     "name": "request",
-    "description": "name: request",
+    "description": "Use when the user relays an incoming stakeholder, client, or product request that should be captured as a written `.context/requests/` item before anyone acts on it — a feature ask, a requirement from a meeting, user feedback to formalize. Fires on \"the client asked for X\", \"the stakeholder wants X\", \"capture this as a request\", \"log this requirement\", \"we got a request to add X\". Not for: planning multi-step work (/aidex:plan); recording a decision/ADR (/aidex:decision); investigating how something works (/aidex:research); documenting a settled reference (/aidex:reference); deferring/parking an idea (/aidex:backlog); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -259,7 +259,7 @@
   {
     "id": "1200474378-research",
     "name": "research",
-    "description": "name: research",
+    "description": "Use when the user needs to investigate, explore, or spike on how something works and the findings should land as written `.context/research/` notes before any plan or implementation. Fires on \"research how X works\", \"investigate X\", \"spike on X\", \"look into how X is done\", \"I need to understand X before planning\". Not for: planning multi-step work once the approach is known (/aidex:plan); recording a decision/ADR (/aidex:decision); capturing a stakeholder request (/aidex:request); documenting a settled, stable reference (/aidex:reference); deferring/parking an idea (/aidex:backlog); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -276,7 +276,7 @@
   {
     "id": "1200474378-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Use when the user wants code reviewed as it stands — a module, a feature, a path, or the whole app — rather than a diff or a pull request. Fires on \"review this module\", \"review the X feature\", \"find bugs in this module\", \"what dead code is in X\", \"can this module be simplified\", \"security review of this code\", \"review the whole app\", \"review the changes since Friday / this weekend\" (the changes pick the modules, reviewed as they stand). Not for: reviewing a diff, branch, or PR (the built-in /code-review, /simplify and /security-review already do that); auditing a running system against Lighthouse/OWASP program methodology (/aidex:audit); fixing a specific known bug (/aidex:bugfix).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -293,7 +293,7 @@
   {
     "id": "1200474378-testing",
     "name": "testing",
-    "description": "name: testing",
+    "description": "Use when about to write, add or change a test in any project — a unit, component, API or E2E test, a regression test for a bug, or tests for a change just made. Preloaded into code-writing agents (implementation and bugfix) so the authoring core is in context before the first test file is written. Fires on \"write a test for\", \"add a regression test\", \"add tests for this change\", \"cover this with a test\", \"write a Playwright spec for\". Not for: planning or auditing a suite, choosing which tests to run, fixtures, the E2E environment or the testing profile (/aidex:coverage); the RED-first bug-fix procedure (/aidex:bugfix).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -310,7 +310,7 @@
   {
     "id": "1200474378-ui-contract",
     "name": "ui-contract",
-    "description": "name: ui-contract",
+    "description": "Use when work touches what a screen looks like: a new screen, a redesign of an existing screen, a visual defect to fix and show fixed, or a \"looks right\" claim with no image behind it. Fires on \"what should this screen look like\", \"show me every state of this list\", \"check it in light and dark\", \"prove the layout is fixed\", \"I need a mockup of this screen\", \"redesign the existing home page\", \"the form overflows on mobile, fix it\", \"dark mode is wrong on this page\". A visual defect (misaligned, overflowing, spacing off) owes a before/after image, so this fires even when a bug fix also applies. Not for: usability or accessibility audits with findings (/aidex:audit); choosing a test layer (/aidex:coverage); any `.context/` page or board, even a visual defect on one (/aidex:artifact); writing the implementation plan (/aidex:plan).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -327,7 +327,7 @@
   {
     "id": "1200474378-workflow",
     "name": "workflow",
-    "description": "name: workflow",
+    "description": "Use when the user wants to design or scaffold a one-shot multi-agent fan-out / decomposition orchestration — review code across N dimensions, migrate N call-sites in parallel, research N sources, or split an implementation into parallel agents with per-agent model/effort assignment — landing as a written `.context/workflows/` workflow-spec (goal + fan-out shape + per-agent model table + gate policy) before the Workflow runs. Fires on \"design a workflow to review X across N angles\", \"fan out agents to migrate every call-site\", \"orchestrate a multi-agent review of X\", \"decompose this into parallel agents with different models\". Not for: executing a written multi-phase plan (/aidex:plan-exec); repeat-until-a-check-passes automation (/aidex:loop); planning multi-step work without orchestration (/aidex:plan); ecosystem audits (/aidex:aidex); project-state audits (/aidex:audit).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",
@@ -344,7 +344,7 @@
   {
     "id": "1200474378-worktree",
     "name": "worktree",
-    "description": "name: worktree",
+    "description": "Use when the user wants to create, run or tear down a git worktree with its own isolated environment (database, ports, containers), or when a project has no worktree setup yet and one needs bootstrapping by investigating the repo topology and verifying the compose stack can run twice — \"set up a worktree for X\", \"create an isolated worktree\", \"spin up a second environment\", \"tear down the worktree\", \"how do we do worktrees on this project\", \"my worktrees are leaving Docker images/volumes behind\", \"worktree ports collide\", first-time worktree setup. Also fires when plan/plan-exec/loop reach their Isolation step. Not for: planning multi-step work (/aidex:plan); designing a loop (/aidex:loop); a single-repo code-only checkout with no services (native EnterWorktree).",
     "version": "1.0.0",
     "author": "yacb2",
     "repository": "https://github.com/yacb2/aidex",

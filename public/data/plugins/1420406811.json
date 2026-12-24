@@ -21,7 +21,7 @@
   {
     "id": "1420406811-sanmu-doc2md",
     "name": "sanmu-doc2md",
-    "description": "name: sanmu-doc2md",
+    "description": "把 PDF、PPTX 和扫描件整理成保留 LaTeX 公式、高清图表和来源页码的 Markdown 知识库，适配 Obsidian。适用于教材按章拆分、课件转笔记、期刊论文和学位论文入库（含补充材料 SI 双链）、OCR 后的公式与图表回源修复，以及与 Zotero 同步元数据、笔记和 PDF 批注。只要用户想把学术文档转成 Markdown、做 OCR、把论文或教材放进知识库，或者抱怨转换后公式乱码、图片丢失、标题层级错乱，就使用本技能。Converts academic PDF/PPTX/scanned documents to Markdown with MinerU OCR.",
     "version": "1.0.0",
     "author": "luffysolution-svg",
     "repository": "https://github.com/luffysolution-svg/sanmu-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1420406811-sanmu-paper-reader",
     "name": "sanmu-paper-reader",
-    "description": "name: sanmu-paper-reader",
+    "description": "精读学术论文、补充材料（SI）和已解析的 Markdown 稿，产出带出处、单位和实验条件、能回查原文的研究笔记。适用于单篇精读和组会准备、多篇文献的结果与机理比较、跨学科方法迁移、围绕课题组织主题，以及基于个人文献库的问答；可按需生成图文对照、Mermaid 机理图、复现准备清单和性能 Benchmark 表。只要用户让你读论文、解释图表、比较文献、提炼实验参数，或者问“这篇文章到底证明了什么”，就使用本技能。材料、化学、催化、光谱、DFT 方向有专门的检查项。Evidence-grounded paper reading and comparison.",
     "version": "1.0.0",
     "author": "luffysolution-svg",
     "repository": "https://github.com/luffysolution-svg/sanmu-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1420406811-sanmu-paper-search",
     "name": "sanmu-paper-search",
-    "description": "name: sanmu-paper-search",
+    "description": "从研究课题、种子论文或作者出发查找学术文献，追踪参考文献、施引文献和相似论文，合并去重并如实记录检索范围。数据源包括 OpenAlex、Semantic Scholar、Crossref 和 Europe PMC，可选 SciVerse（全文语义 RAG、原文切片与原图、Paper Schema 复现材料包）、AI4Scholar（S2/Google Scholar/专利/PubMed/科研绘图/自动引文）、easyScholar 期刊分区、Serper 和 Exa 语义补搜。还能获取开放全文和补充材料原图、核验撤稿与勘误、区分同名作者，以及整理 Zotero 分类和附件。只要用户想找论文、做开题调研或文献综述、从一篇论文扩展相关工作、查某位作者的研究、下载 PDF 或 SI，或者确认一篇论文有没有被撤稿，就使用本技能。Literature search, citation chasing and full-text/SI retrieval.",
     "version": "1.0.0",
     "author": "luffysolution-svg",
     "repository": "https://github.com/luffysolution-svg/sanmu-skills",

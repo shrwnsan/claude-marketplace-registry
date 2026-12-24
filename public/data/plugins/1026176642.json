@@ -21,7 +21,7 @@
   {
     "id": "1026176642-accessibility",
     "name": "accessibility",
-    "description": "name: accessibility",
+    "description": "Activates when building or reviewing UI. Enforces WCAG 2.2 AA baselines, semantic HTML, keyboard navigation, and screen reader support.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -38,7 +38,7 @@
   {
     "id": "1026176642-api-design",
     "name": "api-design",
-    "description": "name: api-design",
+    "description": "Activates when designing HTTP/REST/GraphQL APIs, route handlers, or RPC interfaces. Enforces conventions around naming, versioning, errors, and backward compatibility.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -55,7 +55,7 @@
   {
     "id": "1026176642-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -72,7 +72,7 @@
   {
     "id": "1026176642-db-migration",
     "name": "db-migration",
-    "description": "name: db-migration",
+    "description": "Automatically triggered for database migrations, schema changes, and data transformations. Use when working with database structure, migrations, or ORM models.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -89,7 +89,7 @@
   {
     "id": "1026176642-effort-aware",
     "name": "effort-aware",
-    "description": "name: effort-aware",
+    "description": "Demonstrates branching skill behavior on the current effort level using ${CLAUDE_EFFORT} (Claude Code v2.1.120+). Activates when discussing how to scope work across effort levels.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -106,7 +106,7 @@
   {
     "id": "1026176642-performance-audit",
     "name": "performance-audit",
-    "description": "name: performance-audit",
+    "description": "Activates when investigating performance issues, profiling, or optimizing hot paths. Focuses on measurement before optimization and common footguns per language.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -123,7 +123,7 @@
   {
     "id": "1026176642-test-writing",
     "name": "test-writing",
-    "description": "name: test-writing",
+    "description": "Activates when writing, modifying, or discussing tests. Enforces testing discipline - tests must fail for the right reason, isolate the unit under test, and cover edge cases.",
     "version": "1.0.0",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",

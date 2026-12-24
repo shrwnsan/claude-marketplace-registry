@@ -24,7 +24,7 @@
   {
     "id": "1351451063-dsh-benchmark-case",
     "name": "dsh-benchmark-case",
-    "description": "name: dsh-benchmark-case",
+    "description": "Use when the user hands over a dsh plugin repository (or a real migration commit / version corridor) and wants its upgrade experience extracted into one auto-graded Harbor benchmark exam task — produce tasks/<id>/ (fixture + instruction.md + task.toml + judge.mjs + solution) that harbor run can grade 0–1 and that folds into the dsh-plugin-upgrade-skill benchmark suite; also applies to turning existing version cards (references/v*.md) into executable exam tasks. Not for writing upgrade cards; not for running the benchmark.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -41,7 +41,7 @@
   {
     "id": "1351451063-dsh-upgrade-audit",
     "name": "dsh-upgrade-audit",
-    "description": "name: dsh-upgrade-audit",
+    "description": "Audit external compatibility between two DSH (DeepSeek Harness) versions and detect reverts, producing an upgrade-report directory; compares git tags with a source checkout, or published npm packages without one. Use whenever the user asks to check/compare/audit two DSH versions or whether upgrading is safe — e.g. \"more changes or reverts in dsh-vX -> dsh-vY\", \"compare the breaking changes\" — even with only two version numbers and no source location. Read-only outside the report directory; npm mode installs in isolation with --ignore-scripts.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -58,7 +58,7 @@
   {
     "id": "1351451063-generic-migration",
     "name": "generic-migration",
-    "description": "name: generic-migration",
+    "description": "Framework-agnostic methodology for migrating a plugin, extension, or integration across a breaking upstream release — inventory coupling points, classify changes, stage the migration, and verify in layers. Use when upgrading any plugin from one host-framework version to another without access to framework-specific migration notes. Not a substitute for vendor release notes; contains no framework-specific facts.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -75,7 +75,7 @@
   {
     "id": "1351451063-plugin-fast-adapt",
     "name": "plugin-fast-adapt",
-    "description": "name: plugin-fast-adapt",
+    "description": "DSH 插件适配与破坏性变更核查，兼造插件脚手架与性能架构审计。run.mjs 一键编排全流程并把每次运行写进本地日志（list 回看、doctor 交叉核对宿主日志、sanitize 脱敏后才能外发）；查 DeepSeek 官方最新版本，取该版本的官方升级指南，扫描本机插件代码（package 命中自动到目标宿主 node_modules 实测核查），报出哪些地方踩了破坏性变更并给出官方修法；seams 接缝查询一个包名/API 符号在指南与本机宿主里的双源结论（还在不在、哪个版本移除的）；scaffold 一条命令生成五形态可冒烟的插件骨架（package.json 不变量＋形态入口＋挂载层＋命名投影，生成即验证）；同时巡检本机 DSH 环境（profiles 覆盖层旧包残留、共享 node_modules 农场悬空软链、两层 patch（各 profile 层＋全局 ~/.dsh/cordis.patch.yml）、已装插件、运行中宿主、宿主半与客户端半双面启用就绪度——dsh.client 声明/产物/注入名册死链，web 端与桌面端一视同仁）。修完可秒级冒烟验证，--real-smoke 再补干净 profile 真装真启档（桥接原仓库 verify-runtime），升级时可顺带做插件性能与架构审计。老版本插件（官方指南覆盖不到 v0.1.7-rc.2 之前的走廊）转迁移 SOP，对照原仓库 plugin-upgrade 的人工卡片走廊走七阶段流程。当需要把 DSH 插件适配到新版本或老版本、从零创建 DSH 插件、给新插件生成起步骨架、排查升级后插件报错、核查插件是否用了已移除的包或 API、查某个包/API 在目标宿主还在不在、检查 ~/.dsh 覆盖层有无旧包残留、给插件做性能与架构体检、诊断宿主启动失败日志（端口占用/未声明 inject/客户端入口死链）、把独立仓的技能面同步到下游技能目录时使用。触发词：适配 DSH 插件、升级插件、插件不兼容、dsh 升级后报错、插件用了废弃 API、接缝查询、这个 API 还在不在、检查覆盖层旧包、客户端卡 loading、entry did not activate、web boot 失败、注入死链、老版本 DSH 适配、历史走廊迁移、创建 DSH 插件、写 DSH 插件、插件脚手架、插件冒烟测试、插件性能审计、插件装了没生效、宿主启动失败、StartupError、EADDRINUSE、日志诊断、下游同步、技能漂移。",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -92,7 +92,7 @@
   {
     "id": "1351451063-plugin-fleet-sweep",
     "name": "plugin-fleet-sweep",
-    "description": "name: plugin-fleet-sweep",
+    "description": "Use when the DSH host itself has been upgraded (or is about to be) and the whole installed fleet of Web/client plugins must be checked against the new host - one or more surfaces broke, vanished, or need their compatibility re-verified and re-released. Also use after a host upgrade to sweep for silent breaks before the user reports them, and to run the per-plugin fix/release loop (branch, bump, changelog, tag, mirrors).",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -109,7 +109,7 @@
   {
     "id": "1351451063-plugin-heavy-dep",
     "name": "plugin-heavy-dep",
-    "description": "name: plugin-heavy-dep",
+    "description": "Use when adding a heavyweight browser dependency (diagram/chart renderers like mermaid, code editors, big wasm-adjacent libs) to a lightweight DSH Web plugin that must stay small, when wiring a lazy-loaded chunk through a host route, when the lazy import intermittently fails or falls back, or when rendering untrusted markup (SVG/HTML) produced by such a dependency.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -126,7 +126,7 @@
   {
     "id": "1351451063-plugin-release",
     "name": "plugin-release",
-    "description": "name: plugin-release",
+    "description": "Package, publish, and distribute DeepSeek Harness (DSH) plugins — npm pack artifact validation, GitHub/npm/hub release-track selection, tarball overrides installs for the unpublished cohort (0.1.2-alpha.*), and CI/release gates with rollback. Use when publishing a plugin, packing a tarball, wiring a plugin into a profile/hub, or installing an alpha version that is not on npm; show a plan and obtain user confirmation before any publish action.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -143,7 +143,7 @@
   {
     "id": "1351451063-plugin-runtime-debug",
     "name": "plugin-runtime-debug",
-    "description": "name: plugin-runtime-debug",
+    "description": "Use when an installed DSH Web plugin misbehaves only at runtime in the browser — paste/attachment/composer features that work once then fail, chips or panels showing stale placeholder state, update chips claiming the wrong version, a surface working in one browser engine but not another — and the fix must be diagnosed against the exact host API semantics rather than guessed from names. Also use when reviewing a plugin's calls into input-machine or facade verbs (insert, consume, remove, subscribe) before a release.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -160,7 +160,7 @@
   {
     "id": "1351451063-plugin-test",
     "name": "plugin-test",
-    "description": "name: plugin-test",
+    "description": "Use when writing or reviewing tests for DeepSeek Harness plugins, external DSH plugin packages, or package changes in the deepseek-harness repository. Select the minimum sufficient levels from unit tests, coverage, real-API end-to-end tests, snapshots, Web tests, real compositions, and built-artifact smoke tests. For Harness version migrations, use this Skill's built-in seven-touchpoint test workflow and validate the exact target-version runtime.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -177,7 +177,7 @@
   {
     "id": "1351451063-plugin-upgrade",
     "name": "plugin-upgrade",
-    "description": "name: plugin-upgrade",
+    "description": "Use for DSH plugin compatibility, migration, upgrade, regression, or post-upgrade diagnosis, including read-only review of already-migrated plugin source and version-boundary, API, dependency, activation, or runtime compatibility problems. Inspection and diagnosis stay read-only; show a plan and obtain confirmation before any configuration, dependency, or source write.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -194,7 +194,7 @@
   {
     "id": "1351451063-plugin-workflow",
     "name": "plugin-workflow",
-    "description": "name: plugin-workflow",
+    "description": "Coordinate multiple DeepSeek Harness plugin Skills across inspection, migration, runtime debugging, heavy dependencies, testing, naming, and release. Use for a guided lifecycle workflow, a pre-run capability menu, or several DSH plugin operations with one status report. Preserve the user's selected scope and existing authorization across stages.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",
@@ -211,7 +211,7 @@
   {
     "id": "1351451063-plugin-write",
     "name": "plugin-write",
-    "description": "name: plugin-write",
+    "description": "Use when creating a DeepSeek Harness plugin, choosing public names for a new external DSH plugin, validating a dsh-plugin.naming.json manifest, checking reviewed central registrations for known conflicts, or creating a workspace package inside the deepseek-harness repository. Covers the full workflow from repository-mode and plugin-form selection through separate offline naming validation, optional online registry lookup, and package validation. Routes tool, LLM adapter, hook, service, and configuration forms to their corresponding references while separating upstream-monorepo rules from external-package rules. For an existing plugin crossing Harness versions, use this Skill's built-in version-adaptation workflow before implementing against the exact target contract.",
     "version": "1.0.0",
     "author": "oh-my-dsh",
     "repository": "https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill",

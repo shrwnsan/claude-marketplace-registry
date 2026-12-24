@@ -24,7 +24,7 @@
   {
     "id": "1208573536-apply-spec",
     "name": "apply-spec",
-    "description": "name: apply-spec",
+    "description": "Implement the active spec in its worktree, up to its done criteria. Triggers on 'implement this spec', 'execute the spec', 'start working on {id}', or a spec in active/.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -41,7 +41,7 @@
   {
     "id": "1208573536-bootstrap-project",
     "name": "bootstrap-project",
-    "description": "name: bootstrap-project",
+    "description": "Set up Specification-First Agentic Development in a project. Triggers on 'set up spec-first', 'bootstrap the methodology', or adding contexts/ and spec tracking to a project.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -58,7 +58,7 @@
   {
     "id": "1208573536-create-spec",
     "name": "create-spec",
-    "description": "name: create-spec",
+    "description": "Create a new spec for upcoming work. Triggers when the user wants to 'plan a new feature', 'write a spec', 'create a spec', or discusses upcoming work that should be captured as a spec.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -75,7 +75,7 @@
   {
     "id": "1208573536-deliver-series",
     "name": "deliver-series",
-    "description": "name: deliver-series",
+    "description": "Deliver a series of specs as one PR: review each, build groups in parallel worktrees, merge, verify the merged tree, push, watch CI. Triggers on 'deliver the series', 'build all of {base}'.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -92,7 +92,7 @@
   {
     "id": "1208573536-deliver-spec",
     "name": "deliver-spec",
-    "description": "name: deliver-spec",
+    "description": "Deliver a finished spec: commit as 'feat: … ({id})' through the gate, read its verdict, push, open the PR. Triggers after apply-spec, or on 'deliver the spec', 'ship it', 'open the PR'.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -109,7 +109,7 @@
   {
     "id": "1208573536-log-decision",
     "name": "log-decision",
-    "description": "name: log-decision",
+    "description": "Append a design decision to the active spec's YAML under decisions/. Triggers on a choice between alternatives, 'log this decision', 'record this choice', or a non-obvious design call.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -126,7 +126,7 @@
   {
     "id": "1208573536-review-spec",
     "name": "review-spec",
-    "description": "name: review-spec",
+    "description": "Review a spec before any code: a script resolves every cited file and line, then a fresh reviewer answers BUILD, BUILD WITH CUTS or REFUSE. Triggers after create-spec or on 'review the spec'.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -143,7 +143,7 @@
   {
     "id": "1208573536-spec-first-workflow",
     "name": "spec-first-workflow",
-    "description": "name: spec-first-workflow",
+    "description": "Specification-First Agentic Development methodology guide. Triggers when a project has a .yourproject/ structure (contexts/, specs/, decisions/) or the user mentions spec-first.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",
@@ -160,7 +160,7 @@
   {
     "id": "1208573536-update-project",
     "name": "update-project",
-    "description": "name: update-project",
+    "description": "Sync a project's methodology files with a newer plugin version. Triggers on 'update methodology', 'sync templates', 'update spec-first', or an older methodology.version in context.yaml.",
     "version": "1.0.0",
     "author": "Holger Leichsenring",
     "repository": "https://github.com/codeably-ai/spec-first",

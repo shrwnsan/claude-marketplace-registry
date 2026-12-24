@@ -23,7 +23,7 @@
   {
     "id": "1343806150-auditing-data-and-ground-truth",
     "name": "auditing-data-and-ground-truth",
-    "description": "name: auditing-data-and-ground-truth",
+    "description": "Audit datasets, joins, labels, and ground truth before analysis or modeling. Use when data meaning, row grain, time semantics, source-of-truth reliability, or label construction may invalidate conclusions; not for general model evaluation after the evidence base is already trusted.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -40,7 +40,7 @@
   {
     "id": "1343806150-designing-leakage-safe-experiments",
     "name": "designing-leakage-safe-experiments",
-    "description": "name: designing-leakage-safe-experiments",
+    "description": "Design leakage-safe machine learning experiments that mirror real deployment and support fair model comparisons. Use when defining prediction timing, feature eligibility, train-validation-test splits, baselines, metrics, or controlled model iterations; not for auditing whether raw labels are trustworthy.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -57,7 +57,7 @@
   {
     "id": "1343806150-diagnosing-ml-failures",
     "name": "diagnosing-ml-failures",
-    "description": "name: diagnosing-ml-failures",
+    "description": "Isolate the root cause of ML performance drops, inconsistent evaluations, prediction errors, and training-serving mismatches across data, labels, splits, pipelines, models, metrics, and runtime behavior. Use when investigating a reproducible failure or regression, not routine model selection or general performance validation.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -74,7 +74,7 @@
   {
     "id": "1343806150-running-decision-grade-data-science",
     "name": "running-decision-grade-data-science",
-    "description": "name: running-decision-grade-data-science",
+    "description": "Orchestrate an end-to-end data analysis or machine learning project from decision framing through reproducible handoff. Use when a request spans multiple lifecycle stages or an ambiguous modeling request must become a decision-ready result; use narrower audit or experiment-design skills for isolated reviews.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -91,7 +91,7 @@
   {
     "id": "1343806150-shipping-reproducible-results",
     "name": "shipping-reproducible-results",
-    "description": "name: shipping-reproducible-results",
+    "description": "Package completed data analysis and ML work so an independent recipient can reproduce the claimed results, verify artifact lineage, and operate the handoff within its stated scope. Use when finalizing a project, study, model package, or review bundle; not for deploying to a live system.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -108,7 +108,7 @@
   {
     "id": "1343806150-using-data-analysis",
     "name": "using-data-analysis",
-    "description": "name: using-data-analysis",
+    "description": "Route data analysis and machine learning work to the right skill in this suite. Use when starting any analysis, modeling, validation, or reproducibility task and the matching specialized skill is not yet clear; not needed when one specific skill already clearly applies.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",
@@ -125,7 +125,7 @@
   {
     "id": "1343806150-validating-models-and-claims",
     "name": "validating-models-and-claims",
-    "description": "name: validating-models-and-claims",
+    "description": "Validate trained models and analytical claims against their intended decision, independent evidence, and human-reviewed ground truth. Use when reviewing model performance, analysis conclusions, launch claims, or evaluation reports; use failure diagnosis instead when the main task is locating a known defect.",
     "version": "1.0.0",
     "author": "aiopshwang",
     "repository": "https://github.com/aiopshwang/data-analysis-ml-agent-skills",

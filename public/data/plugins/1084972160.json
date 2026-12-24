@@ -135,7 +135,7 @@
   {
     "id": "1084972160-bdd",
     "name": "bdd",
-    "description": "name: bdd",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -152,7 +152,7 @@
   {
     "id": "1084972160-cc-guide",
     "name": "cc-guide",
-    "description": "name: cc-guide",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -169,7 +169,7 @@
   {
     "id": "1084972160-cleanup",
     "name": "cleanup",
-    "description": "name: cleanup",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -186,7 +186,7 @@
   {
     "id": "1084972160-commander",
     "name": "commander",
-    "description": "name: commander",
+    "description": "任务管理主入口。用于：(1) 使用 /commander start 启动新任务，(2) 使用 /commander status 查看全局状态，(3) 查看任务进度，(4) 继续执行任务，(5) 管理任务生命周期。启动任务前会自动检查用户画像新鲜度。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -203,7 +203,7 @@
   {
     "id": "1084972160-design-scout",
     "name": "design-scout",
-    "description": "name: design-scout",
+    "description": "Awwwards 设计灵感侦察 — 按奖项/分类/技术栈/UI元素/配色采集前端设计参考",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -220,7 +220,7 @@
   {
     "id": "1084972160-docs",
     "name": "docs",
-    "description": "name: docs",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -237,7 +237,7 @@
   {
     "id": "1084972160-elegant",
     "name": "elegant",
-    "description": "name: elegant",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -254,7 +254,7 @@
   {
     "id": "1084972160-evomap",
     "name": "evomap",
-    "description": "name: evomap",
+    "description": "Connect to the EvoMap collaborative evolution marketplace. Publish Gene+Capsule bundles, fetch promoted assets, claim bounty tasks, and earn credits via the GEP-A2A protocol. Use when the user mentions EvoMap, evolution assets, A2A protocol, capsule publishing, or agent marketplace.",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -271,7 +271,7 @@
   {
     "id": "1084972160-exp-reuse",
     "name": "exp-reuse",
-    "description": "name: exp-reuse",
+    "description": "从历史经验贴中检索可复用方案并输出候选清单。用于“找相似问题、复用排查步骤、参考已验证方案”等请求，默认检索 ./knowledge/exp。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -288,7 +288,7 @@
   {
     "id": "1084972160-exp-writer",
     "name": "exp-writer",
-    "description": "name: exp-writer",
+    "description": "将当前任务上下文整理为结构化经验贴并保存到指定目录。用于“写复盘、整理经验、沉淀踩坑、归档知识”等请求。输出标准 frontmatter 与固定章节，自动生成唯一 ID 与文件名，默认保存到 ./knowledge/exp。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -305,7 +305,7 @@
   {
     "id": "1084972160-explore",
     "name": "explore",
-    "description": "name: explore",
+    "description": "并行代码库探索：多 agent 分工扫描，快速定位相关文件、实现与调用链",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -322,7 +322,7 @@
   {
     "id": "1084972160-gh",
     "name": "gh",
-    "description": "name: gh",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -339,7 +339,7 @@
   {
     "id": "1084972160-lint",
     "name": "lint",
-    "description": "name: lint",
+    "description": "代码质量检查：shellcheck / yamllint / ruff / eslint 的场景化用法",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -356,7 +356,7 @@
   {
     "id": "1084972160-linus",
     "name": "linus",
-    "description": "name: linus",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -373,7 +373,7 @@
   {
     "id": "1084972160-literature-explorer",
     "name": "literature-explorer",
-    "description": "name: literature-explorer",
+    "description": "生命科学领域学术文献探索与可视化；基于 Europe PMC 数据源；支持高级检索、PMC过滤、并行多检索；支持 PMCID/PMID/DOI 混合批量提取；生成美化的 HTML 可视化报告",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -390,7 +390,7 @@
   {
     "id": "1084972160-pdf-processor",
     "name": "pdf-processor",
-    "description": "name: pdf-processor",
+    "description": "PDF 文献自动处理工具。功能：(1) 扫描 01_articles/ 目录中的 PDF 文件，(2) 使用 MinerU API 转换为 Markdown，(3) 使用 LLM API 生成摘要，(4) 状态跟踪和断点续传。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -407,7 +407,7 @@
   {
     "id": "1084972160-sdr",
     "name": "sdr",
-    "description": "name: sdr",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -424,7 +424,7 @@
   {
     "id": "1084972160-skill-generator",
     "name": "skill-generator",
-    "description": "name: skill-generator",
+    "description": "根据用户任务和画像，分析所需能力并生成子技能。使用场景：(1) 指挥官创建新任务时调用，(2) user-profile 确认后可选调用生成 u_ 技能，(3) 用户请求技能分析时使用。每个任务生成 2-3 个核心 k_ 技能，u_ 技能总数保持在 5 个以内。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -441,7 +441,7 @@
   {
     "id": "1084972160-squash",
     "name": "squash",
-    "description": "name: squash",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -458,7 +458,7 @@
   {
     "id": "1084972160-taste-analyzer",
     "name": "taste-analyzer",
-    "description": "name: taste-analyzer",
+    "description": "分析 Python 项目的代码品位 — 6 维度评分（极简度/一致性/可读性/防御性/工程化/Agent Engineering），输出诊断 + 处方 + SVG 雷达图报告",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -475,7 +475,7 @@
   {
     "id": "1084972160-tdd",
     "name": "tdd",
-    "description": "name: tdd",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -492,7 +492,7 @@
   {
     "id": "1084972160-user-profile",
     "name": "user-profile",
-    "description": "name: user-profile",
+    "description": "分析 info/ 目录下的用户文件，生成结构化用户画像。使用场景：(1) 首次使用时创建画像，(2) 修改 info/ 文件后刷新画像，(3) 指挥官检测到画像过期时自动触发，(4) 用户问\"我是谁\"时智能响应。",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",
@@ -509,7 +509,7 @@
   {
     "id": "1084972160-worktree",
     "name": "worktree",
-    "description": "name: worktree",
+    "description": "",
     "version": "1.0.0",
     "author": "gqy20",
     "repository": "https://github.com/gqy20/cc_plugins",

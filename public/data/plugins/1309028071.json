@@ -21,7 +21,7 @@
   {
     "id": "1309028071-ad-account-audit",
     "name": "ad-account-audit",
-    "description": "name: ad-account-audit",
+    "description": "Audit Google Ads and Meta Ads accounts with Toffu and return a ranked list of findings, each with the numbers that prove it and the money at stake: spend with no conversions, campaigns far over target, budget-limited winners, bidding with too little data, disapproved ad text, enabled campaigns that do not deliver, tired Meta ad sets and weak Meta signal. Use when the user asks for an account audit, a health check, what is wrong with an account, or where the money leaks.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -38,7 +38,7 @@
   {
     "id": "1309028071-attribution-modeling",
     "name": "attribution-modeling",
-    "description": "name: attribution-modeling",
+    "description": "Explain marketing attribution with Toffu: attribution models, windows, incrementality tests and media mix models. Use when the user asks why platforms report different conversions, which attribution model to trust, or how to measure a channel's real impact.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -55,7 +55,7 @@
   {
     "id": "1309028071-budget-allocation",
     "name": "budget-allocation",
-    "description": "name: budget-allocation",
+    "description": "Recommend how to split budget across ad platforms and campaigns with Toffu. Use when the user asks where to put more budget, what to cut, or how to rebalance spend between channels. Compares return per platform and campaign and proposes budget changes the user confirms.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -72,7 +72,7 @@
   {
     "id": "1309028071-conversion-data-check",
     "name": "conversion-data-check",
-    "description": "name: conversion-data-check",
+    "description": "Check that ad platforms' conversion numbers can be trusted before a review or a budget move: compare them with the store's orders, find value-per-conversion jumps, conversions that stop while clicks go on, and recent days still filling in. Use when the user asks whether the conversion or ROAS numbers are right, before a weekly account review, or before moving budget on a ROAS change.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -89,7 +89,7 @@
   {
     "id": "1309028071-day-of-week-performance",
     "name": "day-of-week-performance",
-    "description": "name: day-of-week-performance",
+    "description": "Check whether some weekdays really perform worse or better in an ad account, week by week, before anyone changes an ad schedule. Use when the user asks about dayparting, ad scheduling, weekend performance, 'which days convert best', or whether to pause ads on certain days.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -106,7 +106,7 @@
   {
     "id": "1309028071-google-ads-strategy",
     "name": "google-ads-strategy",
-    "description": "name: google-ads-strategy",
+    "description": "Review a Google Ads account's structure, bidding and ad copy with Toffu. Use when the user asks how to set up or improve Google Ads campaigns, which bidding strategy to use, or for responsive search ad headlines and descriptions.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -123,7 +123,7 @@
   {
     "id": "1309028071-google-bid-target-check",
     "name": "google-bid-target-check",
-    "description": "name: google-bid-target-check",
+    "description": "Check each Google Ads campaign's Smart Bidding target (Target CPA, Target ROAS, or a target on Maximize conversions or Maximize conversion value) against what the campaign achieved and against the owner's own goal. Flags targets so tight the campaign leaves budget unspent, targets far looser than the goal, and campaigns with too few conversions to judge, and stages the smallest target step. Use when the user asks whether a tCPA or tROAS is set right, why a Smart Bidding campaign underspends, or what target to set.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -140,7 +140,7 @@
   {
     "id": "1309028071-linkedin-eu-political-check",
     "name": "linkedin-eu-political-check",
-    "description": "name: linkedin-eu-political-check",
+    "description": "Find the LinkedIn Ads campaigns that still carry no political-advertising declaration and reach the EU, before LinkedIn rejects such campaigns (from 15 December 2026). Use when the user asks about LinkedIn's politicalIntent rule, the EU political ad declaration, or which LinkedIn campaigns to fix before launch.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -157,7 +157,7 @@
   {
     "id": "1309028071-meta-ads-creative-fatigue",
     "name": "meta-ads-creative-fatigue",
-    "description": "name: meta-ads-creative-fatigue",
+    "description": "Find tired Meta ads with Toffu, from frequency, CTR decline and CPA drift. Use when the user asks which ads to refresh, kill or keep, why Meta performance is dropping, or wants a creative fatigue audit.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -174,7 +174,7 @@
   {
     "id": "1309028071-meta-ads-optimization",
     "name": "meta-ads-optimization",
-    "description": "name: meta-ads-optimization",
+    "description": "Improve Meta Ads with Toffu: creative testing, audiences, budget optimization and placements. Use when the user asks how to test creatives, structure Meta campaigns or ad sets, or why Meta results changed.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -191,7 +191,7 @@
   {
     "id": "1309028071-meta-breakdown-check",
     "name": "meta-breakdown-check",
-    "description": "name: meta-breakdown-check",
+    "description": "Check a Meta Ads placement, age, gender or device breakdown before anyone excludes a slice because its cost per result looks high. Use when the user asks to turn off Audience Network, Reels, Stories or another placement, to drop an age band or a gender, or asks which placements or ages 'perform worst' on Meta.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -208,7 +208,7 @@
   {
     "id": "1309028071-meta-learning-limited-check",
     "name": "meta-learning-limited-check",
-    "description": "name: meta-learning-limited-check",
+    "description": "Find the Meta Ads ad sets that are stuck in learning or marked Learning limited, say why for each one (budget, bid or cost control, too many similar ad sets, a rare optimization event, frequent edits), and what would get it out. Use when the user asks about 'Learning limited', the learning phase, unstable Meta results, or whether to combine ad sets.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -225,7 +225,7 @@
   {
     "id": "1309028071-pacing-report",
     "name": "pacing-report",
-    "description": "name: pacing-report",
+    "description": "Report month-to-date budget pacing across all connected ad platforms with Toffu. Use when the user asks how they are pacing, whether they are on budget, or what they will spend by month end. Projects month-end spend per account against the monthly budgets and lists the moves to make this week.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -242,7 +242,7 @@
   {
     "id": "1309028071-reporting-best-practices",
     "name": "reporting-best-practices",
-    "description": "name: reporting-best-practices",
+    "description": "Build a marketing performance report with Toffu: KPI hierarchy, cadence and an executive summary. Use when the user asks for a weekly, monthly or client report, or how to structure one.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -259,7 +259,7 @@
   {
     "id": "1309028071-spend-anomaly-detection",
     "name": "spend-anomaly-detection",
-    "description": "name: spend-anomaly-detection",
+    "description": "Find spend anomalies across all connected ad platforms with Toffu: sudden spikes, drops to zero and slow drift. Use when the user asks if anything is wrong or unusual in spend, whether something spiked, or wants a morning check before standup.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",
@@ -276,7 +276,7 @@
   {
     "id": "1309028071-year-in-review",
     "name": "year-in-review",
-    "description": "name: year-in-review",
+    "description": "Build a year-over-year review of ad performance with Toffu: this year against last year by month and platform, the Black Friday to Cyber Monday weekend on matched days, the campaigns that moved the result, and the checks that show whether the two years can be compared at all. Use when the user asks for a year-end review, an annual client review, a year-over-year comparison, or input for next year's plan.",
     "version": "1.0.0",
     "author": "Toffu",
     "repository": "https://github.com/toffu-ai/toffu-mcp",

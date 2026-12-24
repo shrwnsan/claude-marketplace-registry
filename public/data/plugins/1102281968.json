@@ -439,7 +439,7 @@
   {
     "id": "1102281968-claude-code-plugin-reference",
     "name": "claude-code-plugin-reference",
-    "description": "name: claude-code-plugin-reference",
+    "description": "Explain plugin, skill, command, agent, and hook mechanics used here. Use when authoring or debugging plugins. Do not use for ops; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -456,7 +456,7 @@
   {
     "id": "1102281968-night-market-architecture-contract",
     "name": "night-market-architecture-contract",
-    "description": "name: night-market-architecture-contract",
+    "description": "States load-bearing decisions, invariants, and weak points. Use when judging a design change. Do not use for gating; use night-market-change-control.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -473,7 +473,7 @@
   {
     "id": "1102281968-night-market-build-and-env",
     "name": "night-market-build-and-env",
-    "description": "name: night-market-build-and-env",
+    "description": "Rebuild the dev environment: uv, Python tiers, pins, traps. Use when onboarding or toolchain breaks. Do not use for daily commands; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -490,7 +490,7 @@
   {
     "id": "1102281968-night-market-change-control",
     "name": "night-market-change-control",
-    "description": "name: night-market-change-control",
+    "description": "Classify, gate, and review changes. Use when landing a PR, releasing, or amending rules. Do not use for failure triage; use night-market-debugging-playbook.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -507,7 +507,7 @@
   {
     "id": "1102281968-night-market-collective-memory",
     "name": "night-market-collective-memory",
-    "description": "name: night-market-collective-memory",
+    "description": "Search and record project memory (Discussions, journal, ADRs). Use before re-investigating anything. Do not use for settled battles; see failure-archaeology.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -524,7 +524,7 @@
   {
     "id": "1102281968-night-market-completion-integrity-campaign",
     "name": "night-market-completion-integrity-campaign",
-    "description": "name: night-market-completion-integrity-campaign",
+    "description": "Bind loop 'done' to unfakeable gates. Use to harden egregore/herald loops or promote completion_integrity. Not for QA gates; use night-market-validation-and-qa.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -541,7 +541,7 @@
   {
     "id": "1102281968-night-market-config-catalog",
     "name": "night-market-config-catalog",
-    "description": "name: night-market-config-catalog",
+    "description": "Catalog every config axis, its defaults and guards. Use when adding or auditing configuration. Do not use for running gates; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -558,7 +558,7 @@
   {
     "id": "1102281968-night-market-debugging-playbook",
     "name": "night-market-debugging-playbook",
-    "description": "name: night-market-debugging-playbook",
+    "description": "Triage night-market failures by symptom (hooks, CI, tests). Use when a check fails unexpectedly. Do not use for routine gates; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -575,7 +575,7 @@
   {
     "id": "1102281968-night-market-diagnostics-toolkit",
     "name": "night-market-diagnostics-toolkit",
-    "description": "name: night-market-diagnostics-toolkit",
+    "description": "Run and interpret repo diagnostic scripts (ratchets, validators, token stats). Use when measuring health. Do not use to run tests; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -592,7 +592,7 @@
   {
     "id": "1102281968-night-market-docs-and-writing",
     "name": "night-market-docs-and-writing",
-    "description": "name: night-market-docs-and-writing",
+    "description": "Maintain docs of record, ADRs, changelog, and house style. Use when writing repo docs. Do not use for release steps; use night-market-operations instead.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -609,7 +609,7 @@
   {
     "id": "1102281968-night-market-failure-archaeology",
     "name": "night-market-failure-archaeology",
-    "description": "name: night-market-failure-archaeology",
+    "description": "Chronicles settled battles, reverts, and dead ends. Use when a fix echoes a past failure. Do not use for live triage; use night-market-debugging-playbook.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -626,7 +626,7 @@
   {
     "id": "1102281968-night-market-model-and-harness-updates",
     "name": "night-market-model-and-harness-updates",
-    "description": "name: night-market-model-and-harness-updates",
+    "description": "Sweep plugins, skills, agents, commands, and hooks after a model release or Claude Code version bump. Use when upstream ships. Do not use for routine edits; use night-market-change-control.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -643,7 +643,7 @@
   {
     "id": "1102281968-night-market-operations",
     "name": "night-market-operations",
-    "description": "name: night-market-operations",
+    "description": "Run and ship this repo: make targets, artifacts, release runbook. Use when testing, linting, or releasing. Do not use for setup; use night-market-build-and-env.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -660,7 +660,7 @@
   {
     "id": "1102281968-night-market-research-frontier",
     "name": "night-market-research-frontier",
-    "description": "name: night-market-research-frontier",
+    "description": "Map open problems where this repo can advance SOTA. Use when scoping research. Do not use to run the campaign; use night-market-completion-integrity-campaign.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -677,7 +677,7 @@
   {
     "id": "1102281968-night-market-research-methodology",
     "name": "night-market-research-methodology",
-    "description": "name: night-market-research-methodology",
+    "description": "Turn hunches into accepted results: worthiness score, evidence bar, research-to-rules. Use when vetting ideas. Not for QA; use night-market-validation-and-qa.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -694,7 +694,7 @@
   {
     "id": "1102281968-night-market-validation-and-qa",
     "name": "night-market-validation-and-qa",
-    "description": "name: night-market-validation-and-qa",
+    "description": "Enforce evidence bar, coverage gates, and regression guards. Use when adding tests or claiming done. Do not use to run suites; use night-market-operations.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",
@@ -711,7 +711,7 @@
   {
     "id": "1102281968-self-improve",
     "name": "self-improve",
-    "description": "name: self-improve",
+    "description": "Improve this repo harness from the previous session. Use after a session ends here. For other repos use abstract:self-improve.",
     "version": "1.0.0",
     "author": "athola",
     "repository": "https://github.com/athola/night-market-flow",

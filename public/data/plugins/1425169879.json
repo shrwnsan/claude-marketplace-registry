@@ -21,7 +21,7 @@
   {
     "id": "1425169879-adopt",
     "name": "adopt",
-    "description": "name: adopt",
+    "description": "Bring existing code under greenlight by writing rules and examples that describe what it already does, with tests that pass today and locks that keep them honest. Use when the user runs /greenlight:adopt \"<area of the code>\", or asks to add tests and specs to code that already exists before changing it.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",
@@ -38,7 +38,7 @@
   {
     "id": "1425169879-approve",
     "name": "approve",
-    "description": "name: approve",
+    "description": "Approve or reject the rules or the examples of a feature, or the product design, or acknowledge open integrity violations. Only the person can run this by typing /greenlight:approve FEAT-n rules|examples or /greenlight:approve design (add \"reject <reason>\" to reject) or /greenlight:approve integrity <ids> <reason>; the AI never invokes it.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",
@@ -55,7 +55,7 @@
   {
     "id": "1425169879-change",
     "name": "change",
-    "description": "name: change",
+    "description": "Change something that was already approved or locked - a rule, an example, a step, the code or the approved product design - without breaking the audit trail. Use when the user runs /greenlight:change FEAT-n \"<what changes>\" or /greenlight:change design \"<what changes>\", or when an agent returns a change request.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",
@@ -72,7 +72,7 @@
   {
     "id": "1425169879-feature",
     "name": "feature",
-    "description": "name: feature",
+    "description": "Build a feature from request to verified code under greenlight's gates - rules and examples the person approves, red tests, then green code. Use when the user runs /greenlight:feature \"<what they want>\", continues a feature with /greenlight:feature FEAT-n, or asks to build something with greenlight.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",
@@ -89,7 +89,7 @@
   {
     "id": "1425169879-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Set this repository up for greenlight - check the machine, pick and apply a test adapter, and prove the sample feature runs green; with --product <spec file>, first design the whole product from a product spec for the person to approve by looking. Use when the user runs /greenlight:init or asks to set up or diagnose greenlight.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",
@@ -106,7 +106,7 @@
   {
     "id": "1425169879-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Show where every greenlight feature stands, what each is waiting for, and anything that needs attention. Use when the user runs /greenlight:status or asks what is in progress, blocked, or waiting for approval.",
     "version": "1.0.0",
     "author": "iadr-dev",
     "repository": "https://github.com/iadr-dev/greenlight",

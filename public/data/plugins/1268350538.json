@@ -21,7 +21,7 @@
   {
     "id": "1268350538-freehire-job-search",
     "name": "freehire-job-search",
-    "description": "name: freehire-job-search",
+    "description": "Use when finding jobs for someone — searching or filtering the freehire catalogue by keyword, region, seniority, skills, salary or company; reading a posting or a company's open roles; discovering what values a filter accepts; reading the saved job-search profile before asking someone what they want; handing over a job link freehire does not carry yet; or reading the \"possibly inactive\" signal on a posting. Covers profile, facets, search, job, company and contribute, all with machine-readable `--json` output.",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",
@@ -38,7 +38,7 @@
   {
     "id": "1268350538-freehire-mail-triage",
     "name": "freehire-mail-triage",
-    "description": "name: freehire-mail-triage",
+    "description": "Use when sorting a job seeker's application mail into the freehire tracker from their own mail client (himalaya, mbsync, notmuch, the Gmail API, any IMAP) — pushing a fetched batch, judging what each message is, linking it to an application, advancing a stage from a reply, or draining the two queues the matcher fills (suggested links awaiting a verdict, and mail with no application to attach to).",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",
@@ -55,7 +55,7 @@
   {
     "id": "1268350538-freehire-market-fit",
     "name": "freehire-market-fit",
-    "description": "name: freehire-market-fit",
+    "description": "Use when measuring a set of skills — a CV's stack, or one skill on its own — against live open-vacancy demand on freehire; when telling a candidate which in-demand skills they are missing and what learning each would unlock; or when gauging how much of a filtered market (a role, a region, a seniority) their current stack already covers.",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",
@@ -72,7 +72,7 @@
   {
     "id": "1268350538-freehire-tailor-cv",
     "name": "freehire-tailor-cv",
-    "description": "name: freehire-tailor-cv",
+    "description": "Use when reframing someone's CV toward a specific vacancy through freehire — reading the fit analysis for a tailored copy, fetching or editing the CV document by path, rendering the ATS PDF, or deciding what may and may not be written into a CV. Carries the evidence rule: anything stating what the candidate DID needs an evidence atom they asserted themselves, and a genuine gap is asked about, never invented.",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",
@@ -89,7 +89,7 @@
   {
     "id": "1268350538-freehire-track-applications",
     "name": "freehire-track-applications",
-    "description": "name: freehire-track-applications",
+    "description": "Use when recording or reviewing what someone applied to on freehire — marking a job applied, bookmarking one for later, moving an application through its stages (applied through offer, or rejected/withdrawn), attaching a note, or listing what they are tracking. Also covers reporting a posting that never answered them after they applied (`ghost report`), and retracting that report.",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",
@@ -106,7 +106,7 @@
   {
     "id": "1268350538-using-freehire",
     "name": "using-freehire",
-    "description": "name: using-freehire",
+    "description": "Use when orienting in the `freehire` CLI as a whole — installing it, authenticating with an API key, working out which of its surfaces answers a job seeker's question, or troubleshooting a 401. The task skills do the work; this one is the map and the setup.",
     "version": "1.0.0",
     "author": "strelov1",
     "repository": "https://github.com/strelov1/freehire-cli",

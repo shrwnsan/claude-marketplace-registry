@@ -21,7 +21,7 @@
   {
     "id": "1277000520-luxonis-app",
     "name": "luxonis-app",
-    "description": "name: luxonis-app",
+    "description": "Build or change a Luxonis OAK / DepthAI application. Use when creating, prototyping, developing, implementing, extending, or iterating on an OAK app — a first-run capability (show depth, stream RGB, run a Zoo model) or a product with docs/brief.md and a dated plan. Do not use for questions-only, workspace bootstrap, device-only setup, capturing a holistic recording, live inspect of an already-running pipeline, diagnosing a broken existing app, or converting a custom model.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1277000520-luxonis-device-setup",
     "name": "luxonis-device-setup",
-    "description": "name: luxonis-device-setup",
+    "description": "Get Luxonis OAK hardware working for development and write setup notes. Use for first setup, USB/PoE, oakctl or DepthAI discovery, or a camera that is not found.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1277000520-luxonis-inspect",
     "name": "luxonis-inspect",
-    "description": "name: luxonis-inspect",
+    "description": "Inspect a running DepthAI or OAK pipeline with oakctl inspect (frames, depth, detections, topics). Use when a pipeline is already running and you need live evidence.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1277000520-luxonis-model",
     "name": "luxonis-model",
-    "description": "name: luxonis-model",
+    "description": "Convert or integrate a custom model into an OAK app. Do not use to train a model or to pick a Zoo model for a new app.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1277000520-luxonis-record",
     "name": "luxonis-record",
-    "description": "name: luxonis-record",
+    "description": "Capture or replay a DepthAI holistic recording of the real scene (camera/IMU sources, DEPTHAI_RECORD, DEPTHAI_REPLAY, enableHolisticRecord). Use when you need a recording so an agent can develop without a live camera, or to replay an existing recording. Do not use for oakctl inspect of a running pipeline, device-only setup, or building the application itself.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1277000520-luxonis-troubleshoot",
     "name": "luxonis-troubleshoot",
-    "description": "name: luxonis-troubleshoot",
+    "description": "Diagnose a broken or incorrect existing OAK or DepthAI application. Use when an existing app fails, hangs, or gives wrong output.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1277000520-luxonis-workspace",
     "name": "luxonis-workspace",
-    "description": "name: luxonis-workspace",
+    "description": "Bootstrap this folder as a Luxonis agent workspace (AGENTS.md, oakctl, udev/host env, project venv/DepthAI v3, CLAUDE.md, docs/glossary.md). Use when AGENTS.md is missing, oakctl is not installed, host udev/env is unready, the project cannot import DepthAI v3, CLAUDE.md needs @AGENTS.md, or docs/glossary.md is missing. Do not use for camera discovery, proving a stream, building an app, product questions, or which camera to buy.",
     "version": "1.0.0",
     "author": "luxonis",
     "repository": "https://github.com/luxonis/skills",

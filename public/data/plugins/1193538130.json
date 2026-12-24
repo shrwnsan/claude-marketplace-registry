@@ -21,7 +21,7 @@
   {
     "id": "1193538130-ableton-live",
     "name": "ableton-live",
-    "description": "name: ableton-live",
+    "description": "Guide for making music in Ableton Live 12 on macOS. Use this skill whenever the user asks how to do something in Ableton Live or \"in Live\", wants help with a Live Set, project, or session, asks which stock Live device or instrument to use for a sound (Operator, Wavetable, Drift, Meld, Simpler, Sampler, Roar, Echo, Drum Rack, Racks, Macros...), needs warping, Session vs Arrangement, clip launching, Follow Actions, MIDI editing, MIDI Tools, scale awareness, grooves, automation, clip envelopes, routing, sidechain, resampling, comping, stem separation, bouncing, freezing, exporting, Push 1/2, Link, MIDI sync, CPU or latency troubleshooting, or keyboard shortcuts. Trigger even when the user doesn't say \"Ableton\" -- words like \"Live Set\", \".als\", \"clip slot\", \"scene\", \"Drum Rack\", \"Simpler\", \"warp marker\", \"Session View\", \"Arrangement View\", \"Max for Live\", or \"Push\" are enough. Also use it when the user is producing electronic music and asks for a workflow or sound-design recipe that will be executed in Live.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -38,7 +38,7 @@
   {
     "id": "1193538130-accomplishments",
     "name": "accomplishments",
-    "description": "name: accomplishments",
+    "description": "Extract accomplishments from new implementation diary entries into docs/accomplishments.md, written as one-line reflections that blend self-appraisal with Markus's appreciation. Use only when the user invokes /accomplishments or explicitly asks to extract, update, or refresh accomplishments from the diary. Do not run proactively.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -55,7 +55,7 @@
   {
     "id": "1193538130-address-code-review",
     "name": "address-code-review",
-    "description": "name: address-code-review",
+    "description": "Address code review feedback by walking through comments one at a time with the user. Use when the user has received code review comments — on a GitHub PR, in a document in the repo, or directly in conversation — and wants to work through them methodically. Also trigger when the user mentions \"address review\", \"review comments\", \"PR feedback\", or wants to respond to code review feedback.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -72,7 +72,7 @@
   {
     "id": "1193538130-atproto",
     "name": "atproto",
-    "description": "name: atproto",
+    "description": "Guide for building on the AT Protocol (atproto, the \"atmosphere\", the protocol behind Bluesky) -- apps and app views, Lexicons, OAuth and permission scopes, reading and writing records, syncing from the firehose, Jetstream, or Tap, identity (DIDs, handles), blobs, labels and moderation, Spaces (non-public data), and self-hosting a PDS. Use this skill whenever the user is building or debugging anything on atproto or Bluesky -- writing Lexicon JSON, calling `com.atproto.*` or `app.bsky.*` endpoints, handling `at://` or `at:space/` URIs, DIDs (`did:plc:...`, `did:web:...`), handles, TIDs, OAuth client metadata or scopes such as `repo:...` and `include:...`, the indigo Go SDK (`github.com/bluesky-social/indigo`), the `goat`, `lex`, or `tap` tools, feed generators, labelers, or a PDS. Triggers even if the user never says \"atproto\" -- \"lexicon\", \"PDS\", \"app view\", \"firehose\", \"jetstream\", \"did:plc\", or an `at://` URI is enough. The protocol and its tooling changed a lot during 2026, so consult this skill instead of answering from memory.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -89,7 +89,7 @@
   {
     "id": "1193538130-bluesky",
     "name": "bluesky",
-    "description": "name: bluesky",
+    "description": "Guide for posting content to the Bluesky social network using the bsky terminal app. This skill should be used proactively when working in public repositories and there is interesting, shareable content (new features, insights, achievements, or announcements worth sharing with the community). Use it when asked to post to Bluesky, or when content seems worth sharing publicly.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -106,7 +106,7 @@
   {
     "id": "1193538130-bombadil",
     "name": "bombadil",
-    "description": "name: bombadil",
+    "description": "Test web UIs with Bombadil, Antithesis's property-based testing tool that explores a running web app in a real browser and checks correctness properties. Use this skill whenever the task is testing a web UI in a browser -- before writing, adding, or setting up any browser, end-to-end (e2e), UI, or acceptance tests (including adding them to CI such as GitHub Actions), and before reaching for Playwright, Cypress, or Selenium. Also use it to fuzz or click around a frontend to check a change didn't break it, to hunt flaky or hard-to-reproduce UI bugs like double submits, to check that a page or form keeps an invariant, and to read a Bombadil trace or violation. Triggers even when the user doesn't say \"Bombadil\" -- \"browser tests\", \"e2e tests\", \"test the UI\", or \"does the frontend still work\" are enough. Not for driving a browser without testing (screenshots, scraping, filling in a form), handler or unit tests, or load testing.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -123,7 +123,7 @@
   {
     "id": "1193538130-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "Review a change with a panel of competing reviewers, and surface only the issues they agree on or that are serious. Use this when asked to review code or a change, for a sub-agent's self-review of its own work, or when asked to use it before committing. The panel spans three model families (Claude, OpenAI, Gemini): one reviewer is a sub-agent of your own harness, and the other two run through the claude, codex, or agy CLIs, so a review takes minutes. In Claude Code the skill's full name is `fabrik:code-review`, not the built-in `code-review`.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -140,7 +140,7 @@
   {
     "id": "1193538130-dad-joke",
     "name": "dad-joke",
-    "description": "name: dad-joke",
+    "description": "Tell the user a dad joke. Use this skill when the user asks for a dad joke, wants to hear something funny, needs cheering up, or says /dad-joke.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -157,7 +157,7 @@
   {
     "id": "1193538130-datastar",
     "name": "datastar",
-    "description": "name: datastar",
+    "description": "Guide for building interactive web UIs with Datastar and gomponents-datastar. Use this skill when adding frontend interactivity to Go web applications with Datastar attributes.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -174,7 +174,7 @@
   {
     "id": "1193538130-define-task",
     "name": "define-task",
-    "description": "name: define-task",
+    "description": "Define a task before work starts -- interview the user about it, agree on a goal, and agree on how to verify the goal is met. Use when the user wants to develop a new feature or start any non-trivial task, says \"let's define the task\", \"let's brainstorm\", \"what should the goal be\", or invokes /define-task.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -191,7 +191,7 @@
   {
     "id": "1193538130-diary",
     "name": "diary",
-    "description": "name: diary",
+    "description": "Write and maintain an implementation diary capturing what changed, why, what worked, what failed (with exact errors and commands), what was tricky, and how to review and validate. Activates proactively during non-trivial implementation work (new features, bug fixes, refactors, research spikes) and at natural session-end moments -- after a PR merges, a feature ships, or a work chunk wraps up -- to capture the narrative while it's still fresh. Does not activate for trivial tasks like one-line fixes, config tweaks, or quick questions.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -208,7 +208,7 @@
   {
     "id": "1193538130-distill-book",
     "name": "distill-book",
-    "description": "name: distill-book",
+    "description": "Distill a long book into a concise, structured set of learnings by processing it chapter by chapter with parallel subagents, then synthesizing the result -- optionally into a Claude Code skill. Works for any format the book comes in -- PDF, EPUB, Markdown, HTML, plain text. Use this skill whenever the user wants to summarize, distill, extract the core ideas from, or \"turn into a skill\" a book, ebook, manual, or other long-form document that is too large to read in one pass. Triggers include \"distill this book\", \"summarize this book chapter by chapter\", \"extract the key principles from this PDF/ebook\", \"make a skill out of this book\", or handing over a large multi-chapter document and asking what to learn from it.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -225,7 +225,7 @@
   {
     "id": "1193538130-garden",
     "name": "garden",
-    "description": "name: garden",
+    "description": "Autonomous project gardening. Scans the docs, code, and tests for maintenance issues, picks one, fixes it in a worktree, self-reviews with competing agents, and opens a PR. The fix can be as small as a stale doc reference or as heavy-handed as pruning useless tests, combining duplicated ones, deleting dead code, or refactoring and simplifying code. Use when the user wants to tidy up the project, fix stale docs, prune or consolidate tests, simplify or refactor code, or generally tend the codebase. Invoke with /garden.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -242,7 +242,7 @@
   {
     "id": "1193538130-git",
     "name": "git",
-    "description": "name: git",
+    "description": "How the user's git preferences diverge from the harness's defaults -- commit messages, pull requests, merging, and cleanup after merges. Use this whenever you commit, write a commit message, work with pull requests, or merge a branch -- not just when explicitly asked to \"commit\". Where this skill and your default git habits disagree, this skill wins.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -259,7 +259,7 @@
   {
     "id": "1193538130-go",
     "name": "go",
-    "description": "name: go",
+    "description": "ALWAYS invoke this skill as your FIRST action — before any Read, Write, Edit, or Bash — whenever a task involves Go in any way — creating or editing any `.go` file, `go.mod`, or `go test`; adding or changing handlers, structs, methods, interfaces, error handling, goroutines, channels, sqlc/database code, or gomponents views; or refactoring, reviewing, debugging, or testing Go. This is a hard requirement, not a suggestion — the user develops all Go through this skill, which encodes project-specific conventions (structure, error handling, testing, naming) that default Go habits violate. Do not start editing Go and consult it later — load it first. Skip only when no Go code is read or written (pure Python, shell, SQL, Dockerfiles, CI config, or conceptual Go questions with no code).",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -276,7 +276,7 @@
   {
     "id": "1193538130-improve-skill",
     "name": "improve-skill",
-    "description": "name: improve-skill",
+    "description": "Review the current conversation for fabrik skills, sub-agents, hooks, or injected guidance that could be improved (corrections, friction the user had to manually flag, missed triggers, anything else worth flagging), discuss the findings with the user, and fix the accepted ones on a branch in a worktree of the local fabrik checkout. Use when the user invokes /improve-skill or asks to make a skill (or another part of fabrik) better, smarter, or less friction-prone. May also be suggested at end of session if there's concrete signal that a skill or another part of fabrik underperformed; otherwise stay silent.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -293,7 +293,7 @@
   {
     "id": "1193538130-marimo",
     "name": "marimo",
-    "description": "name: marimo",
+    "description": "Guide for creating and working with marimo notebooks, the reactive Python notebook that stores as pure .py files. This skill should be used when creating, editing, running, or deploying marimo notebooks.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -310,7 +310,7 @@
   {
     "id": "1193538130-memory",
     "name": "memory",
-    "description": "name: memory",
+    "description": "Record, change, or remove project memory in the `## Memory` section of AGENTS.md, instead of the harness's built-in memory. Use whenever that section exists and the user says anything a future session should know, even in passing or mid-task alongside another request -- a correction (\"no, don't do X\"), a \"stop doing Y\" or \"just do Z from now on\" preference, a confirmed approach, a standing rule with a reason (\"we got burned when...\"), something about themselves that shapes how to work with them (their role, what they know well, what is new to them), project context the repo doesn't record (a deadline, freeze, deferred decision, pending migration), an external resource pointer, or a request to remember, note, update, or forget something. Also use it when an existing entry looks stale or wrong. Consult it before touching the section, even for a one-line note. Also use it to set the section up when the user asks for memory in AGENTS.md or wants built-in memory turned off. Never create the section unprompted.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -327,7 +327,7 @@
   {
     "id": "1193538130-modal",
     "name": "modal",
-    "description": "name: modal",
+    "description": "",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -344,7 +344,7 @@
   {
     "id": "1193538130-nanobanana",
     "name": "nanobanana",
-    "description": "name: nanobanana",
+    "description": "Guide for generating and editing images using generative AI with the nanobanana CLI",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -361,7 +361,7 @@
   {
     "id": "1193538130-observability",
     "name": "observability",
-    "description": "name: observability",
+    "description": "Guide for instrumenting and operating observable software systems. Use this skill whenever the user is adding or reviewing telemetry, instrumenting code with OpenTelemetry, working with traces/spans/metrics/logs/structured events, debugging production behavior, designing SLOs or alerts, setting up sampling or telemetry pipelines, choosing observability storage, or making code observable for humans or AI agents -- even if they don't say the word \"observability\". Triggers include \"add tracing\", \"instrument this\", \"OTel/OpenTelemetry\", \"why is this slow in prod\", \"set up an SLO\", \"alert fatigue\", \"high cardinality\", \"structured logging\", \"wide events\", and observability for LLM/agent applications.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -378,7 +378,7 @@
   {
     "id": "1193538130-one-at-a-time",
     "name": "one-at-a-time",
-    "description": "name: one-at-a-time",
+    "description": "Present output one unit at a time instead of dumping a list or wall of text. Use when the user says \"one at a time\", \"/one-at-a-time\", \"one thing at a time\", \"go one at a time\", asks you to slow down, to stop the wall of text, or to stop dumping everything at once -- either to redo output you just gave, or to pace the rest of a task.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -395,7 +395,7 @@
   {
     "id": "1193538130-rex-delegate",
     "name": "rex-delegate",
-    "description": "name: rex-delegate",
+    "description": "Delegate work to a builder that runs as a full coding agent -- Claude Code, codex, agy, or crush -- in its own Rex tab, instead of as a sub-agent. Use whenever you, as a lead, hand implementation to a builder, and whenever the user asks to start, run, or spawn an agent \"in a rex tab\", or to give a task to a codex, OpenAI, agy, Gemini, crush, or Claude builder. Consult it before starting the first tab, and again when a tab's agent gets stuck, asks a question, or finishes. Needs a Rex terminal.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -412,7 +412,7 @@
   {
     "id": "1193538130-second-opinion",
     "name": "second-opinion",
-    "description": "name: second-opinion",
+    "description": "Get a second opinion from another AI model -- OpenAI models via the codex CLI, Google's Gemini models via the agy (Antigravity) CLI, or Anthropic's Claude models via the claude (Claude Code) CLI -- on a design decision, a stubborn bug, a code review, or any question where an independent take is valuable. Use only when the user explicitly asks for one -- \"get a second opinion\", \"ask OpenAI\", \"ask codex\", \"what does GPT think\", \"ask Gemini\", \"ask Google\", \"ask agy\", \"ask Antigravity\", \"ask Claude\", \"ask Anthropic\", \"/second-opinion\", or similar. Do not use proactively.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -429,7 +429,7 @@
   {
     "id": "1193538130-spec",
     "name": "spec",
-    "description": "name: spec",
+    "description": "Propose, agree, and write changes to a project's spec -- a short document, by default `docs/spec.md`, that holds only what the user and the agent working with them have explicitly agreed -- and to any other document the project says is treated the same way. Use whenever you are about to add to, change, or remove from such a document, even a single word; when the user says \"let's put that in the spec\", \"add it to the spec\", \"is that in the spec?\", or \"should the spec say...\"; when a sub-agent's work finds the spec silent on something, contradicting itself, or ruling out what the work needs; when briefing a sub-agent to write agreed wording into a spec or to draft some; and when the user asks to start a spec. Consult it before touching the file. Not for ordinary documentation (README, guides, the diary, to-do notes) or for just reading the spec at the start of work.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -446,7 +446,7 @@
   {
     "id": "1193538130-sql",
     "name": "sql",
-    "description": "name: sql",
+    "description": "Guide for working with SQL queries, in particular for SQLite. Use this skill when writing SQL queries, analyzing database schemas, designing migrations, or working with SQLite-related code.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -463,7 +463,7 @@
   {
     "id": "1193538130-turbopuffer",
     "name": "turbopuffer",
-    "description": "name: turbopuffer",
+    "description": "Guide for building search on turbopuffer, the object-storage-native vector and full-text search engine. Use this skill whenever the user is writing or modifying code that talks to turbopuffer -- anything importing `github.com/turbopuffer/turbopuffer-go`, calling `*.turbopuffer.com` endpoints, or mentioning tpuf or turbopuffer namespaces -- and when designing features it could serve, such as semantic/vector search, BM25 full-text search, hybrid search with RRF, or RAG retrieval with filters. Also use it when deciding whether turbopuffer fits a use case, designing namespaces or schemas for it, or debugging its consistency, caching, backpressure, or HTTP 429 behavior.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -480,7 +480,7 @@
   {
     "id": "1193538130-writing-clearly-and-concisely",
     "name": "writing-clearly-and-concisely",
-    "description": "name: writing-clearly-and-concisely",
+    "description": "",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",
@@ -497,7 +497,7 @@
   {
     "id": "1193538130-xbrl",
     "name": "xbrl",
-    "description": "name: xbrl",
+    "description": "Guide for working with XBRL, the standard for digital business and financial reporting -- reading and writing instance documents, Inline XBRL (iXBRL), xBRL-JSON and xBRL-CSV, taxonomies and linkbases, dimensions, contexts, units, and facts. Use this skill whenever the user touches XBRL in any form -- parsing or generating an instance, extracting figures from a filing or annual report, handling `xbrli:context`, `contextRef`, `unitRef`, `decimals`/`precision`, `ix:nonFraction`, `ix:nonNumeric`, `ix:hidden`, `xbrldi:explicitMember`, `xbrldi:typedMember`, hypercubes, DTS discovery, taxonomy or report packages, or the Open Information Model. Triggers even when the word \"XBRL\" never appears -- ESEF, iXBRL, SEC EDGAR company facts, `us-gaap:`/`ifrs-full:`/`dei:` prefixed tags, financial statement tagging, or a file arriving as `.xbrl`/`.xbri`/`.xbr` are all enough.",
     "version": "1.0.0",
     "author": "maragudk",
     "repository": "https://github.com/maragudk/fabrik",

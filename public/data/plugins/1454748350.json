@@ -21,7 +21,7 @@
   {
     "id": "1454748350-commit-style",
     "name": "commit-style",
-    "description": "name: commit-style",
+    "description": "Use whenever drafting or writing a git commit message, including amendments and squash merges. Write one short, plain, all-lowercase line.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -38,7 +38,7 @@
   {
     "id": "1454748350-council",
     "name": "council",
-    "description": "name: council",
+    "description": "Trigger this if the user says 'council'.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -55,7 +55,7 @@
   {
     "id": "1454748350-file-pr",
     "name": "file-pr",
-    "description": "name: file-pr",
+    "description": "Use Review table format A for every pull request title and body you create, draft, rewrite or update. Validate the final Markdown before submission. For review comments alone, use leaving-pr-comments.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -72,7 +72,7 @@
   {
     "id": "1454748350-fl1nt-design",
     "name": "fl1nt-design",
-    "description": "name: fl1nt-design",
+    "description": "",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -89,7 +89,7 @@
   {
     "id": "1454748350-flint-mode",
     "name": "flint-mode",
-    "description": "name: flint-mode",
+    "description": "Use for Flint's development tasks and handoffs, including review fixes, design passes, performance comparisons and release prep. Apply only when the user's profile selects this mode.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -106,7 +106,7 @@
   {
     "id": "1454748350-learn",
     "name": "learn",
-    "description": "name: learn",
+    "description": "Use on user corrections, repeated friction or explicit lasting preferences. Fix the issue now, then decide whether a reusable check, workflow or private preference should change.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -123,7 +123,7 @@
   {
     "id": "1454748350-leaving-pr-comments",
     "name": "leaving-pr-comments",
-    "description": "name: leaving-pr-comments",
+    "description": "Use whenever leaving comments on GitHub.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -140,7 +140,7 @@
   {
     "id": "1454748350-share-file",
     "name": "share-file",
-    "description": "name: share-file",
+    "description": "Use when handing the user a finished file they need to receive, such as a video, document, export, archive or build. Share a verified link. Follow any active sharing preference about what stays local. Extremely small or trivial items can stay inline.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -157,7 +157,7 @@
   {
     "id": "1454748350-swarm",
     "name": "swarm",
-    "description": "name: swarm",
+    "description": "Use when the user asks to swarm a task, run a swarm, use /swarm, or parallelize as much as possible. Also applies to equivalent requests for maximum parallelism. Skip ordinary delegation, discussion of swarms, quoted examples and opt-outs.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -174,7 +174,7 @@
   {
     "id": "1454748350-ui-content",
     "name": "ui-content",
-    "description": "name: ui-content",
+    "description": "Decide what goes on a screen, in what order, and in which words. Use automatically whenever you create UI (landing pages, docs sites, app screens, forms, dialogs, navigation) and whenever you are asked to clean up, tighten or rewrite the content of existing UI. Run it before building and again on the rendered result. It catches metadata and preamble ahead of the thing the page is for, labels and helper text that restate the obvious, slogan headings, pages where nothing leads, repeated content, and mock-ups standing in for the real product. Not for visual design.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",
@@ -191,7 +191,7 @@
   {
     "id": "1454748350-visual-polish-loop",
     "name": "visual-polish-loop",
-    "description": "name: visual-polish-loop",
+    "description": "Run a recursive, evidence-driven visual polish loop on a web UI. Audit every page, theme and state against a quality bar (palette, contrast, surfaces, typography, spacing, component states, focus), prototype genuinely different directions on the real pages, implement the winner through design tokens, then capture, have independent reviewers scrutinize, fix and repeat until a round comes back clean, and deliver a PR with before/after evidence and metrics. Use this whenever someone asks to polish, refine, clean up, unify, uplift or \"make seamless\" a UI, theme, palette or colour system, close a quality gap between two themes or screens, do a design or finish pass with high scrutiny, or says \"visual clean loop\" / \"visual polish loop\", even if they only mention colours or say it \"doesn't feel as polished as\" something. Not for building new features or single-bug visual fixes.",
     "version": "1.0.0",
     "author": "FlintSH",
     "repository": "https://github.com/FlintSH/tinderbox",

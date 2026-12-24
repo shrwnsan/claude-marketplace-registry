@@ -21,7 +21,7 @@
   {
     "id": "1248496316-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "Use when starting a new feature or design with open choices, before code is written. Not for small fixes, chores, or work with an approved spec.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -38,7 +38,7 @@
   {
     "id": "1248496316-cadence",
     "name": "cadence",
-    "description": "name: cadence",
+    "description": "Use when changing production code or tests in projects with enabled docs/llm-orchestrator/cadence.json. Not for ordinary documentation or questions.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -55,7 +55,7 @@
   {
     "id": "1248496316-dispatching-parallel-agents",
     "name": "dispatching-parallel-agents",
-    "description": "name: dispatching-parallel-agents",
+    "description": "Use when 3+ tasks share no files and no order, so they can run at once. Review happens after all return.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -72,7 +72,7 @@
   {
     "id": "1248496316-dispatching-subagents",
     "name": "dispatching-subagents",
-    "description": "name: dispatching-subagents",
+    "description": "Use when running plan tasks one at a time with a review after each sensitive or Full task — for tasks with dependencies, sensitive code, or shared files.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -89,7 +89,7 @@
   {
     "id": "1248496316-executing-plans",
     "name": "executing-plans",
-    "description": "name: executing-plans",
+    "description": "Use when driving a written plan to completion, task by task. Routes each task to sequential or parallel dispatch.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -106,7 +106,7 @@
   {
     "id": "1248496316-finishing-a-branch",
     "name": "finishing-a-branch",
-    "description": "name: finishing-a-branch",
+    "description": "Use when a branch's work is done and tests pass, to land it through a pull request (the default), or merge locally, keep or discard. Nothing destructive without confirmation.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -123,7 +123,7 @@
   {
     "id": "1248496316-handing-off-to-fresh-context",
     "name": "handing-off-to-fresh-context",
-    "description": "name: handing-off-to-fresh-context",
+    "description": "Use when context is filling on a long task, when the owner says he is ending this session or starting a new one, when he asks for a kickoff, handoff or start prompt, or when you stop with work still open. Leaves a short note so the work resumes by itself after compaction or in a new session.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -140,7 +140,7 @@
   {
     "id": "1248496316-lanes",
     "name": "lanes",
-    "description": "name: lanes",
+    "description": "Use when the work is several independent tickets or a multi-part project whose parts would each end in their own pull request - run them as lanes, one background session per ticket in its own worktree - or when you are already the lead of a project's lanes. Not for a question, a single change, or tightly coupled edits.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -157,7 +157,7 @@
   {
     "id": "1248496316-managing-memory",
     "name": "managing-memory",
-    "description": "name: managing-memory",
+    "description": "Use when the user says \"remember\", \"save this\", \"I told you before\", or \"forget that\".",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -174,7 +174,7 @@
   {
     "id": "1248496316-receiving-code-review",
     "name": "receiving-code-review",
-    "description": "name: receiving-code-review",
+    "description": "Use when responding to code review feedback from a person or an agent. Check each point before changing code; no performative agreement.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -191,7 +191,7 @@
   {
     "id": "1248496316-requesting-code-review",
     "name": "requesting-code-review",
-    "description": "name: requesting-code-review",
+    "description": "Use when a finished change needs its Standard or Full review before it merges, becomes a PR, or is called done. Not for work in progress.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -208,7 +208,7 @@
   {
     "id": "1248496316-research-classifier",
     "name": "research-classifier",
-    "description": "name: research-classifier",
+    "description": "Use when a spec or plan about to be written depends on a library, vendor API or version. Decides whether to check current docs first.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -225,7 +225,7 @@
   {
     "id": "1248496316-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "Use when a bug, test failure or unexpected behavior needs its cause found before a fix. Not for the expected red phase of TDD. Runs before test-driven-development.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -242,7 +242,7 @@
   {
     "id": "1248496316-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Use when implementing a feature or bugfix where a test is practical, before writing the code. Not for docs or config with no testable behavior.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -259,7 +259,7 @@
   {
     "id": "1248496316-using-git-worktrees",
     "name": "using-git-worktrees",
-    "description": "name: using-git-worktrees",
+    "description": "Use when work needs its own branch and checkout — a long feature, a risky refactor, or a parallel attempt.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -276,7 +276,7 @@
   {
     "id": "1248496316-using-orchestrator",
     "name": "using-orchestrator",
-    "description": "name: using-orchestrator",
+    "description": "Use when deciding which orchestrator skill fits a task, or which reply format a cadence-enabled project uses.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -293,7 +293,7 @@
   {
     "id": "1248496316-verification-before-completion",
     "name": "verification-before-completion",
-    "description": "name: verification-before-completion",
+    "description": "Use when about to claim a code change (feature, fix, refactor, upgrade, migration) is done, fixed or passing — run the command that proves it first. Not for a small edit the user spelled out. Runs last, after any review.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -310,7 +310,7 @@
   {
     "id": "1248496316-writing-plans",
     "name": "writing-plans",
-    "description": "name: writing-plans",
+    "description": "Use when a spec is approved and implementation has not started, to write a checklist plan file. Not when a plan already covers the work.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",
@@ -327,7 +327,7 @@
   {
     "id": "1248496316-writing-skills",
     "name": "writing-skills",
-    "description": "name: writing-skills",
+    "description": "Use when adding a new skill or editing an existing one. Not for commands (commands/*.md) or agent definitions.",
     "version": "1.0.0",
     "author": "felipemelendez",
     "repository": "https://github.com/felipemelendez/llm-orchestrator",

@@ -21,7 +21,7 @@
   {
     "id": "1205564021-backfill-journal-body-context",
     "name": "backfill-journal-body-context",
-    "description": "name: backfill-journal-body-context",
+    "description": "Use to add past health data (sleep, HRV, recovery, cycle, labs) to journal entries already written. /backfill-journal-body-context",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -38,7 +38,7 @@
   {
     "id": "1205564021-cierre-de-llamada",
     "name": "cierre-de-llamada",
-    "description": "name: cierre-de-llamada",
+    "description": "Use right after a sales or client call to turn its transcript into a CRM summary, deal state, tasks and a follow-up email draft. /cierre. Not internal meetings (use meeting-todos).",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -55,7 +55,7 @@
   {
     "id": "1205564021-coach",
     "name": "coach",
-    "description": "name: coach",
+    "description": "Use for training: today's workout, a weekly or longevity plan, logging a workout, lift progress. /coach. Not for life coaching (use coaching).",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -72,7 +72,7 @@
   {
     "id": "1205564021-coaching",
     "name": "coaching",
-    "description": "name: coaching",
+    "description": "Use to work through a hard conversation, a decision you doubt, or friction with someone, with the panel's takes and growth tracked over weeks. /coaching",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -89,7 +89,7 @@
   {
     "id": "1205564021-daily-journal",
     "name": "daily-journal",
-    "description": "name: daily-journal",
+    "description": "Use to journal: a daily or end-of-day check-in, venting, a brain-dump or a quick capture, with your advisory panel's take. Also to set up or change your panel. /journal",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -106,7 +106,7 @@
   {
     "id": "1205564021-deconstruct",
     "name": "deconstruct",
-    "description": "name: deconstruct",
+    "description": "Use before fixing a bug or problem, or before a big decision resting on convention: question assumptions and reason from first principles. /deconstruct",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -123,7 +123,7 @@
   {
     "id": "1205564021-diagnose",
     "name": "diagnose",
-    "description": "type: skill",
+    "description": "",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -140,7 +140,7 @@
   {
     "id": "1205564021-doubt-driven-development",
     "name": "doubt-driven-development",
-    "description": "name: doubt-driven-development",
+    "description": "Use when correctness matters more than speed (risky code, deploys, migrations, security) to get an independent second look before committing.",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -157,7 +157,7 @@
   {
     "id": "1205564021-evolve",
     "name": "evolve",
-    "description": "name: evolve",
+    "description": "Use when many related learned instincts pile up, to cluster them into a proposed command, skill or agent. /evolve",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -174,7 +174,7 @@
   {
     "id": "1205564021-for-my-team",
     "name": "for-my-team",
-    "description": "name: for-my-team",
+    "description": "Use when someone asks how their team or company can use this, or worries about mixing personal notes into a shared vault. /for-my-team",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -191,7 +191,7 @@
   {
     "id": "1205564021-graphify",
     "name": "graphify",
-    "description": "name: graphify",
+    "description": "Use to build, update or query a knowledge graph of a folder of notes, code or docs: what connects to what. /graphify",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -208,7 +208,7 @@
   {
     "id": "1205564021-health-context",
     "name": "health-context",
-    "description": "name: health-context",
+    "description": "Use alongside journal, coaching, patterns or reviews to bring in body data (sleep, HRV, recovery, workouts). A companion layer, not run on its own.",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -225,7 +225,7 @@
   {
     "id": "1205564021-health-doctor",
     "name": "health-doctor",
-    "description": "name: health-doctor",
+    "description": "Use to check that wearable and lab syncs and the daily workout are working, or why health data looks stale. /health doctor",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -242,7 +242,7 @@
   {
     "id": "1205564021-health-setup",
     "name": "health-setup",
-    "description": "name: health-setup",
+    "description": "Use to connect a wearable (Apple Watch, Oura, Fitbit, Garmin, Whoop) or fix a failing health connection. /health-setup /setup-health",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -259,7 +259,7 @@
   {
     "id": "1205564021-ingest-github",
     "name": "ingest-github",
-    "description": "name: ingest-github",
+    "description": "Use to pull a GitHub repo's recent pull requests, issues and commits into the vault. /ingest-github owner/repo",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -276,7 +276,7 @@
   {
     "id": "1205564021-ingest-health",
     "name": "ingest-health",
-    "description": "name: ingest-health",
+    "description": "Use to import Apple Health or Apple Watch data (export.zip, CSV folder or live feed) into the vault. /ingest-health",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -293,7 +293,7 @@
   {
     "id": "1205564021-ingest-youtube",
     "name": "ingest-youtube",
-    "description": "name: ingest-youtube",
+    "description": "Use to save a YouTube video's or channel's transcript and summary into the vault. /ingest-youtube URL",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -310,7 +310,7 @@
   {
     "id": "1205564021-insights",
     "name": "insights",
-    "description": "name: insights",
+    "description": "Use for a weekly or monthly journal review: how was my week or month, trends and patterns across recent entries. /weekly, /monthly",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -327,7 +327,7 @@
   {
     "id": "1205564021-instinct-export",
     "name": "instinct-export",
-    "description": "name: instinct-export",
+    "description": "Use to share or back up your learned instincts as a portable pack for another machine or a teammate. /instinct-export",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -344,7 +344,7 @@
   {
     "id": "1205564021-instinct-import",
     "name": "instinct-import",
-    "description": "name: instinct-import",
+    "description": "Use to bring in a teammate's or another machine's instinct pack without overwriting your own. /instinct-import",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -361,7 +361,7 @@
   {
     "id": "1205564021-interview-me",
     "name": "interview-me",
-    "description": "name: interview-me",
+    "description": "Use when a request is vague (no who, why or what success looks like), or when asked to interview, grill or stress-test my thinking, before planning.",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -378,7 +378,7 @@
   {
     "id": "1205564021-longitudinal",
     "name": "longitudinal",
-    "description": "name: longitudinal",
+    "description": "Use for multi-year patterns across health data and journals, such as mood vs. HRV or how your body changed over years. /longitudinal",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -395,7 +395,7 @@
   {
     "id": "1205564021-meeting-todos",
     "name": "meeting-todos",
-    "description": "name: meeting-todos",
+    "description": "Use after a meeting to pull its action items from the note or transcript onto your to-do list. /meeting-todos",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -412,7 +412,7 @@
   {
     "id": "1205564021-nano-banana",
     "name": "nano-banana",
-    "description": "name: nano-banana",
+    "description": "Use to create or edit an image (logo, thumbnail, header, infographic, photo edit) with Gemini's image model. /nano-banana",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -429,7 +429,7 @@
   {
     "id": "1205564021-note-todos",
     "name": "note-todos",
-    "description": "name: note-todos",
+    "description": "Use to pull action items hiding in a non-meeting note (class, book, podcast, strategy doc) onto your to-do list. /note-todos",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -446,7 +446,7 @@
   {
     "id": "1205564021-optimize-brain",
     "name": "optimize-brain",
-    "description": "type: skill",
+    "description": "Use for a deep clean of an existing vault: compress archives, standardize contacts, tag journals, build dashboards. /optimize-brain",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -463,7 +463,7 @@
   {
     "id": "1205564021-patterns",
     "name": "patterns",
-    "description": "name: patterns",
+    "description": "Use when something keeps coming up, after repeated corrections or friction, to turn a recurring pattern into a saved rule or note. /patterns",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -480,7 +480,7 @@
   {
     "id": "1205564021-repurpose-talk",
     "name": "repurpose-talk",
-    "description": "name: repurpose-talk",
+    "description": "Use after a talk, panel, podcast or webinar, or with an article, to turn it into posts, carousels and short-video scripts. /repurpose-talk",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -497,7 +497,7 @@
   {
     "id": "1205564021-resolver-query",
     "name": "resolver-query",
-    "description": "type: skill",
+    "description": "",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -514,7 +514,7 @@
   {
     "id": "1205564021-rise",
     "name": "rise",
-    "description": "name: rise",
+    "description": "Use in the morning: wake-up check-in, the day's priorities and intention. Pairs with /journal at night. /rise",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -531,7 +531,7 @@
   {
     "id": "1205564021-second-brain-mapping",
     "name": "second-brain-mapping",
-    "description": "name: second-brain-mapping",
+    "description": "Use to map the vault: extract structured details from typed notes and surface cross-note insights. /second-brain-mapping",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -548,7 +548,7 @@
   {
     "id": "1205564021-secret-warn",
     "name": "secret-warn",
-    "description": "name: secret-warn",
+    "description": "",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -565,7 +565,7 @@
   {
     "id": "1205564021-security-snapshot",
     "name": "security-snapshot",
-    "description": "type: skill",
+    "description": "",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -582,7 +582,7 @@
   {
     "id": "1205564021-setup-vault-types",
     "name": "setup-vault-types",
-    "description": "type: skill",
+    "description": "",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -599,7 +599,7 @@
   {
     "id": "1205564021-skillify-meta-loop",
     "name": "skillify-meta-loop",
-    "description": "name: skillify-meta-loop",
+    "description": "Use when the same bug, question or manual task shows up twice or more, to turn it into a skill so it is handled once.",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -616,7 +616,7 @@
   {
     "id": "1205564021-sunday-review",
     "name": "sunday-review",
-    "description": "name: sunday-review",
+    "description": "Use for the end-of-week review of journals, patterns, vault health and stale decisions together. /sunday-review or /sunday. For journals only, use /weekly.",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",
@@ -633,7 +633,7 @@
   {
     "id": "1205564021-vault-system",
     "name": "vault-system",
-    "description": "name: vault-system",
+    "description": "Use for upkeep of the vault itself (graph, mapping, health checks, drift, memory cleanup, Obsidian tooling), not its content. /vault-system",
     "version": "1.0.0",
     "author": "mycelium-hq",
     "repository": "https://github.com/mycelium-hq/ai-brain-starter",

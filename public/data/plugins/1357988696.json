@@ -59,7 +59,7 @@
   {
     "id": "1357988696-bug",
     "name": "bug",
-    "description": "name: bug",
+    "description": "Fix a bug by rewriting existing tests to RED (prove the bug exists), then fix production code to GREEN. Unit tests only. Use when a bug report names the broken behavior and existing tests need to be rewritten to confirm it.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -76,7 +76,7 @@
   {
     "id": "1357988696-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "Hybrid Jev + Claude code review. review.py has TypeSafe's Jev judge the diff on closed questions (generic risk and code quality, plus the project's own conventions from .lexi/review.json) and computes the verdict in code (BLOCK, SECURITY REVIEW, CONVENTIONS, QUALITY, NITS, MERGE); Claude takes the handoff, locates fired rules, verifies uncertain checks, delegates triggers and, after a fix, reruns Jev to measure the deltas. lexi's bug and feature flows call it after the last GREEN. Use for \"/jev:code-review\", \"review the diff\", \"can I merge?\", \"is this code ok?\", \"does it follow our conventions?\", a PR number, a git ref or a .diff/.patch file.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -93,7 +93,7 @@
   {
     "id": "1357988696-feature",
     "name": "feature",
-    "description": "name: feature",
+    "description": "Analyze a feature, propose multiple unit tests, confirm them with the user, then execute RED→GREEN cycle. Unit tests only, no UI tests. Use for features with clear scope where you want explicit test proposals before implementation.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -110,7 +110,7 @@
   {
     "id": "1357988696-grill",
     "name": "grill",
-    "description": "name: grill",
+    "description": "Interrogate an open scope in rounds until nothing is silently assumed. Each round asks every question whose prerequisites are already settled, with a recommended answer for each. Use before writing tests or code when a task has several defensible designs, unstated intent, or constraints that would only surface after implementation.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -127,7 +127,7 @@
   {
     "id": "1357988696-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Set up lexi in a project — detect the stack, find the real gate command, choose the testable whitelist, and write .lexi.json plus .lexi/. Run once per project after installing the plugin, and again after updating lexi — on an existing .lexi.json it only asks what the new version added. Use when the user says \"lexi init\", \"set up lexi\", or the guard reports it is dormant.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -144,7 +144,7 @@
   {
     "id": "1357988696-tdd",
     "name": "tdd",
-    "description": "name: tdd",
+    "description": "What makes a test worth keeping — seams, assertions, mocking, and the anti-patterns that produce tests which pass forever and catch nothing. A reference consulted before and while writing a test, not a procedure. Use when writing or reviewing tests, choosing where to test, or judging whether a test earns its maintenance.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",
@@ -161,7 +161,7 @@
   {
     "id": "1357988696-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Code review in this project goes through Jev (lexi plugin), replacing Claude Code's built-in review. Use for \"/review\", \"review the diff\", \"can I merge?\", \"is this code ok?\", a PR number, a git ref or a .diff/.patch file.",
     "version": "1.0.0",
     "author": "Savino Fiore",
     "repository": "https://github.com/savinofiore/lexi",

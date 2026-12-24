@@ -21,7 +21,7 @@
   {
     "id": "1291855720-wiki-ask",
     "name": "wiki-ask",
-    "description": "name: wiki-ask",
+    "description": "Answer a question grounded in the current project's btw-wiki (the .wiki/ folder of recorded pages), grade how well the wiki covers it, and offer to record anything new as interlinked Markdown pages once the user confirms. Use when the user asks something they may have recorded before (\"what does my wiki say about X\", \"ask my wiki\", \"according to my notes\"), when they want an answer kept (\"wiki this\", \"save that answer to my wiki\", \"record this\"), or when they confirm a pending save with \"save\"/\"yes\"/\"note it\". Creates .wiki/ on the first save.",
     "version": "1.0.0",
     "author": "Punpun1643",
     "repository": "https://github.com/Punpun1643/btw-wiki",
@@ -38,7 +38,7 @@
   {
     "id": "1291855720-wiki-ingest",
     "name": "wiki-ingest",
-    "description": "name: wiki-ingest",
+    "description": "Distill raw source documents the user dropped in .wiki/raw/ — papers, articles, notes, transcripts — into a Karpathy-style personal wiki, creating and updating topic pages, index.md, log.md, and [[wiki-links]] in the current project. Use when the user asks to ingest, import, distill, or process raw docs into their wiki, with phrasings like \"ingest the papers in .wiki/raw/\", \"import these notes into my wiki\", or \"process the new raw docs\". Optionally scoped to a filename or glob under .wiki/raw/; with no scope, ingest every raw doc not yet recorded in log.md.",
     "version": "1.0.0",
     "author": "Punpun1643",
     "repository": "https://github.com/Punpun1643/btw-wiki",
@@ -55,7 +55,7 @@
   {
     "id": "1291855720-wiki-notebook",
     "name": "wiki-notebook",
-    "description": "name: wiki-notebook",
+    "description": "Open a local browser notebook to read the current project's btw-wiki — a clean, searchable reader with topic navigation, [[wiki-link]] following, and a graph view. Serves the live .wiki/ folder and writes nothing into it. Use when the user asks to open, browse, view, or explore their wiki visually, with phrasings like \"open my wiki notebook\", \"show me the wiki in the browser\", \"launch the wiki reader\", or \"let me browse my notes\".",
     "version": "1.0.0",
     "author": "Punpun1643",
     "repository": "https://github.com/Punpun1643/btw-wiki",

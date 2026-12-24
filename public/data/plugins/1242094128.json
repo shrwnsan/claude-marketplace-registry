@@ -24,7 +24,7 @@
   {
     "id": "1242094128-stripe-accounts",
     "name": "stripe-accounts",
-    "description": "name: stripe-accounts",
+    "description": "Inspect and switch Stripe accounts. Use when the user asks (1) which Stripe accounts are configured, (2) to switch the default account, (3) what mode an account is in, or (4) to check account setup. Read-only. Never prints secret keys.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -41,7 +41,7 @@
   {
     "id": "1242094128-stripe-api",
     "name": "stripe-api",
-    "description": "name: stripe-api",
+    "description": "Call any Stripe API endpoint. This skill should be used when the user asks to (1) read or look up any Stripe data (customers, charges, subscriptions, invoices, payment intents, balances, payouts, disputes, Connect accounts, Issuing, Treasury, Tax, Billing, Reporting, anything), (2) create or update Stripe objects, or (3) perform any Stripe operation by name. Covers the entire Stripe REST surface across all configured accounts.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -58,7 +58,7 @@
   {
     "id": "1242094128-stripe-money-ops",
     "name": "stripe-money-ops",
-    "description": "name: stripe-money-ops",
+    "description": "Irreversible Stripe money operations - refunds, payouts, transfers, Treasury and money management payments and transfers, Terminal reader payments and refunds, Issuing authorization approvals and dispute submissions, subscription cancels, deletes, charges, new subscriptions and Climate orders, and other one-way calls such as payment method detaches, subscription schedule cancels, V2 account closes, billing mode migrations, Identity session cancels and redactions, and billing alert archives. User-invoked only. This skill is intentionally excluded from automatic model invocation because these operations move or hold real money, or cannot be undone, through the API.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -75,7 +75,7 @@
   {
     "id": "1242094128-stripe-multi-account",
     "name": "stripe-multi-account",
-    "description": "name: stripe-multi-account",
+    "description": "Run one Stripe read across many or all accounts and consolidate. Use when the user asks for a cross-account view, for example (1) total balances across all accounts, (2) all active subscriptions across the group, (3) every open dispute across accounts, or (4) compare a metric across businesses. Read-only by construction.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -92,7 +92,7 @@
   {
     "id": "1242094128-stripe-reports",
     "name": "stripe-reports",
-    "description": "name: stripe-reports",
+    "description": "Stripe reporting and financial summaries. Use when the user asks for (1) a Reporting API report run, (2) a Sigma-style financial summary, (3) payout or balance-transaction reconciliation, or (4) a cross-account revenue snapshot. Reads run immediately; creating a report run is mutating and is confirmed.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -109,7 +109,7 @@
   {
     "id": "1242094128-stripe-setup",
     "name": "stripe-setup",
-    "description": "name: stripe-setup",
+    "description": "Set up the stripe plugin. Use when the user asks to (1) configure Stripe accounts, (2) add or change Stripe API keys, (3) install the Stripe CLI, or (4) verify Stripe connectivity. Scaffolds the multi-account registry and provisions the bundled Stripe CLI.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",
@@ -126,7 +126,7 @@
   {
     "id": "1242094128-stripe-webhooks",
     "name": "stripe-webhooks",
-    "description": "name: stripe-webhooks",
+    "description": "Manage Stripe webhooks and CLI extras. Use when the user asks to (1) create, list, or delete webhook endpoints, (2) listen to live events locally, (3) trigger test events, or (4) tail API logs. Endpoint CRUD is REST and inherits the safety tier; listen and trigger use the bundled Stripe CLI.",
     "version": "1.0.0",
     "author": "Julian Dickie",
     "repository": "https://github.com/juliandickie/stripe-plugin",

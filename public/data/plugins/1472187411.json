@@ -21,7 +21,7 @@
   {
     "id": "1472187411-skillland-build",
     "name": "skillland-build",
-    "description": "name: skillland-build",
+    "description": "Builds a new agent skill for Claude Code, Codex or Grok Build by asking the questions of the Skillland skill builder, writing the SKILL.md folder where the agent loads it and checking it with the Skillland validator. Use when the user asks to build a skill with Skillland or names skillland-build.",
     "version": "1.0.0",
     "author": "skillland-io",
     "repository": "https://github.com/skillland-io/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1472187411-skillland-fix",
     "name": "skillland-fix",
-    "description": "name: skillland-fix",
+    "description": "Fixes what the Skillland validator finds in an agent skill (a SKILL.md folder), editing the files and re-checking until the skill scores A. Use when the user asks to fix a skill's findings or raise its Skillland score.",
     "version": "1.0.0",
     "author": "skillland-io",
     "repository": "https://github.com/skillland-io/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1472187411-skillland-validate",
     "name": "skillland-validate",
-    "description": "name: skillland-validate",
+    "description": "Checks an agent skill (a SKILL.md folder) against the Skillland validator rules and reports its score, grade and each finding with a link to the rule. Use when the user asks to check, lint, review or score a skill, or right after a SKILL.md was written or edited.",
     "version": "1.0.0",
     "author": "skillland-io",
     "repository": "https://github.com/skillland-io/skills",

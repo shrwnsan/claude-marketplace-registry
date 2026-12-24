@@ -306,7 +306,7 @@
   {
     "id": "1385832134-adding-uptime-monitors",
     "name": "adding-uptime-monitors",
-    "description": "name: adding-uptime-monitors",
+    "description": "Adds a new uptime monitor to an Uptimely project without duplicating an existing one, and optionally runs a first check. Use when the user asks to 'start monitoring https://api.example.com/health', 'add a monitor', 'monitor my website', 'watch this API endpoint', 'set up uptime monitoring', 'alert me if this URL goes down', or 'ping this site'. Creates the monitor only after confirmation.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -323,7 +323,7 @@
   {
     "id": "1385832134-analyzing-page-performance",
     "name": "analyzing-page-performance",
-    "description": "name: analyzing-page-performance",
+    "description": "Reports how a BioFlow link-in-bio page performs and who it captured: views, link clicks, CTR, top links, referrers, tip revenue, newsletter and lead signups, contacts, and uploaded files. Use when the user asks 'how did my page do last month', 'who signed up through my page', 'which links get the most clicks', 'where does my traffic come from', 'show my bio link analytics', or 'list my leads'. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -340,7 +340,7 @@
   {
     "id": "1385832134-booking-meetings",
     "name": "booking-meetings",
-    "description": "name: booking-meetings",
+    "description": "Books a meeting in Caly on one of the user's event types: finds a free slot, collects the attendee's details and the event type's required booking questions, confirms with the user, then creates the booking so Caly sends the invites. Use when the user asks 'book a call with Sam on Tuesday at 3', 'schedule a 30 minute intro with alex@example.com', 'put a meeting on my calendar with this client', or picks a slot found earlier. Writes data and emails the attendee, so it always confirms first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -357,7 +357,7 @@
   {
     "id": "1385832134-building-onboarding-workflows",
     "name": "building-onboarding-workflows",
-    "description": "name: building-onboarding-workflows",
+    "description": "Builds, reviews, and troubleshoots Sendly workflow automations such as welcome, drip, and onboarding email series; new workflows are created disabled. Use when the user asks to 'build a welcome series for new signups', 'create a drip campaign', 'set up an onboarding email sequence', 'what does this workflow do', 'why isn't my onboarding workflow running', 'change the delay before the second email', or wants to automate lifecycle emails.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -374,7 +374,7 @@
   {
     "id": "1385832134-building-study-guides",
     "name": "building-study-guides",
-    "description": "name: building-study-guides",
+    "description": "Turns one or more uNotes documents into a study guide, summary, cheat sheet, or practice questions in the chat, and quizzes the user on them. Use when the user asks to 'make me a study guide from this document', 'summarize these notes', 'make a cheat sheet', 'quiz me on my Operating Systems notes', 'create practice questions', or 'help me study for my exam' from uNotes material. Nothing is saved to uNotes.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -391,7 +391,7 @@
   {
     "id": "1385832134-buying-on-marka",
     "name": "buying-on-marka",
-    "description": "name: buying-on-marka",
+    "description": "Finds and buys second-hand items on Marka from Claude: searches active listings by keywords and price, shows a listing and its seller, saves items and searches, messages the seller, and places an order paid in person or returns a card checkout link. Use when the user says 'find a used road bike under $400 on Marka', 'what's for sale on Marka', 'show me that listing', 'message the seller', 'save this search', or 'buy it'. Needs a Marka account and the Marka connector (see setup-marka).",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -408,7 +408,7 @@
   {
     "id": "1385832134-capturing-tasks",
     "name": "capturing-tasks",
-    "description": "name: capturing-tasks",
+    "description": "Creates, updates, links, completes, and archives GetItDone tasks, showing extracted tasks before creating them and asking before archiving. Use when the user asks to 'turn these meeting notes into tasks', 'add a task', 'create a to-do', 'add a repeating habit', 'T-123 is waiting on T-120', 'mark this done', 'I did my workout yesterday', 'change the due date', or 'archive finished tasks'. Nothing is permanently deleted.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -425,7 +425,7 @@
   {
     "id": "1385832134-capturing-web-pages",
     "name": "capturing-web-pages",
-    "description": "name: capturing-web-pages",
+    "description": "Captures a web page with upAPI's headless browser: a PNG or JPEG screenshot of the viewport or the full page, or a print-quality PDF of a URL or of raw HTML with paper size, margins and page ranges. Use when the user asks 'take a screenshot of this site', 'capture our pricing page on mobile width', 'save this page as a PDF', 'render this HTML invoice to PDF', or 'how does this page look'. Read-only; each capture costs 20 units of upAPI quota.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -442,7 +442,7 @@
   {
     "id": "1385832134-chasing-unpaid-invoices",
     "name": "chasing-unpaid-invoices",
-    "description": "name: chasing-unpaid-invoices",
+    "description": "Reviews money owed to the business in SuperBooks: unpaid and overdue invoices, who owes the most, the total outstanding, and an open invoice's details, and drafts a reminder for the user to send. Use when the user asks 'which invoices are unpaid', 'who owes me the most', 'what's overdue', 'how much is outstanding', 'show my accounts receivable', or 'which customers should I chase'. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -459,7 +459,7 @@
   {
     "id": "1385832134-checking-domain-connections",
     "name": "checking-domain-connections",
-    "description": "name: checking-domain-connections",
+    "description": "Reviews the DNS health of existing doDomain connections and queues rechecks after confirmation. Use when the user asks 'which of my connected domains are broken', 'is this customer's domain still connected', 'when was this connection last checked', 'recheck the DNS on this connection', 'find domains with DNS drift', or wants a custom domain health report.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -476,7 +476,7 @@
   {
     "id": "1385832134-checking-e-transfer-scams",
     "name": "checking-e-transfer-scams",
-    "description": "name: checking-e-transfer-scams",
+    "description": "Checks a pasted Interac e-Transfer notification or a buyer's message for known marketplace scams (overpayment, 'pending until you send tracking', pay-to-receive, look-alike senders, QR codes, fake escrow) with Marka's free rule-based checker, built from Canadian Anti-Fraud Centre and Interac guidance. No account, no AI model, the text is not stored. Use when a seller says 'is this e-Transfer real', 'the buyer says the money is pending', 'a buyer wants to overpay', 'check this payment email', or 'is this buyer a scammer'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -493,7 +493,7 @@
   {
     "id": "1385832134-checking-email-deliverability",
     "name": "checking-email-deliverability",
-    "description": "name: checking-email-deliverability",
+    "description": "Diagnoses why Sendly mail is not landing and fixes the sending setup: domain health, DKIM, SPF, and DMARC records, sending-domain verification, suppressions, and address validation or list cleaning. Use when the user asks 'why is mail from my domain not landing', 'why do my emails go to spam', 'why are emails bouncing', 'what DNS records do I need for DKIM', 'verify my sending domain', 'who is suppressed', or 'clean this list before I send'. Changes are confirmed first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -510,7 +510,7 @@
   {
     "id": "1385832134-checking-notification-delivery",
     "name": "checking-notification-delivery",
-    "description": "name: checking-notification-delivery",
+    "description": "Finds out whether and how a Notifly notification reached a subscriber across email, SMS, push, chat, and in-app channels, from the activity feed. Use when the user asks 'did the welcome email go out to dana@example.com', 'why didn't this subscriber get the reset email', 'what was this user sent recently', 'did the SMS deliver', 'check notification delivery', or wants to debug a missing notification. Read-only; never sends.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -527,7 +527,7 @@
   {
     "id": "1385832134-checking-uptime-status",
     "name": "checking-uptime-status",
-    "description": "name: checking-uptime-status",
+    "description": "Reports the current health and recent history of an Uptimely project: monitor status, open incidents and alerts, uptime over a period, who is on call, maintenance windows, status pages, and telemetry services. Use when the user asks 'is anything down', 'is my site up', 'what incidents are open', 'how did the checkout monitor do this week', 'who is on call', 'is maintenance scheduled', 'show uptime', or wants a status check or monitoring overview. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -544,7 +544,7 @@
   {
     "id": "1385832134-cleaning-up-bookkeeping",
     "name": "cleaning-up-bookkeeping",
-    "description": "name: cleaning-up-bookkeeping",
+    "description": "Tidies up SuperBooks transactions and receipts: categorizes or recategorizes transactions, fixes a transaction's category or status, finds uncategorized spending, matches receipts and bills in the inbox to transactions, and finds documents. Use when the user asks to 'categorize last month's transactions', 'match the receipts in my inbox', 'find uncategorized expenses', 'fix this transaction's category', 'reconcile my receipts', or 'find the receipt for this purchase'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -561,7 +561,7 @@
   {
     "id": "1385832134-comparing-seller-fees-in-canada",
     "name": "comparing-seller-fees-in-canada",
-    "description": "name: comparing-seller-fees-in-canada",
+    "description": "Compares what eBay, Etsy, Amazon.ca, Facebook Marketplace and Poshmark keep from a sale for a seller in Canada, fee by fee and with each platform's own fee pages as sources, using Marka's free fee calculator. No account and no key. Use when the user asks 'what does eBay take on a $120 sale', 'where do I keep the most if I sell this', 'eBay vs Etsy fees in Canada', 'how much will I get after fees', or 'compare selling fees'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -578,7 +578,7 @@
   {
     "id": "1385832134-connecting-customer-domains",
     "name": "connecting-customer-domains",
-    "description": "name: connecting-customer-domains",
+    "description": "Starts and follows a doDomain connect session that points a customer's own domain at one of the user's apps, returns the DNS records the customer must add, and verifies them. Use when the user asks to 'start a connect session for shop.acme.com on my app', 'connect my customer's custom domain', 'onboard a customer domain', 'what DNS records does my customer need', 'have the records landed yet', or 'verify the domain'. Creating a session uses monthly connection quota and is confirmed first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -595,7 +595,7 @@
   {
     "id": "1385832134-discussing-builds",
     "name": "discussing-builds",
-    "description": "name: discussing-builds",
+    "description": "Reads and joins the comment threads on a SnapVisor build, test, or media item: summarizes the discussion, replies, reacts, resolves or reopens threads, and follows builds, each change after confirmation. Use when the user asks to 'summarize the comments on build 42', 'show open review threads', 'reply to the open thread and resolve it', 'post a comment on this diff', 'reopen that thread', or 'follow this build'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -612,7 +612,7 @@
   {
     "id": "1385832134-drafting-invoices",
     "name": "drafting-invoices",
-    "description": "name: drafting-invoices",
+    "description": "Drafts a SuperBooks invoice for a customer, optionally from tracked time, creates the customer if needed, and sends it only after an explicit confirmation naming the invoice and recipient. Use when the user asks to 'invoice Cedar Valley Books for 6 hours of design at $125', 'bill my September hours on Harbor & Pine', 'create an invoice', 'turn my tracked time into an invoice', 'add a new customer', or 'send this invoice'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -629,7 +629,7 @@
   {
     "id": "1385832134-drafting-social-posts",
     "name": "drafting-social-posts",
-    "description": "name: drafting-social-posts",
+    "description": "Writes a platform-ready social media post and saves it as a Postify draft for a connected LinkedIn, X (Twitter), Instagram, Facebook, TikTok, or other channel, then suggests posting times. Use when the user asks to 'draft a LinkedIn post about our release', 'write a tweet' or a thread, 'prepare an Instagram caption', 'write a launch announcement', 'turn this into a social post', 'create a post for my channels', or 'when should I post this'. Saves drafts only; never publishes.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -646,7 +646,7 @@
   {
     "id": "1385832134-editing-demos",
     "name": "editing-demos",
-    "description": "name: editing-demos",
+    "description": "Edits finished Demofy demos and their look: reads a demo's script beat by beat, proposes changes to narration, cuts, camera, look and voiceover without spending anything, renders the approved edit as a new demo, records a demo again when the page changed, and reads or updates the workspace brand kit (default look, brand colour, voice, closing call to action). Use when the user asks 'change the narration in step 3', 'cut the pricing part', 'make the captions bigger', 'turn off the voiceover', 're-record this demo, the page changed', 'use our brand colour on new demos', or 'which voice do my demos use'. Rendering uses the plan's allowance, so it always confirms first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -663,7 +663,7 @@
   {
     "id": "1385832134-editing-page-drafts",
     "name": "editing-page-drafts",
-    "description": "name: editing-page-drafts",
+    "description": "Edits the draft of a BioFlow link-in-bio page: adds, changes, removes, or reorders links, images, products, newsletter signups, booking embeds, and other blocks, renames a page, or creates a new page. Use when the user asks to 'add a link to my YouTube channel', 'update my bio link page', 'rename my page title', 'move the newsletter block to the top', 'remove this link', 'create a new link in bio page', or edit their creator landing page. Changes the draft only; never publishes.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -680,7 +680,7 @@
   {
     "id": "1385832134-extracting-document-text",
     "name": "extracting-document-text",
-    "description": "name: extracting-document-text",
+    "description": "Pulls text out of documents and images with upAPI: extracts a PDF's text (by URL or upload, page ranges, tables as Markdown), reads the text in an image with OCR (lines with confidence and position), and counts characters, words, lines and sentences with a SHA-256 digest. Use when the user asks 'get the text out of this PDF', 'what does page 3 of this report say', 'extract the tables from this PDF', 'read this receipt', 'OCR this screenshot', or 'how many words is this'. Read-only; spends upAPI quota.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -697,7 +697,7 @@
   {
     "id": "1385832134-finding-meeting-times",
     "name": "finding-meeting-times",
-    "description": "name: finding-meeting-times",
+    "description": "Finds open times to meet in Caly: lists the user's event types, reads their working-hours schedules, and returns the free slots for an event type over a date range, in the right time zone. Use when the user asks 'when am I free', 'find a time for a 30 minute call next week', 'what slots do I have on Thursday', 'which meeting types do I have', 'what are my working hours', 'send me times I can offer a client', or wants options before booking. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -714,7 +714,7 @@
   {
     "id": "1385832134-handling-flaky-changes",
     "name": "handling-flaky-changes",
-    "description": "name: handling-flaky-changes",
+    "description": "Handles flaky or known visual changes in SnapVisor: ignores or un-ignores a change after confirmation, finds flaky tests, and lists the ignored changes for a project. Use when the user asks to 'ignore the date-widget change, it's the flaky clock again', 'which tests are flaky', 'stop flagging this change', 'un-ignore this change', 'show ignored changes', or deal with noisy screenshot diffs.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -731,7 +731,7 @@
   {
     "id": "1385832134-investigating-tasks",
     "name": "investigating-tasks",
-    "description": "name: investigating-tasks",
+    "description": "Explains a single GetItDone task in full: its content, status, dependencies, attachments, and what an attached video or screen recording shows. Use when the user asks to 'open T-123', 'why can't this task start', 'what is this task waiting on', 'what's in this task', 'what does the screen recording on this task show', or wants a deep dive on one task. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -748,7 +748,7 @@
   {
     "id": "1385832134-making-demo-videos",
     "name": "making-demo-videos",
-    "description": "name: making-demo-videos",
+    "description": "Makes a narrated product demo video in Demofy from a web address and a sentence of intent: sharpens the brief, picks optional voice, intro, outro, music and saved login, confirms with the user, starts the demo, follows it until the video is ready, and handles a pause for a site sign-in. Use when the user asks 'make a demo video of our pricing page', 'record a walkthrough of app.example.com showing how to invite a teammate', 'turn this URL into a product demo', 'film our signup flow with a voiceover', or 'is my demo ready yet'. Starts a recording that uses the plan's demo allowance, so it always confirms first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -765,7 +765,7 @@
   {
     "id": "1385832134-managing-bookings",
     "name": "managing-bookings",
-    "description": "name: managing-bookings",
+    "description": "Reviews and changes the user's Caly bookings: lists upcoming, past, cancelled or unconfirmed meetings, looks one up by attendee or time, reschedules it to a free slot, or cancels it through Caly's two-step confirmation. Use when the user asks 'what meetings do I have tomorrow', 'show my bookings with Sam', 'move my call with Alex to Friday', 'reschedule the 3pm', 'cancel my meeting with this client', or 'who cancelled this week'. Reads freely; reschedule and cancel notify attendees, so they are confirmed first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -782,7 +782,7 @@
   {
     "id": "1385832134-managing-content-calendar",
     "name": "managing-content-calendar",
-    "description": "name: managing-content-calendar",
+    "description": "Reviews and reorganizes the social media content calendar in Postify: lists scheduled, draft, published, and failed posts, finds gaps in the posting schedule, and reschedules a post after confirmation. Use when the user asks 'what's scheduled next week', 'show my upcoming posts', 'move Friday's post to Monday 9am', 'reschedule this post', 'where are the gaps in my posting schedule', 'which posts failed', or wants a social media planner or posting calendar overview. Never publishes or deletes.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -799,7 +799,7 @@
   {
     "id": "1385832134-managing-demos",
     "name": "managing-demos",
-    "description": "name: managing-demos",
+    "description": "Reviews and organizes the user's Demofy demos: lists recent demos, checks one demo's status and gets its video and share link, renames it, files it into a project, creates projects, turns public share links on or off, and stops or deletes a demo through Demofy's two-step confirmation. Use when the user asks 'what demos do I have', 'is the pricing demo done', 'give me the link to my last demo', 'share the onboarding video', 'put these demos in the Q4 launch project', 'rename this demo', 'stop that recording', or 'delete the old demo'. Reads freely; stopping and deleting cannot be undone, so they are confirmed first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -816,7 +816,7 @@
   {
     "id": "1385832134-managing-voice-library",
     "name": "managing-voice-library",
-    "description": "name: managing-voice-library",
+    "description": "Lists and manages the voice profiles on a VoiceLabs account: shows voices, adds built-in preset voices, suggests a voice for a language, and clones a voice from a recording only after the user confirms the speaker consented. Use when the user asks 'what voices do I have', 'add a built-in narrator voice', 'which voice fits French', 'clone my voice from this recording', 'create a custom voice', or wants to manage their voice library.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -833,7 +833,7 @@
   {
     "id": "1385832134-planning-revision",
     "name": "planning-revision",
-    "description": "name: planning-revision",
+    "description": "Builds a revision plan from the user's uNotes flashcard decks, quizzes, study streak, and monthly quota. Use when the user asks 'what should I revise', 'which flashcards do I have', 'which quizzes are on my courses', 'how long is my study streak', 'did I study today', 'make a revision plan for my exam', or 'how much uNotes quota is left'. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -850,7 +850,7 @@
   {
     "id": "1385832134-preflighting-domains",
     "name": "preflighting-domains",
-    "description": "name: preflighting-domains",
+    "description": "Pre-flights a domain in doDomain before anyone touches DNS: finds who runs DNS, the DNS provider and registrable zone, and whether the domain qualifies for one-click connect. Use when the user asks 'who runs DNS for shop.acme.com', 'can this domain do one-click connect', 'which DNS provider does this domain use', 'check this domain', 'how hard is it to connect this custom domain', or wants a DNS lookup before onboarding a customer domain. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -867,7 +867,7 @@
   {
     "id": "1385832134-publishing-pages",
     "name": "publishing-pages",
-    "description": "name: publishing-pages",
+    "description": "Publishes or schedules a BioFlow page's draft so it goes live, after showing a preview of what changes and getting the user's confirmation. Use when the user asks to 'publish my page', 'go live', 'push my changes live', 'schedule my page to go live Monday at 9am', 'make my link in bio public', or 'update the live page'. Needs the workspace publishing setting plus a two-step confirmation.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -884,7 +884,7 @@
   {
     "id": "1385832134-reading-financial-reports",
     "name": "reading-financial-reports",
-    "description": "name: reading-financial-reports",
+    "description": "Reports how the business is doing from SuperBooks data: profit and loss, revenue, spending by category, burn rate, runway, account balances, top customers, and recurring expenses. Use when the user asks 'how did June to September go', 'what's my runway', 'show my P&L', 'profit and loss this quarter', 'what's my burn rate', 'where am I spending the most', 'who are my top customers', or wants a monthly or quarterly financial summary. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -901,7 +901,7 @@
   {
     "id": "1385832134-reading-text-aloud",
     "name": "reading-text-aloud",
-    "description": "name: reading-text-aloud",
+    "description": "Turns text into spoken audio in the user's VoiceLabs voices and hands back the audio link. Use when the user asks to 'read this paragraph in my Narrator voice', 'narrate these five sections', 'make a voiceover', 'convert this text to speech', 'generate an audio version', 'say this in my voice', or wants text to speech (TTS) for a script. Generation is metered by the user's plan.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -918,7 +918,7 @@
   {
     "id": "1385832134-reading-web-pages",
     "name": "reading-web-pages",
-    "description": "name: reading-web-pages",
+    "description": "Reads a public web page through upAPI and turns it into clean Markdown Claude can quote, summarize, or compare: article or full-page mode, links and images on or off, length capped. Use when the user asks 'read this article', 'summarize this page', 'turn this URL into Markdown', 'what does this docs page say', 'pull the content from these three links', or pastes a URL and wants its text. Read-only; spends upAPI quota.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -935,7 +935,7 @@
   {
     "id": "1385832134-reporting-snapvisor-usage",
     "name": "reporting-snapvisor-usage",
-    "description": "name: reporting-snapvisor-usage",
+    "description": "Reports SnapVisor account activity and access: builds and screenshots per period, busiest projects, daily, weekly, or monthly trends, members, and pending invites. Use when the user asks 'how many builds did we run this month', 'how many screenshots did we use', 'which projects are busiest', 'show usage trends', 'who is on the team', or 'which invites are pending'. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -952,7 +952,7 @@
   {
     "id": "1385832134-researching-course-material",
     "name": "researching-course-material",
-    "description": "name: researching-course-material",
+    "description": "Searches the uNotes study library for course material such as past exams, assignments, lab reports, and lecture notes, and answers questions from the documents with each source named. Use when the user asks to 'find uNotes documents about virtual memory in CSI 3131', 'find past exams for this course', 'what do the lecture notes cover', 'search study notes for a topic', 'find class notes on', or wants exam prep material or a sourced answer from uNotes. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -969,7 +969,7 @@
   {
     "id": "1385832134-researching-summary-library",
     "name": "researching-summary-library",
-    "description": "name: researching-summary-library",
+    "description": "Searches and reads the user's saved Shorty summaries and transcriptions, answers questions from them with each source named, and reports remaining Shorty quota. Use when the user asks 'what did I summarize this week', 'find my notes about pricing', 'what did that video I saved say', 'compare these summaries', 'search my transcripts', 'how much Shorty quota is left', or wants to research their summary library. Read-only; never starts a job.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -986,7 +986,7 @@
   {
     "id": "1385832134-responding-to-incidents",
     "name": "responding-to-incidents",
-    "description": "name: responding-to-incidents",
+    "description": "Runs incident response in Uptimely one confirmed step at a time: declares incidents, acknowledges or resolves incidents and alerts, raises alerts, and runs on-demand monitor checks. Use when the user asks to 'declare an incident for the checkout API', 'acknowledge that alert', 'resolve the incident', 'mark the outage resolved', 'check the landing page now', 'raise an alert', or handle an outage or downtime. Every write is confirmed first because it can notify people, hit a real URL, or change a status page.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1003,7 +1003,7 @@
   {
     "id": "1385832134-reviewing-email-performance",
     "name": "reviewing-email-performance",
-    "description": "name: reviewing-email-performance",
+    "description": "Reports how the user's Sendly email performed: sends, opens, bounces, campaign stats, a single email's history, and how close the project is to its sending limits. Use when the user asks 'how did my emails do this week', 'did anything bounce', 'what is my open rate', 'how did the newsletter perform', 'what happened to this email', 'how close are we to our sending limit', or wants an email analytics report. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1020,7 +1020,7 @@
   {
     "id": "1385832134-reviewing-notification-workflows",
     "name": "reviewing-notification-workflows",
-    "description": "name: reviewing-notification-workflows",
+    "description": "Reviews a Notifly environment's notification setup: workflows with their steps and channels, topics, and recent delivery activity. Use when the user asks 'which workflows do we have and on which channels', 'what does this workflow do', 'what topics exist', 'audit our notification setup', 'which workflows send SMS', or wants an overview of their notification workflows. Read-only; never sends.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1037,7 +1037,7 @@
   {
     "id": "1385832134-reviewing-social-performance",
     "name": "reviewing-social-performance",
-    "description": "name: reviewing-social-performance",
+    "description": "Reports how social posts performed in Postify: posts delivered, delivery rate, failures, per-channel stats, and the best times to post on each platform. Use when the user asks 'how did last month go', 'which channel performs best', 'show my social media analytics', 'how many posts went out', 'why did posts fail', 'when should I post on Instagram', or wants a social media performance report. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1054,7 +1054,7 @@
   {
     "id": "1385832134-reviewing-visual-builds",
     "name": "reviewing-visual-builds",
-    "description": "name: reviewing-visual-builds",
+    "description": "Reviews a SnapVisor visual regression build: shows what changed in the screenshot diffs for a branch or commit and approves or rejects the build after the user confirms. Use when the user asks 'what changed in the latest build', 'show the screenshot diffs', 'review the visual changes on this branch', 'approve build 42, the nav restyle is intentional', 'reject this build', or asks about visual testing or UI regression results.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1071,7 +1071,7 @@
   {
     "id": "1385832134-reviewing-workload",
     "name": "reviewing-workload",
-    "description": "name: reviewing-workload",
+    "description": "Summarizes what is on the user's plate in GetItDone: tasks due, in progress, in review, and blocked, per workspace or project. Use when the user asks 'what's on my plate this week', 'what should I work on next', 'what's due', 'what's blocked right now', 'give me a status update on this project', 'show my to-do list', or wants a workload or project status overview. Read-only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1088,7 +1088,7 @@
   {
     "id": "1385832134-running-marka-orders",
     "name": "running-marka-orders",
-    "description": "name: running-marka-orders",
+    "description": "Runs a seller's Marka orders from Claude: lists new orders, accepts or cancels them, sets up an in-person pickup and completes the handover with the buyer's one-time code, or packs and ships a shipping order with a carrier label and tracking. Use when the user says 'do I have new Marka orders', 'accept the order', 'set the pickup for Saturday', 'the buyer is here with a code', 'ship this order', 'buy a label', or 'where is the parcel'. Needs a Marka account and the Marka connector (see setup-marka).",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1105,7 +1105,7 @@
   {
     "id": "1385832134-searching-getitdone-api-docs",
     "name": "searching-getitdone-api-docs",
-    "description": "name: searching-getitdone-api-docs",
+    "description": "Answers questions about the GetItDone developer API from its own documentation. Use when the user asks 'what does the 429 problem code mean in the GetItDone API', 'how do I authenticate against the GetItDone API', 'how does this GetItDone REST endpoint work', 'where is the GetItDone API reference', 'how do I connect an integration to GetItDone', or wants GetItDone developer docs. Reads documentation only.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1122,7 +1122,7 @@
   {
     "id": "1385832134-selling-on-marka",
     "name": "selling-on-marka",
-    "description": "name: selling-on-marka",
+    "description": "Lists an item for sale on Marka from Claude: turns the seller's facts into a draft listing, publishes it after the seller agrees, cross-posts it to their connected eBay account or Shopify store, and pauses, edits or removes listings later. Use when the user says 'sell my bike on Marka', 'create a Marka listing', 'publish my draft', 'post this to eBay from Marka', 'push my listing to Shopify', 'what am I selling on Marka', or 'take my listing down'. Needs a Marka account and the Marka connector (see setup-marka).",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1139,7 +1139,7 @@
   {
     "id": "1385832134-sending-email-campaigns",
     "name": "sending-email-campaigns",
-    "description": "name: sending-email-campaigns",
+    "description": "Picks an audience, drafts a Sendly email campaign, sends a test, and sends the campaign only after the user confirms the recipient count. Use when the user asks to 'draft a September newsletter for premium members', 'write an email announcement', 'prepare a campaign', 'who is in this segment', 'send me a test email', 'send the campaign', or run an email marketing send or email blast.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1156,7 +1156,7 @@
   {
     "id": "1385832134-sending-notifications",
     "name": "sending-notifications",
-    "description": "name: sending-notifications",
+    "description": "Sends a Notifly workflow to a subscriber or topic through the two-step confirmation contract and verifies it in the activity feed. Use when the user asks to 'send the order-confirmation workflow to subscriber wc-1020', 'trigger a notification', 'fire the welcome email', 'send a push notification', 'notify this user', or 'send this to a topic'. The notification is real and goes out only after the user confirms the exact preview.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1173,7 +1173,7 @@
   {
     "id": "1385832134-setup-bioflow",
     "name": "setup-bioflow",
-    "description": "name: setup-bioflow",
+    "description": "Connects the BioFlow MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the BioFlow sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up BioFlow', 'connect BioFlow to Claude', 'install the BioFlow connector', 'sign in to BioFlow', 'why can't Claude see my BioFlow data', 'BioFlow tools are missing', or reports 'Tool not found' for a BioFlow tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1190,7 +1190,7 @@
   {
     "id": "1385832134-setup-caly",
     "name": "setup-caly",
-    "description": "name: setup-caly",
+    "description": "Connects the Caly MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Caly sign-in and consent screens ask, and how to recover when a tool is missing. Use when the user asks to 'set up Caly', 'connect Caly to Claude', 'install the Caly connector', 'sign in to Caly', 'why can't Claude see my Caly calendar', 'Caly tools are missing', or reports 'Tool not found' for a Caly tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1207,7 +1207,7 @@
   {
     "id": "1385832134-setup-demofy",
     "name": "setup-demofy",
-    "description": "name: setup-demofy",
+    "description": "Connects the Demofy MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Demofy sign-in and permission screens ask, and how to recover when a tool is missing or a permission was not granted. Use when the user asks to 'set up Demofy', 'connect Demofy to Claude', 'install the Demofy connector', 'sign in to Demofy', 'why can't Claude see my Demofy demos', 'Demofy tools are missing', or reports 'Tool not found' or SCOPE_MISSING for a Demofy tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1224,7 +1224,7 @@
   {
     "id": "1385832134-setup-dodomain",
     "name": "setup-dodomain",
-    "description": "name: setup-dodomain",
+    "description": "Connects the doDomain MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the doDomain sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up doDomain', 'connect doDomain to Claude', 'install the doDomain connector', 'sign in to doDomain', 'why can't Claude see my doDomain data', 'doDomain tools are missing', or reports 'Tool not found' for a doDomain tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1241,7 +1241,7 @@
   {
     "id": "1385832134-setup-getitdone",
     "name": "setup-getitdone",
-    "description": "name: setup-getitdone",
+    "description": "Connects the GetItDone MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the GetItDone sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up GetItDone', 'connect GetItDone to Claude', 'install the GetItDone connector', 'sign in to GetItDone', 'why can't Claude see my GetItDone data', 'GetItDone tools are missing', or reports 'Tool not found' for a GetItDone tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1258,7 +1258,7 @@
   {
     "id": "1385832134-setup-marka",
     "name": "setup-marka",
-    "description": "name: setup-marka",
+    "description": "Connects the Marka MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what Marka's sign-in and permission screen asks, and how to recover when a tool is missing or a permission was not granted. Use when the user asks to 'set up Marka', 'connect Marka to Claude', 'sign in to Marka', 'why can't Claude see my Marka listings', 'Marka tools are missing', or reports 'Tool not found' or SCOPE_MISSING for a Marka tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1275,7 +1275,7 @@
   {
     "id": "1385832134-setup-notifly",
     "name": "setup-notifly",
-    "description": "name: setup-notifly",
+    "description": "Connects the Notifly MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Notifly sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up Notifly', 'connect Notifly to Claude', 'install the Notifly connector', 'sign in to Notifly', 'why can't Claude see my Notifly data', 'Notifly tools are missing', or reports 'Tool not found' for a Notifly tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1292,7 +1292,7 @@
   {
     "id": "1385832134-setup-postify",
     "name": "setup-postify",
-    "description": "name: setup-postify",
+    "description": "Connects the Postify MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Postify sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up Postify', 'connect Postify to Claude', 'install the Postify connector', 'sign in to Postify', 'why can't Claude see my Postify data', 'Postify tools are missing', or reports 'Tool not found' for a Postify tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1309,7 +1309,7 @@
   {
     "id": "1385832134-setup-sendly",
     "name": "setup-sendly",
-    "description": "name: setup-sendly",
+    "description": "Connects the Sendly MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Sendly sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up Sendly', 'connect Sendly to Claude', 'install the Sendly connector', 'sign in to Sendly', 'why can't Claude see my Sendly data', 'Sendly tools are missing', or reports 'Tool not found' for a Sendly tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1326,7 +1326,7 @@
   {
     "id": "1385832134-setup-shorty",
     "name": "setup-shorty",
-    "description": "name: setup-shorty",
+    "description": "Connects the Shorty MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Shorty sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up Shorty', 'connect Shorty to Claude', 'install the Shorty connector', 'sign in to Shorty', 'why can't Claude see my Shorty data', 'Shorty tools are missing', or reports 'Tool not found' for a Shorty tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1343,7 +1343,7 @@
   {
     "id": "1385832134-setup-snapvisor",
     "name": "setup-snapvisor",
-    "description": "name: setup-snapvisor",
+    "description": "Connects the SnapVisor MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the SnapVisor sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up SnapVisor', 'connect SnapVisor to Claude', 'install the SnapVisor connector', 'sign in to SnapVisor', 'why can't Claude see my SnapVisor data', 'SnapVisor tools are missing', or reports 'Tool not found' for a SnapVisor tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1360,7 +1360,7 @@
   {
     "id": "1385832134-setup-superbooks",
     "name": "setup-superbooks",
-    "description": "name: setup-superbooks",
+    "description": "Connects the SuperBooks MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the SuperBooks sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up SuperBooks', 'connect SuperBooks to Claude', 'install the SuperBooks connector', 'sign in to SuperBooks', 'why can't Claude see my SuperBooks data', 'SuperBooks tools are missing', or reports 'Tool not found' for a SuperBooks tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1377,7 +1377,7 @@
   {
     "id": "1385832134-setup-unotes",
     "name": "setup-unotes",
-    "description": "name: setup-unotes",
+    "description": "Connects the uNotes MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the uNotes sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up uNotes', 'connect uNotes to Claude', 'install the uNotes connector', 'sign in to uNotes', 'why can't Claude see my uNotes data', 'uNotes tools are missing', or reports 'Tool not found' for a uNotes tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1394,7 +1394,7 @@
   {
     "id": "1385832134-setup-upapi",
     "name": "setup-upapi",
-    "description": "name: setup-upapi",
+    "description": "Connects the upAPI MCP server to Claude and verifies it with one cheap call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the upAPI sign-in and consent screen asks, which tool table to expect, and how to recover when a tool is missing. Use when the user asks to 'set up upAPI', 'connect upAPI to Claude', 'install the upAPI connector', 'sign in to upAPI', 'upAPI tools are missing', or reports 'Tool not found' for an upAPI tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1411,7 +1411,7 @@
   {
     "id": "1385832134-setup-uptimely",
     "name": "setup-uptimely",
-    "description": "name: setup-uptimely",
+    "description": "Connects the Uptimely MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the Uptimely sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up Uptimely', 'connect Uptimely to Claude', 'install the Uptimely connector', 'sign in to Uptimely', 'why can't Claude see my Uptimely data', 'Uptimely tools are missing', or reports 'Tool not found' for a Uptimely tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1428,7 +1428,7 @@
   {
     "id": "1385832134-setup-voicelabs",
     "name": "setup-voicelabs",
-    "description": "name: setup-voicelabs",
+    "description": "Connects the VoiceLabs MCP server to Claude and verifies it with one read-only call: where to connect in claude.ai, Claude Desktop, Cowork, or Claude Code, what the VoiceLabs sign-in and consent screen asks, and how to recover when a tool is missing. Use when the user asks to 'set up VoiceLabs', 'connect VoiceLabs to Claude', 'install the VoiceLabs connector', 'sign in to VoiceLabs', 'why can't Claude see my VoiceLabs data', 'VoiceLabs tools are missing', or reports 'Tool not found' for a VoiceLabs tool.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1445,7 +1445,7 @@
   {
     "id": "1385832134-summarizing-sources",
     "name": "summarizing-sources",
-    "description": "name: summarizing-sources",
+    "description": "Summarizes a YouTube video, web page, article, pasted text, or a file already in Shorty by starting a Shorty summary job after the user confirms, then reads back the finished summary. Use when the user asks to 'summarize this YouTube video', 'give me the key points of this article', 'TL;DR this link', 'digest this page', 'summarize these notes', 'what does this video say', or wants an AI video or article summarizer. Uses Shorty plan quota.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1462,7 +1462,7 @@
   {
     "id": "1385832134-transcribing-audio",
     "name": "transcribing-audio",
-    "description": "name: transcribing-audio",
+    "description": "Transcribes an audio file to text with VoiceLabs and finds earlier transcripts and recordings. Use when the user asks to 'transcribe this clip', 'convert this voice memo to text', 'transcribe my meeting recording', 'what did I record yesterday', 'search my transcripts', 'summarize what I dictated', or wants speech to text.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1479,7 +1479,7 @@
   {
     "id": "1385832134-transcribing-media",
     "name": "transcribing-media",
-    "description": "name: transcribing-media",
+    "description": "Transcribes an audio or video URL, or adds subtitle and caption tracks to a video, by starting a Shorty job after the user confirms, then reads back the transcript. Use when the user asks to 'transcribe this podcast episode', 'get a transcript of this interview', 'transcribe my meeting recording', 'add captions to this clip', 'generate subtitles', 'convert this video to text', or wants speech to text for a media link. Uses Shorty plan quota.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1496,7 +1496,7 @@
   {
     "id": "1385832134-transcribing-recordings",
     "name": "transcribing-recordings",
-    "description": "name: transcribing-recordings",
+    "description": "Transcribes speech from an audio or video URL with upAPI's GPU Whisper: time-coded segments, automatic language detection, files up to two hours, and polling for long jobs. Use when the user asks 'transcribe this podcast episode', 'what was said in this video', 'get me a transcript of this interview', 'make subtitles text from this recording', or pastes a link to an mp3, mp4 or similar. Starting a transcription is a write that spends quota, so the skill confirms long files first.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1513,7 +1513,7 @@
   {
     "id": "1385832134-writing-postmortems",
     "name": "writing-postmortems",
-    "description": "name: writing-postmortems",
+    "description": "Drafts an incident postmortem from Uptimely's real incident timeline, monitor history, and alerts, and saves it on the incident after the user approves the text; also summarizes a period's incidents. Use when the user asks to 'write up the postmortem for yesterday's outage', 'do an incident review', 'document this outage', 'write a root cause analysis', 'summarize this month's incidents', or wants an incident report. Saves only after confirmation.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",
@@ -1530,7 +1530,7 @@
   {
     "id": "1385832134-writing-second-hand-listings",
     "name": "writing-second-hand-listings",
-    "description": "name: writing-second-hand-listings",
+    "description": "Writes a clear title and description for a second-hand item from its name, condition and the seller's own notes, plus a checklist of what buyers will still ask, using Marka's free listing generator. It never adds a fact the seller did not give. No account and no key; works for any marketplace. Use when the user says 'write a listing for my old bike', 'help me sell this couch', 'make a Facebook Marketplace post for this', 'write an eBay description', or 'what should I say in my ad'.",
     "version": "1.0.0",
     "author": "DevinoSolutions",
     "repository": "https://github.com/DevinoSolutions/claude-plugins",

@@ -21,7 +21,7 @@
   {
     "id": "1439286270-ai-visibility",
     "name": "ai-visibility",
-    "description": "name: ai-visibility",
+    "description": "AI search visibility from the results Hi, Moose has stored for a brand - how often ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini and other AI engines mention and cite it, against competitors. By default makes an interactive dashboard report (one HTML page with period and engine filters, hover details, PNG, CSV and PDF export, and the to-do list). On request makes a written text report or a ranked to-do list of fixes with the evidence and a link into the Hi, Moose app. Use when the user asks for an AI visibility, GEO or AEO dashboard, report or summary, how their brand shows up in AI search or AI answers, or what to work on to show up more. Needs the Hi, Moose MCP connector. Not for a single topic question (use visibility_check_topic directly).",
     "version": "1.0.0",
     "author": "himoose",
     "repository": "https://github.com/himoose/aeo-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1439286270-google-search-console-mcp-report",
     "name": "google-search-console-mcp-report",
-    "description": "name: google-search-console-mcp-report",
+    "description": "Google Search Console report through the Hi, Moose MCP connector. Reads the user's own Search Console property and makes an interactive dashboard (one HTML page with charts, hover details and PNG, CSV and PDF export) or, on request, a written report - week-over-week clicks, impressions, CTR and position, what dropped and rose and which number moved, brand against non-brand searches, searches on page one that nobody clicks, searches just off page one, two pages competing for one search, and questions no page answers. Sets Google Search next to AI search - which pages ChatGPT, Google AI Overviews and Google AI Mode cite, from the answers Hi, Moose has stored. Ends with a to-do list; refreshes, briefs and audits are made only on a yes. Use for a Google Search Console, GSC, SEO or organic search report or dashboard, weekly or monthly search performance, why clicks dropped, or SEO opportunities. Needs Search Console connected in Hi, Moose. For one number or lookup, call search_console_query directly.",
     "version": "1.0.0",
     "author": "himoose",
     "repository": "https://github.com/himoose/aeo-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1439286270-publish-ready-draft",
     "name": "publish-ready-draft",
-    "description": "name: publish-ready-draft",
+    "description": "Takes one piece of content from an AI search opportunity or a topic all the way to a publish-ready draft with Hi, Moose. Makes the research-backed brief, writes the draft in the brand's voice, runs the AEO audit on it and applies the audit's text fixes, weaves in the internal links from the site crawl, adds key points and FAQs with schema markup, and makes the featured image. Ends with the finished article, the image, a publish checklist and the audit score with what the edits fixed. Use when the user asks for an article, blog post, guide or page to be written and made ready to publish, for a draft from an opportunity on their AI visibility to-do list, or for \"the whole thing\" from brief to draft. Also handles a brief-only request and stops after the brief. Needs the Hi, Moose MCP connector. For a page that already exists, the refresh route inside this skill is used.",
     "version": "1.0.0",
     "author": "himoose",
     "repository": "https://github.com/himoose/aeo-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1439286270-weekly-content-plan",
     "name": "weekly-content-plan",
-    "description": "name: weekly-content-plan",
+    "description": "Makes this week's content plan from the brand's AI search opportunities with Hi, Moose. Reads the ranked Opportunities queue, keeps the writing work (new pages and refreshes of pages that are losing), groups it by topic, checks the site and the saved briefs so nothing is written twice, and picks the top three pieces for the week with the reasons from the evidence. Ends with the plan and the rest of the queue grouped by topic for the weeks after, and offers researched briefs for the week's pieces, made only when the user asks. Use when the user asks what to write this week, for a content plan, editorial plan or content calendar from their AI visibility, or for briefs for their top opportunities. Needs the Hi, Moose MCP connector. To take one piece all the way to a publish-ready draft, use publish-ready-draft.",
     "version": "1.0.0",
     "author": "himoose",
     "repository": "https://github.com/himoose/aeo-skills",

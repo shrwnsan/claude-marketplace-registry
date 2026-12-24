@@ -24,7 +24,7 @@
   {
     "id": "1367501425-get-design",
     "name": "get-design",
-    "description": "name: get-design",
+    "description": "Interviews users on UI/UX aesthetics, establishes bespoke visual direction, removes generic AI aesthetics, and produces a complete design specification document at docs/design.md. Use when a user asks to design a UI, dashboard, landing page, or mobile app, establish visual direction, critique AI slop, or specify UI components, color palettes, typography, responsive layouts, accessibility, and interaction states.",
     "version": "1.0.0",
     "author": "rizqinrr",
     "repository": "https://github.com/rizqinrr/viserys-agent",
@@ -41,7 +41,7 @@
   {
     "id": "1367501425-get-prd",
     "name": "get-prd",
-    "description": "name: get-prd",
+    "description": "Runs a deep structured interview and produces a PRD in a single pass. Use when starting a new application, system, or feature and no requirements document exists yet. Use when the user says \"get prd\", \"bikin PRD\", \"mau bikin sistem baru\", \"grill me\", or asks to be interviewed toward a spec. Combines design-tree interviewing, intent extraction, capability mapping, and PRD authoring.",
     "version": "1.0.0",
     "author": "rizqinrr",
     "repository": "https://github.com/rizqinrr/viserys-agent",
@@ -58,7 +58,7 @@
   {
     "id": "1367501425-get-tasks",
     "name": "get-tasks",
-    "description": "name: get-tasks",
+    "description": "Turns an approved PRD into a tracked set of task files. Use when a PRD exists at docs/prd/ and needs executable tasks before implementation. Use when the user says \"get tasks\", \"breakdown PRD\", \"pecah jadi task\", or \"bikin task list\". Produces one detailed file per task with acceptance criteria, five-way verification, blocking edges, rollback, a plan document indexing them, and a parallelization classification.",
     "version": "1.0.0",
     "author": "rizqinrr",
     "repository": "https://github.com/rizqinrr/viserys-agent",

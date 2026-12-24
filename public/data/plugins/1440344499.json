@@ -2,7 +2,7 @@
   {
     "id": "1440344499-cfdi-validador",
     "name": "cfdi-validador",
-    "description": "name: cfdi-validador",
+    "description": "Revisa un CFDI (factura electronica mexicana) buscando campos faltantes, RFC mal formados, fechas invalidas e inconsistencias aritmeticas entre subtotal, impuestos y total, antes de timbrar o enviar. Usar cuando el usuario pida validar, revisar o detectar errores en un CFDI/factura/XML fiscal mexicano.",
     "version": "1.0.0",
     "author": "ethicalaisoftware",
     "repository": "https://github.com/ethicalaisoftware/claude-recursos-mx",
@@ -19,7 +19,7 @@
   {
     "id": "1440344499-conciliacion-oc-factura",
     "name": "conciliacion-oc-factura",
-    "description": "name: conciliacion-oc-factura",
+    "description": "Compara una orden de compra (OC) contra una o varias facturas (CFDI) recibidas y senala diferencias en cantidades, precios unitarios, proveedor/RFC, moneda y totales, antes de aprobar el pago. Usar cuando el usuario pida conciliar, cotejar o cuadrar una orden de compra contra una factura o varias facturas parciales.",
     "version": "1.0.0",
     "author": "ethicalaisoftware",
     "repository": "https://github.com/ethicalaisoftware/claude-recursos-mx",
@@ -36,7 +36,7 @@
   {
     "id": "1440344499-lfpdppp-aviso-privacidad",
     "name": "lfpdppp-aviso-privacidad",
-    "description": "name: lfpdppp-aviso-privacidad",
+    "description": "Genera o revisa un borrador de aviso de privacidad simplificado conforme a la LFPDPPP mexicana (identidad del responsable, finalidades, derechos ARCO, transferencias, cambios al aviso) a partir de datos que da el usuario. Usar cuando el usuario pida redactar, generar o revisar un aviso de privacidad para una empresa en Mexico.",
     "version": "1.0.0",
     "author": "ethicalaisoftware",
     "repository": "https://github.com/ethicalaisoftware/claude-recursos-mx",

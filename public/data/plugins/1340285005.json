@@ -21,7 +21,7 @@
   {
     "id": "1340285005-add-designpattern",
     "name": "add-designpattern",
-    "description": "name: add-designpattern",
+    "description": "Write a standing design-pattern instruction into the project's CLAUDE.md or AGENTS.md, so before building any non-trivial unit the agent weighs the candidate patterns against the shape of the problem, names the one it picked and why, and defaults to the simplest construct when none earns its place. Invoke when the user asks to add, apply, or enforce design patterns in a project, or wants the agent to consider patterns before writing code. Skip when they want an existing design reviewed or refactored — that is code-review or simplify.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1340285005-add-owasptopten",
     "name": "add-owasptopten",
-    "description": "name: add-owasptopten",
+    "description": "Write a standing OWASP Top Ten instruction into the project's CLAUDE.md or AGENTS.md, so every later change that touches auth, sessions, input handling, data access, secrets, crypto, uploads, outbound requests, dependencies, or logging is checked against the category list before it ships. Invoke when the user asks to add, apply, or enforce OWASP rules in a project, or wants the agent to follow the Top Ten from now on. Skip when they want an actual security audit of existing code — that is check-security.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1340285005-add-spring-structure",
     "name": "add-spring-structure",
-    "description": "name: add-spring-structure",
+    "description": "Lay out a Java Spring Boot project as a versioned, module-per-feature package tree (config, common, security, modules/<feature>/{controller,service,repository,entity,dto,mapper,validator}, integration, scheduler) and record that layout plus its class-naming manifest in CLAUDE.md or AGENTS.md so every later file lands in the right package under the right name. Invoke when the user asks to add, apply, or scaffold the Spring structure, set up a new Spring Boot project's packages, or add a new feature module. Skip for non-Spring projects and for renaming or moving a single existing class.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1340285005-ask",
     "name": "ask",
-    "description": "name: ask",
+    "description": "Answer a question directly, after checking the real source of truth for it — the code, the config, the command output — instead of answering from memory. Deliberately cheap: a narrow lookup, then a short answer with the file:line that backs it. Invoke when the user asks a question about this project, this machine, or how something works and wants an answer rather than work. Skip when they want something built, changed, or committed, and skip when the question is open-ended enough to need a back-and-forth — that is discuss.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1340285005-check-performance",
     "name": "check-performance",
-    "description": "name: check-performance",
+    "description": "Audit code for real performance problems — N+1 queries, unbounded result sets, missing indexes, blocking I/O on hot paths, accidental O(n^2), unbatched network calls, memory retention. Invoke when the user asks to check or audit performance, says something is slow, asks about optimizing queries or endpoints, or asks where the bottlenecks are. Publishes the audit as an Artifact and returns the link. Skip for pure correctness bugs, styling, or a full code review (use code-review).",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1340285005-check-security",
     "name": "check-security",
-    "description": "name: check-security",
+    "description": "Audit code against the OWASP Top Ten, naming the category ID for every finding. Invoke when the user asks to check, review, or audit security, asks whether something is safe or exploitable, or when work touches auth, sessions, input handling, data access, secrets, crypto, file uploads, outbound requests, dependencies, or log output. Publishes the audit as an Artifact and returns the link. Skip for performance-only reviews (use check-performance) and general correctness review (use code-review).",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1340285005-checkout-commit",
     "name": "checkout-commit",
-    "description": "name: checkout-commit",
+    "description": "Create a branch named type/short-slug-yyyymmdd, stage the work, and commit it as type(scope): summary with a detailed body. Invoke when the user asks to check out a new branch, commit the current work, or both — 'branch and commit this', 'commit it', 'make a branch for this'. Skip when they only want a commit message drafted without running git, or when they ask to push, open a PR, or rebase.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1340285005-design-ui",
     "name": "design-ui",
-    "description": "name: design-ui",
+    "description": "Design a UI mockup — a page, screen, flow, component, or whole app — and publish it as a Claude Artifact, working the way a human product designer does: brief first, real content before layout, a deliberate system for type, color, and spacing, every state designed, then a critique pass before it ships. Always loads the ui-ux-pro-max skill (nextlevelbuilder/ui-ux-pro-max-skill) first and follows its priority rules and design-system search. Invoke when the user asks to design, mock up, prototype, wireframe, or redesign a UI, or asks for a design in Claude Design or as an artifact. Skip when they want an existing UI's code fixed or wired up in their own repo with no mockup, or want a chart or dashboard of real data (that is dataviz).",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1340285005-discuss",
     "name": "discuss",
-    "description": "name: discuss",
+    "description": "Think a decision through with the user: scan the parts of the project the decision actually touches, look up anything that depends on the outside world, then come back with a position — the options that survive, the one you'd pick, and what would change your mind. Kept cheap on purpose: a scoped scan, at most a couple of searches, no subagents. Invoke when the user wants to weigh an approach, choose between options, or pressure-test an idea before building it. Skip when they want a direct factual answer (that is ask) or want the work done.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1340285005-generate-api-docs",
     "name": "generate-api-docs",
-    "description": "name: generate-api-docs",
+    "description": "Investigate the API endpoints pasted after `/generate-api-docs` — lines such as `GET : https://api.example.com/v1/users` — and publish frontend-ready documentation as an Artifact, returning its link. Calls read-only endpoints for real and reads any official OpenAPI/Swagger metadata, documenting only verified behaviour. Invoke when the user supplies endpoints to document. Skip when they want an endpoint merely called, or docs written from local source alone.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1340285005-release-version",
     "name": "release-version",
-    "description": "name: release-version",
+    "description": "Bump a project's version, update the changelog, tag the release, and push it, in whatever ecosystem the project uses (Node, Python, Rust, Go, PHP, Ruby, Java, .NET, Dart, Elixir, Claude Code and Codex plugins). Invoke when the user asks to bump, release, or cut a version, tag a release, or prepare a changelog for one. Skip when they only want an ordinary commit (use checkout-commit) or want the package published to a registry.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1340285005-testing",
     "name": "testing",
-    "description": "name: testing",
+    "description": "Run, write, and debug tests — unit, integration, and end-to-end — in whatever framework the project already uses (Jest, Vitest, PHPUnit, Pytest, Go test, cargo test, RSpec, JUnit). Invoke when the user asks to test something, run the suite, add or fix tests, check coverage, or investigate a failing test. Skip when they want a code review rather than tests, or are asking how a test framework works in the abstract.",
     "version": "1.0.0",
     "author": "cachewraith",
     "repository": "https://github.com/cachewraith/cachewraith-skills",

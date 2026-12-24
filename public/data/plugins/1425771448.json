@@ -2,7 +2,7 @@
   {
     "id": "1425771448-diagnose",
     "name": "diagnose",
-    "description": "name: diagnose",
+    "description": "How to diagnose a metric breach for the watch job (SDLC-6, Maintain) and write the result as an agent-written intent. Load it whenever you are invoked by scripts/watch.py, or asked why a watched metric (CI failure rate, error rate of an environment) went over its band.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",
@@ -19,7 +19,7 @@
   {
     "id": "1425771448-policy-privacy",
     "name": "policy-privacy",
-    "description": "name: policy-privacy",
+    "description": "Privacy policy of the todo app team (version 1). Rules for any change that stores, moves, exports or shows user data. Load it whenever you write or review a spec, design or code that touches user data, storage, export/import, backup or sync.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",
@@ -36,7 +36,7 @@
   {
     "id": "1425771448-policy-security",
     "name": "policy-security",
-    "description": "name: policy-security",
+    "description": "Security policy of the todo app team (version 2). Rules for input handling, destructive operations, rendering user text and dependencies. Load it whenever you write or review a spec, design or code that reads files or input, deletes or overwrites data, renders user text, or adds a dependency.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",
@@ -53,7 +53,7 @@
   {
     "id": "1425771448-policy-ux",
     "name": "policy-ux",
-    "description": "name: policy-ux",
+    "description": "UX standard of the todo app team (version 2). Rules for feedback on failures, confirmations, screen states, wording and accessibility. Load it whenever you write or review a spec, design or UI code for the app.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",
@@ -70,7 +70,7 @@
   {
     "id": "1425771448-write-intent",
     "name": "write-intent",
-    "description": "name: write-intent",
+    "description": "Turn an idea, a ticket or a complaint into intent/<YYYY-MM-DD>-<slug>.md using the team template. Checks for duplicates first, reads the repo before asking, interviews the originator like an analyst, never fills gaps with guesses, and self-checks before writing a draft. Use when someone runs /write-intent or describes a problem they want turned into an intent.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",
@@ -87,7 +87,7 @@
   {
     "id": "1425771448-write-spec",
     "name": "write-spec",
-    "description": "name: write-spec",
+    "description": "Turn an accepted intent/<file>.md into spec/<same-name>.md, one requirements-and-design spec that follows the team's policy skills (policy-*). Records the policy versions it applied, lists every assumption as a yes/no question, flags concerns and policy conflicts without picking a side, labels risk, and writes a draft only. Use when someone runs /write-spec or asks for a spec from an intent.",
     "version": "1.0.0",
     "author": "fx-studio",
     "repository": "https://github.com/fx-studio/fx-sdlc-lab",

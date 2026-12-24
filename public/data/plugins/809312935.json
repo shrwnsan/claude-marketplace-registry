@@ -2,7 +2,7 @@
   {
     "id": "809312935-accessibility-audit",
     "name": "accessibility-audit",
-    "description": "name: accessibility-audit",
+    "description": "Reviews accessibility and applies requested fixes with precise evidence. Use for a WCAG-oriented report or a bounded frontend accessibility repair.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -19,7 +19,7 @@
   {
     "id": "809312935-accessibility-diff",
     "name": "accessibility-diff",
-    "description": "name: accessibility-diff",
+    "description": "Compares accessibility findings between explicit revisions without disturbing the active checkout. Use when checking regressions against a baseline.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -36,7 +36,7 @@
   {
     "id": "809312935-accessibility-scan",
     "name": "accessibility-scan",
-    "description": "name: accessibility-scan",
+    "description": "Locates accessibility violations in a selected page and source. Use when auditing a live frontend or a configured accessibility target.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -53,7 +53,7 @@
   {
     "id": "809312935-address-review",
     "name": "address-review",
-    "description": "name: address-review",
+    "description": "Take a GitHub PR's review feedback end to end: fetch unresolved threads from bots and humans, judge each, apply fixes, push, then reply and resolve. Use for \\\"address the review\\\" or \\\"go through the PR feedback\\\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -70,7 +70,7 @@
   {
     "id": "809312935-adversarial-review",
     "name": "adversarial-review",
-    "description": "name: adversarial-review",
+    "description": "Runs a fresh-context adversarial review of a diff for bugs and security holes, then verifies every finding against the code. Use when asked for an adversarial or security review, or when a diff touches auth, input parsing, secrets, money, shell, SQL or CI.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -87,7 +87,7 @@
   {
     "id": "809312935-agent-swarm",
     "name": "agent-swarm",
-    "description": "name: agent-swarm",
+    "description": "Run a bounded, supervised team of subagents on one task in Claude Code, Codex or T3 Code. The root agent owns the contract, the work log, integration and the final answer.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -104,7 +104,7 @@
   {
     "id": "809312935-apple-notes",
     "name": "apple-notes",
-    "description": "name: apple-notes",
+    "description": "Create, read, search and update notes in the macOS Apple Notes app from the command line, including notes that sync to iPhone and iPad via iCloud. Use when the user wants something in Apple Notes, a note on their phone, an agenda or checklist to carry into a meeting, or mentions Notes.app, iCloud notes, or \"on my phone\". Not for the Obsidian vault.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -121,7 +121,7 @@
   {
     "id": "809312935-architecture",
     "name": "architecture",
-    "description": "name: architecture",
+    "description": "Guides architecture decisions using domain rules, cohesive modules, and explicit contracts. Use when changing responsibility boundaries, integrating a foreign model, or designing asynchronous workflows.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -138,7 +138,7 @@
   {
     "id": "809312935-aso-keyword-research",
     "name": "aso-keyword-research",
-    "description": "name: aso-keyword-research",
+    "description": "App Store Optimization keyword research using the public iTunes Search API. Computes keyword popularity (5-100) and difficulty (1-100) scores based on RespectASO algorithms. Use when the user asks to research ASO keywords, find keyword opportunities, check keyword difficulty, analyze App Store competition, optimize App Store keywords, or find sweet spot keywords. Triggers on \"ASO\", \"keyword research\", \"keyword difficulty\", \"keyword popularity\", \"App Store keywords\", \"App Store optimization keywords\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -155,7 +155,7 @@
   {
     "id": "809312935-authorization-regression",
     "name": "authorization-regression",
-    "description": "name: authorization-regression",
+    "description": "Reviews and tests authorization across protected operations and derived data. Use when changing access rules, AI retrieval or output, background jobs, or reviewing those boundaries adversarially.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -172,7 +172,7 @@
   {
     "id": "809312935-autoresearch",
     "name": "autoresearch",
-    "description": "name: autoresearch",
+    "description": "Autonomous hill-climbing on any measurable problem: qualify the four legs, freeze an eval referee, then loop mutate-evaluate-keep/revert until the stopping condition fires. Works on tests, latency, bundle size, cost.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -189,7 +189,7 @@
   {
     "id": "809312935-capture-inspo",
     "name": "capture-inspo",
-    "description": "name: capture-inspo",
+    "description": "Capture full-page screenshots of real sites by aesthetic or vibe as design inspiration, driving your own Chrome via playwriter over Land-book, Lapa Ninja, Awwwards and Mobbin. Use for \\\"capture inspo\\\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -206,7 +206,7 @@
   {
     "id": "809312935-claude-web-watch",
     "name": "claude-web-watch",
-    "description": "name: claude-web-watch",
+    "description": "Creates a web watch, a cloud routine that checks a web page and emails Magnus on a hit (stock, price limit, new listing, changed text). Use for \"monitor X\", \"si fra når\", \"varsle meg når\" or \"overvåk\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -223,7 +223,7 @@
   {
     "id": "809312935-code-modernization",
     "name": "code-modernization",
-    "description": "name: code-modernization",
+    "description": "Behavioral parity guides legacy-code assessment, version upgrades, incremental rewrites, and architecture rebuilds. Use when planning or executing a code modernization, or checking migration evidence.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -240,7 +240,7 @@
   {
     "id": "809312935-code-quality",
     "name": "code-quality",
-    "description": "name: code-quality",
+    "description": "Guides code quality through correctness, local reasoning, and safe change. Use when implementing behavior or assessing maintainability during review.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -257,7 +257,7 @@
   {
     "id": "809312935-computer-use",
     "name": "computer-use",
-    "description": "name: computer-use",
+    "description": "Operates websites and desktop apps with an observe, act, verify loop. Use for browser tasks, native app interaction, or workflows that cross both, through agent-browser and agent-desktop.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -274,7 +274,7 @@
   {
     "id": "809312935-conductor-setup",
     "name": "conductor-setup",
-    "description": "name: conductor-setup",
+    "description": "Set up Conductor (conductor.build) for a repository. Creates conductor.json, setup scripts for .env symlinking, and configures dev server run commands. Use when the user asks to \"set up Conductor\", \"configure Conductor\", \"add conductor.json\", \"create conductor config\", or mentions Conductor workspaces for a new or existing repo.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -291,7 +291,7 @@
   {
     "id": "809312935-copy-to-clipboard",
     "name": "copy-to-clipboard",
-    "description": "name: copy-to-clipboard",
+    "description": "Format text/messages nicely based on context and copy to clipboard using pbcopy. Use when the user wants to draft and copy a message, email, post, or any text to their clipboard. Triggers on \"copy to clipboard\", \"draft a message\", \"write an email and copy it\", \"copy this\", or any request to prepare and copy text for pasting elsewhere.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -308,7 +308,7 @@
   {
     "id": "809312935-create-cli",
     "name": "create-cli",
-    "description": "name: create-cli",
+    "description": "Design and build command-line tools, both the interface spec (args, flags, subcommands, help, output modes, errors, exit codes, config) per clig.dev and the implementation using Magnus's agent-ready Rust house style (clap derive, global --json, keychain/op/file secret backends, in-repo agent skills, AGENTS.md) modeled on sparebank1-cli and skatteetaten-cli. Use when the user wants to create a new CLI, design a CLI interface, scaffold a command-line tool, or make an existing CLI agent-friendly.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -325,7 +325,7 @@
   {
     "id": "809312935-create-codex-task",
     "name": "create-codex-task",
-    "description": "name: create-codex-task",
+    "description": "Creates a separate Codex task in a saved project, isolated worktree, local checkout, projectless directory, or ChatGPT Work cloud. Use when the user explicitly asks to create, start, or delegate work to a new Codex task.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -342,7 +342,7 @@
   {
     "id": "809312935-create-verification-skill",
     "name": "create-verification-skill",
-    "description": "name: create-verification-skill",
+    "description": "Generate a project-local verification skill that drives your app the way a user does, in any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -359,7 +359,7 @@
   {
     "id": "809312935-delete-comments",
     "name": "delete-comments",
-    "description": "name: delete-comments",
+    "description": "Sweep code comments in a repo or folder. Sort each into tautology, stale, excuse or decision record, delete the noise, file issues for the hacks and move decisions into ADRs. Then lock the scope with a ratchet lint rule. Use when asked to delete, clean up or audit comments, or to ban comments in a codebase.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -376,7 +376,7 @@
   {
     "id": "809312935-devto",
     "name": "devto",
-    "description": "name: devto",
+    "description": "Publish and manage articles on Dev.to (Forem API) from local markdown, using the API key stored in 1Password. Use when the user wants to post, draft, update, publish, unpublish, or list their Dev.to articles, cross-post a blog post or vault note to Dev.to, or mentions dev.to, DEV Community, or the Forem API.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -393,7 +393,7 @@
   {
     "id": "809312935-document-critique",
     "name": "document-critique",
-    "description": "name: document-critique",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -410,7 +410,7 @@
   {
     "id": "809312935-domain-availability",
     "name": "domain-availability",
-    "description": "name: domain-availability",
+    "description": "Check whether domain names are available to register across many TLDs, using DNS delegation + RDAP (whois's replacement) with a system-whois fallback — no MCP, no dependencies. Use when the user asks if a domain is available, wants to check a domain name, brainstorm or find available domains, or check a name across TLDs (e.g. \"is acme.com free?\", \"find me a domain for X\", \"check acme across TLDs\").",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -427,7 +427,7 @@
   {
     "id": "809312935-dotfiles",
     "name": "dotfiles",
-    "description": "name: dotfiles",
+    "description": "Edit config in ~/dotfiles without guessing. Covers editor and terminal settings (Zed, Neovim, Ghostty, tmux, lazygit), agent instruction files (CLAUDE.md, AGENTS.md), shared agent rules and agent skills. Looks up real current names, then validates. Use when changing settings or keybindings, remapping a shortcut, toggling a panel/dock, editing the global CLAUDE.md or AGENTS.md, adding or changing an agent rule or skill, or whenever the user references a config file like keymap.json, settings.json, init.lua, config.toml, or asks \"what's the action/option for X in <tool>\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -444,7 +444,7 @@
   {
     "id": "809312935-e2e-verification",
     "name": "e2e-verification",
-    "description": "name: e2e-verification",
+    "description": "Verifies real functionality across a running application and its relevant services. Use when asked to test a feature end to end, reproduce a user journey, or verify composed behavior beyond mocks.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -461,7 +461,7 @@
   {
     "id": "809312935-empirical-research",
     "name": "empirical-research",
-    "description": "name: empirical-research",
+    "description": "Appraise whether an empirical claim actually holds, against primary sources, with a mandatory refutation pass and tiered sources. Use for \\\"does X actually work\\\", benchmark and vendor claims. Not for API docs (find-docs).",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -478,7 +478,7 @@
   {
     "id": "809312935-entur",
     "name": "entur",
-    "description": "name: entur",
+    "description": "Look up public transit travel times and routes in Norway using the Entur APIs. Use when the user asks about travel time, transit routes, how to get somewhere, or distance between locations in Norway. Triggers on \"travel time from X to Y\", \"how long from X to Y\", \"reisetid fra X til Y\", \"transit from X to Y\", \"kollektivt fra X til Y\", /entur, or any question about getting between two places via public transport in Norway.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -495,7 +495,7 @@
   {
     "id": "809312935-evidence",
     "name": "evidence",
-    "description": "name: evidence",
+    "description": "Captures and publishes revision-specific proof for a change. Use while reproducing a defect, demonstrating tooling, or preparing PR verification.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -512,7 +512,7 @@
   {
     "id": "809312935-factorio-blueprints",
     "name": "factorio-blueprints",
-    "description": "name: factorio-blueprints",
+    "description": "Creates and validates extendible Factorio blueprints from installed game and mod data. Use for Factorio factory planning, blueprint generation, or import debugging.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -529,7 +529,7 @@
   {
     "id": "809312935-few-shot-examples",
     "name": "few-shot-examples",
-    "description": "name: few-shot-examples",
+    "description": "Best practices for designing few-shot (input→output) examples in prompts for AI and agentic applications. Use when writing or reviewing prompts that need consistent formatting, structured/JSON output, classification, extraction, edge-case handling, or hallucination reduction; or when the user mentions few-shot, multishot, in-context examples, or \"show the model an example\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -546,7 +546,7 @@
   {
     "id": "809312935-format-slack-message",
     "name": "format-slack-message",
-    "description": "name: format-slack-message",
+    "description": "Format a message for Slack and copy it to the clipboard as HTML so Slack's composer renders rich text (bold, italic, code, lists, links, blockquotes) on paste. Use when the user wants to paste a formatted message into Slack. Triggers on \"copy to slack\", \"format for slack\", \"slack message\", \"paste to slack\", or any request to prepare a rich-formatted message for Slack.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -563,7 +563,7 @@
   {
     "id": "809312935-format-teams-message",
     "name": "format-teams-message",
-    "description": "name: format-teams-message",
+    "description": "Format a message for Microsoft Teams and copy it to the clipboard as HTML so Teams renders formatting (bold, headings, code blocks, lists, links, blockquotes) on paste. Use when the user wants to paste a formatted message into Teams. Triggers on \"copy to teams\", \"format for teams\", \"teams message\", \"paste to teams\", or any request to prepare a rich-formatted message for Microsoft Teams.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -580,7 +580,7 @@
   {
     "id": "809312935-gh-image",
     "name": "gh-image",
-    "description": "name: gh-image",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -597,7 +597,7 @@
   {
     "id": "809312935-git-branch-cleanup",
     "name": "git-branch-cleanup",
-    "description": "name: git-branch-cleanup",
+    "description": "Safely delete local git branches that are already merged, squash/rebase-merged, or whose remote was deleted, while protecting the current branch, the default branch, and any worktree-checked-out branch. Use when the user wants to clean up, prune, tidy, or delete \"done\"/merged/stale local branches, shrink a long `git branch` list, or remove branches after merging a PR.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -614,7 +614,7 @@
   {
     "id": "809312935-github-cli",
     "name": "github-cli",
-    "description": "name: github-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -631,7 +631,7 @@
   {
     "id": "809312935-github-issue",
     "name": "github-issue",
-    "description": "name: github-issue",
+    "description": "Creates and maintains scoped GitHub issues with local labels and relationships. Use for bugs, ideas, decisions, implementation work or epics.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -648,7 +648,7 @@
   {
     "id": "809312935-github-notifications",
     "name": "github-notifications",
-    "description": "name: github-notifications",
+    "description": "GitHub notification opt-in, opt-out, and audit. Use when choosing repository events or email delivery.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -665,7 +665,7 @@
   {
     "id": "809312935-github-pr",
     "name": "github-pr",
-    "description": "name: github-pr",
+    "description": "Prepares and opens reviewable pull requests using local conventions. Use when creating, updating or verifying a PR.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -682,7 +682,7 @@
   {
     "id": "809312935-gjensidige-azure-login",
     "name": "gjensidige-azure-login",
-    "description": "name: gjensidige-azure-login",
+    "description": "Sign in to the Gjensidige Azure tenant through Microsoft Edge so Intune device claims satisfy Conditional Access. Use when Azure CLI authentication is missing, expired, or fails with AADSTS530003 outside the office.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -699,7 +699,7 @@
   {
     "id": "809312935-humanize",
     "name": "humanize",
-    "description": "name: humanize",
+    "description": "Rewrite prose that sounds AI-generated while preserving meaning, evidence and the author's voice. Use for humanize this, de-slop, sounds like ChatGPT, or make this less AI.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -716,7 +716,7 @@
   {
     "id": "809312935-image-generation",
     "name": "image-generation",
-    "description": "name: image-generation",
+    "description": "Generate and edit images via OpenAI's GPT Image 2.6 API or Google's Nano Banana 3 (Gemini API). Use for requests to create, draw, edit, extend, combine, or remove backgrounds from images, or for 8K and multi-angle product shots. Outputs image files to disk.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -733,7 +733,7 @@
   {
     "id": "809312935-image-processing",
     "name": "image-processing",
-    "description": "name: image-processing",
+    "description": "Process images in TS/JS with Bun's Bun.Image API: resize, crop, rotate, compress, convert (JPEG/PNG/WebP/HEIC/AVIF), thumbnails, LQIP/ThumbHash placeholders, EXIF. Replaces sharp on Bun.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -750,7 +750,7 @@
   {
     "id": "809312935-impeccable",
     "name": "impeccable",
-    "description": "name: impeccable",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -767,7 +767,7 @@
   {
     "id": "809312935-learn-codebase",
     "name": "learn-codebase",
-    "description": "name: learn-codebase",
+    "description": "Understand a codebase by reading its actual source, on GitHub or on disk: how a pattern is really implemented, an org's conventions, how two things are wired. Use for \\\"how does <repo> do X\\\". For published API docs prefer find-docs.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -784,7 +784,7 @@
   {
     "id": "809312935-linkedin-mcp",
     "name": "linkedin-mcp",
-    "description": "name: linkedin-mcp",
+    "description": "Read LinkedIn DMs/threads, look up people and company profiles, search and inspect job postings, and send messages or connection requests via the linkedin MCP server. Use when the user asks to check LinkedIn messages/inbox, read a conversation, search messages, look up a profile or company, search jobs, send a LinkedIn DM, or send/accept a connection request.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -801,7 +801,7 @@
   {
     "id": "809312935-maintain-verification-skill",
     "name": "maintain-verification-skill",
-    "description": "name: maintain-verification-skill",
+    "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \\\"audit the verify skill\\\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -818,7 +818,7 @@
   {
     "id": "809312935-map-web-app",
     "name": "map-web-app",
-    "description": "name: map-web-app",
+    "description": "Reverse-engineer an unknown web app through a real browser until its data model and CRUD operations are fully mapped, then codify that into a reusable CLI plus a skill so the next session starts from a contract instead of re-exploring. Use when the user wants to automate, script, or build a CLI for a website that has no usable API - \"automate X for me\", \"build me a CLI for X\", \"can you script X\", \"I want to do CRUD on X programmatically\", \"figure out how X works so we can automate it\". Also use before any long browser-automation task on an unfamiliar site, so the mapping is captured instead of thrown away.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -835,7 +835,7 @@
   {
     "id": "809312935-mcp-builder",
     "name": "mcp-builder",
-    "description": "name: mcp-builder",
+    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -852,7 +852,7 @@
   {
     "id": "809312935-meme-maker",
     "name": "meme-maker",
-    "description": "name: meme-maker",
+    "description": "Make a meme from a named template or a described situation, with the user's own text, rendered locally with ImageMagick and checked visually. Also adds new templates from an image. Invoke with /meme-maker.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -869,7 +869,7 @@
   {
     "id": "809312935-merge-resolver",
     "name": "merge-resolver",
-    "description": "name: merge-resolver",
+    "description": "Git expert that analyzes merge conflicts by examining branches, commits, and diffs to provide resolution recommendations. Use when there are merge conflicts to resolve. Triggers on \"merge conflict\", \"resolve conflict\", \"git conflict\", \"CONFLICT in\", or when git status shows unmerged paths.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -886,7 +886,7 @@
   {
     "id": "809312935-message-other-sessions",
     "name": "message-other-sessions",
-    "description": "name: message-other-sessions",
+    "description": "Message another Claude Code session on this machine or beyond it, using ListAgents and SendMessage. Use when the user wants to tell, ask, warn or hand something over to a session running in another terminal, worktree, machine or the web (\"tell the other session\", \"let the session working on X know\", \"ask my other terminal whether Y finished\", \"warn the session in the other worktree\"), when work just landed that invalidates what a parallel session is building on, or when they want a notice once another session goes idle. Also use when diagnosing why a cross-session message never arrived, or when deciding between messaging, resuming a session, agent teams and channels.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -903,7 +903,7 @@
   {
     "id": "809312935-motion-graphics",
     "name": "motion-graphics",
-    "description": "name: motion-graphics",
+    "description": "Makes motion graphics videos rendered from code (a deterministic seek(t) canvas, Playwright, ffmpeg) with synthesized music, beat-synced SFX, optional ElevenLabs voiceover in English or Norwegian, and a critique loop that watches its own frames. Use for launch or promo videos, product demos, showreels, animated explainers, LinkedIn clips, pitch-deck or presentation animations, or any \"motion graphics\", \"animated video\" or \"reel\" request.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -920,7 +920,7 @@
   {
     "id": "809312935-notion-cli",
     "name": "notion-cli",
-    "description": "name: notion-cli",
+    "description": "Interact with Notion via the `ntn` CLI — create, read, update, and trash pages; upload files; manage blocks via the public API. Use when the user wants to publish content to Notion, post a blog post or document to a Notion database, upload images to Notion, manage Notion pages from the command line, or asks about ntn / Notion CLI / NOTION_API_TOKEN / Notion integrations.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -937,7 +937,7 @@
   {
     "id": "809312935-onepassword-cli",
     "name": "onepassword-cli",
-    "description": "name: onepassword-cli",
+    "description": "Use the 1Password CLI (`op`) to read secrets, list and inspect vaults/items, inject secrets into env files and commands, and create/edit items on Magnus's accounts (a personal account and a work account). Use when the user mentions 1Password, the `op` command, secret references (`op://...`), needs an API key/token/credential pulled from a vault, wants to feed secrets into `.env` files or commands via `op run`/`op inject`, or asks to find, read, create, or edit a vault item.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -954,7 +954,7 @@
   {
     "id": "809312935-pdf",
     "name": "pdf",
-    "description": "name: pdf",
+    "description": "Export markdown as professional PDF using pandoc + typst (no LaTeX needed). Use when the user asks to: create a PDF, export markdown to PDF, generate a report/handout/document as PDF, or when they mention PDF, pandoc, print-ready, or document export.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -971,7 +971,7 @@
   {
     "id": "809312935-playwright-cli",
     "name": "playwright-cli",
-    "description": "name: playwright-cli",
+    "description": "Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites, interact with web pages, fill forms, take screenshots, test web applications, or extract information from web pages.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -988,7 +988,7 @@
   {
     "id": "809312935-powerpoint-gjensidige",
     "name": "powerpoint-gjensidige",
-    "description": "name: powerpoint-gjensidige",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1005,7 +1005,7 @@
   {
     "id": "809312935-pr-status",
     "name": "pr-status",
-    "description": "name: pr-status",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1022,7 +1022,7 @@
   {
     "id": "809312935-pre-pr-review",
     "name": "pre-pr-review",
-    "description": "name: pre-pr-review",
+    "description": "Runs adversarial-review and code-review in parallel on one merge-base diff and verifies every finding. Use before opening or updating a PR with a code change, or when a finished task needs review.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1039,7 +1039,7 @@
   {
     "id": "809312935-pureservice-todo",
     "name": "pureservice-todo",
-    "description": "name: pureservice-todo",
+    "description": "Reads, adds, edits, completes, nests and deletes tasks in Magnus's \"Pureservice\" list in Google Tasks through gws, and enriches terse tasks with context from T3 threads, the Pureservice repos and GitHub. Use when Magnus mentions his Pureservice todo, Google Todo or Google Tasks list for Pureservice, asks to put something on it, or asks to clean up or enrich it.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1056,7 +1056,7 @@
   {
     "id": "809312935-read-up-on",
     "name": "read-up-on",
-    "description": "name: read-up-on",
+    "description": "Jog the agent's memory on a topic, person, or project that lives somewhere in the user's Obsidian vault (second brain). Works from any directory on the machine. Use when the user says \"read up on X\", \"catch me up on X\", \"what do I know about X\", \"remind yourself about X\", or otherwise asks for a briefing on a subject they expect to be in their vault but won't say where.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1073,7 +1073,7 @@
   {
     "id": "809312935-recommend",
     "name": "recommend",
-    "description": "name: recommend",
+    "description": "Gives one committed recommendation with checked reasoning. Use when Magnus asks \"hva anbefaler du\", \"anbefal for meg\", \"gi din anbefaling\", \"what do you recommend\", or which option to pick or what to do next.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1090,7 +1090,7 @@
   {
     "id": "809312935-remind-me",
     "name": "remind-me",
-    "description": "name: remind-me",
+    "description": "Turns the open loops from the current conversation into reminders. It proposes the platform (Google Tasks, Google Calendar, email to self, or a T3 scheduled task), the time and the text, then creates them once Magnus confirms. Use when Magnus says \"remind me\", \"$remind-me\", \"/remind-me\", \"minn meg på\", or \"så jeg ikke glemmer det\". Also use it unprompted when a task ends with open loops (waiting on a reply, a deadline, a long-running agent or CI job), and offer the proposal instead of creating anything.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1107,7 +1107,7 @@
   {
     "id": "809312935-resume-from-context",
     "name": "resume-from-context",
-    "description": "name: resume-from-context",
+    "description": "Create a polished, debranded personal resume/CV as a PDF from existing context (an employer-branded CV, vault notes, a LinkedIn profile, or the conversation) using typst. Use when the user asks to build/make a resume or CV, turn an existing or consultancy-branded (e.g. Capgemini) CV into a personal one, create a beautiful shareable CV PDF with a photo, or 'lag en CV'.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1124,7 +1124,7 @@
   {
     "id": "809312935-retro",
     "name": "retro",
-    "description": "name: retro",
+    "description": "Conduct a retrospective on a coding session.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1141,7 +1141,7 @@
   {
     "id": "809312935-scaffold-presentation",
     "name": "scaffold-presentation",
-    "description": "name: scaffold-presentation",
+    "description": "Scaffold a new slide deck in the user's central presentations repo (~/dev/personal/presentations), sourcing content from the current code repo, the current conversation, or material in the Obsidian vault, and matching or creating a brand theme. Works from any directory. Use when the user says \"make a presentation about X\", \"scaffold a deck\", \"turn this into slides\", \"lag en presentasjon om X\", \"create a talk from this repo/conversation\", or wants to present something they have been working on.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1158,7 +1158,7 @@
   {
     "id": "809312935-screenshots",
     "name": "screenshots",
-    "description": "name: screenshots",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1175,7 +1175,7 @@
   {
     "id": "809312935-share-skill",
     "name": "share-skill",
-    "description": "name: share-skill",
+    "description": "Package an installed Claude Code skill into a shareable zip in a fresh temp folder, then open that folder in Finder. Use when the user says \"/share-skill <name>\", \"share the X skill\", \"bundle/export/package a skill to send someone\", or wants a skill zipped up to hand off.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1192,7 +1192,7 @@
   {
     "id": "809312935-skill-audit",
     "name": "skill-audit",
-    "description": "name: skill-audit",
+    "description": "Audit installed Claude Code skills for context-budget cost and real usage. Inventories ~/.claude/skills, estimates the always-loaded token cost of each description, and mines ~/.claude/projects transcripts for actual invocations to find unused skills. Use when the user asks to \"audit skills\", \"clean up skills\", \"find unused skills\", \"skill budget\", \"too many skills\", or wonders what their skills cost in context.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1209,7 +1209,7 @@
   {
     "id": "809312935-spark-link",
     "name": "spark-link",
-    "description": "name: spark-link",
+    "description": "Resolve a Spark email deep link (readdle-spark://) into the underlying Gmail message so it can be read, replied to, drafted from, or acted on with the gws CLI. Use whenever the user pastes a readdle-spark:// link, or refers to \"the email I just copied from Spark\", \"this email\" right after copying one, or asks to continue working in gws on something they are looking at in Spark.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1226,7 +1226,7 @@
   {
     "id": "809312935-sparring-partner",
     "name": "sparring-partner",
-    "description": "name: sparring-partner",
+    "description": "Intellectual sparring partner for refining ideas, strategies, and decisions. Use when you need someone to challenge your thinking, poke holes in plans, or explore alternatives. Triggers on \"challenge this\", \"poke holes\", \"devil's advocate\", \"stress test this idea\", \"what am I missing\", or any request for constructive critical feedback on ideas or plans.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1243,7 +1243,7 @@
   {
     "id": "809312935-stacked-prs",
     "name": "stacked-prs",
-    "description": "name: stacked-prs",
+    "description": "Manage a stack of dependent pull requests (a chain where each PR's base is the branch below it, up to main). Covers GitHub's native stacked pull requests via the gh stack CLI extension, and hand-rolled stacks built with plain git + gh. Use when creating or planning a stack of dependent PRs, merging the bottom of a stack, retargeting a PR's base to main, propagating main or a review fix up a chain of branches, rebasing or restructuring a stack, resolving conflicts across a PR stack, or recovering a stacked PR that was auto-closed when its base branch was deleted.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1260,7 +1260,7 @@
   {
     "id": "809312935-t3-add-project",
     "name": "t3-add-project",
-    "description": "name: t3-add-project",
+    "description": "Points T3 Code at a GitHub repo, cloning it first if no clone exists on this machine, then registering it as a T3 project. Use when the user gives a GitHub URL or owner/repo and asks to add it to T3, set up a T3 project for it, or \"get it into T3\". Also use to back up T3 projects or scheduled tasks, or move them to another machine.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1277,7 +1277,7 @@
   {
     "id": "809312935-t3-browser",
     "name": "t3-browser",
-    "description": "name: t3-browser",
+    "description": "Drives T3 Code's built-in browser, the preview tab shown inline in the thread, through the t3-code MCP preview tools. Load before the first mcp__t3-code__preview_* call, and whenever browser work is needed inside T3 and the user names no other browser. Also for requests to open a page \"in T3\", \"in the preview\" or \"so I can watch\". Not for logged-in sites or pages that need the user's extensions or password manager: its profiles have no browser extensions or real logins (use playwriter). Not for headless scraping (use agent-browser).",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1294,7 +1294,7 @@
   {
     "id": "809312935-t3-create-task",
     "name": "t3-create-task",
-    "description": "name: t3-create-task",
+    "description": "Creates T3 Code conversations through T3's own tools or its native CLI. Use when the user explicitly asks to start a T3 task or hand off the current conversation to T3 Code.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1311,7 +1311,7 @@
   {
     "id": "809312935-t3-feature-check",
     "name": "t3-feature-check",
-    "description": "name: t3-feature-check",
+    "description": "Checks whether T3 Code (pingdotgg/t3code) supports a feature, keybinding or setting by reading its docs, keybindings contract and source, then finds existing issues, discussions and PRs and votes or comments on them. Use when asked \"does T3 Code support X\", \"is there a keybind for X in T3\", \"har T3 støtte for\", or to request a T3 Code feature.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1328,7 +1328,7 @@
   {
     "id": "809312935-tanstack-seo",
     "name": "tanstack-seo",
-    "description": "name: tanstack-seo",
+    "description": "Complete SEO setup for TanStack Router/Start: OG image generation (Satori + Resvg), meta helpers, JSON-LD structured data, sitemap, robots.txt, llms.txt, canonical URLs, Twitter Cards, web manifest.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1345,7 +1345,7 @@
   {
     "id": "809312935-teams",
     "name": "teams",
-    "description": "name: teams",
+    "description": "Read and write Microsoft Teams with a CLI that drives either the macOS desktop app (\"new Teams\") over its DevTools port or Teams web in the user's browser through playwriter. Lists chats and channels, reads messages and posts, reads the activity feed, and sends, edits, reacts to and deletes chat messages. Use when asked to read, summarise, send or clean up Teams chats or channels, \"sjekk Teams\", \"les Teams-chatten\", \"send på Teams\", or to automate Teams.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1362,7 +1362,7 @@
   {
     "id": "809312935-testing",
     "name": "testing",
-    "description": "name: testing",
+    "description": "Verifies changed behavior through meaningful assertions and appropriate boundaries. Use when designing or reviewing tests.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1379,7 +1379,7 @@
   {
     "id": "809312935-update-skill",
     "name": "update-skill",
-    "description": "name: update-skill",
+    "description": "Maintain an existing skill by batching real usage feedback, reflecting on the patterns, and landing one focused edit instead of reactive monkey-patches. Use when the user wants to improve, tune, fix, or update a skill they already wrote, points at feedback for a skill (a notepad, GitHub comments, Slack threads), says a skill is drifting or misbehaving, or wants to set up a weekly self-improvement loop for their skills.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1396,7 +1396,7 @@
   {
     "id": "809312935-vault",
     "name": "vault",
-    "description": "name: vault",
+    "description": "Extract insights from conversations and store them in your Obsidian vault. Use when you want to capture learnings, how-to guides, brags, decisions, or any knowledge from the current chat into your second brain. Triggers on \"save to vault\", \"store this in obsidian\", \"capture this learning\", \"add to vault\", \"remember this in obsidian\", or any request to persist knowledge to the Obsidian vault.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1413,7 +1413,7 @@
   {
     "id": "809312935-web-design-guidelines",
     "name": "web-design-guidelines",
-    "description": "name: web-design-guidelines",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1430,7 +1430,7 @@
   {
     "id": "809312935-weekly-learning",
     "name": "weekly-learning",
-    "description": "name: weekly-learning",
+    "description": "Mines the past week of agent sessions, merged PRs and dotfiles changes for post-worthy learnings, and logs 3-5 ideas in the vault idea bank. Use for \"ukens lærdom\", \"weekly learning\", or the weekly scheduled run.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1447,7 +1447,7 @@
   {
     "id": "809312935-where-is",
     "name": "where-is",
-    "description": "name: where-is",
+    "description": "Resolve a project, repo or directory name to its absolute path on this machine, ranked by how often it actually gets used (zoxide), with a filesystem fallback and a short orientation blurb. Works from any directory. Use when the user asks \"where is X\", \"what's the path to X\", \"point at my X repo\", \"cd to X\", \"open X\", or otherwise names another project and you need its real path before reading or writing anything in it.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1464,7 +1464,7 @@
   {
     "id": "809312935-work-log",
     "name": "work-log",
-    "description": "name: work-log",
+    "description": "Keep a compact work log of the goal, every user steer and the active work, in a file that survives compaction. Use when a task will outlast several compactions, when the user keeps steering mid-task, or when coordinating parallel agents.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1481,7 +1481,7 @@
   {
     "id": "809312935-write-a-skill",
     "name": "write-a-skill",
-    "description": "name: write-a-skill",
+    "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, or build a new skill.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1498,7 +1498,7 @@
   {
     "id": "809312935-write-in-my-voice",
     "name": "write-in-my-voice",
-    "description": "name: write-in-my-voice",
+    "description": "Draft or rewrite text in Magnus Rødseth's own voice, in Norwegian or English. Use when Magnus asks to write, draft, reply to, or rewrite a message, email, LinkedIn DM, post, outreach, testimonial, or blog post / article \"in my voice\", \"as me\", \"how I'd say it\", \"sound like me\", or wants AI-drafted text to read as if he wrote it. Auto-selects language and register (casual DM, professional email, or long-form blog post).",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1515,7 +1515,7 @@
   {
     "id": "809312935-write-linkedin-post",
     "name": "write-linkedin-post",
-    "description": "name: write-linkedin-post",
+    "description": "Draft a LinkedIn post as Magnus Rødseth. Asks what kind of post it is, then tunes hook, length and CTA to that type. Use for \"write a LinkedIn post\", \"lag et LinkedIn-innlegg\", \"post this on LinkedIn\", or turning a blog post, talk or shipped project into a post.",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1532,7 +1532,7 @@
   {
     "id": "809312935-writing-whip",
     "name": "writing-whip",
-    "description": "name: writing-whip",
+    "description": "",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",
@@ -1549,7 +1549,7 @@
   {
     "id": "809312935-youtube-transcribe",
     "name": "youtube-transcribe",
-    "description": "name: youtube-transcribe",
+    "description": "Transcribe YouTube videos and extract key information using yt-dlp, optionally pulling verified screenshots of the video's visual explanations. Use when the user shares a YouTube URL and wants to transcribe it, summarize it, extract key points, take screenshots or frames from it, or dump learnings from a video. Triggers on YouTube links (youtube.com/watch, youtu.be) combined with requests to \"transcribe\", \"summarize\", \"watch\", \"extract\", \"key points\", \"notes from this video\", \"screenshots\", \"frames\", or \"what does this video say\".",
     "version": "1.0.0",
     "author": "magnusrodseth",
     "repository": "https://github.com/magnusrodseth/dotfiles",

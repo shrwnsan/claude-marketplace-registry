@@ -2,7 +2,7 @@
   {
     "id": "1388604475-crew-episode",
     "name": "crew-episode",
-    "description": "name: crew-episode",
+    "description": "Write, stage and render an episode of the relatable three-person channel (working name \"Same Three People\"): Mitch, Ollie and Maya on the commuter train, in the office meeting room or at a backyard BBQ have a 20-28 s everyday conversation with a 2-second hook, a laugh at the two-thirds mark and Maya's quiet closing thought as the train stops. Covers the premise test, beat map, line rules, shots, the platform cut, running gags, packaging (POV card, title, caption), multi-part rules, render and hand-back. Use when asked for a crew / Same Three People / train-channel episode, the next episode of this channel, or to restage crew-we-launch-monday or crew-millionaire-at-94. The team writes or approves the final jokes; drafts are placeholders.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -19,7 +19,7 @@
   {
     "id": "1388604475-drama-series",
     "name": "drama-series",
-    "description": "name: drama-series",
+    "description": "Write and stage a scene or episode of a serialized drama (`format: \"series\"`), for any show with a bible. Covers the stranger test, stakes in the first 10 seconds, names and roles, people at risk, wants and obstacles, subtext, lines a TTS can act, coverage (over-the-shoulder, close-ups, two-shots), blocking, light, pacing, the series furniture, voicing and the hand-back. Use when asked for a drama scene, episode, pilot or test scene, or to fix one that \"doesn't sound like a drama\", is confusing, or is all talk.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -36,7 +36,7 @@
   {
     "id": "1388604475-explainer",
     "name": "explainer",
-    "description": "name: explainer",
+    "description": "Make a narrated 16:9 data-story explainer with StickStage (`format: \"explainer\"`) — a topic and its data to a checked, voiced MP4 with charts, maps and counters bound to datasets, chapters, and the anti-template variety rules. Use when asked for an explainer, a business or economics \"data story\", a long-form YouTube video, a video built from a dataset, or \"explain X with charts\".",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -53,7 +53,7 @@
   {
     "id": "1388604475-science-short",
     "name": "science-short",
-    "description": "name: science-short",
+    "description": "Make or fix a science/maths short for the science channel: a myth-flip dialog with Vera (host) and Gus (skeptic) as toons, figures that change on the spoken word, claims with sources, and the owner's approval gate. Covers the premise, figures, hook card, sets, staging, render and the hand-back. Use when asked for a science video, an explainer short, a myth-busting short, or to restage/fix fine-print, coin-due, old-light or slow-electrons. Never approves a skit or marks a claim as checked.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -70,7 +70,7 @@
   {
     "id": "1388604475-screen-rules",
     "name": "screen-rules",
-    "description": "name: screen-rules",
+    "description": "The screen rules every StickStage video must pass before it goes to the owner — no blank frame ever, pictures up before the words about them, nothing overlapping, subtitles in a reading font below the pictures, the busiest frame in the first 2 seconds, a colour per chapter — and the `pnpm check:fill` checker that enforces them. Use whenever you stage, restage, review or render any skit, explainer, long video, short or episode, and before any hand-back.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -87,7 +87,7 @@
   {
     "id": "1388604475-shorts-editor",
     "name": "shorts-editor",
-    "description": "name: shorts-editor",
+    "description": "Cut a customer's long video into 9:16 shorts and act on review notes — pick the shorts from the transcript, write shorts.json, snap, frame, check the contact sheets, render drafts, and turn each review comment (with its time range) into an edit of shorts.json or framing overrides, then re-render and reply. Use when asked to make shorts from footage, a podcast, an interview, a film or a long video, or to apply review comments on such shorts. Never approves or releases a short.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -104,7 +104,7 @@
   {
     "id": "1388604475-skit-director",
     "name": "skit-director",
-    "description": "name: skit-director",
+    "description": "Stage a human-written comedy premise into a StickStage skit. Input is a premise with its lines and punchline (written by a person), a cast and a set; output is a valid public/skits/<id>/skit.json that passes `pnpm direct` (self-check, contact sheet, MP4). Use when asked to stage, direct, block, time or fix a skit, or to turn a premise/script into a skit. Never writes the joke.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -121,7 +121,7 @@
   {
     "id": "1388604475-story-episode",
     "name": "story-episode",
-    "description": "name: story-episode",
+    "description": "Make a narrated 16:9 cartoon story with StickStage's flat shape cast (Tofu, Bobo, Pim, Mabel, Otto, Fennel, Biscuit, Wren, Blip) — an idea to a checked, voiced MP4. Covers the story format (style \"story\", narrator, scenes with described places), new characters written as shape specs, drawn props for missing objects, the missing-asset report, and the review loop. Use when asked for a story, an episode, a bedtime or kids' cartoon, a Hey Duggee–style video, a new shape character, or \"make a cartoon about X\".",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -138,7 +138,7 @@
   {
     "id": "1388604475-the-catch-staging",
     "name": "the-catch-staging",
-    "description": "name: the-catch-staging",
+    "description": "Turn a \"The Catch\" script into a storyboard and StickStage explainer skit in the night-shift world: Nickel the raccoon (ember hoodie, headlamp), the human lead, data as objects in the world (split-flap boards, coin stacks, neon lines, stamps, evidence boards), camera, music and SFX cues, and the variety rules. Use after the-catch-story, or when asked to storyboard, stage, restage or render a The Catch case.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -155,7 +155,7 @@
   {
     "id": "1388604475-the-catch-story",
     "name": "the-catch-story",
-    "description": "name: the-catch-story",
+    "description": "Pick a topic and write the script for a \"The Catch\" case: a human, relatable, useful money story where Nickel the raccoon finds the hidden catch in something everyday (gift cards, warranties, subscriptions, overdrafts). Covers the topic test, the human frame, the five acts, fast-voice line rules, fact sourcing and the hand-back. Use when asked for a The Catch episode, case, story or script, or to fix one that is boring, generic or \"YouTube noise\". Staging is the-catch-staging.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -172,7 +172,7 @@
   {
     "id": "1388604475-toon-character",
     "name": "toon-character",
-    "description": "name: toon-character",
+    "description": "Add, redesign or fix a StickStage toon character (the `style.build: \"toon\"` drawing tier: skin limbs, clothes, hand shapes, ears, nose, eyes with lids). Covers the toon block in the character JSON, new hair/garment/detail kinds drawn in code, toon-only pose overrides, the labs to review as video, and the checks that keep stick figures unchanged. Use when asked to make a character a toon, change how Vera or Gus look, add a hairstyle/jacket/skirt/shoe kind, fix a toon pose or hand, or compare stick vs toon.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -189,7 +189,7 @@
   {
     "id": "1388604475-topic-to-video",
     "name": "topic-to-video",
-    "description": "name: topic-to-video",
+    "description": "Turn a topic into a finished ~30 second StickStage comedy video, end to end. Input is just a topic (\"group chats\", \"returning a gift\", \"Monday meetings\"); output is a postable MP4 in out/posts/<id>/ plus the script. Asks StickStage for the writer prompt, writes only the words, stages them with the skit-director skill, renders, self-checks and packages. Use when asked to make, generate or create a video/skit/short about a topic.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",
@@ -206,7 +206,7 @@
   {
     "id": "1388604475-whos-wrong",
     "name": "whos-wrong",
-    "description": "name: whos-wrong",
+    "description": "Make or fix a \"Who's Wrong?\" episode: a petty everyday argument where both sides have a point, played fast by Bram and Tess, with the verdict meter tipping as each point lands and a comment ask at the end. Covers the premise rules, the meter, the argument style, wording, staging, render and hand-back. Use when asked for a Who's Wrong episode, an AITA-style skit, a \"who's right\" debate short, or to restage split-evenly. The team writes the twist; never invent one and present it as final.",
     "version": "1.0.0",
     "author": "tamtree-ai",
     "repository": "https://github.com/tamtree-ai/stick-stage",

@@ -25,7 +25,7 @@
   {
     "id": "1390830307-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "Use when starting a new project or large feature, or when a change needs unresolved design decisions. Skip read-only tasks and straightforward changes with settled requirements.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -42,7 +42,7 @@
   {
     "id": "1390830307-diagnosing-orchestra",
     "name": "diagnosing-orchestra",
-    "description": "name: diagnosing-orchestra",
+    "description": "Use when the user asks to diagnose or investigate an Orchestra session that repeated work, ignored a plan, stumbled, produced poor results, or used unexpected time or tokens",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -59,7 +59,7 @@
   {
     "id": "1390830307-dispatching-parallel-agents",
     "name": "dispatching-parallel-agents",
-    "description": "name: dispatching-parallel-agents",
+    "description": "Use only when the user explicitly requests independent implementation work that can run concurrently without shared state",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -76,7 +76,7 @@
   {
     "id": "1390830307-executing-plans",
     "name": "executing-plans",
-    "description": "name: executing-plans",
+    "description": "Use when an approved implementation plan should be executed in the current session without delegated task workers",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -93,7 +93,7 @@
   {
     "id": "1390830307-finishing-a-development-branch",
     "name": "finishing-a-development-branch",
-    "description": "name: finishing-a-development-branch",
+    "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -110,7 +110,7 @@
   {
     "id": "1390830307-orchestrator",
     "name": "orchestrator",
-    "description": "name: orchestrator",
+    "description": "Use in Claude Code when a plan the user approved or asked to execute should be split into difficulty tiers and each tier delegated to a Claude subagent, or to a Codex CLI worker only when the user asks for Codex. Not for Codex-hosted sessions.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -127,7 +127,7 @@
   {
     "id": "1390830307-receiving-code-review",
     "name": "receiving-code-review",
-    "description": "name: receiving-code-review",
+    "description": "Use when review feedback arrives and its correctness, scope, or implementation impact must be evaluated",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -144,7 +144,7 @@
   {
     "id": "1390830307-requesting-code-review",
     "name": "requesting-code-review",
-    "description": "name: requesting-code-review",
+    "description": "Use when a completed change needs a requirements and quality review before the next task or integration",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -161,7 +161,7 @@
   {
     "id": "1390830307-subagent-driven-development",
     "name": "subagent-driven-development",
-    "description": "name: subagent-driven-development",
+    "description": "Use when an approved implementation plan has a clear unit that can be delegated to an implementation worker. In Claude Code, load it together with orchestra:orchestrator",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -178,7 +178,7 @@
   {
     "id": "1390830307-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -195,7 +195,7 @@
   {
     "id": "1390830307-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Use when adding or changing program behavior, fixing a bug, or refactoring behavior that needs regression protection.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -212,7 +212,7 @@
   {
     "id": "1390830307-using-git-worktrees",
     "name": "using-git-worktrees",
-    "description": "name: using-git-worktrees",
+    "description": "Use when an authorized coding task needs an isolated checkout. Reuse existing isolation; small safe edits do not require a worktree.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -229,7 +229,7 @@
   {
     "id": "1390830307-using-orchestra",
     "name": "using-orchestra",
-    "description": "name: using-orchestra",
+    "description": "Use when the user names Orchestra or asks for its plan, delegate and review workflow. Skip unrelated conversations and simple lookups.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -246,7 +246,7 @@
   {
     "id": "1390830307-verification-before-completion",
     "name": "verification-before-completion",
-    "description": "name: verification-before-completion",
+    "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires traceable verification evidence before success claims",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -263,7 +263,7 @@
   {
     "id": "1390830307-writing-plans",
     "name": "writing-plans",
-    "description": "name: writing-plans",
+    "description": "Use when a settled design needs multiple verifiable implementation steps. Skip ceremonial plans for obvious small changes.",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",
@@ -280,7 +280,7 @@
   {
     "id": "1390830307-writing-skills",
     "name": "writing-skills",
-    "description": "name: writing-skills",
+    "description": "Use when creating, editing, or verifying a skill before it is enabled or deployed",
     "version": "1.0.0",
     "author": "lsy041015",
     "repository": "https://github.com/lsy041015/orchestra",

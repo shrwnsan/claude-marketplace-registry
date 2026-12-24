@@ -2,7 +2,7 @@
   {
     "id": "1228934089-research-workflow",
     "name": "research-workflow",
-    "description": "name: research-workflow",
+    "description": "This skill should be used when the user asks research questions, needs information lookup, wants comparisons, asks \"what is\", \"how does\", \"explain\", \"compare\", \"best practices\", \"latest developments\", or any query requiring web search, documentation lookup, or synthesis of multiple sources. Provides optimal routing between DIRECT, EXPLORATORY, and SYNTHESIS workflows using Triple Stack (Context7, Exa, Jina) and gigaxity-deep-research tools.",
     "version": "1.0.0",
     "author": "yoloshii",
     "repository": "https://github.com/yoloshii/gigaxity-deep-research",
@@ -19,7 +19,7 @@
   {
     "id": "1228934089-gigaxity-deep-research",
     "name": "gigaxity-deep-research",
-    "description": "name: gigaxity-deep-research",
+    "description": "Deep research MCP server wrapping Qwen3-30B-A3B-Thinking via OpenRouter. Use when an agent needs cross-source synthesis with citations, exploratory expansion of an unfamiliar topic, chain-of-thought reasoning over evidence, or fast conversational lookups grounded in live web search. Exposes seven MCP tools — three primitives (search, vertical_search, research) plus four deep-research tools (discover, synthesize, reason, ask) — with matching REST endpoints for each.",
     "version": "1.0.0",
     "author": "yoloshii",
     "repository": "https://github.com/yoloshii/gigaxity-deep-research",

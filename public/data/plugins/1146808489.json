@@ -21,7 +21,7 @@
   {
     "id": "1146808489-ase",
     "name": "ase",
-    "description": "name: ase",
+    "description": "Atomic Simulation Environment - a set of tools for setting up, manipulating, running, visualizing, and analyzing atomistic simulations. Acts as a universal interface between Python and numerous quantum chemical and molecular dynamics codes. Use for building atomic structures, geometry optimization, molecular dynamics simulations, transition state searches (NEB), file format conversion (CIF, XYZ, POSCAR, PDB), electronic property calculations (DOS, band structures), and automating simulation workflows with DFT/MD codes like VASP, GPAW, Quantum ESPRESSO, LAMMPS.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1146808489-astropy",
     "name": "astropy",
-    "description": "name: astropy",
+    "description": "The core library for Astronomy and Astrophysics in Python. Provides data structures for coordinates, time, units, FITS files, and cosmological models. Essential for observational data reduction and theoretical astrophysics. Use when working with astronomical coordinates (RA/Dec), physical units, FITS files, time scales, WCS, cosmology, or astronomical tables.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1146808489-biopython",
     "name": "biopython",
-    "description": "name: biopython",
+    "description": "Comprehensive guide for Biopython - the premier Python library for computational biology and bioinformatics. Use for DNA/RNA/protein sequence analysis, file I/O (FASTA, FASTQ, GenBank, PDB), sequence alignment, BLAST searches, phylogenetic analysis, structure analysis, and NCBI database access.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1146808489-chempy",
     "name": "chempy",
-    "description": "name: chempy",
+    "description": "A Python package useful for chemistry (mainly physical/analytical/inorganic chemistry). Features include balancing chemical reactions, chemical kinetics (ODE integration), chemical equilibria, ionic strength calculations, and unit handling. Use when working with chemical equations, reaction balancing, kinetic modeling, equilibrium calculations, speciation, pH calculations, ionic strength, activity coefficients, or chemical formula parsing.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1146808489-cobrapy",
     "name": "cobrapy",
-    "description": "name: cobrapy",
+    "description": "Constraints-Based Reconstruction and Analysis for Python. Used for modeling large-scale metabolic networks in microorganisms.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1146808489-dask-optimization",
     "name": "dask-optimization",
-    "description": "name: dask-optimization",
+    "description": "Advanced sub-skill for Dask focused on distributed system performance, memory management, and task graph optimization. Covers cluster tuning, efficient serialization, data skew mitigation, and dashboard-driven debugging.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1146808489-dask",
     "name": "dask",
-    "description": "name: dask",
+    "description": "A flexible library for parallel computing in Python. It scales Python libraries like NumPy, pandas, and scikit-learn to multi-core systems or distributed clusters. Features lazy evaluation and task scheduling for data that exceeds RAM capacity. Use for out-of-core computing, parallel processing, distributed computing, large-scale data analysis, dask.array, dask.dataframe, dask.delayed, dask.bag, task scheduling, lazy evaluation, and scaling beyond memory limits.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1146808489-duckdb",
     "name": "duckdb",
-    "description": "name: duckdb",
+    "description": "An analytical in-process SQL database management system. Designed for fast analytical queries (OLAP). Highly interoperable with Python's data ecosystem (Pandas, NumPy, Arrow, Polars). Supports querying files (CSV, Parquet, JSON) directly without an ingestion step. Use for complex SQL queries on Pandas/Polars data, querying large Parquet/CSV files directly, joining data from different sources, analytical pipelines, local datasets too big for Excel, intermediate data storage and feature engineering for ML.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1146808489-example-skill",
     "name": "example-skill",
-    "description": "name: example-skill",
+    "description": "Example skill template. Replace this description with keywords and triggers for your actual skill. This description determines when the skill auto-loads based on conversation context.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1146808489-fastapi-streamlit",
     "name": "fastapi-streamlit",
-    "description": "name: fastapi-streamlit",
+    "description": "Dual skill for deploying scientific models. FastAPI provides a high-performance, asynchronous web framework for building APIs with automatic documentation. Streamlit enables rapid creation of interactive data applications and dashboards directly from Python scripts. Load when working with web APIs, model serving, REST endpoints, interactive dashboards, data visualization UIs, scientific app deployment, async web frameworks, Pydantic validation, uvicorn, or building production-ready scientific tools.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1146808489-geopandas",
     "name": "geopandas",
-    "description": "name: geopandas",
+    "description": "Open source project to make working with geospatial data in python easier. Extends the datatypes used by pandas to allow spatial operations on geometric types. Built on top of Shapely, Fiona, and Pyproj. Use for reading and writing spatial formats (Shapefile, GeoJSON, GeoPackage, KML), performing spatial joins, coordinate system transformations (reprojecting), geometric analysis (buffers, centroids, convex hulls), thematic mapping (Choropleth maps), calculating spatial relationships (contains, overlaps, touches, within), working with OpenStreetMap data or satellite-derived vector data.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1146808489-h5py",
     "name": "h5py",
-    "description": "name: h5py",
+    "description": "A Pythonic interface to the HDF5 binary data format. It allows you to store huge amounts of numerical data and easily manipulate that data from NumPy. Features a hierarchical structure similar to a file system. Use for storing datasets larger than RAM, organizing complex scientific data hierarchically, storing numerical arrays with high-speed random access, keeping metadata attached to data, sharing data between languages, and reading/writing large datasets in chunks.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1146808489-jax-pde",
     "name": "jax-pde",
-    "description": "name: jax-pde",
+    "description": "Advanced sub-skill for JAX focused on solving Partial Differential Equations (PDEs) and Differentiable Physics. Covers Finite Difference Methods (FDM), Neural Operators, and Physics-Informed Neural Networks (PINNs).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1146808489-jax",
     "name": "jax",
-    "description": "name: jax",
+    "description": "Composable transformations of Python+NumPy programs. Differentiate, vectorize, JIT-compile to GPU/TPU. Built for high-performance machine learning research and complex scientific simulations. Use for automatic differentiation, GPU/TPU acceleration, higher-order derivatives, physics-informed machine learning, differentiable simulations, and automatic vectorization.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1146808489-lifelines",
     "name": "lifelines",
-    "description": "name: lifelines",
+    "description": "Complete survival analysis library in Python. Handles right-censored data, Kaplan-Meier curves, and Cox regression. Standard for clinical trial analysis and epidemiology.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1146808489-matplotlib-pro",
     "name": "matplotlib-pro",
-    "description": "name: matplotlib-pro",
+    "description": "Professional sub-skill for Matplotlib focused on high-performance animations, complex multi-figure layouts (GridSpec), interactive widgets, and publication-ready typography (LaTeX/PGF).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1146808489-matplotlib",
     "name": "matplotlib",
-    "description": "name: matplotlib",
+    "description": "The foundational library for creating static, animated, and interactive visualizations in Python. Highly customizable and the industry standard for publication-quality figures. Use for 2D plotting, scientific data visualization, heatmaps, contours, vector fields, multi-panel figures, LaTeX-formatted plots, custom visualization tools, and plotting from NumPy arrays or Pandas DataFrames.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1146808489-mdanalysis",
     "name": "mdanalysis",
-    "description": "name: mdanalysis",
+    "description": "Comprehensive guide for MDAnalysis - the Python library for analyzing molecular dynamics trajectories. Use for trajectory loading, RMSD/RMSF calculations, distance/angle/dihedral analysis, atom selections, hydrogen bonds, solvent accessible surface area, protein structure analysis, membrane analysis, and integration with Biopython. Essential for MD simulation analysis.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1146808489-mne",
     "name": "mne",
-    "description": "name: mne",
+    "description": "Open-source Python package for exploring, visualizing, and analyzing human neurophysiological data including EEG, MEG, sEEG, and ECoG.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1146808489-networkx",
     "name": "networkx",
-    "description": "name: networkx",
+    "description": "Python package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks. Supports various graph types (Directed, Undirected, Multigraphs) and features a vast library of standard graph algorithms. Use for network analysis, graph theory, social network analysis, biological networks, infrastructure networks, path finding, centrality measures, community detection, graph algorithms, shortest paths, PageRank, connectivity analysis, and routing optimization.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1146808489-numba",
     "name": "numba",
-    "description": "name: numba",
+    "description": "A Just-In-Time (JIT) compiler for Python that translates a subset of Python and NumPy code into fast machine code. Developed by Anaconda, Inc. Highly effective for accelerating loops, custom mathematical functions, and complex numerical algorithms. Use for @njit, @vectorize, prange, cuda.jit, numba.typed, JIT compilation, parallel loops, GPU acceleration with CUDA, Monte Carlo simulations, numerical algorithms, and high-performance Python computing.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1146808489-numpy-low-level",
     "name": "numpy-low-level",
-    "description": "name: numpy-low-level",
+    "description": "Advanced sub-skill for NumPy focused on internal memory management, stride manipulation, structured arrays, and interfacing with C/Cython. Covers zero-copy operations and SIMD vectorization principles.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -395,7 +395,7 @@
   {
     "id": "1146808489-numpy",
     "name": "numpy",
-    "description": "name: numpy",
+    "description": "Comprehensive guide for NumPy - the fundamental package for scientific computing in Python. Use for array operations, linear algebra, random number generation, Fourier transforms, mathematical functions, and high-performance numerical computing. Foundation for SciPy, pandas, scikit-learn, and all scientific Python.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -412,7 +412,7 @@
   {
     "id": "1146808489-openbabel",
     "name": "openbabel",
-    "description": "name: openbabel",
+    "description": "A chemical toolbox designed to speak the many languages of chemical data. Supports over 110 formats and provides tools for conversion, 3D structure generation, molecular searching (SMARTS), and force field calculations. Use for chemical file format conversion (SDF, PDB, SMILES, CIF, Gaussian), 3D coordinate generation from 2D structures, substructure searching with SMARTS patterns, molecular docking preparation, force field minimizations (UFF, GAFF, MMFF94), molecular fingerprints and Tanimoto coefficients, and batch processing of chemical databases.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -429,7 +429,7 @@
   {
     "id": "1146808489-opencv",
     "name": "opencv",
-    "description": "name: opencv",
+    "description": "Open Source Computer Vision Library (OpenCV) for real-time image processing, video analysis, object detection, face recognition, and camera calibration. Use when working with images, videos, cameras, edge detection, contours, feature detection, image transformations, object tracking, optical flow, or any computer vision task.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -446,7 +446,7 @@
   {
     "id": "1146808489-ortools",
     "name": "ortools",
-    "description": "name: ortools",
+    "description": "Google Optimization Tools. An open-source software suite for optimization, specialized in vehicle routing, flows, integer and linear programming, and constraint programming. Features the world-class CP-SAT solver. Use for vehicle routing problems (VRP), scheduling, bin packing, knapsack problems, linear programming (LP), integer programming (MIP), network flows, constraint programming, combinatorial optimization, resource allocation, shift scheduling, job-shop scheduling, and discrete optimization problems.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -463,7 +463,7 @@
   {
     "id": "1146808489-pandas-performance",
     "name": "pandas-performance",
-    "description": "name: pandas-performance",
+    "description": "Advanced sub-skill for pandas focused on memory optimization, execution speed, and handling large-scale datasets (10M+ rows). Covers low-level dtypes, efficient indexing, and vectorization of complex logic.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -480,7 +480,7 @@
   {
     "id": "1146808489-pennylane",
     "name": "pennylane",
-    "description": "name: pennylane",
+    "description": "Cross-platform Python library for differentiable quantum computing. Integrated with machine learning libraries like PyTorch, TensorFlow, and JAX. Designed for quantum machine learning (QML), variational algorithms, and hardware-agnostic quantum programming. Use for Quantum Neural Networks (QNNs), Variational Quantum Algorithms (VQE, QAOA), hybrid classical-quantum machine learning, quantum chemistry calculations, benchmarking quantum algorithms, optimizing quantum control pulses, and investigating QML phenomena like Barren Plateaus.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -497,7 +497,7 @@
   {
     "id": "1146808489-photutils",
     "name": "photutils",
-    "description": "name: photutils",
+    "description": "An Astropy coordinated package for detecting and performing photometry of astronomical sources. Provides tools for background estimation, source detection (DAOFIND, IRAF), aperture photometry, and PSF (Point Spread Function) fitting. Use when working with astronomical image analysis, star/galaxy detection, measuring brightness (photometry), background subtraction, PSF fitting, aperture photometry, centroiding, or isophotal analysis.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -514,7 +514,7 @@
   {
     "id": "1146808489-plotly",
     "name": "plotly",
-    "description": "name: plotly",
+    "description": "A high-level interactive graphing library for Python. Ideal for web-based visualizations, 3D plots, and complex interactive dashboards. Built on plotly.js, it allows users to zoom, pan, and hover over data points in a browser-based environment. Use for interactive charts, web applications, Jupyter notebooks, 3D data visualization, geographic maps, financial charts, animations, time-series analysis, and building production-ready dashboards with Dash.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -531,7 +531,7 @@
   {
     "id": "1146808489-polars",
     "name": "polars",
-    "description": "name: polars",
+    "description": "Blazingly fast DataFrame library written in Rust. Features a multi-threaded query engine, lazy evaluation, and efficient memory usage via Apache Arrow. Designed for high-performance data processing on a single machine. Use for large datasets (1GB-100GB+), fast data transformations, Parquet/CSV processing, complex query pipelines, memory-efficient operations, and when speed is critical (10-100x faster than pandas).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -548,7 +548,7 @@
   {
     "id": "1146808489-prody",
     "name": "prody",
-    "description": "name: prody",
+    "description": "Protein Dynamics, Evolution, and Structure analysis. Specialized in Normal Mode Analysis (NMA) using Anisotropic (ANM) and Gaussian Network Models (GNM). Features tools for structural ensemble analysis, PCA, and co-evolutionary analysis (Evol). Use for protein flexibility prediction, collective motions, structural ensemble comparison, hinge region identification, binding site analysis, MD trajectory filtering, and evolutionary analysis.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -565,7 +565,7 @@
   {
     "id": "1146808489-pydicom",
     "name": "pydicom",
-    "description": "name: pydicom",
+    "description": "Python package for working with DICOM files. It allows you to read, modify, and write DICOM data in a Pythonic way. Essential for medical imaging processing, clinical data extraction, and AI in radiology.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -582,7 +582,7 @@
   {
     "id": "1146808489-pyomo",
     "name": "pyomo",
-    "description": "name: pyomo",
+    "description": "Python Optimization Modeling Objects. A high-level framework for formulating, solving, and analyzing optimization models. Supports Linear Programming (LP), Mixed-Integer Linear Programming (MILP), and Non-Linear Programming (NLP). Part of the COIN-OR project. Use for mathematical optimization, linear programming, mixed-integer programming, non-linear programming, strategic planning, process engineering, energy systems, supply chain optimization, stochastic programming, and solver integration with IPOPT, SCIP, Gurobi, CPLEX, or GLPK.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -599,7 +599,7 @@
   {
     "id": "1146808489-pyproj",
     "name": "pyproj",
-    "description": "name: pyproj",
+    "description": "Python interface to PROJ (cartographic projections and coordinate transformations library). Handles transformations between different Coordinate Reference Systems (CRS) and performs geodetic calculations (distance, area on ellipsoids). Use for coordinate transformations, CRS conversions, geodetic calculations, UTM projections, GPS coordinate conversions, ellipsoidal distance calculations, and spatial reference system operations.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -616,7 +616,7 @@
   {
     "id": "1146808489-pysam",
     "name": "pysam",
-    "description": "name: pysam",
+    "description": "Python module for reading, manipulating and writing genomic alignment formats (SAM/BAM/CRAM) and variant files (VCF/BCF). Wrapper for htslib.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -633,7 +633,7 @@
   {
     "id": "1146808489-pyscf",
     "name": "pyscf",
-    "description": "name: pyscf",
+    "description": "Comprehensive guide for PySCF - Python-based Simulations of Chemistry Framework. Use for ab initio quantum chemistry calculations including Hartree-Fock, DFT, MP2, CCSD, geometry optimization, excited states, and molecular properties. Industry-standard library for electronic structure calculations.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -650,7 +650,7 @@
   {
     "id": "1146808489-pytorch-deployment",
     "name": "pytorch-deployment",
-    "description": "name: pytorch-deployment",
+    "description": "Advanced sub-skill for PyTorch focused on model productionization and deployment. Covers TorchScript (JIT/Tracing), ONNX export, LibTorch (C++ API), and inference optimization (Quantization, Pruning).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -667,7 +667,7 @@
   {
     "id": "1146808489-pytorch-research",
     "name": "pytorch-research",
-    "description": "name: pytorch-research",
+    "description": "Advanced sub-skill for PyTorch focused on deep research and production engineering. Covers custom Autograd functions, module hooks, advanced initialization, Distributed Data Parallel (DDP), and performance profiling.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -684,7 +684,7 @@
   {
     "id": "1146808489-pytorch",
     "name": "pytorch",
-    "description": "name: pytorch",
+    "description": "Leading deep learning framework. Provides Tensors and Dynamic Computational Graphs with strong GPU acceleration. Widely used for research, neural networks, and differentiable programming.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -701,7 +701,7 @@
   {
     "id": "1146808489-qiskit-hardware",
     "name": "qiskit-hardware",
-    "description": "name: qiskit-hardware",
+    "description": "Advanced sub-skill for Qiskit focused on executing circuits on physical quantum processing units (QPUs). Covers IBM Quantum Runtime, error mitigation techniques (TREX, ZNE), hardware-aware transpilation, and low-level pulse control (OpenPulse).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -718,7 +718,7 @@
   {
     "id": "1146808489-qiskit",
     "name": "qiskit",
-    "description": "name: qiskit",
+    "description": "Comprehensive guide for Qiskit - IBM's quantum computing framework. Use for quantum circuit design, quantum algorithms (VQE, QAOA, Grover, Shor), quantum simulation, noise modeling, quantum machine learning, and quantum chemistry calculations. Essential for quantum computing research and applications.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -735,7 +735,7 @@
   {
     "id": "1146808489-qutip",
     "name": "qutip",
-    "description": "name: qutip",
+    "description": "Quantum Toolbox in Python. Framework for simulating the dynamics of open quantum systems. Provides data structures for quantum objects (kets, bras, operators) and solvers for master equations, Monte Carlo trajectories, and time-dependent Hamiltonians. Use for quantum dynamics simulation, open quantum systems, master equations, quantum optics, cavity QED, Jaynes-Cummings model, Rabi oscillations, Wigner functions, quantum correlations, entanglement analysis, and quantum control.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -752,7 +752,7 @@
   {
     "id": "1146808489-rdkit",
     "name": "rdkit",
-    "description": "name: rdkit",
+    "description": "Open-source cheminformatics and machine learning toolkit for drug discovery, molecular manipulation, and chemical property calculation. RDKit handles SMILES, molecular fingerprints, substructure searching, 3D conformer generation, pharmacophore modeling, and QSAR. Use when working with chemical structures, drug-like properties, molecular similarity, virtual screening, or computational chemistry workflows.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -769,7 +769,7 @@
   {
     "id": "1146808489-scanpy",
     "name": "scanpy",
-    "description": "name: scanpy",
+    "description": "Scalable toolkit for analyzing single-cell gene expression data. Built on top of Anndata, focusing on clustering, trajectory inference, and visualization.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -786,7 +786,7 @@
   {
     "id": "1146808489-scikit-bio",
     "name": "scikit-bio",
-    "description": "name: scikit-bio",
+    "description": "Library for bioinformatics and community ecology statistics. Provides data structures and algorithms for sequences, alignments, phylogenetics, and diversity analysis. Essential for microbiome research and ecological data science. Use for alpha/beta diversity metrics, ordination (PCoA), phylogenetic trees, sequence manipulation (DNA/RNA/Protein), distance matrices, PERMANOVA, and community ecology analysis.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -803,7 +803,7 @@
   {
     "id": "1146808489-scikit-image",
     "name": "scikit-image",
-    "description": "name: scikit-image",
+    "description": "A collection of algorithms for image processing in Python. Built on NumPy, SciPy, and Cython. It focuses on scientific image analysis including segmentation, geometric transformations, color space manipulation, analysis, and filtering.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -820,7 +820,7 @@
   {
     "id": "1146808489-scikit-learn",
     "name": "scikit-learn",
-    "description": "name: scikit-learn",
+    "description": "The industry standard library for machine learning in Python. Provides simple and efficient tools for predictive data analysis, covering classification, regression, clustering, dimensionality reduction, model selection, and preprocessing.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -837,7 +837,7 @@
   {
     "id": "1146808489-scikit-video",
     "name": "scikit-video",
-    "description": "name: scikit-video",
+    "description": "Video processing library for scientists. Provides easy access to video files using FFmpeg, motion estimation algorithms, and video quality metrics. Built on NumPy and designed for high-performance research in computer vision and image sequence analysis. Use when working with video files, motion estimation, video quality assessment (VQA), FFmpeg, temporal image data, video codecs, YUV data, or scientific video recordings.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -854,7 +854,7 @@
   {
     "id": "1146808489-scipy",
     "name": "scipy",
-    "description": "name: scipy",
+    "description": "Comprehensive guide for SciPy - the fundamental library for scientific and technical computing in Python. Use for integration, optimization, interpolation, linear algebra, signal processing, statistics, ODEs, Fourier transforms, and advanced scientific algorithms. Built on NumPy and essential for research and engineering.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -871,7 +871,7 @@
   {
     "id": "1146808489-seaborn",
     "name": "seaborn",
-    "description": "name: seaborn",
+    "description": "A Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics. Great for exploring relationships between variables and visualizing distributions. Use for statistical data visualization, exploratory data analysis (EDA), relationship plots, distribution plots, categorical comparisons, regression visualization, heatmaps, cluster maps, and creating publication-quality statistical graphics from Pandas DataFrames.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -888,7 +888,7 @@
   {
     "id": "1146808489-shapely",
     "name": "shapely",
-    "description": "name: shapely",
+    "description": "Manipulation and analysis of planar geometric objects. Based on the widely deployed GEOS library. Provides data structures for points, curves, and surfaces, and standardized algorithms for geometric operations. Use for 2D geometry operations, spatial relationships, set-theoretic operations (intersection, union, difference), point-in-polygon queries, geometric calculations (area, distance, centroid), buffering, simplifying geometries, linear referencing, and cleaning invalid geometries. Essential for GIS operations, spatial analysis, and geometric computations.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -905,7 +905,7 @@
   {
     "id": "1146808489-simpy",
     "name": "simpy",
-    "description": "name: simpy",
+    "description": "A process-based discrete-event simulation framework. Use for modeling queuing systems, supply chains, manufacturing processes, network simulation, project management, and any system where events occur at specific points in time. Load when working with discrete event simulation, process modeling, resource allocation, virtual time, simpy.Environment, simpy.Resource, or event-driven simulation.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -922,7 +922,7 @@
   {
     "id": "1146808489-sklearn-advanced",
     "name": "sklearn-advanced",
-    "description": "name: sklearn-advanced",
+    "description": "Professional sub-skill for scikit-learn focused on robust pipeline architecture, custom estimator development, advanced feature engineering, and rigorous model validation. Covers Target Encoding, Nested Cross-Validation, and Production Deployment.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -939,7 +939,7 @@
   {
     "id": "1146808489-sklearn-explainability",
     "name": "sklearn-explainability",
-    "description": "name: sklearn-explainability",
+    "description": "Advanced sub-skill for scikit-learn focused on model interpretability, feature importance, and diagnostic tools. Covers global and local explanations using built-in inspection tools and SHAP/LIME integrations.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -956,7 +956,7 @@
   {
     "id": "1146808489-statsmodels",
     "name": "statsmodels",
-    "description": "name: statsmodels",
+    "description": "Advanced statistical modeling and hypothesis testing. Complementary to SciPy's stats module, it provides classes and functions for the estimation of many different statistical models, as well as for conducting statistical tests and statistical data exploration. Use for linear regression, GLM, time series analysis, ANOVA, survival analysis, causal inference, and statistical hypothesis testing. Load when working with OLS, WLS, logistic regression, Poisson regression, ARIMA, SARIMAX, statistical diagnostics, p-values, confidence intervals, or R-style statistical analysis.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -973,7 +973,7 @@
   {
     "id": "1146808489-sunpy",
     "name": "sunpy",
-    "description": "name: sunpy",
+    "description": "The community-developed free and open-source software package for solar physics. Provides tools for data search and download, coordinate transformations specific to solar physics, and powerful image processing through the Map object. Use when working with solar data, solar images (EUV, magnetograms, white light), solar coordinates (Helioprojective, Heliographic), Fido data search, solar time series, differential rotation, limb fitting, or multi-instrument solar analysis (AIA, HMI, GOES).",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -990,7 +990,7 @@
   {
     "id": "1146808489-sympy",
     "name": "sympy",
-    "description": "name: sympy",
+    "description": "Comprehensive guide for SymPy - Python library for symbolic mathematics. Use for symbolic expressions, calculus (derivatives, integrals, limits, series), equation solving (algebraic, differential, systems), linear algebra, simplification, matrix operations, special functions, code generation, and mathematical proofs. Essential for analytical mathematics and computer algebra.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -1007,7 +1007,7 @@
   {
     "id": "1146808489-tqdm",
     "name": "tqdm",
-    "description": "name: tqdm",
+    "description": "A fast, extensible progress bar for Python and CLI. Instantly makes your loops show a smart progress meter with ETA, iterations per second, and customizable statistics. Minimal overhead. Use for monitoring long-running loops, simulations, data processing, ML training, file downloads, I/O operations, command-line tools, pandas operations, parallel tasks, and nested progress bars.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -1024,7 +1024,7 @@
   {
     "id": "1146808489-transformers",
     "name": "transformers",
-    "description": "name: transformers",
+    "description": "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX. Provides thousands of pretrained models to perform tasks on different modalities such as text, vision, and audio. The industry standard for Large Language Models (LLMs) and foundation models in science.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -1041,7 +1041,7 @@
   {
     "id": "1146808489-xarray",
     "name": "xarray",
-    "description": "name: xarray",
+    "description": "N-dimensional labeled arrays and datasets in Python. Built on top of NumPy and Dask. It introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, making data analysis in physical sciences more intuitive and less error-prone. Use for working with multi-dimensional scientific data, NetCDF/GRIB/Zarr files, climate/weather/oceanographic datasets, remote sensing, geospatial imaging, large out-of-memory datasets with Dask, and labeled array operations.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",
@@ -1058,7 +1058,7 @@
   {
     "id": "1146808489-xgboost-lightgbm",
     "name": "xgboost-lightgbm",
-    "description": "name: xgboost-lightgbm",
+    "description": "Industry-standard gradient boosting libraries for tabular data and structured datasets. XGBoost and LightGBM excel at classification and regression tasks on tables, CSVs, and databases. Use when working with tabular machine learning, gradient boosting trees, Kaggle competitions, feature importance analysis, hyperparameter tuning, or when you need state-of-the-art performance on structured data.",
     "version": "1.0.0",
     "author": "tondevrel",
     "repository": "https://github.com/tondevrel/scientific-agent-skills",

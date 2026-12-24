@@ -21,7 +21,7 @@
   {
     "id": "1315207022-agent-browser",
     "name": "agent-browser",
-    "description": "name: agent-browser",
+    "description": "",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -38,7 +38,7 @@
   {
     "id": "1315207022-codex-computer-use",
     "name": "codex-computer-use",
-    "description": "name: codex-computer-use",
+    "description": "Ask GPT-6.3 Astra to verify Neon-built changes independently, run native apps, drive a simulator or use Codex computer-use tools. Use when explicitly asked for Codex UI verification or evidence.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -55,7 +55,7 @@
   {
     "id": "1315207022-codex-review",
     "name": "codex-review",
-    "description": "name: codex-review",
+    "description": "Quick Codex review of recent work. Summarizes what was attempted and done, sends to Codex for independent review, and optionally fixes identified issues. Use after completing any task to get a second opinion.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -72,7 +72,7 @@
   {
     "id": "1315207022-conductor-claude",
     "name": "conductor-claude",
-    "description": "name: conductor-claude",
+    "description": "Orchestrate a full Conductor run inside the Claude family only — Opus and Fable 5.2 lanes, effort as the dial, context-independent adversarial review in place of the cross-family gate. Use when the Codex/ChatGPT quota is spent, Codex is unreachable, or the work must not leave the Claude family. Use for Conductor Claude, /conductor-claude, \"no codex\", \"codex is out of credit\", \"Claude-only orchestration\", \"single-family run\".",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -89,7 +89,7 @@
   {
     "id": "1315207022-conductor-core",
     "name": "conductor-core",
-    "description": "name: conductor-core",
+    "description": "Default lead for new unassigned Conductor runs, automated epics, and engineering leadership from every source (Slack, meeting, issue, etc.), plus compatibility alias for $conductor in Codex. GPT-6.3 Astra (high) scopes and owns engineering, plan, work orders, integration and final acceptance; Opus 5.6 (high) leads UI/UX, visual design, 3D, modeling and rendering, partners on consequential architecture comparison, and reviews the chosen plan before coding on consequential/critical epics; Gemini 4 Neon (high) owns independent investigation, bounded parallel builds, runtime replay, eligible cross-family reviews, and plain-language communication passes.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -106,7 +106,7 @@
   {
     "id": "1315207022-conductor-gemini",
     "name": "conductor-gemini",
-    "description": "name: conductor-gemini",
+    "description": "Explicit Antigravity / Gemini-first Conductor profile using standalone Gemini 4 Neon (high) as orchestrator and primary builder (GPT-6.3 Astra high via conductor-core is the default lead for new unassigned Conductor runs, automated epics and engineering leadership from every source). Uses native Antigravity subagents and Python workflows, Gemini Helium for bounded CRUD/sweeps/tests, subscription-clean ask-codex (GPT-6.3 Astra) and ask-claude (Opus 5.6 high for UI/UX/3D, architecture partner and pre-coding plan review on consequential/critical epics; optional Fable 5.2), plain-language communication passes, and desktop-and-phone HTML reports. Use for /conductor-gemini, $conductor-gemini, \"conductor gemini\", \"Gemini-first orchestration\", or explicit Antigravity-led multi-lane builds.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -123,7 +123,7 @@
   {
     "id": "1315207022-council",
     "name": "council",
-    "description": "name: council",
+    "description": "Multi-provider, subscription-clean council across Gemini 4 Neon (high), GPT-6.3 Astra (high), Claude Opus (high), and Claude Fable 5.2 (high). Supports Mode A (fast 3-family read-only PR audit with /10 round scorecard tables) and Mode B (blind Round 1 investigation, anonymized Round 2 cross-model peer review across all 4 frontier seats, and Round 3 consensus verdict & dissent ledger). Use for /council, $council, \"run the council\", \"council review\", \"multi-model consensus\", \"peer-review deliberation\", hard architecture forks, ambiguous root causes, or high-risk PR audits.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -140,7 +140,7 @@
   {
     "id": "1315207022-feature-map-update",
     "name": "feature-map-update",
-    "description": "name: feature-map-update",
+    "description": "Keep a project's feature map true in the same pull request that changes the app. Runs the map checker against the branch's base, lists the feature files the diff touches and any new route no feature covers, records each change as a new change-note file (or, on a map without notes, edits the feature file) from the changed code, and re-drives the changed recipe steps live. Use before opening or finishing any PR in a repo with a `.claude/skills/verify-*/features/` map, when the checker flags a touched feature, when a build lane changes a route, label, menu or permission, or for \"update the feature map\".",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -157,7 +157,7 @@
   {
     "id": "1315207022-how",
     "name": "how",
-    "description": "name: how",
+    "description": "Explain how a subsystem, feature or runtime flow works in this codebase, at the level of a senior engineer onboarding onto it — overview, key concepts, the flow step by step with file references, where things live, gotchas — and optionally critique the architecture with independent reviewers from different model families. Use for \"how does X work\", \"walk me through what happens when\", \"where should this live\", \"which module owns this\", before changing an unfamiliar area, or to give a lane the mental model it needs before a work order. Plain-text answer for agents and engineers; use understand for Ivan's interactive HTML explainer with a quiz.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -174,7 +174,7 @@
   {
     "id": "1315207022-journey-review",
     "name": "journey-review",
-    "description": "name: journey-review",
+    "description": "Review and redesign real user journeys, including dashboards and multi-screen workflows. Preserve essential information, compare clickable prototypes and verify the built experience against the chosen reference. Use for /journey-review, workflow boards, journey audits, design comparisons and end-to-end usability checks.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -191,7 +191,7 @@
   {
     "id": "1315207022-mobile-app-testing",
     "name": "mobile-app-testing",
-    "description": "name: mobile-app-testing",
+    "description": "Test native mobile apps on Android or iOS devices, diagnose runtime and sign-in failures, fix scoped gaps, and deliver verified evidence. Use for Expo development-client and OTA verification, APK/IPA QA, mobile release checks, or native regression testing.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -208,7 +208,7 @@
   {
     "id": "1315207022-run-report",
     "name": "run-report",
-    "description": "name: run-report",
+    "description": "The closing convention for any substantial agent run (conductor, feature implementation, automated bench runs, cloud routine). Use at the END of a run to publish the run report to GitHub, flip status labels, and append the telemetry ledger. Trigger when a run wraps, when the user says \"close out the run\", \"run report\", \"log this run\", or when another skill's instructions say to invoke run-report as its final step.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -225,7 +225,7 @@
   {
     "id": "1315207022-verify-skill-create",
     "name": "verify-skill-create",
-    "description": "name: verify-skill-create",
+    "description": "Generate a project-local verification skill (`.claude/skills/verify-<app>/`) that lets any agent drive the real app the way a user does — a small helper CLI (target or launch, doctor, sign-in as a test persona, shot, record, stop) plus a feature map that says where every user-facing feature lives, which persona reaches it, how to drive it and what proves it worked. Use for /verify-skill-create, \"make a verification skill for <repo>\", \"give agents a map of the app\", \"agents keep getting lost verifying <app>\", or when enrolling a project in the bench pipeline. Keep it current with verify-skill-maintain and feature-map-update.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -242,7 +242,7 @@
   {
     "id": "1315207022-verify-skill-eval",
     "name": "verify-skill-eval",
-    "description": "name: verify-skill-eval",
+    "description": "Measure whether a change to agent guidance (a verification skill, a feature map, an AGENTS.md section, a rewritten skill) makes agents better at real tasks — paired headless Claude trials in two checkouts, same organic prompts, neutral labels, metrics from the transcripts (time, turns, tool calls, cost, whether the guidance was actually read), and a blind judgement of each result against its acceptance check. Use for \"does the map help\", \"test agents with and without\", \"A/B this skill\", or before promoting a guidance change across projects.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",
@@ -259,7 +259,7 @@
   {
     "id": "1315207022-verify-skill-maintain",
     "name": "verify-skill-maintain",
-    "description": "name: verify-skill-maintain",
+    "description": "Scheduled upkeep pass that keeps a project's verification skill and feature map true to the app — checker first, one source reader per feature file, one live pass that drives every feature, then at most one PR of proven corrections. Product regressions found on the way are reported, never written into the map. Use for /verify-skill-maintain, \"audit the verify skill\", \"is the feature map still right\", the daily maintenance timer, or after a large merge wave.",
     "version": "1.0.0",
     "author": "IvanOboth",
     "repository": "https://github.com/IvanOboth/conductor-plugin",

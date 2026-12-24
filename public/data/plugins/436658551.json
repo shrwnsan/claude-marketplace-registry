@@ -26,7 +26,7 @@
   {
     "id": "436658551-av-false-positive",
     "name": "av-false-positive",
-    "description": "name: av-false-positive",
+    "description": "Scan a release on VirusTotal. Write submission instructions for each AV vendor that flags a false positive.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -43,7 +43,7 @@
   {
     "id": "436658551-awesome-triage",
     "name": "awesome-triage",
-    "description": "name: awesome-triage",
+    "description": "Triage new issues and PRs on awesome-list repos. Apply the curation criteria drawn from past decisions.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -60,7 +60,7 @@
   {
     "id": "436658551-babysit-ci",
     "name": "babysit-ci",
-    "description": "name: babysit-ci",
+    "description": "Monitor the CI tests, lint, autofix, docs and Nuitka binary-build workflows. Diagnose each failure, fix the code, commit, and loop until every stable job passes. Ignore unstable failures.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -77,7 +77,7 @@
   {
     "id": "436658551-benchmark-update",
     "name": "benchmark-update",
-    "description": "name: benchmark-update",
+    "description": "Create or update the competitive benchmark page (docs/benchmark.md) that compares this project against its alternatives. Check maintenance status, feature accuracy, new candidates and badge health.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -94,7 +94,7 @@
   {
     "id": "436658551-brand-assets",
     "name": "brand-assets",
-    "description": "name: brand-assets",
+    "description": "Create project logo and banner SVGs, then export them to light and dark PNG variants. Use when you design a logo or banner, or regenerate the PNGs from their SVG source files.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -111,7 +111,7 @@
   {
     "id": "436658551-file-bug-report",
     "name": "file-bug-report",
-    "description": "name: file-bug-report",
+    "description": "Write a bug report for an upstream project, or a reply on an existing issue. Read its contribution guidelines, issue templates and community norms first, then produce a markdown file ready to paste.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -128,7 +128,7 @@
   {
     "id": "436658551-github-housekeeping",
     "name": "github-housekeeping",
-    "description": "name: github-housekeeping",
+    "description": "Backfill and curate labels and milestones across a repository's whole issue and PR history. Design the taxonomy, classify in bulk, detect AI slop, and reconstruct past releases.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -145,7 +145,7 @@
   {
     "id": "436658551-probe-workflow",
     "name": "probe-workflow",
-    "description": "name: probe-workflow",
+    "description": "Validate a claim about real-host behavior with a temporary GitHub Actions workflow. Measure the environment, iterate on hard assertion gates, then move each finding where it belongs and retire the workflow. Use when local tests and mocks cannot answer how a tool, platform, container or privilege boundary actually behaves.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -162,7 +162,7 @@
   {
     "id": "436658551-repomatic-audit",
     "name": "repomatic-audit",
-    "description": "name: repomatic-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -179,7 +179,7 @@
   {
     "id": "436658551-repomatic-changelog",
     "name": "repomatic-changelog",
-    "description": "name: repomatic-changelog",
+    "description": "Draft, validate, consolidate, fix and archive changelog entries.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -196,7 +196,7 @@
   {
     "id": "436658551-repomatic-deps",
     "name": "repomatic-deps",
-    "description": "name: repomatic-deps",
+    "description": "Generate dependency graphs. Audit pyproject.toml declarations against the version policy. Explore unused dependency APIs that could simplify code, and flag thin dependencies that in-house code could replace. Modernize code against the changelogs of upgraded dependencies.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -213,7 +213,7 @@
   {
     "id": "436658551-repomatic-init",
     "name": "repomatic-init",
-    "description": "name: repomatic-init",
+    "description": "Bootstrap a repository with reusable workflows from kdeldycke/repomatic.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -230,7 +230,7 @@
   {
     "id": "436658551-repomatic-ship",
     "name": "repomatic-ship",
-    "description": "name: repomatic-ship",
+    "description": "Prepare a release. With `--deep`, refactor the whole repository first. Reconcile the changelog, code and docs to the net release state. Then commit, push, and babysit CI until the release PR is built and `main` is green. Stop before the merge. Ask for review in normal use; run fully autonomous under `--dangerously-skip-permissions`.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -247,7 +247,7 @@
   {
     "id": "436658551-repomatic-test-matrix",
     "name": "repomatic-test-matrix",
-    "description": "name: repomatic-test-matrix",
+    "description": "Choose what a repository's CI test matrix covers. Decide which Python versions, operating systems and runner images earn a cell. Mark which axes stay unstable probes, and pick where a one-off job runs. Use when you add or drop a Python version or OS, pin a dependency floor, or place a new job.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -264,7 +264,7 @@
   {
     "id": "436658551-repomatic-topics",
     "name": "repomatic-topics",
-    "description": "name: repomatic-topics",
+    "description": "Optimize a repository's GitHub topics. Analyze the competition on each topic page, then pick the topics that make the project easier to find.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -281,7 +281,7 @@
   {
     "id": "436658551-repomatic-upgrade",
     "name": "repomatic-upgrade",
-    "description": "name: repomatic-upgrade",
+    "description": "Apply what a newer `repomatic` release lets this repository adopt, reuse or drop, then audit its alignment with the tag it now pins. Use after `repomatic init` moved the upstream pin, or to check a repository against upstream conventions.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -298,7 +298,7 @@
   {
     "id": "436658551-sphinx-docs-sync",
     "name": "sphinx-docs-sync",
-    "description": "name: sphinx-docs-sync",
+    "description": "Compare and synchronize Sphinx documentation against the upstream `kdeldycke/repomatic` reference, or across sibling projects. Downstream repos compare against upstream by default. Find the differences in conf.py, install.md, the index.md toctree, pyproject.toml docs dependencies, extra-deps sections, readme badges and static assets. Use when you align documentation structure, catch stale dependencies, or push improvements across Sphinx-enabled repositories.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -315,7 +315,7 @@
   {
     "id": "436658551-translation-sync",
     "name": "translation-sync",
-    "description": "name: translation-sync",
+    "description": "Detect stale translations in readme.*.md and contributing.*.md files. Compare their structure and content against the English source, then draft new translations for the changed sections.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",
@@ -332,7 +332,7 @@
   {
     "id": "436658551-upstream-audit",
     "name": "upstream-audit",
-    "description": "name: upstream-audit",
+    "description": "Create or update the upstream contributions page (docs/upstream.md), which records what this project sends back to its dependencies. Find merged PRs, reported issues, workarounds and declined features.",
     "version": "1.0.0",
     "author": "kdeldycke",
     "repository": "https://github.com/kdeldycke/repomatic",

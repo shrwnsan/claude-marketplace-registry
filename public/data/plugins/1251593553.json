@@ -2,7 +2,7 @@
   {
     "id": "1251593553-proof-checker",
     "name": "proof-checker",
-    "description": "name: proof-checker",
+    "description": "Cross-model deep-review worker for the proof pipeline. Reviews one theorem/lemma or cluster (or a whole paper when run standalone) through independent GPT-6.3-Astra medium review, records issues with failure certificates in the shared proofaudit workspace, and never edits the paper. Whole-paper orchestration and the final report belong to /proofcheck. Use when user says \"verify proof\", \"审证明\", \"check this proof\", \"deep review this lemma\", or wants an independent cross-model check of a specific proof; use /proofcheck for \"proof check\" of a full paper.",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -19,7 +19,7 @@
   {
     "id": "1251593553-proof-repair",
     "name": "proof-repair",
-    "description": "name: proof-repair",
+    "description": "",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -36,7 +36,7 @@
   {
     "id": "1251593553-proof-writer",
     "name": "proof-writer",
-    "description": "name: proof-writer",
+    "description": "Writes rigorous mathematical proofs for ML/AI theory as a provisional proof package that stays `Verification: Not checked` until a cross-model pass (inside /proof-repair step 5B it writes to the per-issue path it is given). Use when asked to prove a theorem, lemma, proposition, or corollary, fill in missing proof steps, formalize a proof sketch, 补全证明, 写证明, 证明某个命题, or determine whether a claimed proof can actually be completed under the stated assumptions.",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -53,7 +53,7 @@
   {
     "id": "1251593553-proofcheck",
     "name": "proofcheck",
-    "description": "name: proofcheck",
+    "description": "Orchestrates a whole-paper audit of the mathematical proofs in a statistics/ML theory paper (statement gate, input provenance, per-unit checks, cross-model review, final report) and the --post-repair convergence audit. Use when user says \"proof check\", \"check proofs\", \"verify proofs\", \"audit paper\", \"检查证明\", \"证明验证\", or wants to verify correctness of a paper's mathematical proofs. For one result or cluster only, /proof-checker is the deep-review worker.",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -70,7 +70,7 @@
   {
     "id": "1251593553-theory-design",
     "name": "theory-design",
-    "description": "name: theory-design",
+    "description": "",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -87,7 +87,7 @@
   {
     "id": "1251593553-theory-sharpen",
     "name": "theory-sharpen",
-    "description": "name: theory-sharpen",
+    "description": "",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",
@@ -104,7 +104,7 @@
   {
     "id": "1251593553-theory-simulation",
     "name": "theory-simulation",
-    "description": "name: theory-simulation",
+    "description": "",
     "version": "1.0.0",
     "author": "gyf9712",
     "repository": "https://github.com/gyf9712/stat-theory-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1479435778-ubench-bug-hunter",
     "name": "ubench-bug-hunter",
-    "description": "name: ubench-bug-hunter",
+    "description": "Hunts deep bugs in an existing repo and fixes them with proof - maps stateful things, finds implicit state machines, raw writes, lost races and broken handoffs, reproduces each suspect, runs property tests, model checks and mutation testing, records every bug in a tracker, then fixes each one cause-first under a locked score. Use when the user wants to find bugs, audit a codebase, hunt state or race bugs, harden a repo, or types /ubench-bug-hunter.",
     "version": "1.0.0",
     "author": "uditgoenka",
     "repository": "https://github.com/uditgoenka/ubench",
@@ -38,7 +38,7 @@
   {
     "id": "1479435778-ubench-build",
     "name": "ubench-build",
-    "description": "name: ubench-build",
+    "description": "Builds a plan or a clear change test-first in vertical slices until measured proof says done - a locked score that must reach its target, a gate ledger, explicit state machines behind one owner function, a checked architecture, property tests, model checks, mutation testing, a cleanup phase and a whole-flow review. Use when the user wants to implement, build, code or cook a feature or fix, continue a ubench-plan folder, or types /ubench-build.",
     "version": "1.0.0",
     "author": "uditgoenka",
     "repository": "https://github.com/uditgoenka/ubench",
@@ -55,7 +55,7 @@
   {
     "id": "1479435778-ubench-convert",
     "name": "ubench-convert",
-    "description": "name: ubench-convert",
+    "description": "Evaluates a whole existing codebase and converts it to a sound architecture - measures the code as it is, names the core issues by root cause, picks a style mix from a catalog of 32 patterns, writes a before and after with a checked boundary table, explicit state machines and a slop kill list, then hands to ubench-plan and ubench-build with the user's approval at every phase. Use when the user wants to restructure, re-architect, modernise, untangle or shrink an existing codebase, or types /ubench-convert.",
     "version": "1.0.0",
     "author": "uditgoenka",
     "repository": "https://github.com/uditgoenka/ubench",
@@ -72,7 +72,7 @@
   {
     "id": "1479435778-ubench-plan",
     "name": "ubench-plan",
-    "description": "name: ubench-plan",
+    "description": "Turns an idea, feature or change into a checked local plan in a numbered folder - brief, grilled decisions, glossary, architecture with a boundary table, explicit state machines, user stories, decision records, solution, test plan, task tracker and gate ledger. Use when the user wants to plan, design, scope or spec a product, feature or change before code is written, or types /ubench-plan.",
     "version": "1.0.0",
     "author": "uditgoenka",
     "repository": "https://github.com/uditgoenka/ubench",
@@ -89,7 +89,7 @@
   {
     "id": "1479435778-ubench-security-audit",
     "name": "ubench-security-audit",
-    "description": "name: ubench-security-audit",
+    "description": "Runs a phased, authorized security audit of a repo or app you own - consent gate first, then recon, static scans, staging-only dynamic checks, an LLM-agent red team - recording every finding with CVSS and OWASP mapping in a pre-filled tracker, a remediation plan and a re-test checklist. Use when the user wants a security audit, VAPT follow-up, vulnerability scan, secrets sweep or hardening review of their own systems, or types /ubench-security-audit.",
     "version": "1.0.0",
     "author": "uditgoenka",
     "repository": "https://github.com/uditgoenka/ubench",

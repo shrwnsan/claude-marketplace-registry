@@ -59,7 +59,7 @@
   {
     "id": "1167791343-fleet-auditor",
     "name": "fleet-auditor",
-    "description": "name: fleet-auditor",
+    "description": "Audits token waste and cost across Claude Code, Codex, OpenClaw, Hermes and OpenCode, with dollar savings. Use when running several agent systems or suspecting idle heartbeats burn tokens.",
     "version": "1.0.0",
     "author": "Alex Greenshpun",
     "repository": "https://github.com/alexgreensh/token-optimizer",
@@ -76,7 +76,7 @@
   {
     "id": "1167791343-resume-checkpoint",
     "name": "resume-checkpoint",
-    "description": "name: resume-checkpoint",
+    "description": "Pulls a prior session's checkpoint as fenced, scrubbed recovery context. Use when the user is continuing prior work; skip it on a fresh, unrelated task.",
     "version": "1.0.0",
     "author": "Alex Greenshpun",
     "repository": "https://github.com/alexgreensh/token-optimizer",
@@ -93,7 +93,7 @@
   {
     "id": "1167791343-token-coach",
     "name": "token-coach",
-    "description": "name: token-coach",
+    "description": "Coaches a token-efficient Claude Code or Codex setup from the user's own usage data. Use when planning a build, fixing a slow or costly setup, or deciding which workflow steps need a model.",
     "version": "1.0.0",
     "author": "Alex Greenshpun",
     "repository": "https://github.com/alexgreensh/token-optimizer",
@@ -110,7 +110,7 @@
   {
     "id": "1167791343-token-dashboard",
     "name": "token-dashboard",
-    "description": "name: token-dashboard",
+    "description": "Answers what a past session cost (\"the Garden session yesterday\", a session id) with a priced number, and opens the Token Optimizer dashboard when asked to see it.",
     "version": "1.0.0",
     "author": "Alex Greenshpun",
     "repository": "https://github.com/alexgreensh/token-optimizer",

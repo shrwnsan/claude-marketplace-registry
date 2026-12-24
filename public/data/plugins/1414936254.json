@@ -439,7 +439,7 @@
   {
     "id": "1414936254-docs-maintenance",
     "name": "docs-maintenance",
-    "description": "name: docs-maintenance",
+    "description": "Writes, updates and audits The Claude Factory's documents from their templates, such as each plugin's README.md, CHANGELOG.md, LICENSE and NOTICE.txt, the root README.md and CHANGELOG.md, and the root policy files (CODE_OF_CONDUCT, CONTRIBUTING, SECURITY, SUPPORT, PRIVACY). Use before and while creating, editing, reviewing or auditing any of these documents, and whenever another skill says to write a document with it, even for a one-line fix.",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -456,7 +456,7 @@
   {
     "id": "1414936254-plugin-catalog-changes",
     "name": "plugin-catalog-changes",
-    "description": "name: plugin-catalog-changes",
+    "description": "Renames, removes, deprecates or merges plugins in this marketplace without breaking existing installs, through the marketplace's renames map. Use whenever a plugin should get a new name, be retired, withdrawn or deprecated, or be folded into another plugin, or when someone asks what users see after a plugin disappears from the catalog, even if they only say \"kill this plugin\" or \"combine these two\".",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -473,7 +473,7 @@
   {
     "id": "1414936254-plugin-icons",
     "name": "plugin-icons",
-    "description": "name: plugin-icons",
+    "description": "Designs, draws, renders, reviews and checks the directory listing icon of every plugin in this marketplace, on the owner-approved shared frame. Use whenever a new plugin needs its icon, an icon should be redesigned, re-rendered or reviewed, a plugin is renamed or removed and its icon source must follow, the consistency check reports PC-09, or plugins are being prepared for Anthropic's directory, even if the request only says \"make it a logo\" or \"it needs a picture\".",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",
@@ -490,7 +490,7 @@
   {
     "id": "1414936254-plugin-releases",
     "name": "plugin-releases",
-    "description": "name: plugin-releases",
+    "description": "Versions and releases a plugin of this marketplace end to end, from the semver bump and its changelog notes to the reviews and checks before the merge, the changelog date, the tag and GitHub Release that CI creates, the checks after, and the backfill of a version that never got its tag. Use whenever a plugin under plugins/ changed and may need a version bump, a new plugin needs its first version, someone asks which semver level a change takes, a version is about to be merged or published, a tag or Release is missing or must be verified, or someone asks how users receive an update, even if they only say \"bump it\", \"ship it\" or \"publish the new version\".",
     "version": "1.0.0",
     "author": "nerymurillohnd",
     "repository": "https://github.com/nerymurillohnd/the-claude-factory",

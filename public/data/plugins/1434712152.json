@@ -21,7 +21,7 @@
   {
     "id": "1434712152-add-skill",
     "name": "add-skill",
-    "description": "name: add-skill",
+    "description": "Add a Claude skill from a GitHub URL to section-team. Use when the user pastes a GitHub link to a skill or skill repo and wants it added, when a job needs a skill that is not installed, or runs /section-team:add-skill <url>. Reviews it for safety, installs it after the user's OK, or without asking only when SECTION_TEAM_AUTO_INSTALL_SKILLS=1, the review is clean and the owner is trusted, assigns it to the right section(s) and records that in the team roster.",
     "version": "1.0.0",
     "author": "afel6",
     "repository": "https://github.com/afel6/section-team",
@@ -38,7 +38,7 @@
   {
     "id": "1434712152-alive-web",
     "name": "alive-web",
-    "description": "name: alive-web",
+    "description": "Opt-in only. Rules for playful, animated or \"alive\" website UI (reactions, easter eggs, micro-interactions), used only when the user asked for that look in this chat or the project's brief. Never for dashboards, status views or the Team Board's cards. For the frontend and uiux sections.",
     "version": "1.0.0",
     "author": "afel6",
     "repository": "https://github.com/afel6/section-team",
@@ -55,7 +55,7 @@
   {
     "id": "1434712152-foundation",
     "name": "foundation",
-    "description": "name: foundation",
+    "description": "Lay the foundation when work first spans two or more builder areas, whether a new platform or a request that adds a second area to an existing product. For the supervisor only. Asks the user a few questions, writes a short frozen foundation note, gets the user's OK, then builds verified slices, one at a time or side by side when they share nothing.",
     "version": "1.0.0",
     "author": "afel6",
     "repository": "https://github.com/afel6/section-team",
@@ -72,7 +72,7 @@
   {
     "id": "1434712152-node-http",
     "name": "node-http",
-    "description": "name: node-http",
+    "description": "Rules for a Node.js HTTP server built on node:http itself (http.createServer, no Express, Fastify or Koa); requests Node answers on its own, client errors, CONNECT, Expect, pipelining, half-close, reading a declared body before replying, and in-process tests for them. For the backend section.",
     "version": "1.0.0",
     "author": "afel6",
     "repository": "https://github.com/afel6/section-team",

@@ -21,7 +21,7 @@
   {
     "id": "1179149819-animation-motion",
     "name": "animation-motion",
-    "description": "name: animation-motion",
+    "description": "Animation patterns for React — Framer Motion, CSS transitions, page transitions, micro-interactions, scroll-driven animations, and reduced-motion accessibility. Keywords: animation, framer motion, transition, micro-interaction, page transition, scroll animation, motion, animate",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -38,7 +38,7 @@
   {
     "id": "1179149819-auth-flows",
     "name": "auth-flows",
-    "description": "name: auth-flows",
+    "description": "Authentication patterns for React apps — Auth.js (NextAuth), Clerk, Supabase Auth. Covers session management, protected routes, role-based access, and OAuth flows. Keywords: authentication, auth, login, sign in, sign up, session, protected route, authorization, OAuth, clerk, supabase auth, nextauth",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -55,7 +55,7 @@
   {
     "id": "1179149819-build-from-canva",
     "name": "build-from-canva",
-    "description": "name: build-from-canva",
+    "description": "Autonomous Canva-to-working-app pipeline. Canva intake, AI token inference with user confirmation, failing tests first, per-component build lanes, pixel-diff visual QA against the Canva exports, E2E, quality gate and build report. Use when the user gives a Canva design URL and wants a working, tested app. Keywords: build from Canva, Canva to React, Canva URL, design to code",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -72,7 +72,7 @@
   {
     "id": "1179149819-build-from-conversation",
     "name": "build-from-conversation",
-    "description": "name: build-from-conversation",
+    "description": "Talk-to-build pipeline with no design file. A bounded interview produces a build spec and design brief, a real Figma file is generated from HTML mockups, and the run hands off to /build-from-figma. Use when the user describes an app in words and has no Figma, Canva or screenshot to start from. Keywords: build from conversation, describe an app, no design file, generate Figma design",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -89,7 +89,7 @@
   {
     "id": "1179149819-build-from-figma",
     "name": "build-from-figma",
-    "description": "name: build-from-figma",
+    "description": "Autonomous Figma-to-working-app pipeline. Intake, design-token lockfile, failing tests first, per-component build lanes, pixel-diff visual QA, E2E, cross-browser, quality gate and build report, for React, Vue, Svelte or React Native. Use when the user gives a Figma URL and wants a working, tested app. Keywords: build from Figma, Figma to React, Figma URL, design to code, pixel-perfect",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -106,7 +106,7 @@
   {
     "id": "1179149819-build-from-screenshot",
     "name": "build-from-screenshot",
-    "description": "name: build-from-screenshot",
+    "description": "Autonomous screenshot- or URL-to-working-app pipeline for React, Vue, Svelte or React Native. Captures or reads the screenshots, infers tokens with user confirmation, writes failing tests first, builds components in per-component lanes, and verifies against the source with pixel diffs, E2E and the quality gate. Use when the user gives a live URL or image files and wants a working app. Keywords: build from screenshot, clone this site, URL to code, image to code",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -123,7 +123,7 @@
   {
     "id": "1179149819-canva-intake",
     "name": "canva-intake",
-    "description": "name: canva-intake",
+    "description": "Structured discovery for Canva designs. Uses Canva AI Connector MCP to export screenshots, Claude vision to analyze page structure and components, and targeted user questions to produce a build-spec.json. Entry point for /build-from-canva pipeline. Keywords: Canva intake, build spec, Canva discovery, Canva interview, Canva design",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -140,7 +140,7 @@
   {
     "id": "1179149819-canva-token-inference",
     "name": "canva-token-inference",
-    "description": "name: canva-token-inference",
+    "description": "AI-powered design token extraction from Canva screenshots. Uses Claude vision to infer colors, typography, spacing, and effects with confidence scoring. Presents tokens for user confirmation before locking. Keywords: Canva tokens, token inference, design tokens, Canva extraction, AI token detection, color extraction, typography detection",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -157,7 +157,7 @@
   {
     "id": "1179149819-ci",
     "name": "ci",
-    "description": "name: ci",
+    "description": "Run the same checks as /verify-all non-interactively, with JSON output and an exit code that reflects overall pass or fail, for CI pipelines, pre-merge gates and automation. Keywords: ci, json, pre-merge, automation, verify",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -174,7 +174,7 @@
   {
     "id": "1179149819-conversation-intake",
     "name": "conversation-intake",
-    "description": "name: conversation-intake",
+    "description": "Structured interview that turns a natural-language app description into a build-spec.json and a design-brief.json — no design file required. Auto-discovers local project context, asks at most 7 targeted questions, and dispatches the conversation-designer agent to make concrete design decisions. Entry point (Phase C0) for the /build-from-conversation pipeline. Keywords: conversation intake, describe an app, talk to build, design brief, build spec, no Figma file",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -191,7 +191,7 @@
   {
     "id": "1179149819-design-brief-to-figma",
     "name": "design-brief-to-figma",
-    "description": "name: design-brief-to-figma",
+    "description": "Generates a real Figma file from a design-brief.json. Renders the brief as one high-fidelity HTML mockup per page (via the conversation-designer agent), serves them locally, creates a new Figma file, and captures each mockup into it with the Figma MCP generate_figma_design tool. Outputs a Figma URL that /build-from-figma consumes. Phase C1 of /build-from-conversation. Keywords: design brief to Figma, generate Figma design, Figma file generation, HTML mockup capture, conversational design",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -208,7 +208,7 @@
   {
     "id": "1179149819-design-token-lock",
     "name": "design-token-lock",
-    "description": "name: design-token-lock",
+    "description": "Extracts exact design values from Figma and writes a lockfile that becomes the single source of truth for colors, typography, spacing, and text content. Generates tailwind.config.ts and tokens.css from the lockfile. Keywords: design tokens, lockfile, Figma variables, token extraction, style drift, Tailwind config generation",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -225,7 +225,7 @@
   {
     "id": "1179149819-e2e-test-generator",
     "name": "e2e-test-generator",
-    "description": "name: e2e-test-generator",
+    "description": "Generates Playwright E2E tests from build-spec.json with app-type-aware templates for web apps, Chrome extensions, and PWAs. Reads e2e flows from the build spec and produces runnable test files. Keywords: E2E tests, Playwright, end-to-end testing, chrome extension testing, PWA testing, integration tests, browser testing",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -242,7 +242,7 @@
   {
     "id": "1179149819-export-design-system",
     "name": "export-design-system",
-    "description": "name: export-design-system",
+    "description": "Exports generated components + design-tokens.lock.json as a publishable pnpm workspace. Generates a framework-agnostic tokens package and a framework-specific component library (React/Vue/Svelte via Vite library mode, React Native via tsc). Includes Tailwind preset, ThemeProvider, Changesets versioning, and a properly configured exports map. Keywords: design system export, component library, npm package, vite lib mode, tailwind preset, changesets, monorepo, publishable",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -259,7 +259,7 @@
   {
     "id": "1179149819-figma-intake",
     "name": "figma-intake",
-    "description": "name: figma-intake",
+    "description": "Structured interview that auto-discovers Figma file structure, project context, and asks 3-5 targeted questions to produce a build-spec.json. Entry point for the autonomous build pipeline. Keywords: Figma intake, build spec, project discovery, figma interview, build plan",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -276,7 +276,7 @@
   {
     "id": "1179149819-figma-to-react-workflow",
     "name": "figma-to-react-workflow",
-    "description": "name: figma-to-react-workflow",
+    "description": "Orchestrates end-to-end Figma-to-React conversion pipeline with enforced TDD, automated pixel-diff visual QA, E2E testing, and app-type awareness (web apps, Chrome extensions, PWAs). Keywords: Figma to React, design tokens, autonomous component generation, Figma conversion, Tailwind config, component library, TDD, E2E, pixel-perfect",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -293,7 +293,7 @@
   {
     "id": "1179149819-form-handling",
     "name": "form-handling",
-    "description": "name: form-handling",
+    "description": "Form patterns with React Hook Form + Zod validation. Covers typed forms, field arrays, multi-step wizards, server actions, and accessible error handling. Keywords: form, form handling, react hook form, zod, validation, form validation, multi-step form, wizard",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -310,7 +310,7 @@
   {
     "id": "1179149819-indesign-conversion",
     "name": "indesign-conversion",
-    "description": "name: indesign-conversion",
+    "description": "Convert an exported Adobe InDesign IDML package or PDF into typed React components, design tokens, and Storybook stories via the @aurelius/pipeline InDesign pipeline. Use when a designer hands you an .idml or .pdf and you need a starting React component set. Keywords: InDesign to React, IDML, PDF to React, indesign pipeline, design tokens from InDesign, brochure to React, print to web, aurelius pipeline indesign",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -327,7 +327,7 @@
   {
     "id": "1179149819-lint",
     "name": "lint",
-    "description": "name: lint",
+    "description": "Run ESLint and Prettier across the project, auto-fix what they can, type-check, and report what is left. Use when asked to lint, format or clean up code style. Keywords: lint, format, eslint, prettier, code style",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -344,7 +344,7 @@
   {
     "id": "1179149819-parallel-orchestration",
     "name": "parallel-orchestration",
-    "description": "name: parallel-orchestration",
+    "description": "Concurrent phase runner for the build pipelines. Dispatches Phases 4.5-9 in parallel after the component-lanes workflow, or all of Phases 4-9 when workflows are unavailable, respecting the dependency graph and resource constraints in pipeline.config.json",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -361,7 +361,7 @@
   {
     "id": "1179149819-react-accessibility",
     "name": "react-accessibility",
-    "description": "name: react-accessibility",
+    "description": "Accessibility patterns for React applications. Covers ARIA patterns for common components, eslint-plugin-jsx-a11y, keyboard navigation, focus management, screen reader testing, color contrast validation, and accessible forms. Keywords: accessibility, a11y, WCAG, ARIA, keyboard navigation, screen reader, focus management, color contrast, accessible forms",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -378,7 +378,7 @@
   {
     "id": "1179149819-react-component-development",
     "name": "react-component-development",
-    "description": "name: react-component-development",
+    "description": "Component patterns and best practices for React with TypeScript. Covers functional components, custom hooks, state management, composition patterns, error boundaries, server components, and form handling. Keywords: React component, hooks, state management, TypeScript component, custom hooks, Zustand, useReducer, compound components, render props, server components",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -395,7 +395,7 @@
   {
     "id": "1179149819-react-performance-optimization",
     "name": "react-performance-optimization",
-    "description": "name: react-performance-optimization",
+    "description": "Performance profiling and optimization for React applications. Covers React Profiler, bundle analysis, code splitting, memoization patterns, image optimization, Core Web Vitals, and server-side rendering performance. Keywords: performance, bundle size, code splitting, web vitals, profiling, React.memo, useMemo, useCallback, lazy loading, LCP, INP, CLS",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -412,7 +412,7 @@
   {
     "id": "1179149819-react-testing-workflows",
     "name": "react-testing-workflows",
-    "description": "name: react-testing-workflows",
+    "description": "Testing strategy and execution for React applications. Covers Vitest configuration, React Testing Library patterns, custom hook testing, Playwright E2E, Storybook stories and play functions, and coverage reporting. Keywords: test, vitest, testing library, playwright, storybook, coverage, unit test, integration test, e2e, renderHook, userEvent",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -429,7 +429,7 @@
   {
     "id": "1179149819-screenshot-intake",
     "name": "screenshot-intake",
-    "description": "name: screenshot-intake",
+    "description": "Use when a user provides a URL or screenshot files and wants to build an app from them, or when starting /build-from-screenshot. Captures pages via Chrome DevTools or Playwright MCP, analyzes structure with Claude vision, and produces build-spec.json. Keywords: screenshot intake, URL capture, build spec, screenshot discovery, website clone, screenshot interview, image to code, URL to code",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -446,7 +446,7 @@
   {
     "id": "1179149819-seo-metadata",
     "name": "seo-metadata",
-    "description": "name: seo-metadata",
+    "description": "SEO patterns for React apps — Next.js Metadata API, Open Graph, structured data (JSON-LD), sitemap generation, and Core Web Vitals optimization. Keywords: SEO, metadata, open graph, og image, sitemap, structured data, json-ld, meta tags, social sharing",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -463,7 +463,7 @@
   {
     "id": "1179149819-state-management",
     "name": "state-management",
-    "description": "name: state-management",
+    "description": "State management patterns for React apps — Zustand, TanStack Query, Context, URL state. Guides architecture decisions for local, global, server, and URL state. Keywords: state management, zustand, tanstack query, react query, global state, server state, data fetching, caching",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -480,7 +480,7 @@
   {
     "id": "1179149819-storybook-story-generation",
     "name": "storybook-story-generation",
-    "description": "name: storybook-story-generation",
+    "description": "Use after React components are built (Phase 4.5 of the Figma/Canva/screenshot pipeline) or whenever a project needs Storybook coverage — auto-generates .stories.tsx and .mdx docs from components via ts-morph AST parsing, with prop controls, variant stories, action args, and default args. Keywords: Storybook, generate stories, .stories.tsx, MDX docs, argTypes, controls, autodocs, CSF3, variant stories, action args, component documentation, story generation, ts-morph",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -497,7 +497,7 @@
   {
     "id": "1179149819-tdd-from-figma",
     "name": "tdd-from-figma",
-    "description": "name: tdd-from-figma",
+    "description": "Writes failing tests FIRST from Figma structure and the design token lockfile, then implementation makes them pass. Per-component TDD cycle using exact values from design-tokens.lock.json. App-type-aware: generates Chrome extension, PWA, and web app test templates. Keywords: TDD, test-driven development, Figma tests, component testing, red-green-refactor, lockfile assertions, chrome extension tests, PWA tests",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -514,7 +514,7 @@
   {
     "id": "1179149819-test",
     "name": "test",
-    "description": "name: test",
+    "description": "Run the Vitest suite (React Testing Library for components): everything, one file, a name pattern, or with coverage, and report failures clearly. Use when asked to run tests or check coverage. Keywords: test, vitest, coverage, run tests",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -531,7 +531,7 @@
   {
     "id": "1179149819-verify-all",
     "name": "verify-all",
-    "description": "name: verify-all",
+    "description": "Run every local quality check (lint and format, types, tests, accessibility, design tokens, dead code, security, bundle size, agent plugins, renderers, Claude Code conformance) through ./scripts/verify-all.sh and report a pass/fail summary. Use before opening a pull request or calling work done. Keywords: verify all, quality gate, run all checks",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",
@@ -548,7 +548,7 @@
   {
     "id": "1179149819-visual-qa-verification",
     "name": "visual-qa-verification",
-    "description": "name: visual-qa-verification",
+    "description": "Automated visual QA with pixel-level diff comparison, iterative fix loop, and cross-browser verification. Uses pixelmatch for programmatic screenshot comparison with region-based analysis. Covers responsive checks, Lighthouse audits, and accessibility validation. Keywords: verify app, visual QA, compare to Figma, check screenshots, responsive test, pixel-perfect check, cross-browser testing, visual diff, pixelmatch",
     "version": "1.0.0",
     "author": "PMDevSolutions",
     "repository": "https://github.com/PMDevSolutions/Aurelius",

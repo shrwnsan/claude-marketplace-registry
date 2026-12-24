@@ -24,7 +24,7 @@
   {
     "id": "1214251138-ask-before-writing",
     "name": "ask-before-writing",
-    "description": "description: Structured dialogue to extract and clarify what the author wants to say before writing anything. Adapts completely to the genre preset — questions for a memoirist sound nothing like quest",
+    "description": "Structured dialogue to extract and clarify what the author wants to say before writing anything. Adapts completely to the genre preset — questions for a memoirist sound nothing like questions for an essayist. Use this BEFORE any writing task.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -41,7 +41,7 @@
   {
     "id": "1214251138-chapter",
     "name": "chapter",
-    "description": "description: Guided chapter macro. Runs the complete writing cycle for one chapter — concept dialogue, writing, demolition, and integration — in sequence. Supports resume: if interrupted, picks up fro",
+    "description": "Guided chapter macro. Runs the complete writing cycle for one chapter — concept dialogue, writing, demolition, and integration — in sequence. Supports resume: if interrupted, picks up from where it left off. Use this instead of running ask-before-writing, write, demolish, and integrate separately.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -58,7 +58,7 @@
   {
     "id": "1214251138-character-check",
     "name": "character-check",
-    "description": "description: Optional. Verifies that a character behaves consistently with their profile in a written chapter or scene. Run after writing any chapter that features a profiled character. Flags behavior",
+    "description": "Optional. Verifies that a character behaves consistently with their profile in a written chapter or scene. Run after writing any chapter that features a profiled character. Flags behavioral drift, voice inconsistencies, and contradictions with the established psychology. Works alongside demolish — demolish attacks the argument, character-check attacks the character.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -75,7 +75,7 @@
   {
     "id": "1214251138-character-interview",
     "name": "character-interview",
-    "description": "description: Optional. Deep interview to define a character's psychology, behavior, contradictions, and voice. Use for any character — real or fictional — whose consistency matters across chapters. Ru",
+    "description": "Optional. Deep interview to define a character's psychology, behavior, contradictions, and voice. Use for any character — real or fictional — whose consistency matters across chapters. Run once per character before writing scenes that feature them. Creates a character file in characters/ that all other skills will reference.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -92,7 +92,7 @@
   {
     "id": "1214251138-check",
     "name": "check",
-    "description": "description: Quick installation and setup check. Run this first after installing the plugin to verify everything works. Takes about 60 seconds. No content is created or modified. Also useful any time ",
+    "description": "Quick installation and setup check. Run this first after installing the plugin to verify everything works. Takes about 60 seconds. No content is created or modified. Also useful any time something feels broken.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -109,7 +109,7 @@
   {
     "id": "1214251138-consistency-check",
     "name": "consistency-check",
-    "description": "description: Cross-chapter consistency audit. Reads all written chapters and book-memory.md to find term drift, tone inconsistencies, broken promises, contradicted claims, and repeated examples. Run e",
+    "description": "Cross-chapter consistency audit. Reads all written chapters and book-memory.md to find term drift, tone inconsistencies, broken promises, contradicted claims, and repeated examples. Run every 3-4 chapters, or any time something feels off. Produces a prioritized list of inconsistencies for the author to resolve.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -126,7 +126,7 @@
   {
     "id": "1214251138-corrections",
     "name": "corrections",
-    "description": "description: Collect and apply the corrections the author makes while re-reading the book away from the computer. Generates a review PDF with paragraph IDs in the margin (3.12 = chapter 3, paragraph 1",
+    "description": "Collect and apply the corrections the author makes while re-reading the book away from the computer. Generates a review PDF with paragraph IDs in the margin (3.12 = chapter 3, paragraph 12), imports highlights and comments from the annotated PDF, or parses free-form notes (phone notes, voice dictation, photos of marked-up printed pages). Everything goes into corrections.md, then gets applied one by one with confirmation.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -143,7 +143,7 @@
   {
     "id": "1214251138-demolish-persona",
     "name": "demolish-persona",
-    "description": "description: Runs a demolition of a chapter from the perspective of a specific reader persona. Use after the standard demolish cycle, or instead of it when you want a specific type of reader's reactio",
+    "description": "Runs a demolition of a chapter from the perspective of a specific reader persona. Use after the standard demolish cycle, or instead of it when you want a specific type of reader's reaction. Available personas: target-reader, hostile-reader, domain-expert, editor, out-of-target. The author can also create custom personas. Each persona finds different problems — run multiple for a full picture.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -160,7 +160,7 @@
   {
     "id": "1214251138-demolish",
     "name": "demolish",
-    "description": "description: Hostile critical analysis of written text. Use AFTER a draft exists. Systematically finds every structural weakness, logical flaw, undefined concept, internal contradiction, and problemat",
+    "description": "Hostile critical analysis of written text. Use AFTER a draft exists. Systematically finds every structural weakness, logical flaw, undefined concept, internal contradiction, and problematic implication — one at a time. This is not feedback. It is demolition.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -177,7 +177,7 @@
   {
     "id": "1214251138-export-docx",
     "name": "export-docx",
-    "description": "description: Export the assembled manuscript as a DOCX file. Generates a clean Word document with proper styles — ready to send to an editor, literary agent, or traditional publisher. Run after manusc",
+    "description": "Export the assembled manuscript as a DOCX file. Generates a clean Word document with proper styles — ready to send to an editor, literary agent, or traditional publisher. Run after manuscript-final has assembled the manuscript.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -194,7 +194,7 @@
   {
     "id": "1214251138-export-epub",
     "name": "export-epub",
-    "description": "description: Export the assembled manuscript as an EPUB file. Generates a clean, well-structured EPUB compatible with all major e-readers (Kindle, Kobo, Apple Books, etc.). Run after manuscript-final ",
+    "description": "Export the assembled manuscript as an EPUB file. Generates a clean, well-structured EPUB compatible with all major e-readers (Kindle, Kobo, Apple Books, etc.). Run after manuscript-final has assembled the manuscript.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -211,7 +211,7 @@
   {
     "id": "1214251138-export-kdp",
     "name": "export-kdp",
-    "description": "description: KDP Ready Pack — a PAID service (the skill is free, the pack is paid; the price comes from the service and is shown before anything is sent). Turns the book, or the author's own PDF / EPU",
+    "description": "KDP Ready Pack — a PAID service (the skill is free, the pack is paid; the price comes from the service and is shown before anything is sent). Turns the book, or the author's own PDF / EPUB / front cover art, into a pack ready for Amazon KDP — print-ready paperback interior, full wrap cover, optimised Kindle EPUB, eBook cover, listing metadata, preflight report with a fix for every problem and an upload checklist. Free watermarked preview before paying (3 free previews per job: the first one plus up to 2 after fixing the files); payment can come later; pending jobs are remembered; packs are recoverable by email. Never uploads to KDP, never generates cover art, never answers the AI disclosure for the author.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -228,7 +228,7 @@
   {
     "id": "1214251138-export-pdf",
     "name": "export-pdf",
-    "description": "description: Export the assembled manuscript as a readable PDF. Generates a clean, well-formatted PDF with cover page, table of contents, and chapter layout — ready to share with beta readers or distr",
+    "description": "Export the assembled manuscript as a readable PDF. Generates a clean, well-formatted PDF with cover page, table of contents, and chapter layout — ready to share with beta readers or distribute as a first draft. Run after manuscript-final has assembled the manuscript.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -245,7 +245,7 @@
   {
     "id": "1214251138-finish",
     "name": "finish",
-    "description": "description: Guided closing macro. Runs the complete book-closing sequence — introduction, conclusion, arc audit, manuscript assembly. Supports resume: if interrupted, picks up from the last completed",
+    "description": "Guided closing macro. Runs the complete book-closing sequence — introduction, conclusion, arc audit, manuscript assembly. Supports resume: if interrupted, picks up from the last completed step.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -262,7 +262,7 @@
   {
     "id": "1214251138-freeflow",
     "name": "freeflow",
-    "description": "description: Use when the author is blocked, doesn't know where to start, or has ideas that aren't organized yet. The author speaks or writes freely — stream of consciousness, voice notes transcribed,",
+    "description": "Use when the author is blocked, doesn't know where to start, or has ideas that aren't organized yet. The author speaks or writes freely — stream of consciousness, voice notes transcribed, rough fragments, anything. The skill extracts structure, claims, and usable material from the raw output. No judgment, no interruption during the dump. Organization happens after.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -279,7 +279,7 @@
   {
     "id": "1214251138-gallery",
     "name": "gallery",
-    "description": "description: Submit the book to the gallery on claudeghostwriter.com. Drafts the book entry with the author (title, genres, short description, links, cover), validates it against the site's rules, the",
+    "description": "Submit the book to the gallery on claudeghostwriter.com. Drafts the book entry with the author (title, genres, short description, links, cover), validates it against the site's rules, then opens a pull request on the website repository with the GitHub CLI — or, without it, a pre-filled \"Add my book\" issue. Nothing is sent without the author's explicit OK. Promotion notice — it also offers to add the plugin's \"Written with Ghost Writer\" badge (links to claudeghostwriter.com) to the book's README, only after the author says yes.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -296,7 +296,7 @@
   {
     "id": "1214251138-graph",
     "name": "graph",
-    "description": "description: The book graph — characters, organizations, objects, places, concepts, terms and events (card types depend on the genre preset), linked to each other and to the exact line of the chapter ",
+    "description": "The book graph — characters, organizations, objects, places, concepts, terms and events (card types depend on the genre preset), linked to each other and to the exact line of the chapter they come from. Feeds itself: only chapters with `status: complete` enter it, and it re-syncs whenever a complete chapter changes version. Other skills call its Sync procedure; run it by hand only to look something up, to force a sync, or to migrate an old graph.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -313,7 +313,7 @@
   {
     "id": "1214251138-help",
     "name": "help",
-    "description": "description: Quick reference for all available Ghost Writer commands. Shows every skill grouped by workflow phase, with a one-line description and usage example. Run any time you forget what's availab",
+    "description": "Quick reference for all available Ghost Writer commands. Shows every skill grouped by workflow phase, with a one-line description and usage example. Run any time you forget what's available or what to do next.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -330,7 +330,7 @@
   {
     "id": "1214251138-integrate",
     "name": "integrate",
-    "description": "description: Translate the author's responses to demolition into precise text modifications. Use AFTER demolish. Nothing is modified without the author's explicit approval. One integration at a time.",
+    "description": "Translate the author's responses to demolition into precise text modifications. Use AFTER demolish. Nothing is modified without the author's explicit approval. One integration at a time.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -347,7 +347,7 @@
   {
     "id": "1214251138-longform-upgrade",
     "name": "longform-upgrade",
-    "description": "description: Activates long-form mode for books with 10+ chapters. Restructures the project into parts, splits book-memory.md into per-part memory files, adds chapter summaries to existing files, and ",
+    "description": "Activates long-form mode for books with 10+ chapters. Restructures the project into parts, splits book-memory.md into per-part memory files, adds chapter summaries to existing files, and updates all skills to use lazy reading. Run automatically when the 10th chapter is completed, or manually at any time.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -364,7 +364,7 @@
   {
     "id": "1214251138-manuscript-final",
     "name": "manuscript-final",
-    "description": "description: Final manuscript audit and preparation. Run after introduction, all chapters, and conclusion are complete and integrated. Performs a full arc check, verifies all promises are kept, checks",
+    "description": "Final manuscript audit and preparation. Run after introduction, all chapters, and conclusion are complete and integrated. Performs a full arc check, verifies all promises are kept, checks opening-closing correspondence, and produces a clean manuscript ready for submission or publication. This is the last skill to run.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -381,7 +381,7 @@
   {
     "id": "1214251138-podcast",
     "name": "podcast",
-    "description": "description: Turn the book into a narrated podcast — one episode per chapter. Picks and tunes the narrator voice with audio samples, adapts each chapter into a script written for the ear (author appro",
+    "description": "Turn the book into a narrated podcast — one episode per chapter. Picks and tunes the narrator voice with audio samples, adapts each chapter into a script written for the ear (author approves every script), then renders MP3 episodes and an RSS feed. Free by default — Piper TTS (offline) + ffmpeg, no API keys — or ElevenLabs (paid API) for premium stock voices (never cloned or real-person voices).",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -398,7 +398,7 @@
   {
     "id": "1214251138-proofread",
     "name": "proofread",
-    "description": "description: Grammar and style check for a chapter or section. Finds grammatical errors, style inconsistencies, repeated words, rhythm problems, and forbidden phrases from the author's voice profile. ",
+    "description": "Grammar and style check for a chapter or section. Finds grammatical errors, style inconsistencies, repeated words, rhythm problems, and forbidden phrases from the author's voice profile. Run before integrating feedback or before final draft.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -415,7 +415,7 @@
   {
     "id": "1214251138-resume",
     "name": "resume",
-    "description": "description: The one command to remember. Run this whenever you open the project and don't know where to start. Shows what you last did, what's waiting, and exactly what to do next — one clear recomme",
+    "description": "The one command to remember. Run this whenever you open the project and don't know where to start. Shows what you last did, what's waiting, and exactly what to do next — one clear recommendation. Nothing else.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -432,7 +432,7 @@
   {
     "id": "1214251138-retune",
     "name": "retune",
-    "description": "description: Use when the author reads a draft and says \"this doesn't sound like me.\" Takes free-form input from the author — how they would say it, a voice note transcribed, a rough rewrite, anything",
+    "description": "Use when the author reads a draft and says \"this doesn't sound like me.\" Takes free-form input from the author — how they would say it, a voice note transcribed, a rough rewrite, anything — and uses it to retune the chapter to their actual voice. Not a structural critique. Not a demolition. A voice realignment.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -449,7 +449,7 @@
   {
     "id": "1214251138-review",
     "name": "review",
-    "description": "description: Full review macro. Runs demolition from all five reader personas in sequence — editor, target-reader, hostile-reader, domain-expert, out-of-target — then integrates all responses. Support",
+    "description": "Full review macro. Runs demolition from all five reader personas in sequence — editor, target-reader, hostile-reader, domain-expert, out-of-target — then integrates all responses. Supports resume: if interrupted mid-review, picks up from the last completed persona.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -466,7 +466,7 @@
   {
     "id": "1214251138-revise",
     "name": "revise",
-    "description": "description: Editorial revision pass. Checks grammar and spelling, punctuation and writing rules from style-rules.md, event timeline, per-character details (age, appearance, names, relationships), and",
+    "description": "Editorial revision pass. Checks grammar and spelling, punctuation and writing rules from style-rules.md, event timeline, per-character details (age, appearance, names, relationships), and continuity of details introduced in one chapter and reused in another (objects, places, dates, numbers, wording). Run on a single chapter after integrate, or on the whole book before manuscript-final. Proposes every fix — never applies without confirmation.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -483,7 +483,7 @@
   {
     "id": "1214251138-rules",
     "name": "rules",
-    "description": "description: Manage the book's writing rules in style-rules.md — punctuation conventions and custom rules like \"never use a colon to introduce a subordinate clause\" or \"always use double quotes for th",
+    "description": "Manage the book's writing rules in style-rules.md — punctuation conventions and custom rules like \"never use a colon to introduce a subordinate clause\" or \"always use double quotes for thoughts\". Add, list, edit, remove. Rules are enforced by write, integrate and revise.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -500,7 +500,7 @@
   {
     "id": "1214251138-session-start",
     "name": "session-start",
-    "description": "description: Run at the start of every writing session. Reads the full project state and acts as an editorial assistant briefing the author: where you left off, what's pending, what to work on today. ",
+    "description": "Run at the start of every writing session. Reads the full project state and acts as an editorial assistant briefing the author: where you left off, what's pending, what to work on today. Replaces the need to remember context between sessions. Should be the first thing run when opening the project.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -517,7 +517,7 @@
   {
     "id": "1214251138-setup-author",
     "name": "setup-author",
-    "description": "description: First onboarding session. Interviews the author about themselves — their background, expertise, worldview, and relationship with the reader. Run this before setup-book and setup-voice. Po",
+    "description": "First onboarding session. Interviews the author about themselves — their background, expertise, worldview, and relationship with the reader. Run this before setup-book and setup-voice. Populates the author section of book.config.json.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -534,7 +534,7 @@
   {
     "id": "1214251138-setup-book",
     "name": "setup-book",
-    "description": "description: Second onboarding session. Brainstorms and defines the book — its central claim, structure, target reader, and purpose. Run after setup-author. Populates the book section of book.config.j",
+    "description": "Second onboarding session. Brainstorms and defines the book — its central claim, structure, target reader, and purpose. Run after setup-author. Populates the book section of book.config.json and generates a first draft of outline.md.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -551,7 +551,7 @@
   {
     "id": "1214251138-setup-voice",
     "name": "setup-voice",
-    "description": "description: Third onboarding session. Defines the author's tone of voice through guided interview AND analysis of writing samples they provide. Run after setup-author and setup-book. Populates author",
+    "description": "Third onboarding session. Defines the author's tone of voice through guided interview AND analysis of writing samples they provide. Run after setup-author and setup-book. Populates author_voice in book.config.json. After this session, the plugin is ready to write.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -568,7 +568,7 @@
   {
     "id": "1214251138-site",
     "name": "site",
-    "description": "description: Build the book's website (its footer carries the plugin's own promotion: a \"Written with Ghost Writer\" badge linking to claudeghostwriter.com, on by default, set badge to false in site.ya",
+    "description": "Build the book's website (its footer carries the plugin's own promotion: a \"Written with Ghost Writer\" badge linking to claudeghostwriter.com, on by default, set badge to false in site.yaml to remove it) — one pre-generated page ready for GitHub Pages, mobile first. Opening with cover and tagline, the book with a download button, featured characters or key ideas, the podcast episodes with RSS feed, and the explorable book graph (search, chapters, open points). Each optional section appears only when its source exists. Texts come from a short dialogue with the author and live in site.yaml.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -585,7 +585,7 @@
   {
     "id": "1214251138-start",
     "name": "start",
-    "description": "description: Guided onboarding macro. Runs the complete setup sequence — author interview, book definition with genre preset, and voice fingerprint. Supports resume: if interrupted mid-onboarding, pic",
+    "description": "Guided onboarding macro. Runs the complete setup sequence — author interview, book definition with genre preset, and voice fingerprint. Supports resume: if interrupted mid-onboarding, picks up from the last completed session.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -602,7 +602,7 @@
   {
     "id": "1214251138-status",
     "name": "status",
-    "description": "description: Show the current state of the book project. Chapters completed, in draft, or not yet written. Suggests the next step. Use any time to get an overview of the project.",
+    "description": "Show the current state of the book project. Chapters completed, in draft, or not yet written. Suggests the next step. Use any time to get an overview of the project.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -619,7 +619,7 @@
   {
     "id": "1214251138-wizard",
     "name": "wizard",
-    "description": "description: Project setup wizard for authors who don't know where to start. No configuration required. The author describes their idea in any form — a few sentences, a ramble, a vague feeling — and t",
+    "description": "Project setup wizard for authors who don't know where to start. No configuration required. The author describes their idea in any form — a few sentences, a ramble, a vague feeling — and the wizard builds the entire project setup from the conversation. Determines genre, author voice, book premise, and target reader through dialogue. At the end, book.config.json and outline.md are ready and the author can start writing immediately.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -636,7 +636,7 @@
   {
     "id": "1214251138-write-closing",
     "name": "write-closing",
-    "description": "description: Write the book's conclusion. Run after all chapters and the introduction are complete. The conclusion closes the arc opened by the introduction — it does not summarize, it lands. Reads th",
+    "description": "Write the book's conclusion. Run after all chapters and the introduction are complete. The conclusion closes the arc opened by the introduction — it does not summarize, it lands. Reads the entire book and the introduction before writing.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -653,7 +653,7 @@
   {
     "id": "1214251138-write-opening",
     "name": "write-opening",
-    "description": "description: Write the book's introduction or opening chapter. Run AFTER all other chapters are complete — not before. The introduction is written last because it can only make promises the book has a",
+    "description": "Write the book's introduction or opening chapter. Run AFTER all other chapters are complete — not before. The introduction is written last because it can only make promises the book has actually kept. Reads the entire book before writing a single word.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",
@@ -670,7 +670,7 @@
   {
     "id": "1214251138-write",
     "name": "write",
-    "description": "description: Generate a section of the book from the outline. Use AFTER ask-before-writing is complete and the author has confirmed the summary. Requires book.config.json and outline.md to exist in th",
+    "description": "Generate a section of the book from the outline. Use AFTER ask-before-writing is complete and the author has confirmed the summary. Requires book.config.json and outline.md to exist in the project directory.",
     "version": "1.0.0",
     "author": "simonediroma",
     "repository": "https://github.com/simonediroma/claude-ghost-writer",

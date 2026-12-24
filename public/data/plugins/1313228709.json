@@ -22,7 +22,7 @@
   {
     "id": "1313228709-checkpoint",
     "name": "checkpoint",
-    "description": "name: checkpoint",
+    "description": "Apply the chat to the board before a compaction. Every owner verdict, decision and question filed onto its issue, session.md trimmed. - Use on \"checkpoint\", \"harden this chat\", \"save the conversation\", and when the owner compacts, clears or leaves the chat now, or asks whether it is safe to. Talk about a later new chat, or about what to do when a chat gets long, is not it.",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -40,7 +40,7 @@
   {
     "id": "1313228709-diagnose",
     "name": "diagnose",
-    "description": "name: diagnose",
+    "description": "Reproduce-first debugging, a red-capable repro before any hypothesis or edit. - Use when investigating a bug, a failing test, unexpected behavior, or a crash. Triggers on \"diagnose\", \"debug this\", \"why is this failing\", \"not working\", \"broken\", \"repro\", \"root cause\".",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -58,7 +58,7 @@
   {
     "id": "1313228709-feature",
     "name": "feature",
-    "description": "name: feature",
+    "description": "Scaled feature flow (explore, interview, propose, gate, build, review); ceremony scales with the task. - Use when starting a non-trivial feature or change (\"build\", \"add\", \"implement\", \"create a feature\"), on issue work (the workflow:feature hook loads it), or when invoked (/workkit:feature).",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -76,7 +76,7 @@
   {
     "id": "1313228709-interview",
     "name": "interview",
-    "description": "name: interview",
+    "description": "Alignment grill, a categorized sweep of every assumption and decision the human owns, asked in chat rounds with recommendations, closing by sending the answers to the spec worker, which writes the spec from them. - Use when starting ambiguous work, before a real spec is written, or on \"interview me\", \"grill me\", \"ask me questions\".",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -94,7 +94,7 @@
   {
     "id": "1313228709-migrate",
     "name": "migrate",
-    "description": "name: migrate",
+    "description": "",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -112,7 +112,7 @@
   {
     "id": "1313228709-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Multi-lens code review (parallel lenses, a separate scorer, only findings ≥80 confidence reach the report). - Use when the user asks to \"review this\", \"review the diff\", \"code review\", \"check my changes\", \"review the PR\", \"simplify this\", or before shipping substantial work.",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -130,7 +130,7 @@
   {
     "id": "1313228709-ship",
     "name": "ship",
-    "description": "name: ship",
+    "description": "Ship the flow, commit, push, release (the version, the GitHub release and the publish), deploy, every step through one `workkit ship` call that fires the repo's hooks where each step happens; the owner's \"commit\" and \"push\" are the same call at an earlier stage, \"release\" is \"ship\", and \"deploy\" is every step still left, then the deploy. - Use when the OWNER commands a ship, a release, a commit, a push or a deploy, by /workkit:ship, the word in their own message (\"ship it\", \"ship this\", \"release it\", \"commit\", \"commit and push\", \"push\", \"deploy it\"), or a yes to your question that asks for one. A passing mention (\"we can ship later\") is not it; no agent starts a ship without the owner's word.",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -148,7 +148,7 @@
   {
     "id": "1313228709-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Plain-language brief on the open issues, here or across every project (what each does in the product, the QA walkthrough, the batch plan with each batch's status). - Use when the user asks \"what's next\", \"where are we\", \"status\", \"what's left\", \"what am I waiting on\", \"what do I check\", \"qa walkthrough\", \"brief me\".",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",
@@ -166,7 +166,7 @@
   {
     "id": "1313228709-triage",
     "name": "triage",
-    "description": "name: triage",
+    "description": "Route each entry to one home, then print the Filed trail. - Use on \"triage\", \"file my notes\", \"empty the inbox\" (the bare word drains everything), numbers with a triage word (\"215 211 triage\", \"spec 215\") for those only, a merge or dedupe ask, or when state-check reports inbox items.",
     "version": "1.0.0",
     "author": "itw-creative-works",
     "repository": "https://github.com/itw-creative-works/workkit",

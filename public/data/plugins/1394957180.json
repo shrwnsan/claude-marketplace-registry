@@ -22,7 +22,7 @@
   {
     "id": "1394957180-check",
     "name": "check",
-    "description": "name: check",
+    "description": "Validate the project's .claude/code-kit.json and show who owns what. Use after changing the config, when a path's owner or layer is unclear, or when the person asks what the kit enforces here.",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -40,7 +40,7 @@
   {
     "id": "1394957180-design",
     "name": "design",
-    "description": "name: design",
+    "description": "Design a design story's screens with the person before any of them is built, and record each approved design so its screen can be coded. Reads the screens the specs list, designs them in the project's design tool (Paper, Figma, Pencil) or as design files under design/, shows them, iterates on the person's feedback, exports each approved screen's states into design/ as files a lane can read, and adds them to the design register the design gate reads. --hand-over exports designs approved before that are still only in the tool. Use when code-kit next or the loop gives the design step, when a lane was refused for a screen whose design isn't approved, or runs /code-kit:design [story IDs].",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -58,7 +58,7 @@
   {
     "id": "1394957180-dispatch",
     "name": "dispatch",
-    "description": "name: dispatch",
+    "description": "Hand stories from the plan to their lane agents, one per lane, every free lane at once. Picks the ready stories, checks each is buildable, briefs each lane agent with its story, requirements and acceptance criteria, and starts it on its own branch and worktree. Use when the lead is ready to start building, asks what to work on next, or runs /code-kit:dispatch [story IDs, a milestone, or \"next\"].",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -76,7 +76,7 @@
   {
     "id": "1394957180-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Set up code-kit in a project, or bring an existing setup up to date. Works from the project's docs (new builds) or from its code (brownfield), drafts .claude/code-kit.json, the lane agents and the CLAUDE.md section, and shows the person exactly what changes before anything is enforced. Use when the person says to apply the kit to a project, to re-run or refresh it, or runs /code-kit:init [docs path].",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -94,7 +94,7 @@
   {
     "id": "1394957180-next",
     "name": "next",
-    "description": "name: next",
+    "description": "The one command for code-kit. Reads where the project stands (a blank folder, a spec being shaped, a ready spec, existing code, a draft config, stories ready, finished or being built) and runs the right skill in the right order, carrying on until something needs the person. Use when the person runs /code-kit:next, asks \"what now?\" or \"what's next?\", wants to start a project with code-kit without knowing which skill to use, or comes back to a project mid-build.",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -112,7 +112,7 @@
   {
     "id": "1394957180-review",
     "name": "review",
-    "description": "name: review",
+    "description": "The lead's review of a lane's finished branch before it merges. Runs code-kit verify on the branch, checks the work against its story's requirements and acceptance criteria, the spec-check report, the approval log and the tests, runs the security reviewer on sensitive changes, and ends with merge or send back. Use when a lane agent or person finishes a story, when the person asks to review a branch or pull request, or runs /code-kit:review [branch, story ID or PR number].",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -130,7 +130,7 @@
   {
     "id": "1394957180-spec-check",
     "name": "spec-check",
-    "description": "name: spec-check",
+    "description": "Check a task against the project's specs before implementing it, and again before declaring it done. Produces the requirement table that the code-kit path guard requires before a lane writes code on a branch. Use at the start of any non-trivial task, or when checking code against the spec.",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -148,7 +148,7 @@
   {
     "id": "1394957180-spec-design",
     "name": "spec-design",
-    "description": "name: spec-design",
+    "description": "Turn an idea into a buildable specification by working it through with the person. Frames the problem, explores options, asks the questions that decide scope and behaviour, and writes the brief, specs, architecture, standards, principles and plan that code-kit init and spec-check work from. Use when someone starts a new product or feature with an idea rather than a spec, wants to ideate or shape requirements, or runs /code-kit:spec-design [idea or docs path]. Also use to resume or extend specs it wrote earlier.",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",
@@ -166,7 +166,7 @@
   {
     "id": "1394957180-status",
     "name": "status",
-    "description": "name: status",
+    "description": "Where the build stands against the spec. Traces every requirement to its story, branch and tests, shows what's done, in review, ready or blocked, lists gaps between the specs, the plan and the tests, and brings the plan's status fields up to date. Use when the person asks how the build is going, what's left, what's untested or what to do next, or runs /code-kit:status.",
     "version": "1.0.0",
     "author": "warrendeanlangeveldt",
     "repository": "https://github.com/warrendeanlangeveldt/code-kit",

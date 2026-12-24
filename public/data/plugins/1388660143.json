@@ -21,7 +21,7 @@
   {
     "id": "1388660143-wt-agents",
     "name": "wt-agents",
-    "description": "name: wt-agents",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -38,7 +38,7 @@
   {
     "id": "1388660143-wt-ask",
     "name": "wt-ask",
-    "description": "name: wt-ask",
+    "description": "Ask the user a question from an agent pane, as a room chip and Inbox card in wt-dashboard. Use when you need the user's input from a room, handoff or dispatch context — not your own chat session, which already has the native question tool. Needs wt-dashboard (the full ./setup install, not the plugin alone).",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -55,7 +55,7 @@
   {
     "id": "1388660143-wt-audit",
     "name": "wt-audit",
-    "description": "name: wt-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -72,7 +72,7 @@
   {
     "id": "1388660143-wt-babysit",
     "name": "wt-babysit",
-    "description": "name: wt-babysit",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -89,7 +89,7 @@
   {
     "id": "1388660143-wt-compound",
     "name": "wt-compound",
-    "description": "name: wt-compound",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -106,7 +106,7 @@
   {
     "id": "1388660143-wt-dashboard",
     "name": "wt-dashboard",
-    "description": "name: wt-dashboard",
+    "description": "The local wt-dashboard (herdr agent control room) at http://127.0.0.1:7777 and its macOS app. Use when asked to open, start, restart or debug the dashboard, find its data or logs, or change its server/web/app code. Needs wt-dashboard (the full ./setup install, not the plugin alone).",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -123,7 +123,7 @@
   {
     "id": "1388660143-wt-finish",
     "name": "wt-finish",
-    "description": "name: wt-finish",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -140,7 +140,7 @@
   {
     "id": "1388660143-wt-handoff",
     "name": "wt-handoff",
-    "description": "name: wt-handoff",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -157,7 +157,7 @@
   {
     "id": "1388660143-wt-memory",
     "name": "wt-memory",
-    "description": "name: wt-memory",
+    "description": "Durable agent preferences shared by every agent runtime — global, per role and per project markdown under ~/.config/wt-memory, injected into Claude Code sessions by the wt-memory plugin. Use when asked to remember, set, show or change a standing preference for agents, or to debug what preferences an agent received.",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -174,7 +174,7 @@
   {
     "id": "1388660143-wt-mods",
     "name": "wt-mods",
-    "description": "name: wt-mods",
+    "description": "The wt-pack Claude Code mods — the instant `/wt <room|ticket|dnd|herd|keepwarm|watch> …` command and per-request model routing. Part of the wt-pack plugin; not something to invoke by name.",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -191,7 +191,7 @@
   {
     "id": "1388660143-wt-plan",
     "name": "wt-plan",
-    "description": "name: wt-plan",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -208,7 +208,7 @@
   {
     "id": "1388660143-wt-pr",
     "name": "wt-pr",
-    "description": "name: wt-pr",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -225,7 +225,7 @@
   {
     "id": "1388660143-wt-research",
     "name": "wt-research",
-    "description": "name: wt-research",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -242,7 +242,7 @@
   {
     "id": "1388660143-wt-review",
     "name": "wt-review",
-    "description": "name: wt-review",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -259,7 +259,7 @@
   {
     "id": "1388660143-wt-roles",
     "name": "wt-roles",
-    "description": "name: wt-roles",
+    "description": "Create, check and tune a project's own role instructions — per-role override files and named personas (e.g. a frontend worker, a QA reviewer) kept in the repo at .wt-pack/roles/ or at user level in ~/.config/wt-pack/projects/<repo>/roles/. Use when asked to \"create a role\", \"add a persona\", \"add a QA persona\", \"change how the worker behaves in this project\", or when a role keeps getting the same project-specific correction. Not for personal preferences across projects (that is wt-memory).",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -276,7 +276,7 @@
   {
     "id": "1388660143-wt-room",
     "name": "wt-room",
-    "description": "name: wt-room",
+    "description": "Chat rooms in wt-dashboard shared by the user and agents. Use when a prompt starts with \"<room-message …>\" (or the older \"[room",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -293,7 +293,7 @@
   {
     "id": "1388660143-wt-setup",
     "name": "wt-setup",
-    "description": "name: wt-setup",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -310,7 +310,7 @@
   {
     "id": "1388660143-wt-ship",
     "name": "wt-ship",
-    "description": "name: wt-ship",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -327,7 +327,7 @@
   {
     "id": "1388660143-wt-simplify",
     "name": "wt-simplify",
-    "description": "name: wt-simplify",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -344,7 +344,7 @@
   {
     "id": "1388660143-wt-ticket",
     "name": "wt-ticket",
-    "description": "name: wt-ticket",
+    "description": "The local ticket board in wt-dashboard — per-project kanban tickets with ids like WP-12, stored on disk instead of Linear. Use to file, list, show, move, comment on, claim or assign a local ticket; when a ticket id's prefix is a local board key (not a Linear team key); when the auditor files findings; or when the orchestrator picks the next work. Linear (e.g. ENG-N) is unchanged. Needs wt-dashboard (the full ./setup install, not the plugin alone).",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -361,7 +361,7 @@
   {
     "id": "1388660143-wt-watch-prs",
     "name": "wt-watch-prs",
-    "description": "name: wt-watch-prs",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",
@@ -378,7 +378,7 @@
   {
     "id": "1388660143-wt-work",
     "name": "wt-work",
-    "description": "name: wt-work",
+    "description": "",
     "version": "1.0.0",
     "author": "rephol",
     "repository": "https://github.com/rephol/wt-pack",

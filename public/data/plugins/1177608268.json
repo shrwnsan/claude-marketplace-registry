@@ -21,7 +21,7 @@
   {
     "id": "1177608268-ablation-planner",
     "name": "ablation-planner",
-    "description": "name: ablation-planner",
+    "description": "Use when main results pass result-to-claim (claim_supported=yes or partial) and ablation studies are needed for paper submission.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -38,7 +38,7 @@
   {
     "id": "1177608268-alphaxiv",
     "name": "alphaxiv",
-    "description": "name: alphaxiv",
+    "description": "Quick single-paper lookup via AlphaXiv LLM-optimized summaries with tiered source fallback. Use when user says \"explain this paper\", \"summarize paper\", pastes an arXiv/AlphaXiv URL, or provides a bare arXiv ID for quick understanding - not for broad literature search.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -55,7 +55,7 @@
   {
     "id": "1177608268-analyze-results",
     "name": "analyze-results",
-    "description": "name: analyze-results",
+    "description": "Analyze ML experiment results, compute statistics, generate comparison tables and insights. Use when user says \"analyze results\", \"compare\", or needs to interpret experimental data.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -72,7 +72,7 @@
   {
     "id": "1177608268-arxiv",
     "name": "arxiv",
-    "description": "name: arxiv",
+    "description": "Search, download, and summarize academic papers from arXiv. Use when user says \"search arxiv\", \"download paper\", \"fetch arxiv\", \"arxiv search\", \"get paper pdf\", or wants to find and save papers from arXiv to the local paper library.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -89,7 +89,7 @@
   {
     "id": "1177608268-auto-paper-improvement-loop",
     "name": "auto-paper-improvement-loop",
-    "description": "name: auto-paper-improvement-loop",
+    "description": "Autonomously improve a generated paper via GPT-6-Astra xhigh review → implement fixes → recompile, for 2 rounds. Use when user says \\\"改论文\\\", \\\"improve paper\\\", \\\"论文润色循环\\\", \\\"auto improve\\\", or wants to iteratively polish a generated paper.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -106,7 +106,7 @@
   {
     "id": "1177608268-auto-review-loop-llm",
     "name": "auto-review-loop-llm",
-    "description": "name: auto-review-loop-llm",
+    "description": "Autonomous research review loop using any OpenAI-compatible LLM API. Configure via llm-chat MCP server or environment variables. Trigger with \"auto review loop llm\" or \"llm review\".",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -123,7 +123,7 @@
   {
     "id": "1177608268-auto-review-loop-minimax",
     "name": "auto-review-loop-minimax",
-    "description": "name: auto-review-loop-minimax",
+    "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -140,7 +140,7 @@
   {
     "id": "1177608268-auto-review-loop",
     "name": "auto-review-loop",
-    "description": "name: auto-review-loop",
+    "description": "Autonomous multi-round research review loop. In Copilot CLI it defaults to the native complementary rubber-duck subagent with host-event model evidence; elsewhere it uses Codex, while explicit external reviewer overrides remain available. Implements fixes and re-reviews until a policy-approved positive assessment or max rounds is reached.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -157,7 +157,7 @@
   {
     "id": "1177608268-citation-audit",
     "name": "citation-audit",
-    "description": "name: citation-audit",
+    "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \\\"审查引用\\\", \\\"check citations\\\", \\\"citation audit\\\", \\\"verify references\\\", \\\"引用核对\\\", or before submission to ensure bibliography integrity.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -174,7 +174,7 @@
   {
     "id": "1177608268-citation-crosscheck",
     "name": "citation-crosscheck",
-    "description": "name: citation-crosscheck",
+    "description": "Double-blind bibliographic cross-check: one agent extracts each cited entry verbatim from the local .bib, a second independently re-fetches the same paper's record from the web while blind to the .bib, and a third extractor emits a mechanical field-by-field delta to catch dropped/re-ordered authors, wrong years, wrong venues, and bad DOIs/arXiv ids. The main agent (never a shard) assigns the MATCH/MINOR/MISMATCH verdict per reference, and exports a side-by-side spreadsheet. Use when user says \\\"citation crosscheck\\\", \\\"double-blind citation check\\\", \\\"verify bib against scholar\\\", \\\"bib field audit\\\", \\\"引用交叉核对\\\", or before submission when bibliography FIELD accuracy (not just existence) must be certified.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -191,7 +191,7 @@
   {
     "id": "1177608268-claims-drafting",
     "name": "claims-drafting",
-    "description": "name: claims-drafting",
+    "description": "Draft patent claims for an invention. Use when user says \\\"撰写权利要求\\\", \\\"draft claims\\\", \\\"写权利要求书\\\", \\\"claim drafting\\\", or wants to create patent claims. The core skill of the patent pipeline.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -208,7 +208,7 @@
   {
     "id": "1177608268-comm-lit-review",
     "name": "comm-lit-review",
-    "description": "name: comm-lit-review",
+    "description": "Communications-domain literature review with Claude-style knowledge-base-first retrieval. Use when the task is about communications, wireless, networking, satellite/NTN, Wi-Fi, cellular, transport protocols, congestion control, routing, scheduling, MAC/PHY, rate adaptation, channel estimation, beamforming, or communication-system research and the user wants papers, related work, a survey, or a landscape summary.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -225,7 +225,7 @@
   {
     "id": "1177608268-deepxiv",
     "name": "deepxiv",
-    "description": "name: deepxiv",
+    "description": "Search and progressively read open-access academic papers through DeepXiv. Use when the user wants layered paper access, section-level reading, trending papers, or DeepXiv-backed literature retrieval.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -242,7 +242,7 @@
   {
     "id": "1177608268-dse-loop",
     "name": "dse-loop",
-    "description": "name: dse-loop",
+    "description": "Autonomous design space exploration loop for computer architecture and EDA. Runs a program, analyzes results, tunes parameters, and iterates until objective is met or timeout. Use when user says \\\"DSE\\\", \\\"design space exploration\\\", \\\"sweep parameters\\\", \\\"optimize\\\", \\\"find best config\\\", or wants iterative parameter tuning.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -259,7 +259,7 @@
   {
     "id": "1177608268-embodiment-description",
     "name": "embodiment-description",
-    "description": "name: embodiment-description",
+    "description": "Write detailed embodiment descriptions for patent specifications. Use when user says \\\"撰写实施例\\\", \\\"write embodiment\\\", \\\"实施例描述\\\", \\\"detailed description\\\", or wants to describe how to practice an invention.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -276,7 +276,7 @@
   {
     "id": "1177608268-exa-search",
     "name": "exa-search",
-    "description": "name: exa-search",
+    "description": "AI-powered web search via Exa with content extraction. Use when user says \"exa search\", \"web search with content\", \"find similar pages\", or needs broad web results beyond academic databases (arXiv, Semantic Scholar).",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -293,7 +293,7 @@
   {
     "id": "1177608268-experiment-audit",
     "name": "experiment-audit",
-    "description": "name: experiment-audit",
+    "description": "Audit experiment integrity before claiming results. Uses cross-model review (external reviewer backend) to check for fake ground truth, score normalization fraud, phantom results, and insufficient scope. Use when user says \\\"审计实验\\\", \\\"check experiment integrity\\\", \\\"audit results\\\", \\\"实验诚实度\\\", or after experiments complete before writing claims.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -310,7 +310,7 @@
   {
     "id": "1177608268-experiment-bridge",
     "name": "experiment-bridge",
-    "description": "name: experiment-bridge",
+    "description": "Workflow 1.5: Bridge between idea discovery and auto review. Reads EXPERIMENT_PLAN.md, implements experiment code, deploys to GPU, collects initial results. Use when user says \\\"实现实验\\\", \\\"implement experiments\\\", \\\"bridge\\\", \\\"从计划到跑实验\\\", \\\"deploy the plan\\\", or has an experiment plan ready to execute.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -327,7 +327,7 @@
   {
     "id": "1177608268-experiment-plan",
     "name": "experiment-plan",
-    "description": "name: experiment-plan",
+    "description": "Turn a refined research proposal or method idea into a detailed, claim-driven experiment roadmap. Use after `research-refine`, or when the user asks for a detailed experiment plan, ablation matrix, evaluation protocol, run order, compute budget, or paper-ready validation that supports the core problem, novelty, simplicity, and any LLM / VLM / Diffusion / RL-based contribution.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -344,7 +344,7 @@
   {
     "id": "1177608268-experiment-queue",
     "name": "experiment-queue",
-    "description": "name: experiment-queue",
+    "description": "SSH job queue for multi-seed/multi-config ML experiments with OOM-aware retry, stale-screen cleanup, and wave-transition race prevention. Use when user says \"batch experiments\", \"队列实验\", \"run grid\", \"multi-seed sweep\", \"auto-chain experiments\", or when /run-experiment is insufficient for 10+ jobs that need orchestration.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -361,7 +361,7 @@
   {
     "id": "1177608268-feishu-notify",
     "name": "feishu-notify",
-    "description": "name: feishu-notify",
+    "description": "Send notifications to Feishu/Lark. Internal utility used by other skills, or manually via /feishu-notify. Use when user says \\\"发飞书\\\", \\\"notify feishu\\\", or other skills need to send status updates.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -378,7 +378,7 @@
   {
     "id": "1177608268-figure-description",
     "name": "figure-description",
-    "description": "name: figure-description",
+    "description": "Process user-provided patent figures and generate formal drawing descriptions. Use when user says \\\"附图处理\\\", \\\"figure description\\\", \\\"附图说明\\\", \\\"drawings description\\\", or wants to describe patent figures with reference numerals.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -395,7 +395,7 @@
   {
     "id": "1177608268-figure-spec",
     "name": "figure-spec",
-    "description": "name: figure-spec",
+    "description": "Generate deterministic publication-quality architecture, workflow, and pipeline diagrams from structured JSON (FigureSpec) into editable SVG. Use when user says \\\"架构图\\\", \\\"workflow 图\\\", \\\"pipeline 图\\\", \\\"确定性矢量图\\\", \\\"figure spec\\\", \\\"draw architecture\\\", or needs precise, editable, publication-ready vector diagrams. Preferred over AI illustration for formal architecture/workflow figures.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -412,7 +412,7 @@
   {
     "id": "1177608268-firecrawl-search",
     "name": "firecrawl-search",
-    "description": "name: firecrawl-search",
+    "description": "Web search and page scraping via Firecrawl, returning full-page markdown. Use when user says \"firecrawl search\", \"firecrawl scrape\" or \"/firecrawl-search\".",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -429,7 +429,7 @@
   {
     "id": "1177608268-formula-derivation",
     "name": "formula-derivation",
-    "description": "name: formula-derivation",
+    "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -446,7 +446,7 @@
   {
     "id": "1177608268-gemini-search",
     "name": "gemini-search",
-    "description": "name: gemini-search",
+    "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -463,7 +463,7 @@
   {
     "id": "1177608268-grant-proposal",
     "name": "grant-proposal",
-    "description": "name: grant-proposal",
+    "description": "Draft a structured grant proposal from research ideas and literature. Supports KAKENHI (Japan), NSF (US), NSFC (China, including 面上/青年/优青/杰青/海外优青/重点), ERC (EU), DFG (Germany), SNSF (Switzerland), ARC (Australia), NWO (Netherlands), and generic formats. Use when user says \\\"write grant\\\", \\\"grant proposal\\\", \\\"申請書\\\", \\\"write KAKENHI\\\", \\\"科研費\\\", \\\"基金申请\\\", \\\"写基金\\\", \\\"NSF proposal\\\", or wants to turn research ideas into a funding application.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -480,7 +480,7 @@
   {
     "id": "1177608268-idea-creator",
     "name": "idea-creator",
-    "description": "name: idea-creator",
+    "description": "Generate and rank research ideas given a broad direction. Use when user says \"找idea\", \"brainstorm ideas\", \"generate research ideas\", \"what can we work on\", or wants to explore a research area for publishable directions.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -497,7 +497,7 @@
   {
     "id": "1177608268-idea-discovery-robot",
     "name": "idea-discovery-robot",
-    "description": "name: idea-discovery-robot",
+    "description": "Workflow 1 adaptation for robotics and embodied AI. Orchestrates robotics-aware literature survey, idea generation, novelty check, and critical review to go from a broad robotics direction to benchmark-grounded, simulation-first ideas. Use when user says \\\"robotics idea discovery\\\", \\\"机器人找idea\\\", \\\"embodied AI idea\\\", \\\"机器人方向探索\\\", \\\"sim2real 选题\\\", or wants ideas for manipulation, locomotion, navigation, drones, humanoids, or general robot learning.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -514,7 +514,7 @@
   {
     "id": "1177608268-idea-discovery",
     "name": "idea-discovery",
-    "description": "name: idea-discovery",
+    "description": "Workflow 1: Full idea discovery pipeline to go from a broad research direction to validated, pilot-tested ideas. Use when user says \\\"找idea全流程\\\", \\\"idea discovery pipeline\\\", \\\"从零开始找方向\\\", or wants the complete idea exploration workflow.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -531,7 +531,7 @@
   {
     "id": "1177608268-integrity-forensics",
     "name": "integrity-forensics",
-    "description": "name: integrity-forensics",
+    "description": "Run the Anti-Autoresearch integrity-forensics sweep (span-anchored evidence ledger → GPT auditors propose findings → a rules-only reporter that lists every proposal with what the auditor said about it) against a paper via a SHA-pinned thin launcher — then convert the verdict into a typed policy gate (BLOCK/WARN/NO_NEW_BLOCKER) and an append-only obligations ledger. Use when user says \\\"integrity forensics\\\", \\\"forensic audit this paper\\\", \\\"投稿前自查诚信\\\", \\\"审这篇论文的诚信\\\", or says \\\"anti-autoresearch\\\" when the upstream repo's own skills are not installed. Also invoked by /paper-writing (submission self-forensics, default ON), /peer-review (forensic appendix), /resubmit-pipeline.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -548,7 +548,7 @@
   {
     "id": "1177608268-interview-cheatsheet",
     "name": "interview-cheatsheet",
-    "description": "name: interview-cheatsheet",
+    "description": "Generate a long-form Chinese interview-prep cheat sheet on a specific ML/LLM topic — formulas with derivations, from-scratch PyTorch code, comparison tables, and 高频面试题 (L1 必会 / L2 进阶 / L3 顶级 lab). Use when the user says '写面试 cheat sheet', '写一份 X 教程', '帮我准备 Y 面试题', '出一份 X 速查', or wants a detailed Chinese tutorial on a specific ML topic.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -565,7 +565,7 @@
   {
     "id": "1177608268-invention-structuring",
     "name": "invention-structuring",
-    "description": "name: invention-structuring",
+    "description": "Structure a raw invention idea into a formal invention disclosure. Use when user says \\\"构建发明\\\", \\\"structure invention\\\", \\\"发明构建\\\", \\\"invention disclosure\\\", or wants to formalize a rough idea into a patent-ready structure.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -582,7 +582,7 @@
   {
     "id": "1177608268-jurisdiction-format",
     "name": "jurisdiction-format",
-    "description": "name: jurisdiction-format",
+    "description": "Compile patent application into jurisdiction-specific filing format. Use when user says \\\"格式转换\\\", \\\"jurisdiction format\\\", \\\"国家格式\\\", \\\"compile patent\\\", or wants formatted patent documents for CN/US/EP filing.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -599,7 +599,7 @@
   {
     "id": "1177608268-keenable-search",
     "name": "keenable-search",
-    "description": "name: keenable-search",
+    "description": "Keyless web search and page fetch via Keenable. Use when user says \"keenable search\", \"web search without an API key\", \"fetch this page as markdown\", or needs broad web results beyond academic databases (arXiv, Semantic Scholar) with no search API key set up.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -616,7 +616,7 @@
   {
     "id": "1177608268-kill-argument",
     "name": "kill-argument",
-    "description": "name: kill-argument",
+    "description": "Two-thread adversarial review: a fresh reviewer constructs the strongest 200-word rejection memo, then a second fresh reviewer defends the paper point-by-point and surfaces still-unresolved critical issues. Use when user says \\\"kill argument\\\", \\\"adversarial review\\\", \\\"hostile review\\\", \\\"rebuttal preparation\\\", \\\"reviewer-2 simulation\\\", or before submitting a theory paper that has already passed standard review rounds.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -633,7 +633,7 @@
   {
     "id": "1177608268-lean-formalize",
     "name": "lean-formalize",
-    "description": "name: lean-formalize",
+    "description": "Develop and verify a mathematical proof in Lean, continue an incomplete Lean project, or audit whether it proves the original statement. Connect actual inputs to intermediate lemmas, assemble the target theorem, check its transitive axioms, and provide a reproducible handoff. Use when Lean is requested or a specific proof obligation benefits from formal verification; use proof-writer for ordinary mathematical drafting.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -650,7 +650,7 @@
   {
     "id": "1177608268-mermaid-diagram",
     "name": "mermaid-diagram",
-    "description": "name: mermaid-diagram",
+    "description": "Generate Mermaid diagrams from user requirements. Supports flowcharts, sequence diagrams, class diagrams, ER diagrams, Gantt charts, and 18 more diagram types.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -667,7 +667,7 @@
   {
     "id": "1177608268-meta-apply",
     "name": "meta-apply",
-    "description": "name: meta-apply",
+    "description": "Privileged applier that LANDS meta-optimize / corpus-audit patches the user approved — the ONLY skill permitted to mutate the skill corpus from a self-modification proposal, with cross-model jury and human approval at landing. Use when the user says \\\"meta apply\\\", \\\"/meta-apply\\\", \\\"land the staged patches\\\", \\\"应用优化\\\", after a /meta-optimize run.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -684,7 +684,7 @@
   {
     "id": "1177608268-meta-optimize",
     "name": "meta-optimize",
-    "description": "name: meta-optimize",
+    "description": "Analyze ARIS usage logs and propose optimizations to SKILL.md files, reviewer prompts, and workflow defaults. Outer-loop harness optimization inspired by Meta-Harness (Lee et al., 2026). Use when user says \\\"优化技能\\\", \\\"meta optimize\\\", \\\"improve skills\\\", \\\"分析使用记录\\\", or wants to optimize ARIS's own harness components based on accumulated experience.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -701,7 +701,7 @@
   {
     "id": "1177608268-monitor-experiment",
     "name": "monitor-experiment",
-    "description": "name: monitor-experiment",
+    "description": "Monitor running experiments, check progress, collect results. Use when user says \"check results\", \"is it done\", \"monitor\", or wants experiment output.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -718,7 +718,7 @@
   {
     "id": "1177608268-novelty-check",
     "name": "novelty-check",
-    "description": "name: novelty-check",
+    "description": "Verify research idea novelty against recent literature. Use when user says \"查新\", \"novelty check\", \"有没有人做过\", \"check novelty\", or wants to verify a research idea is novel before implementing.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -735,7 +735,7 @@
   {
     "id": "1177608268-openalex",
     "name": "openalex",
-    "description": "name: openalex",
+    "description": "Search academic papers via OpenAlex API for open citation data, institutional affiliations, and funding information. Use when user says \"openalex search\", \"search openalex\", \"open citation graph\", or wants comprehensive academic metadata beyond arXiv/Semantic Scholar.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -752,7 +752,7 @@
   {
     "id": "1177608268-overleaf-sync",
     "name": "overleaf-sync",
-    "description": "name: overleaf-sync",
+    "description": "Two-way sync between a local paper directory and an Overleaf project, so ARIS audit/edit workflows stay on the local copy while collaborators edit in the Overleaf web UI. Use when user says \\\"同步 overleaf\\\", \\\"overleaf sync\\\", \\\"推送到 overleaf\\\", \\\"connect overleaf\\\", \\\"Overleaf 桥接\\\", \\\"pull overleaf\\\", \\\"push overleaf\\\", or wants to bridge their ARIS paper directory with an Overleaf project.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -769,7 +769,7 @@
   {
     "id": "1177608268-paper-claim-audit",
     "name": "paper-claim-audit",
-    "description": "name: paper-claim-audit",
+    "description": "Zero-context verification that every number, comparison, and scope claim in the paper matches raw result files. Uses a fresh cross-model reviewer with NO prior context to prevent confirmation bias. Use when user says \\\"审查论文数据\\\", \\\"check paper claims\\\", \\\"verify numbers\\\", \\\"论文数字核对\\\", or before submission to ensure paper-to-evidence fidelity.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -786,7 +786,7 @@
   {
     "id": "1177608268-paper-compile",
     "name": "paper-compile",
-    "description": "name: paper-compile",
+    "description": "Compile LaTeX paper to PDF, fix errors, and verify output. Use when user says \\\"编译论文\\\", \\\"compile paper\\\", \\\"build PDF\\\", \\\"生成PDF\\\", or wants to compile LaTeX into a submission-ready PDF.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -803,7 +803,7 @@
   {
     "id": "1177608268-paper-figure",
     "name": "paper-figure",
-    "description": "name: paper-figure",
+    "description": "Generate publication-quality figures and tables from experiment results. Use when user says \\\"画图\\\", \\\"作图\\\", \\\"generate figures\\\", \\\"paper figures\\\", or needs plots for a paper.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -820,7 +820,7 @@
   {
     "id": "1177608268-paper-illustration-image2",
     "name": "paper-illustration-image2",
-    "description": "name: paper-illustration-image2",
+    "description": "Generate publication-quality academic illustrations through a local Codex app-server bridge that uses Codex native image generation. This is a separate experimental alternative to `paper-illustration`, intended for Claude Code users who want a GPT-image-style renderer without modifying the original skill.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -837,7 +837,7 @@
   {
     "id": "1177608268-paper-illustration",
     "name": "paper-illustration",
-    "description": "name: paper-illustration",
+    "description": "Generate publication-quality AI illustrations for academic papers using Gemini image generation. Creates architecture diagrams, method illustrations with Claude-supervised iterative refinement loop. Use when user says \\\"生成图表\\\", \\\"画架构图\\\", \\\"AI绘图\\\", \\\"paper illustration\\\", \\\"generate diagram\\\", or needs visual figures for papers.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -854,7 +854,7 @@
   {
     "id": "1177608268-paper-plan",
     "name": "paper-plan",
-    "description": "name: paper-plan",
+    "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \\\"写大纲\\\", \\\"paper outline\\\", \\\"plan the paper\\\", \\\"论文规划\\\", or wants to create a paper plan before writing.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -871,7 +871,7 @@
   {
     "id": "1177608268-paper-poster-html",
     "name": "paper-poster-html",
-    "description": "name: paper-poster-html",
+    "description": "DEFAULT poster pipeline — build an academic conference poster (ICML/NeurIPS/ICLR/CVPR/...) as a single HTML/CSS file with measurement-driven hard gates, real paper figures, a two-hue design-token system, and print-ready PDF via headless Chromium. Use when the user says \\\"做海报\\\", \\\"poster\\\", \\\"conference poster\\\", \\\"paper poster\\\", or asks to design/redo a research poster. Supersedes the retired LaTeX /paper-poster.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -888,7 +888,7 @@
   {
     "id": "1177608268-paper-poster",
     "name": "paper-poster",
-    "description": "name: paper-poster",
+    "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -905,7 +905,7 @@
   {
     "id": "1177608268-paper-slides",
     "name": "paper-slides",
-    "description": "name: paper-slides",
+    "description": "Generate conference presentation slides (beamer LaTeX → PDF + editable PPTX) from a compiled paper, with speaker notes and full talk script. Use when user says \\\"做PPT\\\", \\\"做幻灯片\\\", \\\"make slides\\\", \\\"conference talk\\\", \\\"presentation slides\\\", \\\"生成slides\\\", \\\"写演讲稿\\\", or wants beamer slides for a conference talk.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -922,7 +922,7 @@
   {
     "id": "1177608268-paper-talk",
     "name": "paper-talk",
-    "description": "name: paper-talk",
+    "description": "End-to-end conference talk pipeline: paper → slide outline → Beamer + PPTX → per-page polish → assurance checks (claim / citation / anonymity) → final export and report. Default-good for academic conference talks (NeurIPS / ICML / ICLR / VALSE / 投稿 talks). Trigger phrases: \\\"做 talk\\\", \\\"做 PPT 全流程\\\", \\\"talk pipeline\\\", \\\"end-to-end slides\\\", \\\"做演讲\\\", \\\"conference talk full workflow\\\". Use when the user wants the complete talk artifact, not just a slide deck.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -939,7 +939,7 @@
   {
     "id": "1177608268-paper-write",
     "name": "paper-write",
-    "description": "name: paper-write",
+    "description": "Draft LaTeX paper section by section from an outline. Use when user says \\\"写论文\\\", \\\"write paper\\\", \\\"draft LaTeX\\\", \\\"开始写\\\", or wants to generate LaTeX content from a paper plan.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -956,7 +956,7 @@
   {
     "id": "1177608268-paper-writing",
     "name": "paper-writing",
-    "description": "name: paper-writing",
+    "description": "Workflow 3: Full paper writing pipeline that goes from a narrative report to a polished, submission-ready PDF. Use when user says \\\"写论文全流程\\\", \\\"write paper pipeline\\\", \\\"从报告到PDF\\\", \\\"paper writing\\\", or wants the complete paper generation workflow.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -973,7 +973,7 @@
   {
     "id": "1177608268-patent-novelty-check",
     "name": "patent-novelty-check",
-    "description": "name: patent-novelty-check",
+    "description": "Assess patent novelty and non-obviousness against prior art. Use when user says \\\"专利查新\\\", \\\"patent novelty\\\", \\\"可专利性评估\\\", \\\"patentability check\\\", or wants to evaluate if an invention is patentable.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -990,7 +990,7 @@
   {
     "id": "1177608268-patent-pipeline",
     "name": "patent-pipeline",
-    "description": "name: patent-pipeline",
+    "description": "Full patent drafting pipeline from invention description to jurisdiction-formatted filing documents. Supports CN (CNIPA), US (USPTO), EP (EPO). Supports invention patents and utility models. Use when user says \\\"写专利\\\", \\\"patent pipeline\\\", \\\"专利申请\\\", \\\"draft patent\\\", \\\"写权利要求书\\\", or wants to draft a complete patent application.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1007,7 +1007,7 @@
   {
     "id": "1177608268-patent-review",
     "name": "patent-review",
-    "description": "name: patent-review",
+    "description": "Get an external patent examiner review of a patent application. Use when user says \\\"专利审查\\\", \\\"patent review\\\", \\\"审查意见\\\", \\\"examiner review\\\", or wants critical feedback on patent claims and specification.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1024,7 +1024,7 @@
   {
     "id": "1177608268-pixel-art",
     "name": "pixel-art",
-    "description": "name: pixel-art",
+    "description": "Generate pixel art SVG illustrations for READMEs, docs, or slides. Use when user says \"画像素图\", \"pixel art\", \"make an SVG illustration\", \"README hero image\", or wants a cute visual.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1041,7 +1041,7 @@
   {
     "id": "1177608268-prior-art-search",
     "name": "prior-art-search",
-    "description": "name: prior-art-search",
+    "description": "Search patent databases and academic literature for prior art relevant to an invention. Use when user says \\\"现有技术检索\\\", \\\"prior art search\\\", \\\"专利检索\\\", \\\"check patents\\\", or wants to find relevant prior art.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1058,7 +1058,7 @@
   {
     "id": "1177608268-proof-checker",
     "name": "proof-checker",
-    "description": "name: proof-checker",
+    "description": "Rigorous mathematical proof verification and fixing workflow. Reads a LaTeX proof, identifies gaps via cross-model review (external reviewer backend, ultra reasoning), fixes each gap with full derivations, re-reviews, and generates an audit report. Use when user says \"检查证明\", \"verify proof\", \"proof check\", \"审证明\", \"check this proof\", or wants rigorous mathematical verification of a theory paper.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1075,7 +1075,7 @@
   {
     "id": "1177608268-proof-orchestrator",
     "name": "proof-orchestrator",
-    "description": "name: proof-orchestrator",
+    "description": "Manage a stateful, run-directory-based proof project: continuation across runs, run-local source bookkeeping, manual GPT Pro handoff packages when a local attempt stalls, and an optional DeepSeek second opinion as additional evidence only. Use when the user asks for proof-run orchestration, a GPT Pro handoff, or cross-run proof continuation — use /proof-writer for ordinary proof drafting and /proof-checker for rigorous verification or submission acceptance.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1092,7 +1092,7 @@
   {
     "id": "1177608268-proof-writer",
     "name": "proof-writer",
-    "description": "name: proof-writer",
+    "description": "Writes rigorous mathematical proofs for ML/AI theory. Use when asked to prove a theorem, lemma, proposition, or corollary, fill in missing proof steps, formalize a proof sketch, 补全证明, 写证明, 证明某个命题, or determine whether a claimed proof can actually be completed under the stated assumptions.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1109,7 +1109,7 @@
   {
     "id": "1177608268-qzcli",
     "name": "qzcli",
-    "description": "name: qzcli",
+    "description": "Manage GPU compute jobs on the Qizhi (启智) platform using qzcli — a kubectl-style CLI tool. Use when user says \"qzcli\", \"启智平台\", \"submit job\", \"stop job\", \"查计算组\", \"avail\", \"list jobs\", \"batch submit\", or needs to manage distributed training jobs on a Qizhi instance.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1126,7 +1126,7 @@
   {
     "id": "1177608268-rebuttal",
     "name": "rebuttal",
-    "description": "name: rebuttal",
+    "description": "Workflow 4: Submission rebuttal pipeline. Parses external reviews, enforces coverage and grounding, drafts a safe text-only rebuttal under venue limits, and manages follow-up rounds. Use when user says \\\"rebuttal\\\", \\\"reply to reviewers\\\", \\\"ICML rebuttal\\\", \\\"OpenReview response\\\", or wants to answer external reviews safely.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1143,7 +1143,7 @@
   {
     "id": "1177608268-render-html",
     "name": "render-html",
-    "description": "name: render-html",
+    "description": "Render an ARIS Markdown / JSON artifact (IDEA_REPORT, AUTO_REVIEW, KILL_ARGUMENT, PAPER_PLAN, research-wiki state, etc.) into a single-file HTML view designed for human reading. Use when the user says \\\"渲染 HTML\\\", \\\"出一份 HTML 报告\\\", \\\"render html\\\", \\\"make this readable\\\", \\\"export to html\\\", or wants a polished web-rendered view of a Markdown artifact.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1160,7 +1160,7 @@
   {
     "id": "1177608268-research-implement-feature",
     "name": "research-implement-feature",
-    "description": "name: research-implement-feature",
+    "description": "Build a working artifact from a plain \\\"implement X for me\\\" request: a running end-to-end spine first, then one feature per rung, with every under-determined decision written to an assumption ledger BEFORE the code that depends on it and a cross-model sweep for the ones that slipped through undeclared. Use when user says \\\"给我实现\\\", \\\"implement X\\\", \\\"帮我做一个能跑的\\\", \\\"先搭个原型再加功能\\\", \\\"build this feature\\\", \\\"prototype then extend\\\", or hands over a capability description rather than an experiment plan.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1177,7 +1177,7 @@
   {
     "id": "1177608268-research-lit",
     "name": "research-lit",
-    "description": "name: research-lit",
+    "description": "Search and analyze research papers, find related work, summarize key ideas. Use when user says \"find papers\", \"related work\", \"literature review\", \"what does this paper say\", or needs to understand academic papers.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1194,7 +1194,7 @@
   {
     "id": "1177608268-research-pipeline",
     "name": "research-pipeline",
-    "description": "name: research-pipeline",
+    "description": "Full end-to-end research pipeline: from a broad research direction through idea discovery, experiments, and review all the way to a polished paper PDF. Use when user says \\\"全流程\\\", \\\"full pipeline\\\", \\\"从找idea到投稿\\\", \\\"end-to-end research\\\", or wants the complete autonomous research lifecycle.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1211,7 +1211,7 @@
   {
     "id": "1177608268-research-refine-pipeline",
     "name": "research-refine-pipeline",
-    "description": "name: research-refine-pipeline",
+    "description": "Run an end-to-end workflow that chains `research-refine` and `experiment-plan`. Use when the user wants a one-shot pipeline from vague research direction to focused final proposal plus detailed experiment roadmap, or asks to \"串起来\", build a pipeline, do it end-to-end, or generate both the method and experiment plan together.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1228,7 +1228,7 @@
   {
     "id": "1177608268-research-refine",
     "name": "research-refine",
-    "description": "name: research-refine",
+    "description": "Turn a vague research direction into a problem-anchored, elegant, frontier-aware, implementation-oriented method plan via iterative GPT-6-Astra review. Use when the user says \"refine my approach\", \"帮我细化方案\", \"decompose this problem\", \"打磨idea\", \"refine research plan\", \"细化研究方案\", or wants a concrete research method that stays simple, focused, and top-venue ready instead of a vague or overbuilt idea.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1245,7 +1245,7 @@
   {
     "id": "1177608268-research-review",
     "name": "research-review",
-    "description": "name: research-review",
+    "description": "Get a deep critical review of research from a selected reviewer (Codex by default, Gemini, Grok, Claude Code, or manual). Use when user says \"review my research\", \"help me review\", \"get external review\", or wants critical feedback on research ideas, papers, or experimental results.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1262,7 +1262,7 @@
   {
     "id": "1177608268-research-wiki",
     "name": "research-wiki",
-    "description": "name: research-wiki",
+    "description": "Persistent research knowledge base that accumulates papers, ideas, experiments, claims, and their relationships across the entire research lifecycle. Inspired by Karpathy's LLM Wiki pattern. Use when user says \\\"知识库\\\", \\\"research wiki\\\", \\\"add paper\\\", \\\"wiki query\\\", \\\"查知识库\\\", or wants to build/query a persistent field map.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1279,7 +1279,7 @@
   {
     "id": "1177608268-resubmit-pipeline",
     "name": "resubmit-pipeline",
-    "description": "name: resubmit-pipeline",
+    "description": "Workflow 5: orchestrate a text-only resubmit of a polished paper to a different venue under hard constraints (no new experiments, no bib edits, no framework changes, never overwrite prior submissions). Use when user says \\\"resubmit pipeline\\\", \\\"重投流程\\\", \\\"port paper to <new venue>\\\", \\\"resubmit to <venue>\\\", \\\"tighten paper for resubmission\\\", or has a rejected/withdrawn paper to move to a different top venue under tight time budget.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1296,7 +1296,7 @@
   {
     "id": "1177608268-result-to-claim",
     "name": "result-to-claim",
-    "description": "name: result-to-claim",
+    "description": "Use when experiments complete to judge what claims the results support, what they don't, and what evidence is still missing. Codex MCP evaluates results against intended claims and routes to next action (pivot, supplement, or confirm). Use after experiments finish — before writing the paper or running ablations.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1313,7 +1313,7 @@
   {
     "id": "1177608268-run-experiment",
     "name": "run-experiment",
-    "description": "name: run-experiment",
+    "description": "Deploy and run ML experiments on local, remote, Vast.ai, or Modal serverless GPU. Use when user says \"run experiment\", \"deploy to server\", \"跑实验\", or needs to launch training jobs.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1330,7 +1330,7 @@
   {
     "id": "1177608268-semantic-scholar",
     "name": "semantic-scholar",
-    "description": "name: semantic-scholar",
+    "description": "Search published venue papers (IEEE, ACM, Springer, etc.) via Semantic Scholar API. Complements /arxiv (preprints) with citation counts, venue metadata, and TLDR. Use when user says \"search semantic scholar\", \"find IEEE papers\", \"find journal papers\", \"venue papers\", \"citation search\", or wants published literature beyond arXiv preprints.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1347,7 +1347,7 @@
   {
     "id": "1177608268-serverless-modal",
     "name": "serverless-modal",
-    "description": "name: serverless-modal",
+    "description": "Run GPU workloads on Modal — training, fine-tuning, inference, batch processing. Zero-config serverless: no SSH, no Docker, auto scale-to-zero. Use when user says \\\"modal run\\\", \\\"modal training\\\", \\\"modal inference\\\", \\\"deploy to modal\\\", \\\"need a GPU\\\", \\\"run on modal\\\", \\\"serverless GPU\\\", or needs remote GPU compute.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1364,7 +1364,7 @@
   {
     "id": "1177608268-slides-polish",
     "name": "slides-polish",
-    "description": "name: slides-polish",
+    "description": "Per-page Codex review + targeted python-pptx / Beamer fixes for academic talk slides. Use AFTER /paper-slides (or any externally generated PPTX/Beamer) when the deck looks 'mostly OK' but the user wants a final pass that aligns visual weight with a reference, bumps PPTX fonts to projector-readable size, kills italic style leaks, fixes text-frame overflow, and catches per-slide layout drift. Trigger phrases: \\\"polish slides\\\", \\\"slides 排版不对\\\", \\\"PPTX 字体太小\\\", \\\"和 Beamer 比一下\\\", \\\"per-page review\\\", \\\"和 codex 一页一页过\\\".",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1381,7 +1381,7 @@
   {
     "id": "1177608268-specification-writing",
     "name": "specification-writing",
-    "description": "name: specification-writing",
+    "description": "Write the full patent specification from claims and invention disclosure. Use when user says \\\"撰写说明书\\\", \\\"write specification\\\", \\\"写说明书\\\", \\\"patent description\\\", or wants to draft the complete patent specification.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1398,7 +1398,7 @@
   {
     "id": "1177608268-system-profile",
     "name": "system-profile",
-    "description": "name: system-profile",
+    "description": "Profile a target (script, process, GPU, memory, interconnect) for performance analysis. Use when user says \\\"profile\\\", \\\"benchmark\\\", \\\"bottleneck\\\", or wants performance analysis.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1415,7 +1415,7 @@
   {
     "id": "1177608268-training-check",
     "name": "training-check",
-    "description": "name: training-check",
+    "description": "Periodically check WandB metrics during training to catch problems early (NaN, loss divergence, idle GPUs). Avoids wasting GPU hours on broken runs. Use when training is running and you want automated health checks.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1432,7 +1432,7 @@
   {
     "id": "1177608268-vast-gpu",
     "name": "vast-gpu",
-    "description": "name: vast-gpu",
+    "description": "Rent, manage, and destroy GPU instances on vast.ai. Use when user says \\\"rent gpu\\\", \\\"vast.ai\\\", \\\"rent a server\\\", \\\"cloud gpu\\\", or needs on-demand GPU without owning hardware.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1449,7 +1449,7 @@
   {
     "id": "1177608268-web-debug-search",
     "name": "web-debug-search",
-    "description": "name: web-debug-search",
+    "description": "Search GitHub, Stack Exchange, Chinese technical communities, official documentation, and general developer web sources for software errors, compatibility problems, API usage questions, and real-world workarounds. Use for debugging and discovery only; results are not paper-citation evidence.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1466,7 +1466,7 @@
   {
     "id": "1177608268-wiki-enrich",
     "name": "wiki-enrich",
-    "description": "name: wiki-enrich",
+    "description": "Fill in the per-paper TODO sections of research-wiki/papers/<slug>.md pages that literature-ingest skills leave as bare scaffolds. Use when user says 'enrich wiki', 'fill paper TODOs', 'wiki body 補完', '把 paper 摘要寫進 wiki', 'research-wiki 自動填', or after a batch ingest that left papers/ as TODO scaffolds.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -1483,7 +1483,7 @@
   {
     "id": "1177608268-writing-systems-papers",
     "name": "writing-systems-papers",
-    "description": "name: writing-systems-papers",
+    "description": "Paragraph-level structural blueprint for 10-12 page systems papers targeting OSDI, SOSP, ASPLOS, NSDI, and EuroSys. Provides page allocation, paragraph templates, and writing patterns. Use when user says \\\"写系统论文\\\", \\\"systems paper structure\\\", \\\"OSDI paper\\\", \\\"SOSP paper\\\", or wants fine-grained structural guidance for a systems conference submission.",
     "version": "1.0.0",
     "author": "wanshuiyin",
     "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",

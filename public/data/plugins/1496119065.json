@@ -2,7 +2,7 @@
   {
     "id": "1496119065-3d-toy-character",
     "name": "3d-toy-character",
-    "description": "name: 3d-toy-character",
+    "description": "Cute 3D toy-style character videos - rounded vinyl-like characters with big heads and short limbs, smooth pastel materials, soft studio lighting, contact shadows and squash-and-stretch acting - rendered to MP4 at 9:16 or 16:9. Use for 3D mascots, friendly assistants, characters reacting to UI and soft 3D social clips. Not for flat 2D mascots (use character-pose-system), clay textures (use claymation-look) or realistic 3D.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -19,7 +19,7 @@
   {
     "id": "1496119065-blender-motion",
     "name": "blender-motion",
-    "description": "name: blender-motion",
+    "description": "Make 3D motion with Blender 5.2 LTS headless (no GUI): scenes written as Python, rendered to PNG frames with EEVEE on the GPU, encoded with ffmpeg, then composited into HyperFrames or the edit. Use for product shots, isometric systems, glass/matte objects, camera moves, transparent 3D overlays, or any request that needs real 3D light and depth that CSS/Three.js cannot give. Includes the verified command line, a working template, API gotchas and the QA loop.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -36,7 +36,7 @@
   {
     "id": "1496119065-broll",
     "name": "broll",
-    "description": "name: broll",
+    "description": "The creator's own B-roll (their clips, screen recordings, photos) turned into a library any agent can search in one grep - scanned once with ffprobe and ffmpeg (length, orientation, date, GPS, one contact sheet per clip), tagged by cheap Haiku sub-agents (title, description, mood, keywords, creator on screen), then placed full screen in a short by short-editing. Use for /broll setup, /broll add, /broll use, /broll search, or when the user says \"my B-roll\", \"add these clips\", \"put my B-roll on this short\", \"find me a sunset shot\".",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -53,7 +53,7 @@
   {
     "id": "1496119065-captions-overlay",
     "name": "captions-overlay",
-    "description": "name: captions-overlay",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -70,7 +70,7 @@
   {
     "id": "1496119065-clips",
     "name": "clips",
-    "description": "name: clips",
+    "description": "Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpose, long video to shorts, clips from my video, podcast clips, cut my YouTube video into shorts, or gives a long video link. Finds clips that stand alone (one idea, 20 to 60 seconds), scores them, cuts them and edits each one with short-editing (split-screen paper look, captions, cuts, hook, boards, 1080x1920), and writes new scripts in the studio-script format from the ideas too spread out to clip. Reads YouTube captions and chapters with yt-dlp, or transcribes a local file with the short-editing engine (whisper.cpp, free, offline).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -87,7 +87,7 @@
   {
     "id": "1496119065-creator-edit",
     "name": "creator-edit",
-    "description": "name: creator-edit",
+    "description": "End-to-end editing of the creator's OWN videos (a programmer making Instagram Reels, YouTube tutorials and Shorts): talking head, talking head + screen recording, screen recording + voiceover, and motion graphics with the creator's voice. Transcribes with ElevenLabs, cuts fillers/pauses/dead takes, builds hooks from the transcript, reframes to 9:16, replaces the background naturally, composes face + screen layouts, adds motion graphics and captions, masters audio. Use whenever the user uploads/records a video of themselves or a screen recording and wants it edited (\\\"ادیت کن\\\", \\\"هوک بساز\\\", \\\"بک‌گراند رو عوض کن\\\").",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -104,7 +104,7 @@
   {
     "id": "1496119065-cut-mistakes",
     "name": "cut-mistakes",
-    "description": "name: cut-mistakes",
+    "description": "Agent 2 of the video editing pipeline. Finds and removes spoken mistakes — stutters, repeated words, false starts, and retakes (re-recorded lines) — from a talking-head recording. Use after cut-silences, when asked to cut mistakes, remove stutters / repeats / filler restarts, clean up flubs, or keep the best take. Works review-gated: it proposes every cut with context and a reason for approval, then renders only the approved cuts via ffmpeg. Requires a word-level transcript.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -121,7 +121,7 @@
   {
     "id": "1496119065-cut-silences",
     "name": "cut-silences",
-    "description": "name: cut-silences",
+    "description": "Agent 1 of the video editing pipeline. Removes silences and dead air from a talking-head recording. Use when asked to cut silences, trim pauses, remove dead air / gaps, or tighten the pacing of a raw video, given a word-level transcript. Produces an edit list (EDL), a re-timed transcript for downstream agents, and optionally the cut video via ffmpeg. Does NOT cut mistakes, repeats, or false starts — that is the cut-mistakes agent.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -138,7 +138,7 @@
   {
     "id": "1496119065-cut-the-curve",
     "name": "cut-the-curve",
-    "description": "name: cut-the-curve",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -155,7 +155,7 @@
   {
     "id": "1496119065-data-story-charts",
     "name": "data-story-charts",
-    "description": "name: data-story-charts",
+    "description": "Data-story videos where an animated chart carries the argument - lines that draw as time passes, bars that grow, a big counter that ticks, axes that rescale when the data surprises, annotation pins on the key moments - rendered to MP4 at 9:16 or 16:9 with HyperFrames, SVG and GSAP. Use whenever someone wants to animate statistics, show a trend, growth or cost over time, compare numbers, break down a figure (salary, budget, benchmark), or turn a dataset or table into a short narrated video. Not for architecture or request flows (use system-diagram-animation) or text-only videos (use kinetic-typography).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -172,7 +172,7 @@
   {
     "id": "1496119065-edit-video",
     "name": "edit-video",
-    "description": "name: edit-video",
+    "description": "Edit a raw talking-head video through transcription, silence trimming, mistake review, visual storytelling, motion graphics, and verified HyperFrames rendering. Use for a complete edit; route a single requested operation directly to its specialist skill.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -189,7 +189,7 @@
   {
     "id": "1496119065-elevenlabs-dubbing",
     "name": "elevenlabs-dubbing",
-    "description": "name: elevenlabs-dubbing",
+    "description": "Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices. Use when translating videos, podcasts, or recordings into other languages, localizing media content, reviewing or correcting dubbing transcripts and translations, or regenerating a dub after edits.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -206,7 +206,7 @@
   {
     "id": "1496119065-elevenlabs-music",
     "name": "elevenlabs-music",
-    "description": "name: elevenlabs-music",
+    "description": "Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with metadata.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -223,7 +223,7 @@
   {
     "id": "1496119065-elevenlabs-setup-api-key",
     "name": "elevenlabs-setup-api-key",
-    "description": "name: elevenlabs-setup-api-key",
+    "description": "Fix or hand-configure an existing ElevenLabs API key. Use when a key stopped working (401 or invalid_api_key), when an administrator issued the key, when the user's role cannot create keys, or when the user already has a key and needs it in the right place. Checks whether ELEVENLABS_API_KEY is configured and valid, without reading it into the conversation. Not for first-time setup or adding ElevenLabs to a project (use onboarding).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -240,7 +240,7 @@
   {
     "id": "1496119065-elevenlabs-sound-effects",
     "name": "elevenlabs-sound-effects",
-    "description": "name: elevenlabs-sound-effects",
+    "description": "Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic impacts, UI sounds, or any audio that isn't speech. Supports looping, duration control, and prompt influence tuning.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -257,7 +257,7 @@
   {
     "id": "1496119065-elevenlabs-speech-to-text",
     "name": "elevenlabs-speech-to-text",
-    "description": "name: elevenlabs-speech-to-text",
+    "description": "Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -274,7 +274,7 @@
   {
     "id": "1496119065-elevenlabs-text-to-speech",
     "name": "elevenlabs-text-to-speech",
-    "description": "name: elevenlabs-text-to-speech",
+    "description": "Convert text to speech using ElevenLabs voice AI. Use when generating audio from text, creating voiceovers, building voice apps, or synthesizing speech in 90+ languages.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -291,7 +291,7 @@
   {
     "id": "1496119065-elevenlabs-voice-changer",
     "name": "elevenlabs-voice-changer",
-    "description": "name: elevenlabs-voice-changer",
+    "description": "Transform the voice in an audio recording into a different target voice while preserving emotion, timing, and delivery using the ElevenLabs Voice Changer (speech-to-speech) API. Use when converting one voice to another, changing the speaker/narrator of an existing recording, dubbing a voice-over in a different voice, creating character voices from a scratch performance, anonymizing a speaker, or any \"voice conversion / voice transfer / speech-to-speech\" task. Make sure to use this skill whenever the user mentions voice changing, voice conversion, speech-to-speech, swapping a voice in audio, re-voicing a clip, or applying a different voice to an existing recording — even if they don't explicitly say \"voice changer\". Do not use this skill to create or clone a new voice from a voice sample — that is voice cloning (IVC/PVC), a separate feature; this skill only converts an existing recording into an existing voice_id.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -308,7 +308,7 @@
   {
     "id": "1496119065-elevenlabs-voice-isolator",
     "name": "elevenlabs-voice-isolator",
-    "description": "name: elevenlabs-voice-isolator",
+    "description": "Remove background noise and isolate vocals/speech from audio using ElevenLabs Voice Isolator (audio isolation) API. Use when cleaning up noisy recordings, removing music or background ambience from dialogue, isolating speech from field recordings, preparing audio for transcription, extracting vocals, or any \"denoise / clean up / isolate voice\" task.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -325,7 +325,7 @@
   {
     "id": "1496119065-hand-drawn-cartoon",
     "name": "hand-drawn-cartoon",
-    "description": "name: hand-drawn-cartoon",
+    "description": "Hand-drawn storybook cartoon videos - wobbly inked outlines that boil, paper grain and crayon hatching, flat muted colours, simple round characters with big expressive acting - built in code (SVG + GSAP in HyperFrames) and rendered to MP4 at 9:16 or 16:9. Use for cute explainers, character stories, mascot shorts, fables and any request for a handmade, doodly, storybook or less-corporate look. Not for clean flat vector (use flat-vector-explainer), 3D characters (use 3d-toy-character) or text-only videos (use kinetic-typography).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -342,7 +342,7 @@
   {
     "id": "1496119065-hyperframes-cli",
     "name": "hyperframes-cli",
-    "description": "name: hyperframes-cli",
+    "description": "The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus reading its JSON and recovering from build or render failures.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -359,7 +359,7 @@
   {
     "id": "1496119065-hyperframes-registry",
     "name": "hyperframes-registry",
-    "description": "name: hyperframes-registry",
+    "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -376,7 +376,7 @@
   {
     "id": "1496119065-hyperframes-video-beats",
     "name": "hyperframes-video-beats",
-    "description": "name: hyperframes-video-beats",
+    "description": "Plan, write, time, style, and validate motion-graphic beats for long-form talking-head HyperFrames videos. Use when Codex is asked to add or improve visual beats, glassmorphism lower thirds, crumpled-paper full-screen takeovers, transcript-synced callouts, pacing coverage, YouTube retention graphics, or render-ready overlays in an existing HyperFrames video project.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -393,7 +393,7 @@
   {
     "id": "1496119065-hyperframes",
     "name": "hyperframes",
-    "description": "name: hyperframes",
+    "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -410,7 +410,7 @@
   {
     "id": "1496119065-ig-audit",
     "name": "ig-audit",
-    "description": "name: ig-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -427,7 +427,7 @@
   {
     "id": "1496119065-ig-caption",
     "name": "ig-caption",
-    "description": "name: ig-caption",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -444,7 +444,7 @@
   {
     "id": "1496119065-ig-carousel",
     "name": "ig-carousel",
-    "description": "name: ig-carousel",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -461,7 +461,7 @@
   {
     "id": "1496119065-ig-human",
     "name": "ig-human",
-    "description": "name: ig-human",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -478,7 +478,7 @@
   {
     "id": "1496119065-ig-plan",
     "name": "ig-plan",
-    "description": "name: ig-plan",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -495,7 +495,7 @@
   {
     "id": "1496119065-ig-profile",
     "name": "ig-profile",
-    "description": "name: ig-profile",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -512,7 +512,7 @@
   {
     "id": "1496119065-ig-reel",
     "name": "ig-reel",
-    "description": "name: ig-reel",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -529,7 +529,7 @@
   {
     "id": "1496119065-ig-repurpose",
     "name": "ig-repurpose",
-    "description": "name: ig-repurpose",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -546,7 +546,7 @@
   {
     "id": "1496119065-ig-viral",
     "name": "ig-viral",
-    "description": "name: ig-viral",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -563,7 +563,7 @@
   {
     "id": "1496119065-kinetic-typography",
     "name": "kinetic-typography",
-    "description": "name: kinetic-typography",
+    "description": "Kinetic typography videos where big words are the visuals - slamming, stretching, stacking, splitting and swapping in time with a voiceover or music beat - rendered to MP4 at 9:16 or 16:9. Use for text-only explainers, hooks and title sequences, quotes, lyric or poem videos, announcements and word-by-word captions as the main design. Not for subtitles over other footage (use the platform's caption tools) or long reading-heavy slides (use data-story-charts or system-diagram-animation).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -580,7 +580,7 @@
   {
     "id": "1496119065-motion-doctrine",
     "name": "motion-doctrine",
-    "description": "name: motion-doctrine",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -597,7 +597,7 @@
   {
     "id": "1496119065-motion-graphics",
     "name": "motion-graphics",
-    "description": "name: motion-graphics",
+    "description": "Make studio-grade motion graphics (teasers, logo stings, explainers, data stories, product/UI demos, social captions, loops) as deterministic code rendered to MP4, using our locked styles, brand files and QA gates. Use whenever the user asks for a motion graphic, animation, intro, teaser, sting, explainer video, animated chart, or kinetic typography.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -614,7 +614,7 @@
   {
     "id": "1496119065-oversized-cursor",
     "name": "oversized-cursor",
-    "description": "name: oversized-cursor",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -631,7 +631,7 @@
   {
     "id": "1496119065-persian-reel-hooks",
     "name": "persian-reel-hooks",
-    "description": "name: persian-reel-hooks",
+    "description": "The full catalogue of short-form hook types (about 40, in 9 families: story, curiosity, claim, pain and identity, teach, proof and demo, pattern break, warning and news, viewer challenge) with Persian example lines for beginner AI reels, what each is good for, its on-screen text and its trap. Use when the user asks for a hook, قلاب, هوک, انواع هوک, a different opening, more hook options, or a story opening for a Persian reel, or before writing any Persian reel script.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -648,7 +648,7 @@
   {
     "id": "1496119065-persian-reel-script",
     "name": "persian-reel-script",
-    "description": "name: persian-reel-script",
+    "description": "Write, tighten or score a Persian Instagram reel script for @emad_builds_systems: beginner AI explainers, story reels, numbered teaching series (روز ۱ از ۱۰), the «اداره» series, confessions and announcements. Use when the user asks for a reel script, سناریو, متن ریل, a rewrite of a Persian script, or a series episode. Builds on studio-script, ig-reel and ig-caption, and adds Persian rules, the persian-reel-hooks catalogue and a Persian script linter (tools/script_lint_fa.py).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -665,7 +665,7 @@
   {
     "id": "1496119065-remotion-to-hyperframes",
     "name": "remotion-to-hyperframes",
-    "description": "name: remotion-to-hyperframes",
+    "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -682,7 +682,7 @@
   {
     "id": "1496119065-seam-craft",
     "name": "seam-craft",
-    "description": "name: seam-craft",
+    "description": "",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -699,7 +699,7 @@
   {
     "id": "1496119065-self-improve",
     "name": "self-improve",
-    "description": "name: self-improve",
+    "description": "The studio's learning loop (reinforcement from feedback). Run after EVERY delivered motion graphic or edit, whenever the user gives feedback, praise, a correction or a score, when a render failed QA, and on \"learn from this\", \"update yourself\", \"یاد بگیر\", \"ارتقا\". Logs the episode, distils lessons, promotes repeated lessons into rules/styles/skills, and periodically scouts new references, styles, tools and skills.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -716,7 +716,7 @@
   {
     "id": "1496119065-short-editing",
     "name": "short-editing",
-    "description": "name: short-editing",
+    "description": "Edits a talking-head take end to end into a paper-style motion design short (1080x1920, also 1:1 and 16:9) with its own render engine (Node + Chrome + ffmpeg, free, offline). Use when the user says edit, cut, captions, subtitles, motion design, montage, \"make it a short\", render, or gives a recording from video-agent/takes/. Transcribes locally with word timings (whisper.cpp, or ElevenLabs when a key is set), cuts every silence, lays the boards on a textured paper above the camera card (counters, terminals, logos, trees, real screens, HTML motion components), word-by-word captions, a calm music bed, a few designed hits, target loudness per rules/instagram-spec.md, and writes the mp4, an .srt and the post copy.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -733,7 +733,7 @@
   {
     "id": "1496119065-short-form-edit",
     "name": "short-form-edit",
-    "description": "name: short-form-edit",
+    "description": "Turn talking-head footage into a finished reel, YouTube Short, or short advertisement with curiosity-led openings, earned payoffs, story-driven cuts, transcript-synced motion graphics, moving B-roll, captions, subtle music, and synchronized sound effects. Use for short-form editing; use edit-video for long-form videos and cut-silences for pause removal alone.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -750,7 +750,7 @@
   {
     "id": "1496119065-social-hooks",
     "name": "social-hooks",
-    "description": "name: social-hooks",
+    "description": "Build the hook (first 1-3 s) and retention structure of Reels, Shorts and YouTube educational/coding videos FROM THE TRANSCRIPT of footage the creator already recorded - pick or rearrange the strongest line to the front, crop/reorder frames, write the on-screen hook text, add re-hooks and a loop ending. Use for \"make a hook\", \"هوک\", \"rearrange\", \"make it more engaging\", \"why do viewers drop\", or any short-form edit.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -767,7 +767,7 @@
   {
     "id": "1496119065-steal",
     "name": "steal",
-    "description": "name: steal",
+    "description": "Copies another creator's editing style into a named style that short-editing applies to your own takes. Use when the user says steal, \"copy the style of\", \"edit like @x\", \"make a style from this reel\", \"vole le style de\", or gives a reel or short as the model for a look. Downloads the reel (yt-dlp, or Treg for Instagram and TikTok), MEASURES the style with ffmpeg instead of eyeballing it (contact sheets, hard cuts per second, a spectrogram for the beat and the sound effects on the cuts, the music level under the voice, the face size and the zooms), writes video-agent/styles/<name>/ (style.json for the engine + STYLE.md), then edits a test video with short-editing and compares it frame by frame with the original.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -784,7 +784,7 @@
   {
     "id": "1496119065-studio-script",
     "name": "studio-script",
-    "description": "name: studio-script",
+    "description": "The scriptwriter of the creator's videos - short-form scripts (YouTube Shorts, TikTok, Instagram Reels, 30 to 60 s) in their own voice from brand/voice.md, each on a concept proven by the niche's outliers, with 3 scored hooks from 22 formulas, a re-hook, triggers, offer proximity, quality gates, timing at their pace and visual notes, then a humanize pass (invisible characters, AI words in English and French, AI sentence shapes, facts kept). Modes - the week (default), one topic, a funnel or divisive script, a making-of, hook printer, rewrite, humanize, and viral (what over-performs in their niche, scored against each account's median, YouTube free with yt-dlp, TikTok and Instagram through Treg, into video-agent/swipe.md). Use when the user asks for scripts, ideas, this week's videos, a funnel or divisive (clivant) script, a making-of, a hook, a better hook, to rewrite a script, what goes viral, viral hooks, what works in my niche, competitor research, swipe file, outliers, or to humanize any text (sounds like AI, make it sound like me, a caption before posting).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -801,7 +801,7 @@
   {
     "id": "1496119065-system-diagram-animation",
     "name": "system-diagram-animation",
-    "description": "name: system-diagram-animation",
+    "description": "Animated system and architecture diagrams that build node by node on one stage - boxes pop in, connectors draw on, data packets travel along edges, failures get a red cross, the camera reframes as the diagram grows - rendered to MP4 at 9:16 or 16:9 with HyperFrames, SVG and GSAP. Use whenever someone wants to explain how a system, API, pipeline, protocol, request flow, AI agent or architecture works as a video, or asks for an engineering or system-design explainer. Not for statistics and trends (use data-story-charts) or character stories (use hand-drawn-cartoon).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -818,7 +818,7 @@
   {
     "id": "1496119065-text-to-lottie",
     "name": "text-to-lottie",
-    "description": "name: text-to-lottie",
+    "description": "Create, edit, or fix Lottie/Bodymovin JSON animations for the local Skia Skottie player. Use for text-to-Lottie, SVG/logo/type animation, loaders/icons, state feedback, UI microinteractions, lower thirds, diagrams, data/stat/chart animations, product promos, scene/camera motion, visual effects, scene edits, slots/controls, and Skottie debugging.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -835,7 +835,7 @@
   {
     "id": "1496119065-video-editing",
     "name": "video-editing",
-    "description": "name: video-editing",
+    "description": "ENTRY POINT for editing real footage (talking-head, vlogs, interviews, podcasts, Reels/Shorts/TikTok, YouTube) — cutting, story, pacing, J/L cuts, B-roll, sound, colour, captions, delivery — as an editable edit decision list. Routes to short-editing, steal, clips, broll, captions-overlay and the ElevenLabs audio skills. Use whenever the user asks to cut, trim, edit, caption, reframe, master, repurpose, or \"edit this like <reference>\". Not for designed animation (that is motion-graphics).",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -852,7 +852,7 @@
   {
     "id": "1496119065-video-storytelling",
     "name": "video-storytelling",
-    "description": "name: video-storytelling",
+    "description": "Design and build the visual layer of a long-form talking-head video as one persistent world the camera moves through, instead of a sequence of separate graphics. Use when asked to edit a video, add motion graphics, design the visuals for a script, plan an edit, or fix an edit judged confusing, text-heavy, hard to follow, or \"clearly made by an AI\". Covers the persistent world, camera grammar, the spotlight rule, spatial open loops, ornament and token discipline, transcript timing, and the verification gates.",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",
@@ -869,7 +869,7 @@
   {
     "id": "1496119065-visual-research",
     "name": "visual-research",
-    "description": "name: visual-research",
+    "description": "Before designing any motion graphic or edit, gather and STUDY real visual references for the topic — search Pinterest (and other sources) for \"<topic> motion graphics\", download the videos/images, watch them as contact sheets, measure cut rhythm and palettes, separate pro work from slop, and write a moodboard with numeric lessons. Use at the start of every motion-graphics job, when the user names a topic/industry/style, or says \"find references\", \"moodboard\", \"inspiration\", \"پینترست\", \"رفرنس\".",
     "version": "1.0.0",
     "author": "Emad211",
     "repository": "https://github.com/Emad211/content-studio",

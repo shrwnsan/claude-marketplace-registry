@@ -24,7 +24,7 @@
   {
     "id": "1312673047-annotate",
     "name": "annotate",
-    "description": "name: annotate",
+    "description": "Read a cueloop plan or diff and comment on it as a review-side agent, without leaving the review. Use when you are helping a collaborator poke holes in a plan under review - you annotate on their behalf; you never rewrite the plan or cast the message.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -41,7 +41,7 @@
   {
     "id": "1312673047-code-review",
     "name": "code-review",
-    "description": "name: code-review",
+    "description": "",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -58,7 +58,7 @@
   {
     "id": "1312673047-diff",
     "name": "diff",
-    "description": "name: diff",
+    "description": "Submit working-tree changes to the cueloop changes panel. Use when the user asks to review your code changes or before committing substantial agent-authored changes.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -75,7 +75,7 @@
   {
     "id": "1312673047-pair",
     "name": "pair",
-    "description": "name: pair",
+    "description": "Start a live cueloop pairing session where you work through the user's code comments.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -92,7 +92,7 @@
   {
     "id": "1312673047-plan",
     "name": "plan",
-    "description": "name: plan",
+    "description": "Submit a Markdown plan to a cueloop Thread for human review. Use when the user asks to review a plan or wants a reviewed go-ahead before implementation.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -109,7 +109,7 @@
   {
     "id": "1312673047-prototype",
     "name": "prototype",
-    "description": "name: prototype",
+    "description": "",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -126,7 +126,7 @@
   {
     "id": "1312673047-refine",
     "name": "refine",
-    "description": "name: refine",
+    "description": "Analyze past cueloop Threads and propose recurring feedback writebacks through a plan Thread. Use when the user asks to learn from past reviews or run refine.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -143,7 +143,7 @@
   {
     "id": "1312673047-reply",
     "name": "reply",
-    "description": "name: reply",
+    "description": "Submit the previous reply to a cueloop Thread for human review. Use when the user asks to annotate or revise your last message.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",
@@ -160,7 +160,7 @@
   {
     "id": "1312673047-review",
     "name": "review",
-    "description": "name: review",
+    "description": "Review a GitHub pull request in cueloop, record agent findings on the diff, and refine them with the user before any explicit GitHub post.",
     "version": "1.0.0",
     "author": "mmurakaru",
     "repository": "https://github.com/mmurakaru/cueloop",

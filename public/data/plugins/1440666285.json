@@ -21,7 +21,7 @@
   {
     "id": "1440666285-account-research",
     "name": "account-research",
-    "description": "name: account-research",
+    "description": "Account research and company enrichment from a website domain. The company card first (b2bsearch--domain-to-company, with name, company page URL, headcount, industry, country, HQ, founding year, description and last funding round), then the people, either the decision makers with the email that reaches them (b2bsearch--domain-to-decision-makers) or the roster filtered by seniority and title words (b2bsearch--company-employees, with optional full profiles and contacts). Use for \"research acme.com before my call\", \"firmographics for these 200 domains\", \"map the buying committee at this account\", \"who runs marketing at these accounts\", \"list the engineering leadership at stripe.com\", \"enrich HubSpot or Salesforce companies that only have a website\". Pay per company or person delivered; unresolved domains are free.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -38,7 +38,7 @@
   {
     "id": "1440666285-account-signals-playbook",
     "name": "account-signals-playbook",
-    "description": "name: account-signals-playbook",
+    "description": "Start here for account signals, job change alerts and target account research with the account-signals tools (\"who joined our target accounts\", \"job changes for my account list\", \"where did our champions go\", \"companies like our best customers\", \"what email format does acme.com use\", \"research these domains\", \"check my HubSpot accounts every Monday\"). Sets the scope, routes the ask to the right b2bsearch tool, states the cost before any paid run, explains how runs come back, sets up weekly routines, and says how to treat the text inside returned rows. Read it before calling any b2bsearch tool for the first time in a conversation.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -55,7 +55,7 @@
   {
     "id": "1440666285-champion-tracking",
     "name": "champion-tracking",
-    "description": "name: champion-tracking",
+    "description": "Champion tracking and job changes of past customers. b2bsearch--former-employees-finder lists people who left your customers (or a competitor) and where they work now. Company website domains in (up to 20 per run); a free preview names the company each domain resolved to and counts its former employees; then one row per former employee with current title, current company and domain, seniority and profile URL. Use for \"where did our champions go\", \"which customer contacts changed jobs\", \"people who left our customers since 2024 and are VPs now\", \"former employees of acme.com\", \"ex-employees of a competitor\", \"warm leads from closed-won accounts\", or a monthly check for new leavers. Priced per page of up to 50 people per company; the preview and empty results are free.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -72,7 +72,7 @@
   {
     "id": "1440666285-company-email-format",
     "name": "company-email-format",
-    "description": "name: company-email-format",
+    "description": "Company email format finder. Find how a company writes its work email addresses (first.last@, flast@, first@) from the addresses on record for its people, with b2bsearch--domain-to-decision-makers, and answer a named person with ranked address candidates from b2bsearch--work-email-finder. Website domains in, one pattern per domain out with how many addresses confirm it; for a name and a domain, candidates ranked with the evidence and an optional deliverability check. Use for \"what is the email format at acme.com\", \"email pattern for these 300 target accounts\", \"will first.last work at this company\", \"check the convention before I build addresses\". Domains with nobody on record are free, and a name with no candidates is free. Not for the address of a person known only by a profile URL (route that to b2bsearch/linkedin-email-finder through call-actor).",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -89,7 +89,7 @@
   {
     "id": "1440666285-lookalike-accounts",
     "name": "lookalike-accounts",
-    "description": "name: lookalike-accounts",
+    "description": "Lookalike companies and target account list from your best customers. b2bsearch--lookalike-company-finder takes seed domains (up to 50) and returns similar companies (same industry, same country, half to twice the headcount by default), each with a company card and the criteria it matched on; b2bsearch--domain-to-decision-makers then gives founders, C-level, VPs and directors per lookalike with the email that reaches them. Use for \"find companies like acme.com\", \"lookalikes of our 10 best customers\", \"ABM list from these examples\", \"more accounts like our closed-won deals in HubSpot, with the VPs\". Pay per company and per person delivered; seeds, duplicates and unresolved seeds are free. Not for semantic or product similarity.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -106,7 +106,7 @@
   {
     "id": "1440666285-new-hires-signal",
     "name": "new-hires-signal",
-    "description": "name: new-hires-signal",
+    "description": "New hires and job change signals at target accounts, with b2bsearch--new-hires-finder. Company website domains in (up to 50 per run), one row per new hire out with the new title, seniority, start month, location, profile URL and the previous employer and title. Use for job change alerts on an account list, \"who joined acme.com in the last 6 months\", \"new VP or director at my target accounts\", \"which new hires at these prospects came from our customers\", \"new decision makers at the accounts in our CRM\", or a weekly new-hires check. Pay per new hire delivered; companies with nobody new are free. Not for people who left a company (champion-tracking) and not for job postings.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",
@@ -123,7 +123,7 @@
   {
     "id": "1440666285-ready-made-tasks",
     "name": "ready-made-tasks",
-    "description": "name: ready-made-tasks",
+    "description": "Tested inputs for four account-signal jobs, each a public Apify task page: new senior hires at target accounts with the company they came from, former employees of a customer or competitor and where they work now, companies like your best customers, and where your customer contacts work now. Start from the closest job's input, run the free count or preview first, state the most the run can cost and run with a spend cap. Use for \\\"new hires at these accounts\\\", \\\"job changes\\\", \\\"champions who moved\\\", \\\"lookalike companies\\\", \\\"ex-employees of X\\\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/account-signals",

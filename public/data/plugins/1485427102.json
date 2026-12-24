@@ -2,7 +2,7 @@
   {
     "id": "1485427102-adr-review",
     "name": "adr-review",
-    "description": "name: adr-review",
+    "description": "Run an ADR through independent reviewers in separate sessions, resolve every finding with a resolver on the strongest model, revise and re-review until the reviewers sign off (at most three rounds), draft the requirements its rules create, and hand the owner one reviewed ADR to approve. Use after an ADR is drafted and before the owner accepts it.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -19,7 +19,7 @@
   {
     "id": "1485427102-apply-migration",
     "name": "apply-migration",
-    "description": "name: apply-migration",
+    "description": "Write, apply and prove a database migration on staging or production: order, a fingerprint of each changed function against the repo, grants, a rolled-back behaviour test, and a record in the PR. Use after a migration PR merges, or when the owner says he's releasing.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -36,7 +36,7 @@
   {
     "id": "1485427102-assess-codebase",
     "name": "assess-codebase",
-    "description": "name: assess-codebase",
+    "description": "Assess an existing codebase before changing it or bringing it onto the playbook: what it is, how it's built and shipped, what's tested, where the risks are, and how far it is from the playbook, as an evidence-backed report with a recommended profile and a first backlog. Use when onboarding a repository, or before a large change to code you haven't read.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -53,7 +53,7 @@
   {
     "id": "1485427102-close-out",
     "name": "close-out",
-    "description": "name: close-out",
+    "description": "Close out a decision after its pull request merges: check the definition of done, write the check-by-hand list, update the delivery record and the ADR, and report what is and isn't proven. Use after an ADR's build step merges, or when asked what's left to finish.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -70,7 +70,7 @@
   {
     "id": "1485427102-consistency-sweep",
     "name": "consistency-sweep",
-    "description": "name: consistency-sweep",
+    "description": "Sweep any repo for stale docs, out-of-date diagrams, missing guard tests, cleanup candidates and playbook drift (upgrading it to the newest playbook); fix what's safe in one PR and list what needs the owner. Use for a sweep, cleanup, docs or diagram check, or a playbook upgrade.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -87,7 +87,7 @@
   {
     "id": "1485427102-decompose-requirements",
     "name": "decompose-requirements",
-    "description": "name: decompose-requirements",
+    "description": "Turn a goal, a request, a charter item or an ADR's rules into requirements with numbered, checkable acceptance criteria and their proof, then into small tasks that each fit one pull request. Use when work is described as an outcome rather than a task, or an ADR is drafted, before planning or building it.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -104,7 +104,7 @@
   {
     "id": "1485427102-independent-review",
     "name": "independent-review",
-    "description": "name: \"independent-review\"",
+    "description": "Review a design or ADR as an independent SRE, developer, database, security or UI/UX reviewer, a pull request from its diff alone, or a test result by re-deriving every figure in your own code, with a verdict and evidence. Use before building anything big or hard to undo, before marking ready a PR that changes behaviour, security, data or a workflow, and before a stated number changes.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -121,7 +121,7 @@
   {
     "id": "1485427102-new-project",
     "name": "new-project",
-    "description": "name: new-project",
+    "description": "Initialize a repository with protections before choosing a stack, or scaffold a new project the playbook's way, with guard tests, workflows, runbooks, staging and an owner-only Release, from a stack adapter's templates, and take it from an empty folder to its first Release. Use when starting any new project or repo.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -138,7 +138,7 @@
   {
     "id": "1485427102-performance-review",
     "name": "performance-review",
-    "description": "name: performance-review",
+    "description": "Find and fix what makes a product slow, by measuring first: budgets, the real numbers against them, the bottleneck with evidence, the smallest change that moves it, and the same measurement after. Use when a page or job is slow, before raising a performance budget, or before a launch expected to bring more load.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -155,7 +155,7 @@
   {
     "id": "1485427102-plan-implementation",
     "name": "plan-implementation",
-    "description": "name: plan-implementation",
+    "description": "Plan how to build accepted requirements: the parts that change, the order of pull requests, the tests that prove each, the risks, the rollback, and which steps need an ADR or a review first. Use after requirements are Ready and before building anything bigger than one small pull request.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -172,7 +172,7 @@
   {
     "id": "1485427102-production-incident",
     "name": "production-incident",
-    "description": "name: production-incident",
+    "description": "Production is down, wrong or quietly failing in a project that follows the project playbook (use it instead of any general incident-response skill there): check production first, take the smallest undo, confirm recovery, then a blameless postmortem and fixes to runbooks and monitoring.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -189,7 +189,7 @@
   {
     "id": "1485427102-project-playbook",
     "name": "project-playbook",
-    "description": "name: project-playbook",
+    "description": "The owner's standards for building and shipping software (v3.0): principles, the delivery path, go-aheads and risk tiers, adoption profiles and exceptions, context loading, requirements and traceability, work tracking, evidence for stated figures, security baseline, fail-loud operations, design system, validation, docs, CI, scaling and measurement, agent teams and how to report. Use for any change in a repo that follows the playbook, or a question about how work is done.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -206,7 +206,7 @@
   {
     "id": "1485427102-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Release to production the playbook's way: database prerequisites, the owner-only Release workflow, semantic version and changelog, live-site check, and rolling back. Use when the owner says he's releasing, asks how to release or roll back, or a Release fails.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -223,7 +223,7 @@
   {
     "id": "1485427102-security-assessment",
     "name": "security-assessment",
-    "description": "name: security-assessment",
+    "description": "Assess a project's security against the playbook's baseline and its threat model: what's exposed, what's protected, what's missing, each finding with evidence, a severity and a deadline, and the risk register brought up to date. Use before each busy season, after a change to who can reach what, before handling payments or sensitive data, or when asked how secure something is.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -240,7 +240,7 @@
   {
     "id": "1485427102-status-report",
     "name": "status-report",
-    "description": "name: status-report",
+    "description": "Report a project's status from evidence: what shipped, what's in progress, what's blocked and on whom, risks and their deadlines, and the decisions waiting on the owner, drawn from the tracker, the repository and CI, ending with the What's left block. Use for a weekly or on-request status, before a planning session, or when the owner asks where things stand.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -257,7 +257,7 @@
   {
     "id": "1485427102-tech-debt-review",
     "name": "tech-debt-review",
-    "description": "name: tech-debt-review",
+    "description": "Find, rank and plan technical debt: what's worse than the standard, what each item costs to keep, the smallest fix, and the order to pay it back, with the debt register brought up to date. Use when changes in an area keep getting slower, before planning a quarter, or when asked what to refactor.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -274,7 +274,7 @@
   {
     "id": "1485427102-test-generation",
     "name": "test-generation",
-    "description": "name: test-generation",
+    "description": "Write the tests that prove a requirement or a fix, and prove the tests themselves: each fails before the change and passes after, names the rule it checks, and doesn't pass for the wrong reason. Use when acceptance criteria name a test that doesn't exist yet, before fixing a bug, or when coverage of a risky area is thin.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -291,7 +291,7 @@
   {
     "id": "1485427102-ux-review",
     "name": "ux-review",
-    "description": "name: ux-review",
+    "description": "Evaluate a page, flow or design for usability and accessibility against the playbook's design and UX standards: what a user is trying to do, where they'd get stuck, what fails WCAG 2.2 AA, and what breaks the design system, each finding with evidence and a fix. Use before building a new page or flow, before a style change merges, or when users report confusion.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",
@@ -308,7 +308,7 @@
   {
     "id": "1485427102-validate-acceptance",
     "name": "validate-acceptance",
-    "description": "name: validate-acceptance",
+    "description": "Decide whether a requirement is Done from its evidence: check every acceptance criterion against passing proof on the main branch, mark each Met, Unproven or Failed, and compute the requirement's status, never set it by hand. Use before closing a requirement or its issue, before a release that claims a feature, or when asked whether something is finished.",
     "version": "1.0.0",
     "author": "JPAO25",
     "repository": "https://github.com/JPAO25/JPAODevelopment",

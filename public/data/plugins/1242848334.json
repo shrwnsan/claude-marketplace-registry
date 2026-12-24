@@ -21,7 +21,7 @@
   {
     "id": "1242848334-benchmark",
     "name": "benchmark",
-    "description": "description: Run the published 20-task Sipcode benchmark on the user's machine and report the median savings on the synthetic corpus (62.6%). Reproducible, locked corpus. Use when the user asks \"what'",
+    "description": "Run the published 20-task Sipcode benchmark on the user's machine and report the median savings on the synthetic corpus (62.6%). Reproducible, locked corpus. Use when the user asks \"what's the proof?\", \"how much does sipcode actually save?\", \"run the benchmark\", or wants to verify the headline savings claim themselves.",
     "version": "1.0.0",
     "author": "Anuj Ojha",
     "repository": "https://github.com/Anuj7411/sipcode",
@@ -38,7 +38,7 @@
   {
     "id": "1242848334-estimate",
     "name": "estimate",
-    "description": "description: Predict the dollar cost of a coding task across Opus 4.7, Sonnet 4.6, and Haiku 4.5 BEFORE the user runs it. Pure heuristic + historical-anchor math, zero LLM calls. Use when the user ask",
+    "description": "Predict the dollar cost of a coding task across Opus 4.7, Sonnet 4.6, and Haiku 4.5 BEFORE the user runs it. Pure heuristic + historical-anchor math, zero LLM calls. Use when the user asks \"how much will X cost?\", \"is this task worth doing on Opus?\", \"estimate the refactor\", or any pre-flight pricing question.",
     "version": "1.0.0",
     "author": "Anuj Ojha",
     "repository": "https://github.com/Anuj7411/sipcode",
@@ -55,7 +55,7 @@
   {
     "id": "1242848334-impact",
     "name": "impact",
-    "description": "description: A/B compare the user's actual token spend before and after they installed Sipcode's optimizers — on their own session data. The honesty-first savings verifier. Use when the user asks \"is ",
+    "description": "A/B compare the user's actual token spend before and after they installed Sipcode's optimizers — on their own session data. The honesty-first savings verifier. Use when the user asks \"is sipcode actually saving me tokens?\", \"show me the impact\", \"prove sipcode is working\", or any variant of \"is this thing worth running?\"",
     "version": "1.0.0",
     "author": "Anuj Ojha",
     "repository": "https://github.com/Anuj7411/sipcode",
@@ -72,7 +72,7 @@
   {
     "id": "1242848334-why",
     "name": "why",
-    "description": "description: Forensic audit of the user's most recent Claude Code session. Returns total spend, output ratio, duplicate file reads, idle context after auto-compact, the largest requests (with the tool",
+    "description": "Forensic audit of the user's most recent Claude Code session. Returns total spend, output ratio, duplicate file reads, idle context after auto-compact, the largest requests (with the tool call each one made), and an estimate of what Sipcode would have RECOVERED if optimizers were active. Use when the user asks \"where did my tokens go?\", \"audit my last session\", \"why was that session so expensive?\", or any forensic question about a past Claude Code session.",
     "version": "1.0.0",
     "author": "Anuj Ojha",
     "repository": "https://github.com/Anuj7411/sipcode",

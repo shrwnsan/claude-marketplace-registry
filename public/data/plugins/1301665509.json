@@ -21,7 +21,7 @@
   {
     "id": "1301665509-explain-fix",
     "name": "explain-fix",
-    "description": "name: explain-fix",
+    "description": "Analyzes the implementation of a feature (or the work just completed in the conversation) across security, performance, maintainability, and edge cases, then hardens it test-first — same analysis as the `explain` skill, but the fixes are applied instead of left to the user. Invoke only when the user explicitly requests `/explain-fix` or `$explain-fix`, optionally naming the feature, paths, or diff to analyze.",
     "version": "1.0.0",
     "author": "TheEdoRan",
     "repository": "https://github.com/TheEdoRan/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1301665509-explain-implementation",
     "name": "explain-implementation",
-    "description": "name: explain-implementation",
+    "description": "Explains a completed implementation as a decision-oriented walkthrough of what changed, how it works with file:line references, and why key choices were made. Uses session-verified documentation and a persistent knowledge memory to avoid repeating known concepts. Invoke only when the user explicitly enters `/explain-implementation` in Claude Code or `$explain-implementation` in Codex. Do not invoke for natural-language requests to explain or walk through code, unsolicited post-task summaries, general concept tutorials, changelogs, or docstrings.",
     "version": "1.0.0",
     "author": "TheEdoRan",
     "repository": "https://github.com/TheEdoRan/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1301665509-explain",
     "name": "explain",
-    "description": "name: explain",
+    "description": "Read-only analysis of a feature's implementation (or the work just completed in the conversation) across security, performance, maintainability, and edge cases. Writes findings to a markdown report file for the user to act on; changes no code. Verifies security and library best practices against current documentation via Context7. Invoke only when the user explicitly requests `/explain` or `$explain`, optionally naming the feature, paths, or diff to analyze.",
     "version": "1.0.0",
     "author": "TheEdoRan",
     "repository": "https://github.com/TheEdoRan/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1301665509-gcp",
     "name": "gcp",
-    "description": "name: gcp",
+    "description": "Stage changed files, create logical commits, split unrelated concerns into separate commits, push the current branch, and verify the result. Use only when the user explicitly invokes /gcp or $gcp or asks to run the GCP git workflow; accept any accompanying text as optional commit-message guidance.",
     "version": "1.0.0",
     "author": "TheEdoRan",
     "repository": "https://github.com/TheEdoRan/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1301665509-use-subagents",
     "name": "use-subagents",
-    "description": "name: use-subagents",
+    "description": "Splits the current task (or the tasks named in the arguments) into units of work and runs them through as many subagents as the work warrants, choosing the model and reasoning effort for each subagent independently to cut wall-clock time and cost while improving the quality of the final result. Invoke only when the user explicitly requests `/use-subagents` or `$use-subagents`, optionally naming the task or tasks to run.",
     "version": "1.0.0",
     "author": "TheEdoRan",
     "repository": "https://github.com/TheEdoRan/skills",

@@ -21,7 +21,7 @@
   {
     "id": "1163403392-api-key-authentication",
     "name": "api-key-authentication",
-    "description": "name: api-key-authentication",
+    "description": "The EksenOS way to authenticate machine-to-machine callers with Eksen.Authentication.ApiKeys — issue per-user (and per-tenant) API keys as first-class entities, read them from a custom or Authorization header into a ClaimsPrincipal, persist them by EF Core, and surface them as an OpenAPI security scheme. Use when a partner integration, fulfilment service, or background job needs to call your API without an interactive login.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -38,7 +38,7 @@
   {
     "id": "1163403392-auditing",
     "name": "auditing",
-    "description": "name: auditing",
+    "description": "The EksenOS way to capture an audit trail with Eksen.Auditing — open a per-request audit scope, record intercepted service-method calls and entity changes against the current user/tenant, persist the trail with EF Core, and query it back through IAuditLogManager. Use when you need \"who did what, when\" — request logs, method-call traces, or entity change history — instead of hand-rolling logging tables.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -55,7 +55,7 @@
   {
     "id": "1163403392-code-conventions",
     "name": "code-conventions",
-    "description": "name: code-conventions",
+    "description": "The architectural conventions every EksenOS-based project follows — model domain values as value objects and smart enumerations (never primitives), identify aggregates with ULID strongly-typed ids, persist through IRepository<> inside a unit of work, raise failures as EksenExceptions mapped at the edge, and wire every module off the AddEksen / IEksenBuilder root. Use when starting a new module or feature, reviewing code for EksenOS-fitness, or deciding which building block a piece of domain logic belongs in.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -72,7 +72,7 @@
   {
     "id": "1163403392-core",
     "name": "core",
-    "description": "name: core",
+    "description": "The root of the EksenOS stack — Eksen.Core gives you the AddEksen / IEksenBuilder registration entry point that every other package plugs into, the AppModules registry, and the Specification primitive for reusable query/domain predicates. Use when you are bootstrapping the Eksen service graph, writing an AddX builder extension for a module, or modelling a named, composable business rule.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -89,7 +89,7 @@
   {
     "id": "1163403392-data-seeding",
     "name": "data-seeding",
-    "description": "name: data-seeding",
+    "description": "The EksenOS way to populate a database with baseline data using Eksen.DataSeeding — write an IDataSeedContributor per concern, order them with [SeedAfter], register them with AddDataSeeding, and run them all inside one transactional unit of work via IDataSeeder. Use when you need idempotent reference/demo data (default products, a demo customer, an example order) created at startup or in tests.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -106,7 +106,7 @@
   {
     "id": "1163403392-distributed-locks",
     "name": "distributed-locks",
-    "description": "name: distributed-locks",
+    "description": "The EksenOS way to take a mutual-exclusion lock that holds across every process and instance with Eksen.DistributedLocks — resolve IDistributedLockProvider, AcquireAsync/TryAcquireAsync a named IDistributedLockHandle, run the critical section, and release by disposing, backed by PostgreSQL advisory locks or SQL Server sp_getapplock. Use when two replicas must not run the same job, fulfil the same order, or capture the same payment at once.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -123,7 +123,7 @@
   {
     "id": "1163403392-distributed-transactions",
     "name": "distributed-transactions",
-    "description": "name: distributed-transactions",
+    "description": "The EksenOS way to coordinate a multi-step operation across several resources with Eksen.DistributedTransactions — begin an IDistributedTransaction, add execute/compensate steps, and commit so that any failure rolls back the already-executed steps in reverse (saga-style compensation). Also swaps in a distributed IUnitOfWorkManager that commits every provider scope as one compensating transaction. Use when a single business action touches more than one database, service, or gateway and you need all-or-nothing semantics without a 2-phase-commit coordinator.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -140,7 +140,7 @@
   {
     "id": "1163403392-emailing",
     "name": "emailing",
-    "description": "name: emailing",
+    "description": "The EksenOS way to send transactional email with Eksen.Emailing — register an IEmailSender backed by SMTP or Gmail, push raw EmailInstance bodies, or render strongly-typed templates through ITemplateEmailSender. Use when an order-management flow must notify a customer (order confirmation, shipment dispatched, refund issued) and you want a provider-agnostic sender wired through the IEksenBuilder root.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -157,7 +157,7 @@
   {
     "id": "1163403392-entities",
     "name": "entities",
-    "description": "name: entities",
+    "description": "The EksenOS base abstractions for audit-time and soft-delete domain entities with Eksen.Entities — implement IHasCreationTime, IHasModificationTime, and ISoftDelete so the EF Core layer stamps timestamps and turns deletes into soft deletes automatically. Use when an aggregate needs \"created at / last modified at\" tracking or must be hidden rather than physically removed.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -174,7 +174,7 @@
   {
     "id": "1163403392-entity-framework-core",
     "name": "entity-framework-core",
-    "description": "name: entity-framework-core",
+    "description": "The EksenOS EF Core layer — an EksenDbContext base, EfCoreRepository/EfCoreIdRepository implementations of the Eksen.Repositories abstractions, the unit-of-work provider, automatic creation/modification/soft-delete stamping, global query filters, and SqlServer + Sqlite provider wiring through AddEksen. Use when you need to persist aggregates with EF Core, back an IRepository<> with a real database, or register a DbContext in an EksenOS app.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -191,7 +191,7 @@
   {
     "id": "1163403392-error-handling",
     "name": "error-handling",
-    "description": "name: error-handling",
+    "description": "The EksenOS way to raise domain errors with Eksen.ErrorHandling — declare an ErrorDescriptor with a stable code and an ErrorType, raise an ErrorInstance carrying data, throw it as an EksenException, and let the ASP.NET Core EksenExceptionHandler map it to the right HTTP status and JSON body. Use when you would otherwise throw a bare exception, return a magic error string/code, or hand-roll a 404/409/422 response.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -208,7 +208,7 @@
   {
     "id": "1163403392-event-bus",
     "name": "event-bus",
-    "description": "name: event-bus",
+    "description": "The EksenOS way to publish integration events and handle them with IEventHandler<TEvent> — an outbox-backed IEventBus with InMemory and RabbitMQ transports, an EF Core outbox/inbox/dead-letter store, a Redis inbox for hosts without a database, delayed broker retries, dead-letter queues with replay, a built-in dashboard, and dead-letter alerts (Slack). Use when one part of the system must react to something that happened in another (an order was placed, a payment was captured) without a direct in-process call.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -225,7 +225,7 @@
   {
     "id": "1163403392-identity",
     "name": "identity",
-    "description": "name: identity",
+    "description": "The EksenOS identity model with Eksen.Identity — multi-tenant User/Role/Tenant entities, a claims-based IAuthContext current-user/tenant accessor, ASP.NET Core Identity integration (managers, stores, sign-in, claims factory) and EF Core repositories + type configurations. Use when you need to know who is calling, which tenant they belong to, or to persist users, roles and tenants.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -242,7 +242,7 @@
   {
     "id": "1163403392-localization",
     "name": "localization",
-    "description": "name: localization",
+    "description": "The EksenOS way to turn message templates into final user-facing strings with Eksen.Localization — register an IMessageFormatter, pass named FormatParameter values, and let SmartFormat substitute {Key} placeholders in error messages, notifications, and rendered copy. Use when you have a message string with named holes (\"Order {OrderNumber} shipped via {Carrier}\") that must be filled with runtime values.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -259,7 +259,7 @@
   {
     "id": "1163403392-open-api",
     "name": "open-api",
-    "description": "name: open-api",
+    "description": "OpenAPI document polish for EksenOS APIs with Eksen.OpenApi — a set of IOpenApiSchemaTransformer implementations that render plain C# enums as strings, inject example values via [ExampleValue], drop [NotMapped] properties from request/response schemas, and flag [Obsolete] types as deprecated. Use when your generated OpenAPI document leaks internal fields, shows enums as integers, or needs examples and deprecation notices.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -276,7 +276,7 @@
   {
     "id": "1163403392-permissions",
     "name": "permissions",
-    "description": "name: permissions",
+    "description": "The EksenOS way to authorize operations with Eksen.Permissions — declare named permissions, register them through AddPermissions, check them with IPermissionChecker, gate endpoints with ASP.NET Core authorization policies, nullify forbidden response fields with [BindPermission], persist grants with EF Core, and cache the lookups. Use when you would otherwise hand-roll role checks, scatter string-typed claim names, or write a custom authorization handler for a \"can this user do X\" decision.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -293,7 +293,7 @@
   {
     "id": "1163403392-repositories",
     "name": "repositories",
-    "description": "name: repositories",
+    "description": "The EksenOS persistence-ignorant data access contract — inject IReadOnlyRepository<TEntity>/IRepository<TEntity> (and their Id-typed variants) and query with strongly-typed filter, include, sorting, pagination, and query-option parameters. Use when an application service needs to load, page, count, insert, update, or remove an aggregate without depending on EF Core or any concrete store.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -310,7 +310,7 @@
   {
     "id": "1163403392-scalar",
     "name": "scalar",
-    "description": "name: scalar",
+    "description": "The EksenOS way to brand and harden a Scalar API-reference UI for your OpenAPI document with Eksen.Scalar — chain client-side plugins (logo/footer branding, token-body and autofill fixes, tenant impersonation, an internal-auth wall) onto MapScalarApiReference. Use when you expose a Scalar reference for an EksenOS API and want consistent branding, OAuth2 token ergonomics, host-user gating, or tenant impersonation.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -327,7 +327,7 @@
   {
     "id": "1163403392-smart-enumerations",
     "name": "smart-enumerations",
-    "description": "name: smart-enumerations",
+    "description": "The EksenOS way to model a closed set of named values with Eksen.SmartEnums — declare an Enumeration<TSelf>, give it extra data, persist it by code with EF Core, serialize it as a string over JSON/OpenAPI, and handle unknown-code parsing. Use when you would otherwise reach for a C# enum, a status/type \"code\" column, or a lookup table of fixed values.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -344,7 +344,7 @@
   {
     "id": "1163403392-templating",
     "name": "templating",
-    "description": "name: templating",
+    "description": "The EksenOS way to turn a domain model into HTML and PDF — render Razor templates (order-confirmation emails, receipts) with Eksen.Templating's ITemplateHtmlRenderer, then convert the HTML to a PDF via IHtmlPdfRenderer. Use when you need a templated email body, an HTML document, or a generated PDF from order/shipment data.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -361,7 +361,7 @@
   {
     "id": "1163403392-test-base",
     "name": "test-base",
-    "description": "name: test-base",
+    "description": "The EksenOS way to write unit, service, integration, and end-to-end tests with Eksen.TestBase — xUnit base classes that build a DI container from the IEksenBuilder, spin up a real database via Testcontainers, share a bounded SQL Server container pool across an assembly, and host the full ASP.NET Core app behind an HttpClient. Use when you need a test that resolves real Eksen services, runs against a real EF Core schema, or exercises HTTP endpoints end to end.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -378,7 +378,7 @@
   {
     "id": "1163403392-ulid",
     "name": "ulid",
-    "description": "name: ulid",
+    "description": "The EksenOS way to give every aggregate a strongly-typed, ULID-based identifier with Eksen.Ulid — declare an OrderId/CustomerId record over UlidEntityId<TSelf>, generate sortable ids, bind them from routes and JSON in ASP.NET Core, and render them as `format: ulid` strings in OpenAPI. Use when you would otherwise type a bare `Guid`/`string` key or pass raw identifiers between layers.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -395,7 +395,7 @@
   {
     "id": "1163403392-unit-of-work",
     "name": "unit-of-work",
-    "description": "name: unit-of-work",
+    "description": "The EksenOS way to wrap a business operation in a single commit/rollback boundary with Eksen.UnitOfWork — an IUnitOfWorkManager that opens scoped, optionally transactional IUnitOfWorkScopes across every registered provider, lifecycle callbacks and post-commit actions, the [UnitOfWork] attribute, and ASP.NET Core per-request units of work via UseUnitOfWork(). Use when several repository writes must succeed or fail together, or when you want every mutating HTTP request committed atomically.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",
@@ -412,7 +412,7 @@
   {
     "id": "1163403392-value-objects",
     "name": "value-objects",
-    "description": "name: value-objects",
+    "description": "The EksenOS way to model immutable, equality-by-value domain types with Eksen.ValueObjects — derive a ValueObject<TSelf, TUnderlyingValue>, validate in the constructor, expose Create/Parse, persist and serialize by the underlying primitive, and bind it from ASP.NET Core requests. Use when a string/decimal/tuple carries domain meaning and invariants (OrderNumber, Sku, Money, EmailAddress, PostalCode) rather than being a bare primitive.",
     "version": "1.0.0",
     "author": "eksenova",
     "repository": "https://github.com/eksenova/EksenOS",

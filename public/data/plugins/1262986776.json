@@ -21,7 +21,7 @@
   {
     "id": "1262986776-accessibility-review",
     "name": "accessibility-review",
-    "description": "name: accessibility-review",
+    "description": "UI accessibility (WCAG) review — keyboard operability, focus, ARIA semantics, color contrast, touch targets. Returns prioritized fixes. Distinct from performance/visual review.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -38,7 +38,7 @@
   {
     "id": "1262986776-alembic-migrations",
     "name": "alembic-migrations",
-    "description": "name: alembic-migrations",
+    "description": "Alembic migration setup and patterns for async SQLAlchemy — async engine + run_sync in env.py, autogenerate, RLS/multi-tenant migrations. Use for alembic init, writing migrations, or debugging migration errors.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -55,7 +55,7 @@
   {
     "id": "1262986776-anthropic-vertex-integration",
     "name": "anthropic-vertex-integration",
-    "description": "name: anthropic-vertex-integration",
+    "description": "Claude on Vertex AI via the AnthropicVertex SDK — lazy ADC client init, env-based project/region resolution, async helpers, backoff retry. Use when calling Claude via GCP Vertex AI (not direct Anthropic API).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -72,7 +72,7 @@
   {
     "id": "1262986776-api-and-interface-design",
     "name": "api-and-interface-design",
-    "description": "name: api-and-interface-design",
+    "description": "Stable API and interface design patterns. Use when designing REST/GraphQL endpoints, module boundaries, type contracts between modules or frontend/backend, or changing public interfaces.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -89,7 +89,7 @@
   {
     "id": "1262986776-api-integration",
     "name": "api-integration",
-    "description": "name: api-integration",
+    "description": "Wire the app to a backend API — data fetching, caching, error handling, loading states. Use when connecting to an endpoint, adding a fetch layer, or fixing API error and loading behaviour. React-query detail lives in tanstack-react-query-patterns.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -106,7 +106,7 @@
   {
     "id": "1262986776-api-pagination-filtering-sorting",
     "name": "api-pagination-filtering-sorting",
-    "description": "name: api-pagination-filtering-sorting",
+    "description": "HTTP query parameter conventions for pagination, filtering, sorting, and search with standardized response metadata. Use when designing list endpoints or building repositories that turn query params into SQL.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -123,7 +123,7 @@
   {
     "id": "1262986776-archive-sprint",
     "name": "archive-sprint",
-    "description": "name: archive-sprint",
+    "description": "Archive a completed sprint's planning docs and update the backlog status.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -140,7 +140,7 @@
   {
     "id": "1262986776-async-python-patterns",
     "name": "async-python-patterns",
-    "description": "name: async-python-patterns",
+    "description": "Async Python for high-performance services. Use when implementing FastAPI/Temporal/Kafka async handlers, AsyncSession database access, asyncio.gather concurrency, or diagnosing event loop blocking.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -157,7 +157,7 @@
   {
     "id": "1262986776-auth-and-rbac",
     "name": "auth-and-rbac",
-    "description": "name: auth-and-rbac",
+    "description": "FastAPI auth patterns — session/JWT chains, argon2id hashing, pyotp TOTP/Email OTP, role-based access control, x-user-data gateway forwarding. Use when building auth dependencies, MFA, or role hierarchies.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -174,7 +174,7 @@
   {
     "id": "1262986776-backend-repo-architecture",
     "name": "backend-repo-architecture",
-    "description": "name: backend-repo-architecture",
+    "description": "Canonical backend repository structure for Python/FastAPI — multi-mode entrypoint, app factory, ConnectionManager, BaseDao, flat vs versioned layout. Use when scaffolding or reorganizing a FastAPI service.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -191,7 +191,7 @@
   {
     "id": "1262986776-backlog",
     "name": "backlog",
-    "description": "name: backlog",
+    "description": "Add a new feature idea to the product backlog. Use when the user wants to log a new idea, feature request, or improvement.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -208,7 +208,7 @@
   {
     "id": "1262986776-browser-testing-with-devtools",
     "name": "browser-testing-with-devtools",
-    "description": "name: browser-testing-with-devtools",
+    "description": "Real browser testing via Chrome DevTools MCP — DOM inspection, console analysis, network requests, performance profiling. Use when debugging anything browser-rendered. Requires the chrome-devtools MCP server.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -225,7 +225,7 @@
   {
     "id": "1262986776-bug-hunt",
     "name": "bug-hunt",
-    "description": "name: bug-hunt",
+    "description": "Proactively hunt latent defects across a feature/module by reading source and tracing data flow. Use to find bugs before they ship. Distinct from debugging a known failure or reviewing a diff.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -242,7 +242,7 @@
   {
     "id": "1262986776-ci-cd-and-automation",
     "name": "ci-cd-and-automation",
-    "description": "name: ci-cd-and-automation",
+    "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -259,7 +259,7 @@
   {
     "id": "1262986776-ckit-command-abort",
     "name": "ckit-command-abort",
-    "description": "name: ckit-command-abort",
+    "description": "Abort the in-progress /sdlc run — terminate its authoritative snapshot and clean its worktrees",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -276,7 +276,7 @@
   {
     "id": "1262986776-ckit-command-init",
     "name": "ckit-command-init",
-    "description": "name: ckit-command-init",
+    "description": "Scaffold the claude-kit SDLC config (CLAUDE.md + .claude/rules, agents, skills, hooks) into this project",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -293,7 +293,7 @@
   {
     "id": "1262986776-ckit-command-sdlc",
     "name": "ckit-command-sdlc",
-    "description": "name: ckit-command-sdlc",
+    "description": "Run the full autonomous SDLC pipeline on a task via the orchestrator",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -310,7 +310,7 @@
   {
     "id": "1262986776-ckit-command-status",
     "name": "ckit-command-status",
-    "description": "name: ckit-command-status",
+    "description": "Show claude-kit working memory and installed-config status for this project",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -327,7 +327,7 @@
   {
     "id": "1262986776-code-review-and-quality",
     "name": "code-review-and-quality",
-    "description": "name: code-review-and-quality",
+    "description": "Multi-axis code review (correctness, security, performance, design) before merging any change. Use to assess quality; not to refactor (use code-simplification) or hunt complexity only (use over-engineering-review).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -344,7 +344,7 @@
   {
     "id": "1262986776-code-simplification",
     "name": "code-simplification",
-    "description": "name: code-simplification",
+    "description": "Simplifies/refactors working code for clarity without changing behavior. Use when code is harder to read or maintain than it should be. Distinct from code-review-and-quality (assesses only) and over-engineering-review (delete-list only).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -361,7 +361,7 @@
   {
     "id": "1262986776-component-design",
     "name": "component-design",
-    "description": "name: component-design",
+    "description": "Create or restructure a UI component — architecture, component patterns, accessibility, design-system rules. Use when adding a new component, splitting a large one, or making one reusable. App-level work belongs to frontend-ui-engineering.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -378,7 +378,7 @@
   {
     "id": "1262986776-configargparse-yaml-env-layering",
     "name": "configargparse-yaml-env-layering",
-    "description": "name: configargparse-yaml-env-layering",
+    "description": "Three-layer service config — YAML defaults, configargparse CLI/env override, Pydantic BaseSettings singleton. Use for Python services with multiple runtime modes and precedence-ordered config sources.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -395,7 +395,7 @@
   {
     "id": "1262986776-consolidate-learnings",
     "name": "consolidate-learnings",
-    "description": "name: consolidate-learnings",
+    "description": "Merge duplicate and overlapping .claude/agent-memory/ learnings into one canonical entry per rule and rebuild the index. Use when the SessionStart hook nudges or user says consolidate/clean up learnings.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -412,7 +412,7 @@
   {
     "id": "1262986776-containerization-and-deployment",
     "name": "containerization-and-deployment",
-    "description": "name: containerization-and-deployment",
+    "description": "End-to-end containerization overview for Python/FastAPI services — entrypoint MODE dispatch, cert and keytab bootstrap, Cloud Run and k8s deploy, Makefile dev workflow. Start here for the whole picture; the dockerfile-* skills cover focused work.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -429,7 +429,7 @@
   {
     "id": "1262986776-context-engineering",
     "name": "context-engineering",
-    "description": "name: context-engineering",
+    "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -446,7 +446,7 @@
   {
     "id": "1262986776-cron-and-scheduled-jobs",
     "name": "cron-and-scheduled-jobs",
-    "description": "name: cron-and-scheduled-jobs",
+    "description": "Scheduled jobs across two mechanisms — Kubernetes CronJobs (schedule in Helm values, MODE=cron) and Temporal Schedules. Use when adding periodic jobs or choosing between k8s and Temporal.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -463,7 +463,7 @@
   {
     "id": "1262986776-data-engineering-bigquery-gcs",
     "name": "data-engineering-bigquery-gcs",
-    "description": "name: data-engineering-bigquery-gcs",
+    "description": "BigQuery medallion architecture (bronze/silver/gold), parameterized queries, MERGE upserts, partitioning, CDC dedup, Temporal orchestration. Use when building batch ETL pipelines or BigQuery schemas.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -480,7 +480,7 @@
   {
     "id": "1262986776-debugging-and-error-recovery",
     "name": "debugging-and-error-recovery",
-    "description": "name: debugging-and-error-recovery",
+    "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -497,7 +497,7 @@
   {
     "id": "1262986776-decision",
     "name": "decision",
-    "description": "name: decision",
+    "description": "Record an architecture decision as an ADR. Use when making significant technology choices, pattern adoptions, or convention changes.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -514,7 +514,7 @@
   {
     "id": "1262986776-dependency-verification",
     "name": "dependency-verification",
-    "description": "name: dependency-verification",
+    "description": "Pre-install check that a package NAME exists and isn't a typosquat, plus intake vetting for third-party agent config (skills, MCP entries, hooks). NOT for judging worth (library-review) or CVE audits (dependency-scanner).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -531,7 +531,7 @@
   {
     "id": "1262986776-deploy",
     "name": "deploy",
-    "description": "name: deploy",
+    "description": "Deploy-and-verify loop — commit, trigger the deployment, watch the pipeline, verify the running instances, test, fix, repeat until clean. Interviews you once for your delivery setup. Use when asked to deploy, ship, or run the ship loop.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -548,7 +548,7 @@
   {
     "id": "1262986776-deprecation-and-migration",
     "name": "deprecation-and-migration",
-    "description": "name: deprecation-and-migration",
+    "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -565,7 +565,7 @@
   {
     "id": "1262986776-design-patterns-and-conventions",
     "name": "design-patterns-and-conventions",
-    "description": "name: design-patterns-and-conventions",
+    "description": "Cross-cutting design patterns, naming, folder layout, and anti-patterns for production Python/FastAPI backends. Use when architecting services, refactoring, reviewing structure, or debugging session leaks.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -582,7 +582,7 @@
   {
     "id": "1262986776-design-system-ops",
     "name": "design-system-ops",
-    "description": "name: design-system-ops",
+    "description": "Operate a design system over time — drift detection, token architecture, adoption, governance, AI-readiness. Use for system-wide health audits. Do NOT use to build/style components (use component-design).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -599,7 +599,7 @@
   {
     "id": "1262986776-distributed-systems-patterns",
     "name": "distributed-systems-patterns",
-    "description": "name: distributed-systems-patterns",
+    "description": "Distributed data placement and replication — consistent hashing/vnodes, sharding, N/W/R quorums, KV-store and cache anatomy, gossip failure detection, B-tree vs LSM engines. Use when designing a sharded, replicated, or cached data tier.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -616,7 +616,7 @@
   {
     "id": "1262986776-django-async-patterns",
     "name": "django-async-patterns",
-    "description": "name: django-async-patterns",
+    "description": "Async Django — when ASGI beats WSGI, async views, the a-prefixed QuerySet API, disabling CONN_MAX_AGE, sync_to_async vs database_sync_to_async, Tasks vs Celery, async DRF via adrf. Use when adding async views or choosing ASGI.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -633,7 +633,7 @@
   {
     "id": "1262986776-django-migrations",
     "name": "django-migrations",
-    "description": "name: django-migrations",
+    "description": "Django migration safety — schema and data never mixed, idempotent RunPython, atomic=False, batched backfills, expand/contract for zero downtime, the safe squash sequence, a CI drift check. Use when changing models or writing a migration.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -650,7 +650,7 @@
   {
     "id": "1262986776-django-react-integration",
     "name": "django-react-integration",
-    "description": "name: django-react-integration",
+    "description": "Wiring a React or SPA frontend to Django — same-origin vs separate-origin topologies, CorsMiddleware ordering, session vs JWT auth, a typed client from drf-spectacular, static/media split. Use when a Django project has a React/SPA frontend.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -667,7 +667,7 @@
   {
     "id": "1262986776-django-rest-framework-packages",
     "name": "django-rest-framework-packages",
-    "description": "name: django-rest-framework-packages",
+    "description": "Pick the right Django REST Framework third-party package instead of hand-rolling. Maps a need — auth, OpenAPI schema, filtering, async, errors — to a vetted package with maintenance status. Use when adding DRF capability or auditing dependencies.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -684,7 +684,7 @@
   {
     "id": "1262986776-django-rest-framework-patterns",
     "name": "django-rest-framework-patterns",
-    "description": "name: django-rest-framework-patterns",
+    "description": "Django REST Framework — ViewSets and routers, serializer boundaries, the request-flow ladder, fixing serializer N+1 in get_queryset, drf-spectacular, django-filter, SimpleJWT, pagination. Use when building or reviewing a Django REST API.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -701,7 +701,7 @@
   {
     "id": "1262986776-django-service-patterns",
     "name": "django-service-patterns",
-    "description": "name: django-service-patterns",
+    "description": "Django project structure — two-tier layout, split settings, apps as domain units, fat models and thin views, a services layer, custom user model, pytest-django, cookiecutter bootstrap. Use when building or restructuring a Django project.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -718,7 +718,7 @@
   {
     "id": "1262986776-doc-consolidation",
     "name": "doc-consolidation",
-    "description": "name: doc-consolidation",
+    "description": "Harvest ephemeral agent-run reports (REPORT/ANALYSIS/AUDIT/SUMMARY, scratch notes) into canonical committed docs, then delete sources. Do NOT use to author new docs or judge prose (use documentation-and-adrs).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -735,7 +735,7 @@
   {
     "id": "1262986776-docker-compose",
     "name": "docker-compose",
-    "description": "name: docker-compose",
+    "description": "Docker Compose for local dev and multi-service orchestration. Use when setting up local infrastructure (postgres/redis/kafka/temporal), one-image-many-roles containers, or env-specific compose files.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -752,7 +752,7 @@
   {
     "id": "1262986776-docker-shared",
     "name": "docker-shared",
-    "description": "name: docker-shared",
+    "description": "Shared Docker building blocks — base images for private registries, .dockerignore conventions, compose fragment reuse with YAML anchors. Use when creating base images shared across multiple services.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -769,7 +769,7 @@
   {
     "id": "1262986776-dockerfile-backend",
     "name": "dockerfile-backend",
-    "description": "name: dockerfile-backend",
+    "description": "Multi-stage Dockerfiles for Python/FastAPI backends — builder vs runtime, slim vs alpine, system deps, layer caching, non-root users. Use when containerizing or optimizing Python backend images.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -786,7 +786,7 @@
   {
     "id": "1262986776-dockerfile-frontend",
     "name": "dockerfile-frontend",
-    "description": "name: dockerfile-frontend",
+    "description": "Multi-stage Dockerfile patterns for React/Vite/TypeScript frontends — node:alpine build, lockfile caching, build-time VITE_* vars, nginx SPA fallback, envsubst config. Use when containerizing static frontends.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -803,7 +803,7 @@
   {
     "id": "1262986776-documentation-and-adrs",
     "name": "documentation-and-adrs",
-    "description": "name: documentation-and-adrs",
+    "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -820,7 +820,7 @@
   {
     "id": "1262986776-doubt-driven-development",
     "name": "doubt-driven-development",
-    "description": "name: doubt-driven-development",
+    "description": "Subject every non-trivial decision to fresh-context adversarial review before it stands. Use when correctness beats speed or stakes are high. Do NOT use as primary loop — layer on spec/test/source-driven.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -837,7 +837,7 @@
   {
     "id": "1262986776-edge-to-service-trust-boundary",
     "name": "edge-to-service-trust-boundary",
-    "description": "name: edge-to-service-trust-boundary",
+    "description": "Cryptographic trust contract between API gateway/edge and backend — edge HMAC-signs forwarded identity headers, services verify and FAIL CLOSED. Do NOT use for general app hardening or RBAC (use auth-and-rbac).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -854,7 +854,7 @@
   {
     "id": "1262986776-execute",
     "name": "execute",
-    "description": "name: execute",
+    "description": "Takes raw text/requirement, optimizes it into a precise prompt, then executes it immediately. Use when you have a rough idea and want Claude to refine and act on it in one step.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -871,7 +871,7 @@
   {
     "id": "1262986776-express",
     "name": "express",
-    "description": "name: express",
+    "description": "Express.js backend stack patterns for routing, middleware, error handling, TypeScript setup, and testing. Use when building or refactoring a Node.js Express service.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -888,7 +888,7 @@
   {
     "id": "1262986776-fastapi-service-patterns",
     "name": "fastapi-service-patterns",
-    "description": "name: fastapi-service-patterns",
+    "description": "Production FastAPI conventions — app factory, lifespan hooks, custom request routing, dependency injection, middleware, ResponseData envelope. Use when building a FastAPI service or adding routes/middleware.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -905,7 +905,7 @@
   {
     "id": "1262986776-file-export-and-reporting",
     "name": "file-export-and-reporting",
-    "description": "name: file-export-and-reporting",
+    "description": "Excel/CSV generation and download endpoints in FastAPI — pandas to_excel, multi-sheet workbooks, CSV streaming, presigned GCS URLs, UploadFile parsing. Use when building report exports or file downloads.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -922,7 +922,7 @@
   {
     "id": "1262986776-frontend-repo-architecture",
     "name": "frontend-repo-architecture",
-    "description": "name: frontend-repo-architecture",
+    "description": "Frontend repo structure for React + Vite + TypeScript — three organizational models, API layer patterns, hand-written types, state split. Use when setting up a React frontend or architecting state/API layers.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -939,7 +939,7 @@
   {
     "id": "1262986776-frontend-ui-engineering",
     "name": "frontend-ui-engineering",
-    "description": "name: frontend-ui-engineering",
+    "description": "Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -956,7 +956,7 @@
   {
     "id": "1262986776-gcp-cloud-run-github-actions",
     "name": "gcp-cloud-run-github-actions",
-    "description": "name: gcp-cloud-run-github-actions",
+    "description": "GitHub Actions workflows for deploying containerized services to Google Cloud Run — auth, image caching, multi-job pipelines, VPC/Cloud SQL, post-deploy checks. Use when building CI/CD pipelines for Cloud Run.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -973,7 +973,7 @@
   {
     "id": "1262986776-gcs-file-storage-patterns",
     "name": "gcs-file-storage-patterns",
-    "description": "name: gcs-file-storage-patterns",
+    "description": "Google Cloud Storage patterns — credential refresh, single/bulk uploads, signed URLs, CSV/Excel reads, gs URI parsing. Use when implementing file upload/download endpoints. Distinct from batch ETL.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -990,7 +990,7 @@
   {
     "id": "1262986776-git-workflow-and-versioning",
     "name": "git-workflow-and-versioning",
-    "description": "name: git-workflow-and-versioning",
+    "description": "Structures git workflow practices for any codebase. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1007,7 +1007,7 @@
   {
     "id": "1262986776-grafana-dashboards-and-alerts",
     "name": "grafana-dashboards-and-alerts",
-    "description": "name: grafana-dashboards-and-alerts",
+    "description": "Production Grafana dashboards and unified alerting. Use when editing dashboard JSON or PromQL, building RED dashboards, authoring alert rules and contact-point routing, or provisioning dashboards as code.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1024,7 +1024,7 @@
   {
     "id": "1262986776-graphql-patterns",
     "name": "graphql-patterns",
-    "description": "name: graphql-patterns",
+    "description": "Tactical Strawberry GraphQL (backend) + Apollo Client (frontend) — filter/dropdown endpoints alongside REST, JWT auth, hand-typed gql queries. NOTE — limited-footprint pattern (~2 apps), not the org default.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1041,7 +1041,7 @@
   {
     "id": "1262986776-idea-refine",
     "name": "idea-refine",
-    "description": "name: idea-refine",
+    "description": "Refines raw ideas into sharp, actionable concepts via divergent-then-convergent thinking. Use when an idea is vague or to stress-test assumptions. Triggers on ideate, refine this idea, stress-test my plan.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1058,7 +1058,7 @@
   {
     "id": "1262986776-incident-postmortem",
     "name": "incident-postmortem",
-    "description": "name: incident-postmortem",
+    "description": "Write a blameless postmortem after a production incident is resolved. Use for an RCA, or when the user says postmortem/RCA/writeup. Produces timeline, 5-whys root cause, and tracked action items.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1075,7 +1075,7 @@
   {
     "id": "1262986776-incremental-implementation",
     "name": "incremental-implementation",
-    "description": "name: incremental-implementation",
+    "description": "Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when a task feels too big to land in one step.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1092,7 +1092,7 @@
   {
     "id": "1262986776-interview-me",
     "name": "interview-me",
-    "description": "name: interview-me",
+    "description": "Extracts what the user actually wants via one-question-at-a-time interview until ~95% confidence. Use when an ask is underspecified (\"build me X\" with no who/why) or the user invokes (\"interview me\").",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1109,7 +1109,7 @@
   {
     "id": "1262986776-kafka-config-driven",
     "name": "kafka-config-driven",
-    "description": "name: kafka-config-driven",
+    "description": "Config-driven Kafka consumer/producer patterns from production Python services. Use when implementing consumers with topic-to-handler routing, producers with idempotence, or SASL_SSL+GSSAPI Kerberos auth.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1126,7 +1126,7 @@
   {
     "id": "1262986776-kubectl-operations",
     "name": "kubectl-operations",
-    "description": "name: kubectl-operations",
+    "description": "Kubernetes kubectl command surface — get/describe, apply/edit/patch, logs/exec/port-forward, rollout/scale, jobs & cronjobs, output formatting, and day-2 debugging playbooks. Context/namespace safety first.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1143,7 +1143,7 @@
   {
     "id": "1262986776-kubernetes-workload-hardening",
     "name": "kubernetes-workload-hardening",
-    "description": "name: kubernetes-workload-hardening",
+    "description": "Runtime/manifest-layer Kubernetes security — securityContext, NetworkPolicy, digest-pinned images, PodSecurity. Use for Deployment/Helm manifests. Do NOT use for app-code vulns (use security-and-hardening).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1160,7 +1160,7 @@
   {
     "id": "1262986776-langfuse-llm-tracing",
     "name": "langfuse-llm-tracing",
-    "description": "name: langfuse-llm-tracing",
+    "description": "Langfuse LLM observability for Python and TypeScript — lazy singleton init, env-gated tracing, no-op when disabled. Use for LLM call tracing and cost analytics. Distinct from general observability-and-logging.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1177,7 +1177,7 @@
   {
     "id": "1262986776-library-review",
     "name": "library-review",
-    "description": "name: library-review",
+    "description": "Structured pre-add evaluation of a third-party dependency before adopting it — need, alternatives, maintenance, license, security. NOT for deciding if you need a dependency or auditing installed deps for CVEs.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1194,7 +1194,7 @@
   {
     "id": "1262986776-llm-caching-strategies",
     "name": "llm-caching-strategies",
-    "description": "name: llm-caching-strategies",
+    "description": "Caching for LLM applications — provider prompt/prefix caching, semantic response caching, similarity thresholds, scope gates, invalidation. Use when cutting LLM cost or latency. Distinct from redis-caching-patterns key-value caching.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1211,7 +1211,7 @@
   {
     "id": "1262986776-llm-gateway-and-routing",
     "name": "llm-gateway-and-routing",
-    "description": "name: llm-gateway-and-routing",
+    "description": "Route application LLM traffic across providers — request tiering, fallback chains, health-aware failover, deprecation planning, and schema-constrained outputs. Use when a production service calls model providers on a path that must succeed.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1228,7 +1228,7 @@
   {
     "id": "1262986776-llm-inference-optimization",
     "name": "llm-inference-optimization",
-    "description": "name: llm-inference-optimization",
+    "description": "Self-hosted LLM serving performance — quantization (AWQ/GPTQ/FP8/INT4), speculative decoding, prefill vs decode, KV cache and prefix caching. Use when sizing GPUs, cutting inference cost, or diagnosing TTFT versus inter-token latency.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1245,7 +1245,7 @@
   {
     "id": "1262986776-load-testing",
     "name": "load-testing",
-    "description": "name: load-testing",
+    "description": "Load and stress test API endpoints under concurrency. Use when measuring throughput/latency, validating an SLO before launch, or hunting a performance cliff. Distinct from frontend performance-optimization.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1262,7 +1262,7 @@
   {
     "id": "1262986776-maker-checker",
     "name": "maker-checker",
-    "description": "name: maker-checker",
+    "description": "Run an explicitly requested task through the configured maker and independent reviewer models, with evidence-bound review and bounded revisions. Use only when the user asks for maker-checker or dual-model execution.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1279,7 +1279,7 @@
   {
     "id": "1262986776-manual-test",
     "name": "manual-test",
-    "description": "name: manual-test",
+    "description": "Click through a feature in a real browser and verify it behaves — navigate, interact, observe. Use when asked to manually test, QA, or try out a feature as a user would, rather than writing an automated test.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1296,7 +1296,7 @@
   {
     "id": "1262986776-modernization-and-migration",
     "name": "modernization-and-migration",
-    "description": "name: modernization-and-migration",
+    "description": "Migrate a legacy backend to current versions — Pydantic v1 to v2, SQLAlchemy 1.4 to 2.0 Mapped, shared-library extraction. Use when asked to modernize, upgrade, or migrate off deprecated APIs, or to de-duplicate copied core dirs.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1313,7 +1313,7 @@
   {
     "id": "1262986776-multi-tenancy-patterns",
     "name": "multi-tenancy-patterns",
-    "description": "name: multi-tenancy-patterns",
+    "description": "Multi-tenant isolation for Python/FastAPI — tenant resolution (header/JWT/session), four isolation strategies (Postgres RLS, multi-pool, lazy connectors, schema-based), org_id tenancy, tenant-scoped caching.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1330,7 +1330,7 @@
   {
     "id": "1262986776-node-express-service",
     "name": "node-express-service",
-    "description": "name: node-express-service",
+    "description": "Production Express.js service patterns — app factory, multi-mode server dispatch (platform/panel/internal/admin), convict config, swagger-jsdoc, error middleware. Use when building a Node.js backend service.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1347,7 +1347,7 @@
   {
     "id": "1262986776-node-objection-knex",
     "name": "node-objection-knex",
-    "description": "name: node-objection-knex",
+    "description": "Objection.js + Knex data layer — BaseModel with AJV validation, lifecycle hooks, bindKnex() per connection, migrations, Joi validation middleware. Use when building an Express service with Postgres.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1364,7 +1364,7 @@
   {
     "id": "1262986776-notifications-and-messaging",
     "name": "notifications-and-messaging",
-    "description": "name: notifications-and-messaging",
+    "description": "Multi-provider notification delivery for email and SMS — provider abstraction, fallback chains, template-driven messages (OTP, verification, calendar invites). Use when building notification systems.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1381,7 +1381,7 @@
   {
     "id": "1262986776-object-oriented-design",
     "name": "object-oriented-design",
-    "description": "name: object-oriented-design",
+    "description": "Class-level design before code — OOP pillars, class relationships, SOLID as heuristics, all 22 GoF patterns, UML diagrams, concurrency primitives, 33 worked object models. Use when designing classes and object collaborations before writing code.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1398,7 +1398,7 @@
   {
     "id": "1262986776-observability-and-logging",
     "name": "observability-and-logging",
-    "description": "name: observability-and-logging",
+    "description": "Structured logging (structlog), PII/secret redaction, OpenTelemetry tracing, Sentry, Prometheus RED metrics, and health probes for FastAPI backends. Use when adding observability or redacting PII from logs.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1415,7 +1415,7 @@
   {
     "id": "1262986776-otel-tracing",
     "name": "otel-tracing",
-    "description": "name: otel-tracing",
+    "description": "Vendor-neutral distributed tracing with OpenTelemetry exported to Grafana Tempo (OTel model, Collector pipeline, sampling, TraceQL). Do NOT use for app-side observability setup or LLM call tracing.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1432,7 +1432,7 @@
   {
     "id": "1262986776-over-engineering-review",
     "name": "over-engineering-review",
-    "description": "name: over-engineering-review",
+    "description": "Scans code for over-engineering ONLY and returns a terse delete-list, applying nothing. Use for what can we delete, is this over-engineered, find the bloat, lean review, or a complexity-only pass over a diff.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1449,7 +1449,7 @@
   {
     "id": "1262986776-pentesterflow-pentest",
     "name": "pentesterflow-pentest",
-    "description": "name: pentesterflow-pentest",
+    "description": "Drive PentesterFlow — open-source (Apache-2.0) human-in-the-loop agentic pentest CLI for authorized pentests and bug bounty; approval-gated, curl-first, evidence-backed findings. Install it yourself. Only for systems you are authorized to test.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1466,7 +1466,7 @@
   {
     "id": "1262986776-performance-optimization",
     "name": "performance-optimization",
-    "description": "name: performance-optimization",
+    "description": "Make a slow web frontend faster — web vitals, bundle size, code splitting, chunking, render behaviour. Use when a page is slow, the bundle grew, or web vitals regressed. API throughput and latency belong to load-testing.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1483,7 +1483,7 @@
   {
     "id": "1262986776-planning-and-task-breakdown",
     "name": "planning-and-task-breakdown",
-    "description": "name: planning-and-task-breakdown",
+    "description": "Breaks work into ordered tasks. Use when you have a spec and need implementable tasks, when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1500,7 +1500,7 @@
   {
     "id": "1262986776-playwright-verification",
     "name": "playwright-verification",
-    "description": "name: playwright-verification",
+    "description": "Run E2E tests after deployment to verify page loads, navigation flows, user interactions, and cross-browser compatibility using the project's E2E framework.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1517,7 +1517,7 @@
   {
     "id": "1262986776-pydantic-schema-patterns",
     "name": "pydantic-schema-patterns",
-    "description": "name: pydantic-schema-patterns",
+    "description": "Pydantic v1 and v2 patterns for Python/FastAPI — BaseSettings singleton, request/response schemas, field validation, ORM mode config, aliasing, Enums. Use for settings, API schemas, or version migration.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1534,7 +1534,7 @@
   {
     "id": "1262986776-python-dao-and-database",
     "name": "python-dao-and-database",
-    "description": "name: python-dao-and-database",
+    "description": "Data access patterns for async SQLAlchemy and MongoDB — BaseDao, session lifecycle, eager loading, pagination, transactions. Use when implementing DAOs, debugging N+1 queries, or integrating MongoDB.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1551,7 +1551,7 @@
   {
     "id": "1262986776-radix-tailwind-component-patterns",
     "name": "radix-tailwind-component-patterns",
-    "description": "name: radix-tailwind-component-patterns",
+    "description": "Design-system components from Radix UI primitives with custom Tailwind styling (manual, not shadcn). Covers variant APIs, the cn() helper, Tailwind v4 @theme tokens, and asChild/Slot polymorphism.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1568,7 +1568,7 @@
   {
     "id": "1262986776-rag-and-model-tuning",
     "name": "rag-and-model-tuning",
-    "description": "name: rag-and-model-tuning",
+    "description": "Choose between retrieving knowledge at inference time and training it into weights, then build either well — chunking, hybrid search, rank fusion, reranking, retrieval evals, LoRA, distillation. Use when a model lacks knowledge your product needs.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1585,7 +1585,7 @@
   {
     "id": "1262986776-react-hook-form-zod-patterns",
     "name": "react-hook-form-zod-patterns",
-    "description": "name: react-hook-form-zod-patterns",
+    "description": "Type-safe forms with react-hook-form and Zod validation — multi-step flows, mode switching, error display, schema composition. Use when building forms with runtime validation or multi-step signup/checkout.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1602,7 +1602,7 @@
   {
     "id": "1262986776-redis-caching-patterns",
     "name": "redis-caching-patterns",
-    "description": "name: redis-caching-patterns",
+    "description": "Production Redis caching — multi-tenant namespacing, configurable TTL, in-memory fallback degradation, safe SCAN-based invalidation. Use when caching in multi-tenant services or handling Redis failures.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1619,7 +1619,7 @@
   {
     "id": "1262986776-refresh-docs",
     "name": "refresh-docs",
-    "description": "name: refresh-docs",
+    "description": "Scan for stale reference docs and update them by reading current source code and data files.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1636,7 +1636,7 @@
   {
     "id": "1262986776-remember",
     "name": "remember",
-    "description": "name: remember",
+    "description": "Capture a durable learning so future sessions reuse it automatically. Use when the user corrects Claude, states a preference or rule, shares a debugging insight, or says 'remember this'. Writes to agent-memory.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1653,7 +1653,7 @@
   {
     "id": "1262986776-safety-critical-patterns",
     "name": "safety-critical-patterns",
-    "description": "name: safety-critical-patterns",
+    "description": "High-reliability coding lens from NASA's Power of 10 — bounded loops, assertions, check every return value — rigor matched to consequence. Do NOT use as a general style pass (use code-review-and-quality).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1670,7 +1670,7 @@
   {
     "id": "1262986776-scope",
     "name": "scope",
-    "description": "name: scope",
+    "description": "Generate a detailed scope document for a backlog item by analyzing the codebase, dependencies, and reference docs.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1687,7 +1687,7 @@
   {
     "id": "1262986776-sdlc",
     "name": "sdlc",
-    "description": "name: sdlc",
+    "description": "Run the autonomous SDLC pipeline on a task — the single entrypoint driving spec → review → build → test → security → delivery through the profile's quality gates. Use to run the SDLC or ship a feature.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1704,7 +1704,7 @@
   {
     "id": "1262986776-security-and-hardening",
     "name": "security-and-hardening",
-    "description": "name: security-and-hardening",
+    "description": "Find and fix vulnerabilities in code — input handling, auth, data storage, integrations. Use when asked to harden, secure, or security-review an implementation. Not for STRIDE enumeration (use threat-model) or a DAST scan (use zap-vapt-scanning).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1721,7 +1721,7 @@
   {
     "id": "1262986776-security-verification",
     "name": "security-verification",
-    "description": "name: security-verification",
+    "description": "Check that every user-input surface is validated and sanitized — forms, textareas, query and URL params, external data. Use when asked to verify input validation, audit sanitization, or confirm untrusted input is handled safely.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1738,7 +1738,7 @@
   {
     "id": "1262986776-shannon-ai-pentest",
     "name": "shannon-ai-pentest",
-    "description": "name: shannon-ai-pentest",
+    "description": "Drive Shannon (Keygraph) — autonomous white-box AI pentest CLI that reads source and runs real exploits. Separate AGPL-3.0 tool you install yourself. Only for systems you are authorized to test.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1755,7 +1755,7 @@
   {
     "id": "1262986776-shell-review",
     "name": "shell-review",
-    "description": "name: shell-review",
+    "description": "Audits shell scripts (bash/POSIX sh) for correctness, safety, portability — exit-code propagation, shebang choice, quoting, mktemp+trap, shellcheck. Do NOT use for non-shell code (use code-review-and-quality).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1772,7 +1772,7 @@
   {
     "id": "1262986776-shipping-and-launch",
     "name": "shipping-and-launch",
-    "description": "name: shipping-and-launch",
+    "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1789,7 +1789,7 @@
   {
     "id": "1262986776-simplification-debt",
     "name": "simplification-debt",
-    "description": "name: simplification-debt",
+    "description": "Harvests deferred shortcuts (TODO/FIXME/HACK and inline upgrade-path notes) into one debt ledger, flagging any with no upgrade trigger as silent-rot risk. Use for 'what did we defer' or 'tech-debt'.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1806,7 +1806,7 @@
   {
     "id": "1262986776-smoke-test",
     "name": "smoke-test",
-    "description": "name: smoke-test",
+    "description": "Quick health check that every service is up and the basic user flow works. Use when asked to smoke-test, check the app is running, or verify nothing is obviously broken — before starting development or after a deploy.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1823,7 +1823,7 @@
   {
     "id": "1262986776-source-driven-development",
     "name": "source-driven-development",
-    "description": "name: source-driven-development",
+    "description": "Grounds implementation decisions in official docs — fetches current docs, verifies against detected versions, cites sources. Do NOT use to drive the red-green-refactor loop (use test-driven-development).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1840,7 +1840,7 @@
   {
     "id": "1262986776-spec-driven-development",
     "name": "spec-driven-development",
-    "description": "name: spec-driven-development",
+    "description": "Creates specs before coding. Use when starting a new project/feature with unclear or ambiguous requirements. NOT when a spec exists and you're ready to implement (use test-driven-development).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1857,7 +1857,7 @@
   {
     "id": "1262986776-sprint",
     "name": "sprint",
-    "description": "name: sprint",
+    "description": "Turn a scoped backlog item into a sprint plan, broken into parallelisable tasks for agent teams. Use when asked to plan a sprint, break work down into tasks, or work out what can run in parallel.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1874,7 +1874,7 @@
   {
     "id": "1262986776-strix-ai-pentest",
     "name": "strix-ai-pentest",
-    "description": "name: strix-ai-pentest",
+    "description": "Drive Strix — open-source (Apache-2.0) AI-pentest CLI whose autonomous AI hackers test a repo, URL, or live app and prove findings with real PoCs. Install it yourself (pipx install strix-agent). Only for systems you are authorized to test.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1891,7 +1891,7 @@
   {
     "id": "1262986776-system-design-patterns",
     "name": "system-design-patterns",
-    "description": "name: system-design-patterns",
+    "description": "HLD building blocks — back-of-envelope estimation, rate limiting, load balancing, CDN, caching hierarchy, unique IDs, feed/notification fan-out, chat, microservice boundaries. Use when designing or reviewing a system architecture before code.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1908,7 +1908,7 @@
   {
     "id": "1262986776-tanstack-react-query-patterns",
     "name": "tanstack-react-query-patterns",
-    "description": "name: tanstack-react-query-patterns",
+    "description": "Production TanStack Query (React Query) conventions — query-key factories, typed hooks, QueryClient config, cache invalidation, optimistic updates. Use when building data-fetching hooks or mutations.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1925,7 +1925,7 @@
   {
     "id": "1262986776-task-tracker-sync",
     "name": "task-tracker-sync",
-    "description": "name: task-tracker-sync",
+    "description": "Mirror an existing task or story breakdown into the project's issue tracker (GitHub/Linear/Jira), preserving dependencies. Use after planning to push the plan to the tracker. Does not create the breakdown.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1942,7 +1942,7 @@
   {
     "id": "1262986776-temporal-config-driven",
     "name": "temporal-config-driven",
-    "description": "name: temporal-config-driven",
+    "description": "Temporal config-driven orchestration for Python/FastAPI — worker maps (WORKER_MODE_CONFIG_MAP), retry/idempotency, cron schedules, DAG config-as-data. Do NOT use for fundamentals (use temporal-developer).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1959,7 +1959,7 @@
   {
     "id": "1262986776-temporal-developer",
     "name": "temporal-developer",
-    "description": "name: temporal-developer",
+    "description": "Temporal durable-execution fundamentals — workflow/activity/worker split and determinism. Use when building or debugging Temporal workflows. Do NOT use for the config-driven DAG engine (temporal-config-driven).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1976,7 +1976,7 @@
   {
     "id": "1262986776-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Drives development with tests — red-green-refactor, Prove-It Pattern for bugs, test pyramid, property-based testing. Do NOT use when no spec exists yet (use spec-driven-development first).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -1993,7 +1993,7 @@
   {
     "id": "1262986776-test-plan-review",
     "name": "test-plan-review",
-    "description": "name: test-plan-review",
+    "description": "Review a proposed test plan or test-infra design BEFORE tests are written, to find weaknesses early — weak data generation, shallow validation, missing layers. Distinct from verifying or writing tests.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2010,7 +2010,7 @@
   {
     "id": "1262986776-testing-conventions",
     "name": "testing-conventions",
-    "description": "name: testing-conventions",
+    "description": "Testing conventions for Python/FastAPI and React — pytest, async fixtures, AsyncMock, Vitest, and security-regression tests (authz, tenant isolation). Do NOT use for the TDD loop (use test-driven-development).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2027,7 +2027,7 @@
   {
     "id": "1262986776-threat-model",
     "name": "threat-model",
-    "description": "name: threat-model",
+    "description": "Structured threat model for security-relevant features (auth, payments, file upload, multi-tenant, LLM/AI). Enumerate assets, STRIDE threats, mitigations. Do NOT use to write code (use security-and-hardening).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2044,7 +2044,7 @@
   {
     "id": "1262986776-ticketing-and-traceability",
     "name": "ticketing-and-traceability",
-    "description": "name: ticketing-and-traceability",
+    "description": "Local git-native ticket store with a per-change work-log, a functional/technical/decision wiki, and ticket-to-commit linkage. Use when starting tracked work, recording what changed and why, or tracing a commit back to its reasoning.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2061,7 +2061,7 @@
   {
     "id": "1262986776-triage",
     "name": "triage",
-    "description": "name: triage",
+    "description": "Triage unsorted backlog items into the appropriate execution horizon. Review, confirm placement, and move items from unsorted.md to their horizon file.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2078,7 +2078,7 @@
   {
     "id": "1262986776-ui-ux-design",
     "name": "ui-ux-design",
-    "description": "name: ui-ux-design",
+    "description": "Verify and enforce UI/UX design system compliance before and during implementation. Ensures every component follows the project's visual language.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2095,7 +2095,7 @@
   {
     "id": "1262986776-unit-test",
     "name": "unit-test",
-    "description": "name: unit-test",
+    "description": "Write unit tests for frontend components and hooks. Follows testing best practices focusing on user behavior over implementation details. Adapts to the project's test runner and component framework.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2112,7 +2112,7 @@
   {
     "id": "1262986776-using-agent-skills",
     "name": "using-agent-skills",
-    "description": "name: using-agent-skills",
+    "description": "Discovers and invokes agent skills. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs how all other skills are discovered and invoked.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2129,7 +2129,7 @@
   {
     "id": "1262986776-vitest-rtl-msw-patterns",
     "name": "vitest-rtl-msw-patterns",
-    "description": "name: vitest-rtl-msw-patterns",
+    "description": "Frontend testing with Vitest, React Testing Library, MSW v2, plus contract tests where Zod schemas mirror backend Pydantic models. Use for test infra setup, component tests, or mocking API requests.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2146,7 +2146,7 @@
   {
     "id": "1262986776-zap-vapt-scanning",
     "name": "zap-vapt-scanning",
-    "description": "name: zap-vapt-scanning",
+    "description": "Automated OWASP ZAP VAPT scan against an API, rendering a PDF report via bundled scripts/zap_vapt.py. Only for systems you are authorized to test. Do NOT use for white-box pentesting (use shannon-ai-pentest).",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",
@@ -2163,7 +2163,7 @@
   {
     "id": "1262986776-zustand-state-patterns",
     "name": "zustand-state-patterns",
-    "description": "name: zustand-state-patterns",
+    "description": "Zustand production patterns — typed stores with StateCreator slices, exported selectors, async actions, status polling with cleanup, persist middleware. Use for client state or async workflows with progress.",
     "version": "1.0.0",
     "author": "ajyadav013",
     "repository": "https://github.com/ajyadav013/claude-kit",

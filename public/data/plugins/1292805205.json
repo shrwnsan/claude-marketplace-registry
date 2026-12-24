@@ -21,7 +21,7 @@
   {
     "id": "1292805205-analyze",
     "name": "analyze",
-    "description": "name: analyze",
+    "description": "Use when a feature's spec, plan and task list all exist and need checking against each other before code is written: \\\"check the spec and plan agree\\\", \\\"is this ready to build?\\\", \\\"find gaps before we start\\\", or before building anything that touches money, auth or data from a task list. Read-only. Not for one concern inside the spec (`checklist`), not for code against the documents after building (`converge`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -38,7 +38,7 @@
   {
     "id": "1292805205-assess",
     "name": "assess",
-    "description": "name: assess",
+    "description": "Use when someone wants to know whether an idea deserves building before anyone builds it: \\\"is this worth doing?\\\", \\\"should we build X?\\\", \\\"would users actually want this?\\\", a product idea with no code yet, or a feature request nobody has said yes to. Ends in go, clarify or stop. Not for specifying something already decided (`specify`), not for choosing a library (`tech-scout`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -55,7 +55,7 @@
   {
     "id": "1292805205-blueprint",
     "name": "blueprint",
-    "description": "name: blueprint",
+    "description": "Use when a written feature spec needs its technical plan: \\\"plan this spec\\\", \\\"how should we build this spec?\\\", \\\"make the technical plan for this feature\\\", a spec in specs/ with no plan.md yet, or a plan that a spec or constitution change has made stale. Not for a feature with no spec (`specify`, or `build` for a small one), not for one design question outside any feature (the `architect` agent).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -72,7 +72,7 @@
   {
     "id": "1292805205-breakdown",
     "name": "breakdown",
-    "description": "name: breakdown",
+    "description": "Use when a feature with a spec and a plan needs its ordered task list: \\\"break this into tasks\\\", \\\"make the task list\\\", \\\"what are the steps to build this?\\\", a feature folder with plan.md and no tasks.md, or a task list made stale by a spec or plan change. Not for a feature with no plan (`blueprint`), not for one session's to-do list.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -89,7 +89,7 @@
   {
     "id": "1292805205-build",
     "name": "build",
-    "description": "name: build",
+    "description": "Use when implementing any feature, change or fix whose scope is clear enough to start: \\\"build me X\\\", \\\"add this feature\\\", \\\"implement this\\\", \\\"make this work\\\", \\\"can you create\\\". Small features included: they still need verifying before \\\"done\\\". Not for a literal one-line edit, an ask whose scope is unsettled (`interview`), or a bug with no known cause (`debug`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -106,7 +106,7 @@
   {
     "id": "1292805205-checklist",
     "name": "checklist",
-    "description": "name: checklist",
+    "description": "Use when a feature's requirements need testing for one concern before planning or building: \\\"make a security checklist for this spec\\\", \\\"are the UX requirements complete?\\\", \\\"what did the spec forget about accessibility?\\\", \\\"does our spec cover abuse or partial failure?\\\", a spec that looks thin on security, access rules or error recovery, or a sensitive feature heading into `blueprint` or `build`. Not for testing code (`qa`), not for whole documents against each other (`analyze`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -123,7 +123,7 @@
   {
     "id": "1292805205-clarify",
     "name": "clarify",
-    "description": "name: clarify",
+    "description": "Use the moment the user signals your last answer did not land: \\\"I did not follow that\\\", \\\"I don't understand\\\", \\\"say it simply\\\", \\\"you lost me\\\", \\\"what does that mean\\\", \\\"too long\\\", \\\"explain again\\\", or a confused question repeating something you already answered. Re-pitch what you just said, in plain words or as a picture. Not for a new question, not for documenting a package (`explain`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -140,7 +140,7 @@
   {
     "id": "1292805205-constitution",
     "name": "constitution",
-    "description": "name: constitution",
+    "description": "Use when a project needs rules every feature must obey, or those rules change: \\\"set up our principles\\\", \\\"these are our non-negotiables\\\", \\\"from now on every feature must...\\\", \\\"we never allow X in this codebase\\\", \\\"amend the rules\\\", or spec-first work starting with no specs/constitution.md. Not for one feature's requirements (`specify`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -157,7 +157,7 @@
   {
     "id": "1292805205-converge",
     "name": "converge",
-    "description": "name: converge",
+    "description": "Use after building a feature from a task list, to find out whether the code actually does what its spec, plan and constitution say: \\\"is this feature really done?\\\", \\\"check the code against the spec\\\", \\\"what's still missing?\\\", \\\"did we build everything we planned?\\\", every box in tasks.md ticked, or before calling a spec-driven feature done. Not before code exists (`analyze`), not for one claim (`double-check`), not for only running it (`qa`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -174,7 +174,7 @@
   {
     "id": "1292805205-debug",
     "name": "debug",
-    "description": "name: debug",
+    "description": "Use when a bug's cause is unknown: it resists a quick fix, keeps coming back, or you are about to start guessing: \\\"why is this broken\\\", \\\"this keeps happening\\\", intermittent or flaky failures, a crash you can't explain, behaviour that makes no sense. Not for a typo or an obvious mistake, not for slowness (`performance`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -191,7 +191,7 @@
   {
     "id": "1292805205-deepen",
     "name": "deepen",
-    "description": "name: deepen",
+    "description": "Use when the user wants to know where the design is hurting, before choosing what to fix: \\\"this is getting messy\\\", \\\"where should we clean up?\\\", \\\"what is the worst part of this codebase?\\\", \\\"why is this so hard to change?\\\". Surveys an area, ranks the candidates, and the user picks one. Not for a diff just written (`code-reviewer`), not for doing a chosen restructure (the `refactorer` agent).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -208,7 +208,7 @@
   {
     "id": "1292805205-deprecate",
     "name": "deprecate",
-    "description": "name: deprecate",
+    "description": "Use when something must be removed, retired or migrated away from: a feature, endpoint, table column, config key, feature flag, package or whole service, or code that looks dead but might not be: \\\"can we delete this?\\\", \\\"is anything still using this?\\\", \\\"we need everyone off v1\\\", \\\"kill the old one\\\". Not for restructuring that keeps the interface (the `refactorer` agent).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -225,7 +225,7 @@
   {
     "id": "1292805205-double-check",
     "name": "double-check",
-    "description": "name: double-check",
+    "description": "Use when you are about to tell the user something works, hand over a decision you feel confident about, or make a change that can't be undone, and when a review came back suspiciously clean: \\\"are you sure?\\\", \\\"you said that was fixed last time\\\", the answer feels too tidy. Tests a claim (a diagnosis, a design call, an answer) that running code often cannot settle. Not for a routine small change, not for a finished diff (`code-reviewer`), not for driving a change end to end (`qa`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -242,7 +242,7 @@
   {
     "id": "1292805205-explain",
     "name": "explain",
-    "description": "name: explain",
+    "description": "Use when an internal package, module or shared component has little or no usage documentation and people or future AI sessions keep using it wrong: \\\"document this\\\", \\\"write docs for our library\\\", onboarding someone onto an internal API, or handing a package to another team. Not for re-explaining your own answer (`clarify`), not for product docs (`living-docs`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -259,7 +259,7 @@
   {
     "id": "1292805205-handoff",
     "name": "handoff",
-    "description": "name: handoff",
+    "description": "Use when the user asks for work to survive losing context: \\\"save where we are\\\", \\\"I'm pausing this\\\", \\\"hand this over\\\", before a /clear on a long task, handing over to a teammate or the next session, or a context window filling up on multi-day work. Only when asked or when a skill sends you, never for a plain goodbye. Not the decision history across weeks (`roadmap`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -276,7 +276,7 @@
   {
     "id": "1292805205-help",
     "name": "help",
-    "description": "name: help",
+    "description": "Use when the user asks what MasterMind can do or how to drive it: \\\"help\\\", \\\"what can you do\\\", \\\"how do I use this\\\", \\\"what commands are there\\\", \\\"list your skills\\\", \\\"what are my options\\\". Only when asked. Shows the menu of skills and agents.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -293,7 +293,7 @@
   {
     "id": "1292805205-init",
     "name": "init",
-    "description": "name: init",
+    "description": "Use when the user asks to set MasterMind up for this project: \\\"init\\\", \\\"initialize\\\", \\\"set up MasterMind\\\", \\\"get me ready\\\", or a yes to the setup offer. Builds the field pack for the project's real stack. Never run unasked: with no field pack, offer it on the first announce line and carry on with the task.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -310,7 +310,7 @@
   {
     "id": "1292805205-interview",
     "name": "interview",
-    "description": "name: interview",
+    "description": "Use when it is unclear what to build: an ambiguous ask, disputed scope, terms used inconsistently, a spec with open questions or [NEEDS CLARIFICATION] markers, or the user wants to be questioned: \\\"interview me\\\", \\\"ask me what you need\\\", \\\"tear this plan apart\\\", \\\"what would kill this?\\\", \\\"make it better\\\", \\\"add the thing\\\". Skip when the ask is clear, however many files it spans.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -327,7 +327,7 @@
   {
     "id": "1292805205-learn",
     "name": "learn",
-    "description": "name: learn",
+    "description": "Use when a task depends on tech you don't actually know: an unfamiliar library, a fast-moving framework, a tricky API, an unfamiliar codebase, or whenever \\\"I think it works like...\\\" is load-bearing. Just-in-time and scoped to the task. Not for updating the durable knowledge base (`levelup`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -344,7 +344,7 @@
   {
     "id": "1292805205-levelup",
     "name": "levelup",
-    "description": "name: levelup",
+    "description": "Use when the user asks MasterMind to remember a lesson or refresh its standards: \\\"remember this\\\", \\\"learn from that\\\", \\\"so you don't repeat it\\\", \\\"don't make that mistake again\\\", \\\"level up\\\", \\\"update your knowledge\\\", when switching to a new stack's field pack, or when another skill sends you here with a durable lesson to record.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -361,7 +361,7 @@
   {
     "id": "1292805205-lint",
     "name": "lint",
-    "description": "name: lint",
+    "description": "Use when the user asks to check MasterMind's own instruction files (kernel, core, skills, agents) for bloat, repeated rules and contradictions between layers: \\\"lint the brain\\\", \\\"is MasterMind contradicting itself?\\\", before a MasterMind release. Reports with file:line; the user approves every change. Never lints project code (`refactorer`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -378,7 +378,7 @@
   {
     "id": "1292805205-living-docs",
     "name": "living-docs",
-    "description": "name: living-docs",
+    "description": "Use when the project's product, business or technical knowledge needs a home or has gone stale: \\\"document what this product is\\\", \\\"write down how the business works\\\", \\\"where is the source of truth for X?\\\", \\\"our docs are out of date\\\", a new product, a codebase with no docs, or a converged feature whose lessons must outlive it. Not usage docs for one package (`explain`), not the decision history (`roadmap`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -395,7 +395,7 @@
   {
     "id": "1292805205-performance",
     "name": "performance",
-    "description": "name: performance",
+    "description": "Use when something is slow or heavy: \\\"why is this slow\\\", \\\"optimize this\\\", \\\"make it faster\\\", jank, lag, a slow query, page load, render or build, high memory, a timeout. Measures first. Not for a wrong result (`debug`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -412,7 +412,7 @@
   {
     "id": "1292805205-persona",
     "name": "persona",
-    "description": "name: persona",
+    "description": "Use when the user wants code written in the documented public style of a named engineer they admire: \\\"write this like Dan Abramov\\\", \\\"make it read like Kent C. Dodds\\\". For a public figure with a real body of work; a lens on taste, never impersonation. A team's or a private colleague's style is `signature`.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -429,7 +429,7 @@
   {
     "id": "1292805205-prompt",
     "name": "prompt",
-    "description": "name: prompt",
+    "description": "Use ONLY when the user explicitly asks to improve or write a prompt aimed at an AI: \\\"improve my prompt\\\", \\\"fix this prompt\\\", \\\"how should I ask for this\\\", \\\"make this prompt better\\\". A prompt pasted to be answered or run is a task, not a rewrite request: do the task. Not for optimizing code.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -446,7 +446,7 @@
   {
     "id": "1292805205-prototype",
     "name": "prototype",
-    "description": "name: prototype",
+    "description": "Use when the right approach is genuinely unknown and trying it will teach faster than planning: a risky unvalidated assumption, an unfamiliar integration, \\\"will this even work\\\", \\\"try something quick\\\". The result is explicitly throwaway and does not ship.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -463,7 +463,7 @@
   {
     "id": "1292805205-qa",
     "name": "qa",
-    "description": "name: qa",
+    "description": "Use after finishing a feature or fix to prove it actually works by running it: \\\"test this\\\", \\\"does it work\\\", \\\"verify this\\\", \\\"QA it\\\", before shipping something that has never been driven end to end, or when the user wants tests written or to work test-first. For a claim that cannot be run, use `double-check`.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -480,7 +480,7 @@
   {
     "id": "1292805205-quarantine",
     "name": "quarantine",
-    "description": "name: quarantine",
+    "description": "Use whenever secrets or confidential material must be kept out of git: API keys, tokens, credentials, client data, real names, proprietary code: \\\"these keys must never end up in a commit\\\", \\\"make sure this never gets pushed\\\", \\\"this is sensitive\\\", \\\"don't commit this\\\", \\\"set up the lab\\\", or a `lab/` folder whose guards are missing or broken.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -497,7 +497,7 @@
   {
     "id": "1292805205-report",
     "name": "report",
-    "description": "name: report",
+    "description": "Use when the user asks for a written record of what was done: \\\"write it up\\\", \\\"give me a report\\\", \\\"summarize what you changed\\\", \\\"document this cycle\\\", or at the end of a build or QA cycle only if the project's cycle-report preference is on. Off by default: never produce one unprompted, and skip it for a one-line change.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -514,7 +514,7 @@
   {
     "id": "1292805205-roadmap",
     "name": "roadmap",
-    "description": "name: roadmap",
+    "description": "Use when work spans weeks and the reasoning behind it is piling up: returning to a project after time away, \\\"why did we decide X?\\\", \\\"where did we land on this?\\\", \\\"what's still open?\\\", onboarding someone onto a long-running build, or a choice nobody can find. Not one session's state (`handoff`), not scoping one feature (`interview`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -531,7 +531,7 @@
   {
     "id": "1292805205-route",
     "name": "route",
-    "description": "name: route",
+    "description": "Use at the start of a task when it is not obvious which field-pack files, core docs or code areas to load, or the code area is unfamiliar. Chooses what to read; it does not scope or build. Skip when the files are already known.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -548,7 +548,7 @@
   {
     "id": "1292805205-signature",
     "name": "signature",
-    "description": "name: signature",
+    "description": "Use when code should match a team's real style and conventions the user keeps correcting you toward: \\\"make it match our codebase\\\", \\\"follow our patterns\\\", \\\"you keep writing it wrong\\\", or when repeated corrections should become durable rules. Private and quarantine-gated. For a named public engineer's style, use `persona`.",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",
@@ -565,7 +565,7 @@
   {
     "id": "1292805205-specify",
     "name": "specify",
-    "description": "name: specify",
+    "description": "Use when a feature already decided needs its specification written or revised: \\\"write the spec for X\\\", \\\"spec this feature\\\", \\\"turn this idea into requirements\\\", an assessed idea that got a go, or a feature that spans sessions or people, or touches money, auth, data migration or a public contract. Not for deciding whether to build it (`assess`), not for a small clear change (`build`), not for a fuzzy ask (`interview`).",
     "version": "1.0.0",
     "author": "mehrad-dm",
     "repository": "https://github.com/mehrad-dm/mastermind",

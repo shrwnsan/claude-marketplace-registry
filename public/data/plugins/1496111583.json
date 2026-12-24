@@ -21,7 +21,7 @@
   {
     "id": "1496111583-alert-triage",
     "name": "alert-triage",
-    "description": "name: alert-triage",
+    "description": "Triage a firing production alert in the first 10 minutes — scope the blast radius, check whether it is known, flapping, or real, and decide PAGE, WATCH, or NOISE. Use when an alert fires, a page arrives, or someone asks \"is this real?\". Pairs with prom-mcp (github.com/aniketatgithub/prom-mcp) for Prometheus queries.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1496111583-blameless-postmortem",
     "name": "blameless-postmortem",
-    "description": "name: blameless-postmortem",
+    "description": "Write a blameless postmortem after an incident — timeline from facts, quantified impact, root causes that go past \"human error\", and at most five action items with owners and dates. Use after any sev-1/sev-2, or any incident that taught something worth keeping. Includes a linter that catches the omissions that make postmortems useless.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1496111583-capacity-check",
     "name": "capacity-check",
-    "description": "name: capacity-check",
+    "description": "Check headroom before a launch, traffic shift, or seasonal peak — find the limiting resource, measure peak headroom, project days-to-saturation against capacity lead time, and name what breaks first. Use before a launch or migration, or when a resource trend is climbing and nobody has said the number out loud. Pairs with prom-mcp for utilization trends.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1496111583-change-safety",
     "name": "change-safety",
-    "description": "name: change-safety",
+    "description": "Audit a production change before it lands — run deterministic risk checks on Kubernetes manifests/config diffs, classify risk, estimate blast radius, and verify the rollback plan is concrete. Use before any prod deploy, manifest apply, Helm/Argo CD sync, config push, scaling change, or RBAC/network-policy edit, and when reviewing a PR that touches manifests. Triggers include \"deploy this\", \"apply this manifest\", \"push this config\", \"is this change safe\", \"review this diff for prod\".",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1496111583-deploy-correlation",
     "name": "deploy-correlation",
-    "description": "name: deploy-correlation",
+    "description": "When a regression starts, correlate it with deploys and config pushes in the window — pin the regression start from the metric, list what shipped, read the diffs, and judge LIKELY, POSSIBLE, or COINCIDENCE. Use when latency, errors, or a metric stepped around the time something shipped. Pairs with prom-mcp for pinning the step.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1496111583-error-budget-check",
     "name": "error-budget-check",
-    "description": "name: error-budget-check",
+    "description": "Check the error budget before deciding whether deploys freeze — burn rate over 1h/6h/24h/72h windows, budget remaining in minutes, and a SHIP / SHIP WITH CAUTION / FREEZE call. Use when a burn-rate alert fires, a freeze is being considered, or someone asks \"are we allowed to ship?\". Pairs with prom-mcp for the underlying SLI queries.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1496111583-incident-comms",
     "name": "incident-comms",
-    "description": "name: incident-comms",
+    "description": "Tell people what is happening during an incident — quantified impact, status, known vs unknown, workaround, and the next update time, never speculation or promised ETAs. Use when an incident is declared, when users or leadership ask for status, or when comms have gone quiet. Includes a pre-send checker with cadence math.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1496111583-on-call-handover",
     "name": "on-call-handover",
-    "description": "name: on-call-handover",
+    "description": "Hand over a shift or an in-flight incident so the next person is not blind — open incidents, watch items with thresholds, recent deploys, known-flaky alerts, and pending actions with owners and times. Use at end of shift, when handing an incident to another responder, or when going offline mid-incident. Includes a completeness linter.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1496111583-rollback-call",
     "name": "rollback-call",
-    "description": "name: rollback-call",
+    "description": "Decide ROLL BACK, ROLL FORWARD, HOLD, or ESCALATE when a change is the likely cause of a regression, with the reasoning stated rule by rule. Use when deploy-correlation says LIKELY, when an incident commander asks \"do we roll back?\", or when a deploy is mid-incident and someone needs a call. Recommends only — a human approves and executes.",
     "version": "1.0.0",
     "author": "aniketatgithub",
     "repository": "https://github.com/aniketatgithub/oncall-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1195903796-make-credential-requests",
     "name": "make-credential-requests",
-    "description": "name: make-credential-requests",
+    "description": "Use when Make Endpoints or custom-app testing needs a third-party app connection or API key stored in Make, or its approved re-authorization. Sends the owner a Credential Request link and resumes with the managed connection or key ID, never raw secrets. Not for signing in to Make or connecting an AI client to it.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1195903796-make-endpoints",
     "name": "make-endpoints",
-    "description": "name: make-endpoints",
+    "description": "Use when calling a third-party app (Google Docs, Slack, Notion, GitHub, ...) through Make Endpoints from a shell with make-endpoints-cli, i.e. finding the team id, which endpoints the team can run, which connection id to pass, and calling an endpoint with flags or --input JSON. Not for building or running Make scenarios (use the Make MCP server) and not for authoring apps.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1195903796-make-functions-v2",
     "name": "make-functions-v2",
-    "description": "name: make-functions-v2",
+    "description": "Guides authoring, testing, publishing and operating Make Functions v2 through the Make MCP connection. Covers TypeScript Functions, Endpoint contracts, version conflicts and uncertain execution; not legacy IML custom functions or scenario building.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1195903796-make-scenario-building",
     "name": "make-scenario-building",
-    "description": "name: make-scenario-building",
+    "description": "Use when creating a new Make scenario or editing an existing one — finding modules, connections and account-dependent values, wiring the flow, saving through scenario_create or scenario_patch. Not for explaining, running or debugging a scenario, or for API-call shells.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1195903796-make-scenario-explore",
     "name": "make-scenario-explore",
-    "description": "name: make-scenario-explore",
+    "description": "Use when orienting in a Make account — listing organizations, teams and scenarios, explaining what an existing scenario does, checking connection health, auditing several scenarios. Not for creating, editing, running or debugging.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1195903796-make-scenario-operations",
     "name": "make-scenario-operations",
-    "description": "name: make-scenario-operations",
+    "description": "Use when running a scenario, switching it on or off, reviewing or debugging executions, or investigating a webhook that receives nothing. Not for creating, editing or explaining a scenario.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1195903796-make-scenario-reference",
     "name": "make-scenario-reference",
-    "description": "name: make-scenario-reference",
+    "description": "Load when a Make scenario tool answers 403, refuses a write for a reason you cannot explain, or no tool seems to cover the request — the shared conventions of environment_get, scenario_*, app_find, module_spec, module_field_resolve, connection_*, data_store_* and data_structure_*.",
     "version": "1.0.0",
     "author": "Make",
     "repository": "https://github.com/integromat/make-skills",

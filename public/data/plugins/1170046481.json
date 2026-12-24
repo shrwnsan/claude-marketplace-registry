@@ -21,7 +21,7 @@
   {
     "id": "1170046481-plan-create",
     "name": "plan-create",
-    "description": "name: plan-create",
+    "description": "Create structured implementation plans for autonomous TDD development. Use for new features, multi-file changes, or anything requiring multiple steps or tests. Triggers on aspirational openers (\"let's build\", \"let's start building\", \"I want to make\", \"I want an app that\", \"help me build\"), capability lists (\"users should be able to X, Y, Z\"), vague-noun patterns (\"a system for\", \"a way to\", \"an app that\", \"functionality for\"), and explicit build verbs (\"build\", \"create\", \"add a feature\", \"help me implement\", \"I need to build\"). Do NOT use this for \"implement the plan\" or \"run the plan\" - those should use plan-orchestrate instead. Skip for quick bug fixes, single-line changes, questions, or documentation.",
     "version": "1.0.0",
     "author": "markshust",
     "repository": "https://github.com/markshust/hcf",
@@ -38,7 +38,7 @@
   {
     "id": "1170046481-plan-orchestrate",
     "name": "plan-orchestrate",
-    "description": "name: plan-orchestrate",
+    "description": "Execute implementation plans with parallel TDD workers. Use when ready to run, execute, or start a plan. Triggers on \"run the plan\", \"execute the plan\", \"implement the plan\", \"start the plan\", \"start implementation\", \"orchestrate\", \"begin autonomous execution\". Requires a plan created by plan-create.",
     "version": "1.0.0",
     "author": "markshust",
     "repository": "https://github.com/markshust/hcf",
@@ -55,7 +55,7 @@
   {
     "id": "1170046481-project-setup",
     "name": "project-setup",
-    "description": "name: project-setup",
+    "description": "One-time interactive setup to configure a project for autonomous development. Use when setting up a new project for TDD-based autonomous development with HCF.",
     "version": "1.0.0",
     "author": "markshust",
     "repository": "https://github.com/markshust/hcf",
@@ -72,7 +72,7 @@
   {
     "id": "1170046481-project-update",
     "name": "project-update",
-    "description": "name: project-update",
+    "description": "Update project configuration to match the latest HCF plugin defaults. Use when the HCF plugin has been updated and you want to sync your project's config.",
     "version": "1.0.0",
     "author": "markshust",
     "repository": "https://github.com/markshust/hcf",
@@ -89,7 +89,7 @@
   {
     "id": "1170046481-statusline",
     "name": "statusline",
-    "description": "name: statusline",
+    "description": "Install the HCF plan-progress statusline, a colored \"Plan: N%\" for the plan running in the current checkout. Keeps any existing statusline and appends to it.",
     "version": "1.0.0",
     "author": "markshust",
     "repository": "https://github.com/markshust/hcf",

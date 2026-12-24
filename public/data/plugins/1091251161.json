@@ -22,7 +22,7 @@
   {
     "id": "1091251161-accessibility-testing",
     "name": "accessibility-testing",
-    "description": "name: accessibility-testing",
+    "description": "WCAG compliance testing and accessibility quality assurance workflows for iOS apps. Use when validating accessibility labels, testing VoiceOver compatibility, checking contrast ratios, or ensuring WCAG 2.1 compliance. Covers accessibility tree analysis, semantic validation, and automated accessibility testing patterns.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -40,7 +40,7 @@
   {
     "id": "1091251161-crash-debugging",
     "name": "crash-debugging",
-    "description": "name: crash-debugging",
+    "description": "Crash log analysis, symbolication, and debugging workflows for iOS apps. Use when investigating app crashes, analyzing crash reports, symbolicating stack traces, or identifying root causes. Covers crash log retrieval, symbolication with dSYM files, stack trace analysis, and common crash patterns.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -58,7 +58,7 @@
   {
     "id": "1091251161-ios-testing-patterns",
     "name": "ios-testing-patterns",
-    "description": "name: ios-testing-patterns",
+    "description": "XCTest and XCUITest execution workflows and flaky test detection patterns",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -76,7 +76,7 @@
   {
     "id": "1091251161-performance-profiling",
     "name": "performance-profiling",
-    "description": "name: performance-profiling",
+    "description": "Instruments integration and performance analysis workflows for iOS apps. Use when profiling CPU usage, memory allocation, network activity, or energy consumption. Covers Time Profiler, Allocations, Leaks, Network instruments, and performance optimization strategies.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -94,7 +94,7 @@
   {
     "id": "1091251161-simulator-workflows",
     "name": "simulator-workflows",
-    "description": "name: simulator-workflows",
+    "description": "iOS Simulator device and app management with simctl. Use when managing simulator devices (boot, create, delete), installing/launching apps, or troubleshooting simulator issues. Covers device lifecycle, app lifecycle, and diagnostics.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -112,7 +112,7 @@
   {
     "id": "1091251161-state-management",
     "name": "state-management",
-    "description": "name: state-management",
+    "description": "Cache management, configuration best practices, and progressive disclosure patterns for efficient context window usage. Use when working with large responses, optimizing token costs, or managing plugin state across operations.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -130,7 +130,7 @@
   {
     "id": "1091251161-ui-automation-workflows",
     "name": "ui-automation-workflows",
-    "description": "name: ui-automation-workflows",
+    "description": "Accessibility-first UI automation using IDB. Query accessibility tree (fast, 50 tokens) before screenshots (slow, 170 tokens). Use when automating simulator interactions, tapping UI elements, finding buttons, or testing user flows. Covers idb-ui-describe, idb-ui-tap, idb-ui-find-element patterns.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",
@@ -148,7 +148,7 @@
   {
     "id": "1091251161-xcode-workflows",
     "name": "xcode-workflows",
-    "description": "name: xcode-workflows",
+    "description": "Xcode build system guidance for xcodebuild operations. Use when building iOS projects, running tests, analyzing build failures, or configuring schemes. Covers build/clean/test operations, interpreting xcodebuild output, and troubleshooting common build errors.",
     "version": "1.0.0",
     "author": "Conor Luddy",
     "repository": "https://github.com/conorluddy/xclaude-plugin",

@@ -21,7 +21,7 @@
   {
     "id": "1440644412-bulk-enrichment",
     "name": "bulk-enrichment",
-    "description": "name: bulk-enrichment",
+    "description": "Bulk contact enrichment and CRM data enrichment from a CSV, up to 50,000 rows per run. b2bsearch--bulk-people-enrichment reads whatever key each row carries (email, profile URL, GitHub / X / Facebook handle, or full name with a company domain) and returns one enriched row per CSV row with job title, employer and profile URL, plus emails and phones when contacts is on; rows that carry only a company website go to b2bsearch/domain-to-company (through call-actor). Use for \"enrich this CSV\", \"enrich our HubSpot export\", \"fill the gaps in a Salesforce, Pipedrive or Attio contact list\", \"bulk enrichment\", \"add emails and phones to this spreadsheet\", \"find duplicate contacts in this export\", \"I have a mix of emails, profile URLs and names\", or any list over 1,000 entries.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -38,7 +38,7 @@
   {
     "id": "1440644412-contact-router",
     "name": "contact-router",
-    "description": "name: contact-router",
+    "description": "Start here for contact enrichment, email finder, phone number finder and reverse email lookup requests with the Contact Finder tools (\"find the email for this profile\", \"get phone numbers for these people\", \"who owns this email address\", \"find Jane Smith's work email at acme.com\", \"mobile number lookup\", \"enrich this CSV\", \"fill in our HubSpot contacts\"). Maps what the user has (profile URLs, email addresses, a name with a company domain, an X / GitHub / Facebook handle, a CSV or CRM export) and what they want (work email, personal email, mobile number, employer and title, profile URL, full profile) to one b2bsearch Actor, states the cost before the run, sets the spend cap, explains how rows and free misses come back, and sets the data rules. Read it before calling any Contact Finder tool for the first time in a conversation.",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -55,7 +55,7 @@
   {
     "id": "1440644412-contacts-from-profile-urls",
     "name": "contacts-from-profile-urls",
-    "description": "name: contacts-from-profile-urls",
+    "description": "Email finder and phone lookup by profile URL. Get the email address, the mobile number or the full career profile of people you have profile URLs for. Email rows are addresses on record (never pattern guesses), each labelled current employer, older company or personal; phone rows are mobile numbers, mostly US; b2bsearch--profile-lookup returns the complete career record and, with contacts on, the emails and phones in the same row. Use for \"find the email for these profile URLs\", \"get emails for this list of profiles\", \"phone number for this profile\", \"enrich these profile links\", \"full career history for these people\", \"which of these HubSpot contacts changed jobs\", \"who of these has a work email at their current company\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -72,7 +72,7 @@
   {
     "id": "1440644412-email-from-name-and-domain",
     "name": "email-from-name-and-domain",
-    "description": "name: email-from-name-and-domain",
+    "description": "Work email finder by name and company domain, and profile finder by name. b2bsearch--work-email-finder returns ranked work email candidates with the evidence for each and an optional deliverability check of the top candidate; b2bsearch--name-to-profile resolves \"Jane Smith, acme.com\" to exactly one profile (namesakes are refused for free) and, with contacts on, returns the emails and phones on record. Use for \"find Jane Smith's email at acme.com\", \"email from name and company\", \"guess the email and verify it\", \"the head of sales at stripe.com is called X, what is the email\", \"find the profile of John Doe at acme.com\", \"turn this list of names and companies into emails\", \"CRM contacts with a name and company but no email\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -89,7 +89,7 @@
   {
     "id": "1440644412-phone-numbers",
     "name": "phone-numbers",
-    "description": "name: phone-numbers",
+    "description": "Find mobile phone numbers for people by profile URL, by email address, by name and company domain, or by GitHub / X / Facebook handle. One phone lookup takes profile URLs, emails and \"Jane Smith, acme.com\" lines in one list (up to 20,000 per run); b2bsearch/email-to-phone and b2bsearch/name-to-phone are the narrow routes through call-actor; b2bsearch/social-handle-lookup with contacts covers handles. Numbers are mostly US; the skill states the README hit rates and the cost before the run, and how namesakes are handled. Use for \"phone number finder\", \"mobile number lookup\", \"find the cell phone for these profiles\", \"direct dials for this list\", \"phone number from an email\", \"find a phone number by name and company\", \"who on this list can I call\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -106,7 +106,7 @@
   {
     "id": "1440644412-ready-made-tasks",
     "name": "ready-made-tasks",
-    "description": "name: ready-made-tasks",
+    "description": "Tested inputs for eight contact jobs, each a public Apify task page: mobile numbers from profile URLs or CRM emails, work emails from profile URLs, the CRM contacts whose email will bounce (work_other), personal emails for recruiting, qualifying sign-ups by email, where customer contacts work now, and a mixed CRM export. Start from the closest job's input, replace the placeholders with the user's list, state the most the run can cost (misses are free) and run with a spend cap. Use for \\\"phone numbers for these profiles\\\", \\\"emails for my CRM\\\", \\\"which contacts will bounce\\\", \\\"who is this sign-up\\\", \\\"enrich this CSV\\\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",
@@ -123,7 +123,7 @@
   {
     "id": "1440644412-reverse-email-lookup",
     "name": "reverse-email-lookup",
-    "description": "name: reverse-email-lookup",
+    "description": "Reverse email lookup for one address or a list. Email in, the person behind it out, with name, job title, current employer, profile URL and career history. b2bsearch--reverse-email-lookup takes work addresses and personal Gmail, Outlook or Yahoo ones, and adds their other emails and phones with contacts on; an email-to-profile lookup returns just the profile URL and a short card, and b2bsearch/domain-to-company (through call-actor) gives the company card. Use for \"who is this email\", \"find the profile for this email\", \"who signed up with this address\", \"which companies do these Gmail sign-ups work at\", \"email to company\", \"qualify these inbound leads\", \"name and title for HubSpot contacts that are only an email\", \"are these two emails the same person\".",
     "version": "1.0.0",
     "author": "keyvwin",
     "repository": "https://github.com/keyvwin/contact-finder",

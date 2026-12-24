@@ -154,7 +154,7 @@
   {
     "id": "1295070151-run-claude-gateway-ref",
     "name": "run-claude-gateway-ref",
-    "description": "name: run-claude-gateway-ref",
+    "description": "Launch and drive a local reference Claude apps gateway (claude gateway + Dex + Postgres) to probe, capture, or re-verify the login / managed-settings / OTLP-telemetry wire protocol that shunt's gateway superset (login → managed/settings → telemetry, epic",
     "version": "1.0.0",
     "author": "pleaseai",
     "repository": "https://github.com/pleaseai/shunt",
@@ -171,7 +171,7 @@
   {
     "id": "1295070151-run-shunt",
     "name": "run-shunt",
-    "description": "name: run-shunt",
+    "description": "Build, launch, and drive shunt — the Claude Code LLM gateway (a Rust/axum Anthropic-Messages proxy). Use to run, start, smoke-test, or curl-drive the gateway, exercise /v1/models discovery and /v1/messages proxying, or connect Claude Code to a local shunt instance.",
     "version": "1.0.0",
     "author": "pleaseai",
     "repository": "https://github.com/pleaseai/shunt",
@@ -188,7 +188,7 @@
   {
     "id": "1295070151-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "Use `.claude/skills/run-shunt/SKILL.md` for the standard gateway launch pattern.",
     "version": "1.0.0",
     "author": "pleaseai",
     "repository": "https://github.com/pleaseai/shunt",

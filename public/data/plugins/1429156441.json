@@ -2,7 +2,7 @@
   {
     "id": "1429156441-legacy-change-impact",
     "name": "legacy-change-impact",
-    "description": "name: legacy-change-impact",
+    "description": "分析老项目（legacy 代码）的变更影响面：在修改、删除或重命名函数、接口、数据库表/字段、配置项、消息事件之前，找出静态引用与隐式引用，输出分级影响清单、可执行的回归用例和回滚点。当用户要改动遗留代码、评估改动风险、排查影响范围、确认\"改这里会不会炸\"、或需要回归测试清单时使用。",
     "version": "1.0.0",
     "author": "amlkshoot-std",
     "repository": "https://github.com/amlkshoot-std/legacy-change-impact",

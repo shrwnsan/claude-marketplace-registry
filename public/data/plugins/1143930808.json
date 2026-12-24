@@ -21,7 +21,7 @@
   {
     "id": "1143930808-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "Run project-specific verification rules (business logic, architecture patterns, naming) that linters cannot catch; bootstraps rules if none exist. Not for build/lint/test (/verify).",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -38,7 +38,7 @@
   {
     "id": "1143930808-brainstorm",
     "name": "brainstorm",
-    "description": "name: brainstorm",
+    "description": "Interactive requirements discovery through Socratic dialogue and systematic exploration",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -55,7 +55,7 @@
   {
     "id": "1143930808-checkpoint",
     "name": "checkpoint",
-    "description": "name: checkpoint",
+    "description": "Save and restore work state with Git-based lightweight checkpoint system. Use before risky work, milestone completion, experimental changes. Keywords: checkpoint, save, restore, rollback, snapshot, backup, git, stash.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -72,7 +72,7 @@
   {
     "id": "1143930808-composition-patterns",
     "name": "composition-patterns",
-    "description": "name: composition-patterns",
+    "description": "",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -89,7 +89,7 @@
   {
     "id": "1143930808-confidence-check",
     "name": "confidence-check",
-    "description": "name: confidence-check",
+    "description": "Pre-implementation confidence assessment (≥90% required). Verifies duplicate check, architecture compliance, official docs, OSS references, root cause understanding. Keywords: confidence, check, verify, before, implement.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -106,7 +106,7 @@
   {
     "id": "1143930808-config-doctor",
     "name": "config-doctor",
-    "description": "name: config-doctor",
+    "description": "SuperClaude++ 설정 정합성 진단. scripts/config-doctor.sh를 실행해 에이전트/스킬 frontmatter, skill-rules 참조, 훅 스크립트 존재·계약, 버전·개수 정합, 문서 참조를 검사합니다.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -123,7 +123,7 @@
   {
     "id": "1143930808-devils-advocate",
     "name": "devils-advocate",
-    "description": "name: \"devils-advocate\"",
+    "description": "AI/사람의 결정, 계획, 코드, 설계를 구조화된 프레임워크로 도전하는 비판적 리뷰 레이어. Pre-mortem, Inversion, Socratic 질문을 활용하여 블라인드 스팟과 숨겨진 가정을 발견합니다.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -140,7 +140,7 @@
   {
     "id": "1143930808-eval-harness",
     "name": "eval-harness",
-    "description": "name: eval-harness",
+    "description": "Eval-Driven Development (EDD) framework for AI development. Use when implementing AI features, prompt engineering, or LLM integration. Keywords: eval, evaluation, test, AI, LLM, prompt, benchmark, quality, EDD.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -157,7 +157,7 @@
   {
     "id": "1143930808-feature-planner",
     "name": "feature-planner",
-    "description": "name: feature-planner",
+    "description": "Phase-based feature planning with quality gates and incremental delivery structure. Use when breaking down features, organizing work, or structuring roadmaps.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -174,7 +174,7 @@
   {
     "id": "1143930808-fix-pr",
     "name": "fix-pr",
-    "description": "name: fix-pr",
+    "description": "PR 리뷰 코멘트를 자동 수집하고, 해당 코드를 수정하여 재커밋합니다. GitHub PR 피드백 루프를 자동화합니다.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -191,7 +191,7 @@
   {
     "id": "1143930808-frontend-design",
     "name": "frontend-design",
-    "description": "name: frontend-design",
+    "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -208,7 +208,7 @@
   {
     "id": "1143930808-gap-analysis",
     "name": "gap-analysis",
-    "description": "name: gap-analysis",
+    "description": "Compare design documents against implementation and compute a Match Rate with a gap list (PDCA Check phase). Use after implementation or before PR to verify design conformance.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -225,7 +225,7 @@
   {
     "id": "1143930808-grill-with-docs",
     "name": "grill-with-docs",
-    "description": "name: grill-with-docs",
+    "description": "",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -242,7 +242,7 @@
   {
     "id": "1143930808-learn",
     "name": "learn",
-    "description": "name: learn",
+    "description": "Extract reusable patterns from sessions and save them as skills. Use after solving complex problems, discovering useful workarounds, or establishing project-specific conventions. Keywords: learn, pattern, extract, skill, knowledge, save, remember.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -259,7 +259,7 @@
   {
     "id": "1143930808-react-best-practices",
     "name": "react-best-practices",
-    "description": "name: react-best-practices",
+    "description": "Vercel Engineering's React & Next.js performance optimization guide. Use when writing React components, implementing data fetching, reviewing code for performance, refactoring, or optimizing bundle size. Contains 40+ rules across 8 priority categories.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -276,7 +276,7 @@
   {
     "id": "1143930808-security-audit",
     "name": "security-audit",
-    "description": "name: security-audit",
+    "description": "Security audit covering OWASP Top 10, STRIDE, and LLM/AI attack surfaces (prompt injection, tool-call validation, skill supply chain). Use for security reviews, auth/API exposure, and pre-deployment audits.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -293,7 +293,7 @@
   {
     "id": "1143930808-tdd",
     "name": "tdd",
-    "description": "name: tdd",
+    "description": "Test-Driven Development with enforced RED-GREEN-REFACTOR cycle and Git checkpoints per phase. Use for new testable features and bug fixes (reproduction test first) — not for config, docs, or renames.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -310,7 +310,7 @@
   {
     "id": "1143930808-ui-ux-pro-max",
     "name": "ui-ux-pro-max",
-    "description": "name: ui-ux-pro-max",
+    "description": "",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -327,7 +327,7 @@
   {
     "id": "1143930808-verify",
     "name": "verify",
-    "description": "name: verify",
+    "description": "Ensure code quality with systematic 6-phase verification loop. Use after feature completion, before PR creation, after refactoring, or for periodic quality checks. Keywords: verify, verification, check, validate, quality, build, lint, test, security, pr-ready.",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",
@@ -344,7 +344,7 @@
   {
     "id": "1143930808-web-design-guidelines",
     "name": "web-design-guidelines",
-    "description": "name: web-design-guidelines",
+    "description": "",
     "version": "1.0.0",
     "author": "excatt",
     "repository": "https://github.com/excatt/superclaude-plusplus",

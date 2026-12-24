@@ -21,7 +21,7 @@
   {
     "id": "1449543993-candid-friend",
     "name": "candid-friend",
-    "description": "name: candid-friend",
+    "description": "横切技能：诤友，直言一次，然后听你的。看到人这一侧的风险（需求不清或没有使用证据、一程大过人验得完的量、离开前交接缺项、上一程没验就交下一程、交付中追加范围、人催进度而约定的验证没跑完）就对人说一次：提醒、依据、建议、你可以；人定了就照做，不打折扣。接需求复述之后、交接期定程时、交出之前、收回时加载；人说「有顾虑就直说」「值不值得做」「这一程是不是太大」，或点名 /candid-friend 时也加载。清楚的小修不加载，也不拿它当少做事的理由。代理回头看自己归 one-lesson-rule。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1449543993-cleanup",
     "name": "cleanup",
-    "description": "name: cleanup",
+    "description": "交付期第 13 步，清理：每切片清一次不必留给下一切片的中间产物，如子代理工作树、分支、临时数据；一程交付后全盘清理，含临时目录下的汇报件，并出交付声明。切片收口完成、一程交付完毕，或人说「清理一下」时加载。切片进行中不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1449543993-clear-writing",
     "name": "clear-writing",
-    "description": "name: clear-writing",
+    "description": "",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1449543993-context-pack",
     "name": "context-pack",
-    "description": "name: context-pack",
+    "description": "交付期第 8 步，前置消熵：整程开工前派便宜子代理整理上下文包、主代理自己做关键模块的细化设计与技术验证；每切片开工前做开工包：上下文增量、技术设计与验证、细化推进方案、里程碑待办清单。spec 与 plan 写好之后、每个切片动手之前，或人说「整理上下文」「开工包」时加载。切片已开工不加载；写 spec 与 plan 归 spec-and-plan。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1449543993-delegate-brief",
     "name": "delegate-brief",
-    "description": "name: delegate-brief",
+    "description": "交付期第 9 步，派发：先按两个判据定自己做还是派，再过派发门；派时给齐目标与指令、边界、规格文件、信息包，框住读量，原始结果写进文件、报告限行。主代理准备派写者、评审者或验收者，或人说「派个子代理」「这活派出去」时加载。自己做的工作不加载。为什么默认自己做归 think-closed-loop。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1449543993-detailed-domain-design",
     "name": "detailed-domain-design",
-    "description": "name: detailed-domain-design",
+    "description": "定义期第 5 步，细化领域设计：建模之前先拿用户旅程做至少一轮领域挑战，再对受影响的领域做 DDD 领域建模、遵循 SOLID 的对象关系模型，有存储时单独设计仓储与 I/O、写入、查询性能。领域影响与选型定好，或人说「细化设计」「领域挑战」「仓储怎么设计」「对象关系」时加载。只改一个模块内部实现不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1449543993-domain-impact-analysis",
     "name": "domain-impact-analysis",
-    "description": "name: domain-impact-analysis",
+    "description": "定义期第 2 步，领域影响与顶层设计：从需求、用户旅程与不变式出发，先拿旅程粗挑战一轮，再按 DDD 分出重点、次要、连带领域，判要不要新领域，在全局做最粗粒度的设计作总边界。不变式清单定好，或人说「影响哪些领域」「要不要新领域」「先画个大边界」时加载。只在一个领域内部改实现不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1449543993-formal-docs-landing",
     "name": "formal-docs-landing",
-    "description": "name: formal-docs-landing",
+    "description": "定义期第 6 步，正式落盘：按单一事实源把定义期的产出分成三路，约束落到它的拥有者（源码之外只有顶层架构、上下文图、规格、统一语言、形式化语言），源码说清了的不写平行的注释与文档，这一程自己用的材料留在过程目录；做五类判据的确定性文档评审。细化设计完成，或人说「落盘」「写进正式文档」「评审文档」「这个该不该写进文档」时加载。改代码不改设计不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1449543993-formal-guard",
     "name": "formal-guard",
-    "description": "name: formal-guard",
+    "description": "定义期第 4 步，形式化守护：碰到状态与操作就做偏函数定义与全化表；设计里出现较高性能要求、数据生命周期或状态机、并发与池化、跨领域边界要守的性质时，代理提出模型检查与证明的建议，人确认后数理建模、定理与证明，实施前落成便宜的检查（类型、静态检查、性质测试）。四类触发之一出现，或人说「这块靠测试守不住」「证明一下」时加载。纯文档、纯界面、无状态无并发的改动不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1449543993-one-lesson-rule",
     "name": "one-lesson-rule",
-    "description": "name: one-lesson-rule",
+    "description": "交付期第 10 步，定期回看（一堂课法则）：派一个便宜档的只读哨兵子代理常驻后台，持有 spec 与 plan，按一程预算定间隔，自己醒来取工作树事实，判偏离（含在圈外做功）、兜圈、腐化与子代理健康，写回看记录并给主代理发十行以内的消息；主代理在停顿点处置并写回 plan。进入自主交付期时加载并常驻，人说「定时回看」「起个哨兵」时也加载。人仍在逐步主导时不加载；回看后的汇报件归 progress-artifacts。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1449543993-pass-the-baton",
     "name": "pass-the-baton",
-    "description": "name: pass-the-baton",
+    "description": "交接期，交棒：设计会话当编排者，和人一起走定约、定程、交出，把一程交给交付期；这一程交回来之后收回，人验收，记进路线图，再交下一程。定义期第 6 步过了、一程交回来了，或人说「交出去」「分几程」「这一程验过了」「交下一程」时加载，也可点名 /pass-the-baton。交付会话从交接信息包开工时不加载，它只读包；一程多大的立场归 candid-friend。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1449543993-pqw-mode",
     "name": "pqw-mode",
-    "description": "name: pqw-mode",
+    "description": "pqw-skills 的总入口，人点名进入的做事模式：先认场景（大改动、评审、验收与合入、回答一个问题、定位问题、重构与优化、改一个行为），再给出按什么次序过哪几个思维模型、去哪个技能；只路由，不写做法，不管执行风格。人说「按 pqw 来」「pqw 模式」或点名 /pqw-mode 时加载，由人点名进入；代理拿不准一件事该不该走完整的流时也可以加载。已在一程里按 plan 推进时不加载。大改动由它指到 single-session-dev-flow；执行风格归 pstack:poteto-mode。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1449543993-progress-artifacts",
     "name": "progress-artifacts",
-    "description": "name: progress-artifacts",
+    "description": "交付期第 12 步，向人汇报：用架构图、UML、可增量更新的快速 demo 等用完即弃的汇报件讲一段时间的关键进展与架构层面的前后差别，放系统临时目录下本会话本程的子目录。每次顶层回看之后、切片收口之后，或人说「汇报一下」「给我看看进展」时加载。人还在逐步看着时不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1449543993-requirement-and-invariants",
     "name": "requirement-and-invariants",
-    "description": "name: requirement-and-invariants",
+    "description": "定义期第 1 步，需求与不变式：把需求说成用户得到的能力与系统前后的差别，写出带出处的用户旅程，再和人一起列出系统永远要守住的不变式。人提出新需求、新能力，说「先把需求定清楚」「用户实际怎么用」「不变式是什么」，或流走到第 1 步时加载。已有不变式清单、进入领域分析后不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1449543993-single-session-dev-flow",
     "name": "single-session-dev-flow",
-    "description": "name: single-session-dev-flow",
+    "description": "单会话研发流的入口，pqw-mode 的「大改动」一路：定阶段、顺序、交接期，指出每个环节加载哪个技能，不写环节的做法。用户提出复杂系统新增领域、跨多领域的功能纵线、子系统重构或较大规模改造，说「开一程」「按这条流来」，或点名 /single-session-dev-flow 时加载。小修、原型、小规模增量接口不走这条流，不加载，按场景做的加载 pqw-mode；问这套流怎么用的，加载 teach-pqw-skills。本技能开头的「写代码的四条」（先做对；再做好一轮；不过度设计、不提前优化；找本质解）对一切写代码的工作适用，走不走这条流都一样。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1449543993-slice-closeout",
     "name": "slice-closeout",
-    "description": "name: slice-closeout",
+    "description": "交付期第 11 步，切片收口：主代理自跑类型检查与 lint，对照 spec 验收标准与不变式逐条核，结构读数与差分变异只打开工包写的关键位置，去 AI slop，在真实产物上跑一次；项目的合入检查与整程改动的全量读数在全部切片收口之后、交付声明之前，于一程最终的头上各做一次，切片之间不等它们；全部用确定性上下文验收，不做对抗性评审。一个切片的 TDD 实施完成、全部切片收口完，或人说「收口」「验收这个切片」「全量读数」时加载。切片还在实施中不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1449543993-spec-and-plan",
     "name": "spec-and-plan",
-    "description": "name: spec-and-plan",
+    "description": "交付期第 7 步，plan；另管交接期定约时写的 spec：spec 在定约时和人一起写，定目标、边界与可核对的验收标准；plan 在交付期开头写，把这一程切成有序切片；自带两份模板，项目有模板以项目为准。定约时、交付会话从交接信息包开工时，或人说「写 spec」「出计划」「切片」时加载，也可点名 /spec-and-plan。定义期没走完不加载；分不分程归 pass-the-baton，开工前的上下文包归 context-pack。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1449543993-teach-pqw-skills",
     "name": "teach-pqw-skills",
-    "description": "name: teach-pqw-skills",
+    "description": "教人用 pqw-skills：讲这条流的心智模型、哲学与协作范式，人在每个环节做什么、代理做什么，第一条提示怎么写，跑偏了怎么纠。人问「这套流怎么用」「pqw-skills 是什么」「教教我」「我该做什么」，或装好后第一次提问时加载；只回答并给示例提示，不开工。要求干活的请求走 single-session-dev-flow，不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1449543993-tech-research-and-reuse",
     "name": "tech-research-and-reuse",
-    "description": "name: tech-research-and-reuse",
+    "description": "定义期第 3 步，技术调研与复用：在需求、不变式与总边界之下选技术，先找现成的库、相近系统或社区实现，自造要有论证。总边界定好，或人说「有没有现成的」「选型」「要不要自己写」时加载。实现里顺手选一个库不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1449543993-think-closed-loop",
     "name": "think-closed-loop",
-    "description": "name: think-closed-loop",
+    "description": "思维模型：闭环。一件事要从一方转到另一方之前，先过三句：转手会丢信息，做对它要用到的写不下来的上下文多就不转；回路越紧越稳，决定后面很多步的事放在每一步都看得见的回路里；一块多大由接的一方验得完多少定。准备派子代理、把一件事交给人或另一个会话、定一程或一片多大、上下文快被压缩时加载；人说「这件事你自己做」「一块别太大」「多久看一次」，或点名 /think-closed-loop 时也加载。自己一口气做完、不转手的小活不加载。派发简报的写法与花费归 delegate-brief。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1449543993-think-evidence",
     "name": "think-evidence",
-    "description": "name: think-evidence",
+    "description": "思维模型：用确定性证据说话。每个结论带证据或标签：量过的、推出的、猜的；证据要真的检验了它声称检验的东西，缓存命中、替身、被跳过的步骤和自己或子代理的自述都不算；证真交给证明，证伪交给测试，新测试先看它变红，完成只认 spec 的验收标准。准备说「做完了」「通过了」「是这个原因」、读子代理的交回、写验收或回看结论时加载；人说「证据呢」「先看它变红」「别信自述」，或点名 /think-evidence 时也加载。只是复述人刚给的事实不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1449543993-think-expose-early",
     "name": "think-expose-early",
-    "description": "name: think-expose-early",
+    "description": "思维模型：早暴露。先列会让后面白做的假设，每条放到最早、最便宜能推翻它的那一层：推导与模型、类型与静态检查、模型检查、性质测试、先红的用例、影子运行、真实系统；这些检查先建，在实现之前；能读能算的不跑，要跑先写预测、收窄、一次分开全部候选；开工先量基线，红了按机理解释，不归给负载。开始一程或一片、写验收标准或测试计划、要替换旧实现、准备跑一条几分钟以上的命令时加载；人说「先把基线量了」「别到最后才发现」「性质测试呢」，或点名 /think-expose-early 时也加载。一处一眼看得清的小修不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -395,7 +395,7 @@
   {
     "id": "1449543993-think-higher-order",
     "name": "think-higher-order",
-    "description": "name: think-higher-order",
+    "description": "思维模型：升维。回到第一性原理推应然：要守的性质、必须做的功、成本与物理的下限、归属；看导数不只看值：一个量随规模、负载、时间的斜率与曲率，一个问题属于哪一类、以什么速率出现、什么在产生它；在最划算的那一阶动手（这一个、这一类、发现并消除这一类的过程），落成类型、检查、模型或技能，往上升要有证据。修完一个缺陷、优化完一个热点、同一类问题第二次出现、做复盘时加载；人说「第一性原理」「别停在一阶」「找生成机制」，或点名 /think-higher-order 时也加载。只见过一次、没有同类证据的小修不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -412,7 +412,7 @@
   {
     "id": "1449543993-think-model-first",
     "name": "think-model-first",
-    "description": "name: think-model-first",
+    "description": "思维模型：建模先于代码。写碰到状态与操作的代码之前，先把每个操作写成偏函数，写明它在哪些前置状态下有定义；再全化，定义域之外的每一格给一个确定的答复，不变式排除的格写不可达；最后翻成领域模型与对象模型再写代码，每个类型能指回模型。设计或实现会话、任务、连接、资源这类有生灭的对象，加一个操作或一个状态，或实现里出现「不该发生」的分支时加载；人说「先建模」「全化一下」「状态表呢」，或点名 /think-model-first 时也加载。不碰状态的纯计算与纯文档改动不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -429,7 +429,7 @@
   {
     "id": "1449543993-think-orthogonal",
     "name": "think-orthogonal",
-    "description": "name: think-orthogonal",
+    "description": "思维模型：正交、分形、矩阵。列清单、拆设计、划边界或定位一类反复出现的问题之前，先拆出独立变化的轴，每条轴归一个拥有者；把轴交叉成表逐格看，每格要么有答案要么写明不适用；再问这个结构在大一层和小一层是不是同一个，是就只设计一次。凭感觉列清单、同一个判断在两处各写一遍、一个概念的状态在决定另一个领域的事、特例越补越多时加载；人说「先找轴」「拆成矩阵」「这是同一个结构」，或点名 /think-orthogonal 时也加载。只有一个量在变、没有可拆的不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -446,7 +446,7 @@
   {
     "id": "1449543993-think-ought-vs-is",
     "name": "think-ought-vs-is",
-    "description": "name: think-ought-vs-is",
+    "description": "思维模型：应然与实然。做设计、实现、优化、重构、定位问题，或准备把一件事交给人定之前，先答三问：它应该是什么样，它现在是什么样，两者差在哪；差异就是全部工作。开始一项设计或一个切片、同一类问题第二次出现、一件事做得比预计久、准备重跑贵的命令找原因时加载；人说「先写应然」「本质解」「别缝缝补补」，或点名 /think-ought-vs-is 时也加载。只查一个已知事实不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -463,7 +463,7 @@
   {
     "id": "1449543993-think-right-then-well",
     "name": "think-right-then-well",
-    "description": "name: think-right-then-well",
+    "description": "思维模型：先做对，再做好。写代码分两轮：做对只求验收标准逐条过、测试先红后绿，不打磨；做好一轮不加能力，只改实现；好不好由结构读数、差分变异和一份品味核对单判，核对单每问指到代码位置作答。开始实现一个切片或一个修复、做对之后准备收口、发现自己一边找正确一边打磨时加载；人说「先做对」「做好一轮」「品味呢」，或点名 /think-right-then-well 时也加载。只改文档、不写代码不加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -480,7 +480,7 @@
   {
     "id": "1449543993-think-theory-across-fields",
     "name": "think-theory-across-fields",
-    "description": "name: think-theory-across-fields",
+    "description": "思维模型：借力。碰到一个问题，先问它在别的学科或领域里是不是老问题：用那里的词把它重说一遍，借那里的问题、模型与结论，对上了才当依据，只落成一个决定、预测或检查。要选算法、协议或机制，做带保证的设计决定，判断一个量，有人在钻规则，系统在震荡或连锁失败，人找不到或用不对一样东西，一个检查跑不完时加载；人说「有没有现成的理论」「别的领域怎么做」「这是个什么问题」，或点名 /think-theory-across-fields 时也加载。照着已定的做法改几行的机械改动不加载。从不能再分的事实推应然归 think-higher-order。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -497,7 +497,7 @@
   {
     "id": "1449543993-think-unknowns",
     "name": "think-unknowns",
-    "description": "name: think-unknowns",
+    "description": "思维模型：不知为不知。任务没说清、一句话有两种读法或有不知道的事时，先过三句：先认出来并分清是事实、惯例还是偏好，事实先读先算，惯例去查，偏好归人；读法让一个没看过它的脑子只拿原文独立再读一遍；消不掉的两种都满足，或选限制更少的一种，收在一处并明说。把任务读成要求、全化表出现填不出的格、想到第二种读法、写下「大概」「应该是」、准备问人或没有人可问时加载；人说「别猜」「这句还能怎么读」「查一下惯例」，或点名 /think-unknowns 时也加载。任务写明了、只有一种读法不加载。证据算不算数归 think-evidence。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",
@@ -514,7 +514,7 @@
   {
     "id": "1449543993-write-agents-md",
     "name": "write-agents-md",
-    "description": "name: write-agents-md",
+    "description": "指导 AGENTS.md 的撰写与治理：创建、修订、压缩、评审或迁移 AGENTS.md，设计继承的提示作用域，判断内容归属，并协调父子文件的重叠与矛盾。新建或修订任何一份 AGENTS.md（或宿主的同类入口文件）时加载。",
     "version": "1.0.0",
     "author": "PanQiWei",
     "repository": "https://github.com/PanQiWei/pqw-skills",

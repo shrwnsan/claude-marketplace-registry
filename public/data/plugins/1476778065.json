@@ -21,7 +21,7 @@
   {
     "id": "1476778065-api-security-and-bot-protection",
     "name": "api-security-and-bot-protection",
-    "description": "name: api-security-and-bot-protection",
+    "description": "Use when building or changing authentication, sessions, JWT handling, permissions, CORS, security headers, or public forms, or when reviewing an endpoint for security. Do not use for concurrency, pagination, or query performance (use multi-user-api-design).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1476778065-challenge-unsafe-assumptions",
     "name": "challenge-unsafe-assumptions",
-    "description": "name: challenge-unsafe-assumptions",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1476778065-checkpoint-and-fresh-handoff",
     "name": "checkpoint-and-fresh-handoff",
-    "description": "name: checkpoint-and-fresh-handoff",
+    "description": "Use on long tasks with several dependent steps, or when work must continue in a new conversation. Covers a short pre-edit check, a step checklist, and a PROGRESS.md handoff. Do not use for small single-step edits.",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1476778065-clean-naming-and-logging",
     "name": "clean-naming-and-logging",
-    "description": "name: clean-naming-and-logging",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1476778065-external-api-calls-and-rate-limits",
     "name": "external-api-calls-and-rate-limits",
-    "description": "name: external-api-calls-and-rate-limits",
+    "description": "Use when writing code that calls an external HTTP API, sends webhooks, or runs large batches of requests. Covers timeouts, rate limits, bounded parallelism, safe retries, and resuming. Do not use for designing your own endpoints (use multi-user-api-design).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1476778065-fail-loud-never-fake",
     "name": "fail-loud-never-fake",
-    "description": "name: fail-loud-never-fake",
+    "description": "Use when writing or changing error handling, fallbacks, config loading, or calls to an API, database, or auth service. Prevents swallowed exceptions, fake data, and false success. Do not use for finding the cause of an existing bug (use fast-root-cause-debugging).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1476778065-fast-root-cause-debugging",
     "name": "fast-root-cause-debugging",
-    "description": "name: fast-root-cause-debugging",
+    "description": "Use when diagnosing a bug, error, crash, or unexpected behavior. Covers reproducing it, tracing the root cause, and finding other places with the same cause. Do not use for new features or for writing tests on working code (use real-tests-and-verification).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1476778065-investigate-and-plan-first",
     "name": "investigate-and-plan-first",
-    "description": "name: investigate-and-plan-first",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1476778065-minimal-senior-engineer",
     "name": "minimal-senior-engineer",
-    "description": "name: minimal-senior-engineer",
+    "description": "Use when writing, editing, or refactoring code. Covers reading callers first, reusing existing helpers, keeping the diff small, naming, comments, logs, and reporting dead code. Do not use for documentation-only edits or for questions that need no code change.",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1476778065-multi-user-api-design",
     "name": "multi-user-api-design",
-    "description": "name: multi-user-api-design",
+    "description": "Use when designing or changing backend endpoints or database queries that several users can hit at once. Covers race conditions, idempotency, pagination, N+1 queries, and shared state. Do not use for auth, CORS, or CAPTCHA work (use api-security-and-bot-protection).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1476778065-natural-writing-no-ai-slop",
     "name": "natural-writing-no-ai-slop",
-    "description": "name: natural-writing-no-ai-slop",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1476778065-proper-code-and-docs",
     "name": "proper-code-and-docs",
-    "description": "name: proper-code-and-docs",
+    "description": "Use when writing or editing a README, setup guide, architecture note, API or CLI doc, docstring, code comment, changelog, PR description, or other prose. Keeps docs accurate, runnable, and in plain language. Do not use for code edits that leave the docs correct.",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1476778065-real-tests-and-verification",
     "name": "real-tests-and-verification",
-    "description": "name: real-tests-and-verification",
+    "description": "Use when writing or changing tests, running a test suite, or confirming that a fix or feature works, including UI changes. Prevents weakened assertions, over-mocking, and unverified claims. Do not use for finding a bug's cause (use fast-root-cause-debugging).",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1476778065-report-only-observed-facts",
     "name": "report-only-observed-facts",
-    "description": "name: report-only-observed-facts",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1476778065-reuse-and-report-dead-code",
     "name": "reuse-and-report-dead-code",
-    "description": "name: reuse-and-report-dead-code",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1476778065-safe-git-and-error-handling",
     "name": "safe-git-and-error-handling",
-    "description": "name: safe-git-and-error-handling",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1476778065-stay-out-of-the-dumb-zone",
     "name": "stay-out-of-the-dumb-zone",
-    "description": "name: stay-out-of-the-dumb-zone",
+    "description": "",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1476778065-verify-versions-and-dependencies",
     "name": "verify-versions-and-dependencies",
-    "description": "name: verify-versions-and-dependencies",
+    "description": "Use when adding, upgrading, or removing a package, or when calling a third-party library whose API or version you have not confirmed. Prevents invented APIs, version mismatches, and needless dependencies. Do not use for standard library code.",
     "version": "1.0.0",
     "author": "Ganesh-Dark",
     "repository": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",

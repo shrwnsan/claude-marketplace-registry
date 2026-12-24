@@ -21,7 +21,7 @@
   {
     "id": "1348083240-commit",
     "name": "commit",
-    "description": "name: commit",
+    "description": "Write a commit message for the staged change. Follows the subject convention the repo's history or instruction files set, and otherwise writes an imperative subject under 72 characters with a body that says only what the diff cannot show. Writes the message only, unless the user asks to commit.",
     "version": "1.0.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",
@@ -38,7 +38,7 @@
   {
     "id": "1348083240-pr",
     "name": "pr",
-    "description": "name: pr",
+    "description": "Draft a pull request title and body for the current branch. Follows the repo's own PR convention when it has one, and otherwise writes a visual Summary, before-and-after Evidence, and Merge Danger. Drafts only, unless the user asks to push or open the PR.",
     "version": "1.0.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",
@@ -55,7 +55,7 @@
   {
     "id": "1348083240-review-reply",
     "name": "review-reply",
-    "description": "name: review-reply",
+    "description": "Write a pull request review comment, or a reply to one, from the point the user makes. Follows the repo's own review convention when it has one, and otherwise opens with the change asked for, gives the file and line beside the claim, and marks a non-blocking comment last. Drafts only, unless the user asks to post it.",
     "version": "1.0.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",
@@ -72,7 +72,7 @@
   {
     "id": "1348083240-rules-check",
     "name": "rules-check",
-    "description": "name: rules-check",
+    "description": "Find the rules in a project's CLAUDE.md, AGENTS.md, and other instruction files that repeat or contradict the Katharsis style, and suggest an edit or a cut for each. Changes no file without the user's yes. Use when the user asks to check their instruction files against Katharsis, when setup offers it, or when replies seem pulled between Katharsis and a project rule.",
     "version": "1.0.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",
@@ -89,7 +89,7 @@
   {
     "id": "1348083240-setup",
     "name": "setup",
-    "description": "name: setup",
+    "description": "Finish setting up the Katharsis output style after the plugin is installed. Runs the setup script, which checks the Claude Code version, grants the permissions the style's routing step and diagram rendering need, names the two output styles and each settings file whose outputStyle is a bare Katharsis name, and reports the diagram and video tools the rich richness level can use, then hands the user the /config step. Use when the user asks to set up, configure, or finish installing Katharsis, or when a session starts with the line \"Katharsis is installed but not set up\".",
     "version": "1.0.0",
     "author": "Holden Hewett",
     "repository": "https://github.com/OpenScribbler/Katharsis",

@@ -2,7 +2,7 @@
   {
     "id": "1335250747-dayz-3d-generation-harness",
     "name": "dayz-3d-generation-harness",
-    "description": "name: dayz-3d-generation-harness",
+    "description": "Use when: roast it, hazlo con el harness, genera un modelo 3D completo, no des nada por supuesto, production-ready 3D, vanilla-parity rebuild. Owns research→plan→build→roast→ship gates. Not a single mesh or static visual QA: dayz-blender-assembly / dayz-blender-visual-review.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -19,7 +19,7 @@
   {
     "id": "1335250747-dayz-3d-viewer",
     "name": "dayz-3d-viewer",
-    "description": "name: dayz-3d-viewer",
+    "description": "Use when: 3D viewer, p3d viewer, PAA to PNG, glTF export, GLB convert, model preview, texture conversion. P3D/PAA/RVMAT → Three.js HTML/GLB. Not structural audits: dayz-p3d-audit; not interactive Recipe edit: dayz-p3d-inspector.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -36,7 +36,7 @@
   {
     "id": "1335250747-dayz-ai-3d-to-dayz",
     "name": "dayz-ai-3d-to-dayz",
-    "description": "name: dayz-ai-3d-to-dayz",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -53,7 +53,7 @@
   {
     "id": "1335250747-dayz-ai-patterns",
     "name": "dayz-ai-patterns",
-    "description": "name: dayz-ai-patterns",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -70,7 +70,7 @@
   {
     "id": "1335250747-dayz-animation-pipeline",
     "name": "dayz-animation-pipeline",
-    "description": "name: dayz-animation-pipeline",
+    "description": "Use when: DayZ animations, model.cfg AnimationSources, SetAnimationPhase, RTM, SEAnim, anim graph, CMD_Death, vehicle rider pose. Config-driven and skeletal. Not Blender .txa authoring: dayz-blender-animation; not Mixamo: dayz-mixamo-retarget.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -87,7 +87,7 @@
   {
     "id": "1335250747-dayz-ardy-motion-generation",
     "name": "dayz-ardy-motion-generation",
-    "description": "name: dayz-ardy-motion-generation",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -104,7 +104,7 @@
   {
     "id": "1335250747-dayz-aviation",
     "name": "dayz-aviation",
-    "description": "name: dayz-aviation",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -121,7 +121,7 @@
   {
     "id": "1335250747-dayz-basebuilding",
     "name": "dayz-basebuilding",
-    "description": "name: dayz-basebuilding",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -138,7 +138,7 @@
   {
     "id": "1335250747-dayz-blender-animation",
     "name": "dayz-blender-animation",
-    "description": "name: dayz-blender-animation",
+    "description": "Use when: anima esto, walk cycle, turntable, bakea la simulacion, camera shake, animacion para DayZ, .txa. Author motion in live Blender (MCP/bpy). Not Mixamo retarget: dayz-mixamo-retarget; not geometry: dayz-blender-assembly; not DayZ model.cfg animation: dayz-animation-pipeline.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -155,7 +155,7 @@
   {
     "id": "1335250747-dayz-blender-assembly",
     "name": "dayz-blender-assembly",
-    "description": "name: dayz-blender-assembly",
+    "description": "Use this skill whenever building, assembling, or creating any 3D model in Blender via MCP tools (mcp__blender__execute_blender_code). Covers all object types: furniture, vehicles, architecture, props, mechanical parts, scenes. Trigger any time Blender Python code will create geometry with primitives, bmesh, curves, modifiers, or booleans. It prevents the most common geometry bugs (exploded models, silent scale errors, broken boolean meshes) AND enforces a detail pass so models don't ship as bare boxes — beveled edges, panel recesses, hardware, cables, lofted grips/stocks, baked normal maps. Includes a mesh-integrity gate (non-manifold, duplicate verts, degenerate faces) that runs after every boolean or modifier apply. Always invoke before writing any Blender geometry code, including 'simple' objects.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -172,7 +172,7 @@
   {
     "id": "1335250747-dayz-blender-visual-review",
     "name": "dayz-blender-visual-review",
-    "description": "name: dayz-blender-visual-review",
+    "description": "Use when: looks off, check the model, look at it, review the render, inverted normals, exploded parts, scale drift. Multi-angle Blender MCP render-and-look. Complements dayz-blender-assembly (numeric only). Not DayZ winding: dayz-p3d-audit.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -189,7 +189,7 @@
   {
     "id": "1335250747-dayz-characters",
     "name": "dayz-characters",
-    "description": "name: dayz-characters",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -206,7 +206,7 @@
   {
     "id": "1335250747-dayz-clothing",
     "name": "dayz-clothing",
-    "description": "name: dayz-clothing",
+    "description": "Use when: clothing mod, worn model, ClothingTypes, chaleco, armadura, la ropa flota/rígida/girada, slot Vest/Body/Armband, NBCHead/NBCTop/NBCPants/NBCBoots/NBCGloves, NBCBag, Waterskin, gas mask filter, headSelectionsToHide, wet clothing. Worn clothing (_m/_f). Not humanoids/rigging: dayz-characters; not proxy triangles: dayz-proxy-align.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -223,7 +223,7 @@
   {
     "id": "1335250747-dayz-doors",
     "name": "dayz-doors",
-    "description": "name: dayz-doors",
+    "description": "Use when working on a DayZ door, animated door, class Doors, doors on buildings, a door with button, a door with lever, hatch/lid animation, model.cfg door, CfgSkeletons door, code lock, combination lock, DoorManipulationParams, CanDoorBeOpened, or diagnosing 'door won't open/animate' on buildings and static props.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -240,7 +240,7 @@
   {
     "id": "1335250747-dayz-enforce-script-reference",
     "name": "dayz-enforce-script-reference",
-    "description": "name: dayz-enforce-script-reference",
+    "description": "Use when: Enforce Script, config.cpp, ScriptRPC, SyncVars, OnStoreSave, CallLater, modded class, inputs.xml, crash/segfault. Language+config. Full UI/layout/Dabs: dayz-ui-development; persistence deep-dive: dayz-persistence. Also: does this class/method/enum exist (local API index, diff.yadz.app), Community Framework RPCs/modules, mod load order.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -257,7 +257,7 @@
   {
     "id": "1335250747-dayz-environment-hazards",
     "name": "dayz-environment-hazards",
-    "description": "name: dayz-environment-hazards",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -274,7 +274,7 @@
   {
     "id": "1335250747-dayz-feature-spec",
     "name": "dayz-feature-spec",
-    "description": "name: dayz-feature-spec",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -291,7 +291,7 @@
   {
     "id": "1335250747-dayz-mcp-verify",
     "name": "dayz-mcp-verify",
-    "description": "name: dayz-mcp-verify",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -308,7 +308,7 @@
   {
     "id": "1335250747-dayz-mixamo-retarget",
     "name": "dayz-mixamo-retarget",
-    "description": "name: dayz-mixamo-retarget",
+    "description": "(EXPERIMENTAL — extracted and syntax-checked, fixture validation pending) Retarget Mixamo (or any FBX/DAE) animations onto a custom Blender rig — including the DayZ skeleton — with fuzzy bone matching, preset mappings (mixamo_to_rigify), persistent per-pair bone maps, NLA stacking and playback. Use whenever the user wants to apply Mixamo mocap to a character, retarget an animation between skeletons, auto-map bones between two armatures, import an animation FBX onto an existing rig, or source motion-capture keyframes for the DayZ SEAnim pipeline (dayz-animation-pipeline Layer 2). Triggers: retarget, Mixamo, mocap a mi rig, pasar animación entre esqueletos, bone mapping, aplicar animación FBX. Runs through the existing Blender MCP (execute_blender_code) — no extra addon, no WebSocket server.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -325,7 +325,7 @@
   {
     "id": "1335250747-dayz-mod-dev",
     "name": "dayz-mod-dev",
-    "description": "name: dayz-mod-dev",
+    "description": "Entry point for DayZ mod development on 1.30 or later, for a mod as a whole: writing, reviewing or porting a mod in Enforce Script (vanilla, Community Framework, Expansion) and taking it through build, local server boot, in-game check and Workshop release, on Windows or Linux. Use it for 'write/fix/review my mod', 'port this mod to 1.30 or later', 'set up a new mod', 'my mod builds but does not work', a mod that spans several domains, CF or Expansion dependencies and load order, or 'what is the workflow from code to Workshop'. It routes to the domain skills (vehicles, weapons, UI, persistence, models, testing, packaging, ...) and carries the rules every mod task needs; invoke it alongside them whenever the work has to end in a mod that loads.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -342,7 +342,7 @@
   {
     "id": "1335250747-dayz-mod-workflow",
     "name": "dayz-mod-workflow",
-    "description": "name: dayz-mod-workflow",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -359,7 +359,7 @@
   {
     "id": "1335250747-dayz-model-pipeline",
     "name": "dayz-model-pipeline",
-    "description": "name: dayz-model-pipeline",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -376,7 +376,7 @@
   {
     "id": "1335250747-dayz-motorbikes",
     "name": "dayz-motorbikes",
-    "description": "name: dayz-motorbikes",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -393,7 +393,7 @@
   {
     "id": "1335250747-dayz-p3d-audit",
     "name": "dayz-p3d-audit",
-    "description": "name: dayz-p3d-audit",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -410,7 +410,7 @@
   {
     "id": "1335250747-dayz-p3d-inspector",
     "name": "dayz-p3d-inspector",
-    "description": "name: dayz-p3d-inspector",
+    "description": "Use when: inspect model, show me the p3d, view memory points, move points, recipe json, build p3d, round-trip p3d. Visual Recipe editor. Not structural/collision audits: dayz-p3d-audit; not textured PAA preview: dayz-3d-viewer.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -427,7 +427,7 @@
   {
     "id": "1335250747-dayz-particles",
     "name": "dayz-particles",
-    "description": "name: dayz-particles",
+    "description": "Use when: particles, .ptc, .emat, ParticleSource, SEffectManager, PlayOnObject, cfgeffectarea, smoke/sparks without Workbench, sandstorm, ceiling dust, ParticleParamsOverrideData, VehicleVFX, IsHeadlessOrDedicatedServer. Client-only .ptc/.emat. Not sound: dayz-sound-system.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -444,7 +444,7 @@
   {
     "id": "1335250747-dayz-pbo-build",
     "name": "dayz-pbo-build",
-    "description": "name: dayz-pbo-build",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -461,7 +461,7 @@
   {
     "id": "1335250747-dayz-pbo-reverse-engineering",
     "name": "dayz-pbo-reverse-engineering",
-    "description": "name: dayz-pbo-reverse-engineering",
+    "description": "Use when: reverse engineer PBO, extract patterns from mod, workshop study, third-party DayZ mod, mod archaeology, pattern extraction. Opposite of packing: dayz-pbo-build. Obfuscated JAPM first: japm-pbo-recovery.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -478,7 +478,7 @@
   {
     "id": "1335250747-dayz-persistence",
     "name": "dayz-persistence",
-    "description": "name: dayz-persistence",
+    "description": "Use when designing, implementing, debugging, or auditing DayZ persistence — OnStoreSave/OnStoreLoad entity streams, CF ModStorage and storageVersion, persistent-format migration or rollback, sidecar JSON, recoverable file replacement or atomic-save claims, player-data corruption after save or restart, and placed objects that vanish after a restart (central-economy lifetime, types.xml entries). Invoke for deprecated JSON loading APIs, future or truncated versions, uninstall-safe mod data, CombinationLock stream v143, code lock, ThermalBiasHandler, GAME_STORAGE_VERSION, and BunkerBroadcastPersistenceStorage.bin.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -495,7 +495,7 @@
   {
     "id": "1335250747-dayz-physics-engine",
     "name": "dayz-physics-engine",
-    "description": "name: dayz-physics-engine",
+    "description": "Use when: física DayZ, dBody, collision layers, player walks through my object, action/cursor does not appear, EOnContact, TransportHit, thrown/rolling objects, ragdoll, .ragdoll, fall damage, PhysicsSetSimpleDeath, offload physics / reduce server load. Not vehicle authoring: dayz-vehicles; not flight: dayz-aviation.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -512,7 +512,7 @@
   {
     "id": "1335250747-dayz-playersdb",
     "name": "dayz-playersdb",
-    "description": "name: dayz-playersdb",
+    "description": "Usa esta skill para inspeccionar players.db de DayZ, consultar el inventario guardado del jugador, interpretar el blob Data o leer el personaje de la base de datos. Incluye árbol de carga, ranuras, estadísticas y diagnóstico offline de copias SQLite.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -529,7 +529,7 @@
   {
     "id": "1335250747-dayz-preflight",
     "name": "dayz-preflight",
-    "description": "name: dayz-preflight",
+    "description": "Use when: P:\\\\ not mounted, DayZ Tools missing, workshop folder, vanilla data unpacked, before building/packing, AddonBuilder path, DayZDiag locatable. Read-only env check. Not launch/test: dayz-test-ingame. Also: cacheP3D, unpacked -mod folder, Workbench 1.30.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -546,7 +546,7 @@
   {
     "id": "1335250747-dayz-proxy-align",
     "name": "dayz-proxy-align",
-    "description": "name: dayz-proxy-align",
+    "description": "Use when: align proxy, clothing shows at the floor, dressable mannequin, proxy orientation, ropa al suelo, worn vs ground (_m vs _g). Proxy triangles on a host. Not general LOD/memory edit: dayz-p3d-inspector; not clothing mesh/weights: dayz-clothing.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -563,7 +563,7 @@
   {
     "id": "1335250747-dayz-realistic-animation-director",
     "name": "dayz-realistic-animation-director",
-    "description": "name: dayz-realistic-animation-director",
+    "description": "Dirige de principio a fin la creación, corrección, pulido, exportación, integración y verificación de animaciones realistas para DayZ. Úsala cuando el resultado deba sentirse físicamente creíble en jugador, manos y armas, recargas, unstuck/unjam, locomoción, criaturas, ocupantes de vehículos, mecanismos, props o simulaciones; especialmente ante clipping, dedos cruzados, articulaciones sobreextendidas, contacto falso, objetos que no siguen la mano, stutter, loops defectuosos o discrepancias Blender-vs-in-game. Orquesta `dayz-blender-animation` para autoría y `dayz-animation-pipeline` para contratos del motor; no sustituye consultas puramente técnicas sobre config, ASI, skeletons o exportación.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -580,7 +580,7 @@
   {
     "id": "1335250747-dayz-rigorous-data-audit",
     "name": "dayz-rigorous-data-audit",
-    "description": "name: dayz-rigorous-data-audit",
+    "description": "Use when: audit X, revisa a fondo, release-safe?, esto puede romper progresión, data loss, OnStoreSave/OnStoreLoad. Persistence/state-machine pre-release audit. Not cosmetic/UI: dayz-ui-development.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -597,7 +597,7 @@
   {
     "id": "1335250747-dayz-rip-vehicle-import",
     "name": "dayz-rip-vehicle-import",
-    "description": "name: dayz-rip-vehicle-import",
+    "description": "Use when: ripped racing-game Grub, rip vehicle import, rip-import of a source-game vehicle. Family-B template. Not vanilla CarScript: dayz-vehicles.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -614,7 +614,7 @@
   {
     "id": "1335250747-dayz-server-performance",
     "name": "dayz-server-performance",
-    "description": "name: dayz-server-performance",
+    "description": "Use when: DayZ dedicated server performance, frame time, server FPS, p95/p99 latency, EnProfiler, maxPlayers 127, 200-player server, infected frozen or upright after death on a server up for many hours, -limitFPS, script optimization servermod, A/B measurement, compile errors from a server perf mod. Covers measurement, 1.30 engine limits, vanilla script hot spots, optimization tradeoffs and compatibility, discarded ideas, compile pitfalls and a fair A/B. Not mod implementation or debugging: dayz-mod-workflow; not Enforce syntax: dayz-enforce-script-reference; not local server launch: dayz-test-ingame; not PBO packaging: dayz-pbo-build; not persistence: dayz-persistence.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -631,7 +631,7 @@
   {
     "id": "1335250747-dayz-sound-system",
     "name": "dayz-sound-system",
-    "description": "name: dayz-sound-system",
+    "description": "Use when: sonido DayZ, CfgSoundShaders, SoundSet, sound not playing, no sound on dedicated server, PlaySoundSet, NoiseSystem, bunker radio, HEAVY_BREATHING, GetEnvironmentNoiseReduction, IsHeadlessOrDedicatedServer, sandstorm noise, VegetationSounds. Audio is client-only. Not particles: dayz-particles; not UI: dayz-ui-development.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -648,7 +648,7 @@
   {
     "id": "1335250747-dayz-systematic-debugging",
     "name": "dayz-systematic-debugging",
-    "description": "name: dayz-systematic-debugging",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes. Observe the failure first. Do not use it to implement an already-approved design, to add a feature with no failing behavior, or to guess a root cause from a one-line complaint.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -665,7 +665,7 @@
   {
     "id": "1335250747-dayz-task-observer",
     "name": "dayz-task-observer",
-    "description": "name: dayz-task-observer",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -682,7 +682,7 @@
   {
     "id": "1335250747-dayz-test-ingame",
     "name": "dayz-test-ingame",
-    "description": "name: dayz-test-ingame",
+    "description": "Use when: lanzar el juego con el mod, probar el mod in-game, filepatching, DayZDiag, arrancar server local, connect 127.0.0.1, the mod doesn't load. Not packaging-only: dayz-pbo-build; not env check: dayz-preflight. Also: start or check a local DayZ dedicated server with or without mods (serverDZ.cfg, ports, -mod/-servermod, script logs, RPT), on Windows or native Linux, headless client under Proton.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -699,7 +699,7 @@
   {
     "id": "1335250747-dayz-texture-pipeline",
     "name": "dayz-texture-pipeline",
-    "description": "name: dayz-texture-pipeline",
+    "description": "Use when working with DayZ textures, .paa files, .rvmat materials, _co/_nohq/_smdi/_as/_mc/_dt maps, hiddenSelectionsTextures, hiddenSelectionsMaterials, material swaps, damage/destruct materials, emissive lights, glass, penetration materials, Multi shader masks, uvTransform, TexView/ImageToPAA, Blender/Substance texture export, or native PBR materials (MatPBR shader, .emat files, metallic/roughness/albedo maps) for DayZ.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -716,7 +716,7 @@
   {
     "id": "1335250747-dayz-ui-development",
     "name": "dayz-ui-development",
-    "description": "name: dayz-ui-development",
+    "description": "Use when: DayZ UI, menu, .layout, widget, HUD, CreateWidgets, ShowScriptedMenu, UI doesn't look like the design. Full UI/layout/Dabs. Not general Enforce: dayz-enforce-script-reference; not in-game launch: dayz-test-ingame.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -733,7 +733,7 @@
   {
     "id": "1335250747-dayz-underground",
     "name": "dayz-underground",
-    "description": "name: dayz-underground",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -750,7 +750,7 @@
   {
     "id": "1335250747-dayz-uv-clean-atlas",
     "name": "dayz-uv-clean-atlas",
-    "description": "name: dayz-uv-clean-atlas",
+    "description": "Generate clean, human-readable UV atlases (livery-template style — few large semantic islands, zero overlap, moderate stretch) for hard-surface game meshes via a validated Blender-headless pipeline, and audit any UV set with exact SAT overlap + island/density metrics. Use whenever the user wants to unwrap or re-unwrap a vehicle/prop/weapon body for texturing — \"generar UVs\", \"unwrap\", \"UV wrapping\", \"atlas legible\", \"las UVs salen con mil islas\", \"islas que se pisan\", \"textura estirada\", \"plantilla de livery\", \"UVs limpias\", \"preparar el modelo para texturizar\", auditing UVs (\"auditar UVs\", \"cuántas islas\", \"hay solape\") — and for any rip-to-DayZ or LFQuad-style vehicle import needing UVs. Also covers the PartUV (AI) alternative — when the user asks about AI UV unwrapping, PartUV, PartField, or \"IA para UVs\", consult this skill''s pilot verdict BEFORE recommending any AI tool.",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -767,7 +767,7 @@
   {
     "id": "1335250747-dayz-vehicles",
     "name": "dayz-vehicles",
-    "description": "name: dayz-vehicles",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",
@@ -784,7 +784,7 @@
   {
     "id": "1335250747-dayz-weapons",
     "name": "dayz-weapons",
-    "description": "name: dayz-weapons",
+    "description": "",
     "version": "1.0.0",
     "author": "willy92wins",
     "repository": "https://github.com/willy92wins/DayZ-Modding-Knowledge-Pack",

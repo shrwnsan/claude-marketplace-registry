@@ -2,7 +2,7 @@
   {
     "id": "1184635586-verify-kasetto",
     "name": "verify-kasetto",
-    "description": "name: verify-kasetto",
+    "description": "Drive the real Kasetto CLI (`kst` / `kasetto`) end to end in an isolated sandbox and capture proof - sync, add/remove, lock, list/doctor, clean, plugins - against a local fixture pack with no network and no writes to the real home or this repository. Use when a change to the Rust crate needs to be shown working in the built binary, not only in `cargo test`, or when asked to verify, reproduce, or demo a `kst` behavior.",
     "version": "1.0.0",
     "author": "pivoshenko",
     "repository": "https://github.com/pivoshenko/kasetto",

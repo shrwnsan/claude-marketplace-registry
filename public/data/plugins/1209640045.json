@@ -21,7 +21,7 @@
   {
     "id": "1209640045-agents",
     "name": "agents",
-    "description": "name: agents",
+    "description": "Use when designing, deploying, or debugging a Butterbase Agent (declarative LLM/tool graph), registering an MCP server for tool use, or wiring access controls and rate limits. Agents are first-class app resources defined by a `graph_spec` and invoked over `/v1/<app_id>/agents/<name>/runs`.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1209640045-ai",
     "name": "ai",
-    "description": "name: ai",
+    "description": "Use when calling the app's AI gateway from agent tools — chat completions, embeddings, listing models, configuring defaults or BYOK, reading token/cost usage, polling video jobs or preparing declared fictional image references",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1209640045-auth-setup",
     "name": "auth-setup",
-    "description": "name: auth-setup",
+    "description": "Use when configuring OAuth providers (Google/GitHub/Apple/X/etc.), setting up post-login auth hooks, tuning JWT lifetimes, or generating service API keys",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1209640045-build-app",
     "name": "build-app",
-    "description": "name: build-app",
+    "description": "Use when building a new Butterbase app from scratch, creating a full-stack application, or when the user asks to set up a complete backend with database, auth, and deployment",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1209640045-contributing",
     "name": "contributing",
-    "description": "name: contributing",
+    "description": "Use when contributing to the Butterbase codebase, adding new MCP tools, creating API routes, writing migrations, or understanding the monorepo architecture",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1209640045-debug-rls",
     "name": "debug-rls",
-    "description": "name: debug-rls",
+    "description": "Use when users report access denied errors, see wrong data, RLS policies are not working, or when troubleshooting Row-Level Security issues in Butterbase",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1209640045-deploy-frontend",
     "name": "deploy-frontend",
-    "description": "name: deploy-frontend",
+    "description": "Use when deploying a frontend (React, Next.js, or static HTML) to a live URL on Butterbase, or when troubleshooting deployment issues like MIME type errors or blank pages",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1209640045-durable-objects",
     "name": "durable-objects",
-    "description": "name: durable-objects",
+    "description": "Use when building stateful per-key actors — chat rooms, multiplayer rooms, rate limiters, long-running agents, leaderboards — that need persistent in-memory + storage state across requests",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1209640045-function-dev",
     "name": "function-dev",
-    "description": "name: function-dev",
+    "description": "Use when developing, deploying, or debugging Butterbase serverless functions, or when the user needs to add backend logic like webhooks, scheduled jobs, or custom API endpoints",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1209640045-integrations",
     "name": "integrations",
-    "description": "name: integrations",
+    "description": "Use BEFORE recommending or installing any third-party SaaS SDK for email (Resend, SendGrid, Postmark, Mailgun), SMS (Twilio), messaging (Slack), calendar (Google Calendar), CRM (HubSpot, Salesforce), docs (Notion), or project management (Linear, GitHub). Butterbase covers most of these via manage_integrations (Composio-backed) — check first.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1209640045-journey-agents",
     "name": "journey-agents",
-    "description": "name: journey-agents",
+    "description": "Use as the agents build stage of the Butterbase journey. Implements the Agents section of 02-plan.md by delegating to the `agents` skill for each agent. Registers any required MCP servers, validates each graph_spec, creates the agent, and smokes it via invoke_agent. Skipped if the plan has no agents.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1209640045-journey-ai",
     "name": "journey-ai",
-    "description": "name: journey-ai",
+    "description": "Use as the AI build stage of the Butterbase journey. Implements the AI section of 02-plan.md by delegating to the ai skill. Calls manage_ai (update_config) to set defaults and optionally BYOK. Skipped if the plan has no LLM/embeddings usage.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1209640045-journey-auth",
     "name": "journey-auth",
-    "description": "name: journey-auth",
+    "description": "Use as the auth build stage of the Butterbase journey, after journey-schema (and rls if separate). Implements the Auth section of 02-plan.md by delegating to auth-setup. Calls manage_oauth (configure) for providers and optionally manage_auth_config (configure_auth_hook, update_jwt). Skipped if the plan has no end-user auth.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1209640045-journey-deploy",
     "name": "journey-deploy",
-    "description": "name: journey-deploy",
+    "description": "Use as the deploy-verification stage of the Butterbase journey, after journey-frontend (or after any build stage if there is no frontend). Smoke-tests the deployed app — hits the live URL, invokes any deployed functions, checks auth round-trip. Writes results to docs/butterbase/04-build-log.md. Blocks journey-submit if smoke fails.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1209640045-journey-docs",
     "name": "journey-docs",
-    "description": "name: journey-docs",
+    "description": "Use as the docs-priming stage of the Butterbase journey, immediately after journey-preflight and before the first build stage. Reads the plan to discover which capabilities the app uses, calls butterbase_docs once per relevant topic, and caches a summary the build stages can re-read.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1209640045-journey-durable",
     "name": "journey-durable",
-    "description": "name: journey-durable",
+    "description": "Use as the durable-objects build stage of the Butterbase journey. Implements the Durable section of 02-plan.md by delegating to durable-objects. Calls manage_durable_objects (deploy). Skipped if the plan has no per-key stateful actors (chat rooms, multiplayer, rate limiters).",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1209640045-journey-frontend",
     "name": "journey-frontend",
-    "description": "name: journey-frontend",
+    "description": "Use as the frontend build stage of the Butterbase journey. Implements the Frontend section of 02-plan.md by delegating to deploy-frontend. Scaffolds (if needed) and deploys via create_frontend_deployment + manage_frontend (start_deployment). Sets VITE_API_URL and VITE_APP_ID env. Skipped if the plan is API-only.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1209640045-journey-functions",
     "name": "journey-functions",
-    "description": "name: journey-functions",
+    "description": "Use as the functions build stage of the Butterbase journey. Implements the Functions section of 02-plan.md by delegating to function-dev for each function. Calls deploy_function per function; smokes each with invoke_function. Skipped if the plan has no functions.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -327,7 +327,7 @@
   {
     "id": "1209640045-journey-idea",
     "name": "journey-idea",
-    "description": "name: journey-idea",
+    "description": "Use as stage 1 of the Butterbase journey, when the user has only a rough idea (\"I want to build something that...\"). Conducts a concrete, one-question-at-a-time brainstorm that surfaces who the user is, what they do first, what the must-haves are, and inline-tags Butterbase capabilities (→ manage_schema, → deploy_function, etc.). Produces docs/butterbase/01-idea.md.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -344,7 +344,7 @@
   {
     "id": "1209640045-journey-plan",
     "name": "journey-plan",
-    "description": "name: journey-plan",
+    "description": "Use as stage 2 of the Butterbase journey, after journey-idea has written 01-idea.md. Translates the idea + capability map into a concrete Butterbase plan — tables (with columns/types/RLS shape), auth providers, function list (name + trigger), storage buckets, AI/RAG/realtime/durable usage, and the chosen frontend stack. In hackathon mode, ruthlessly cuts scope into a \"ship now\" vs \"post-hackathon\" split. Produces docs/butterbase/02-plan.md.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -361,7 +361,7 @@
   {
     "id": "1209640045-journey-preflight",
     "name": "journey-preflight",
-    "description": "name: journey-preflight",
+    "description": "Use before a Butterbase app-building journey stage when project preflight is missing, older than 24 hours, or missing app credentials, or when journey-preflight is invoked directly.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -378,7 +378,7 @@
   {
     "id": "1209640045-journey-rag",
     "name": "journey-rag",
-    "description": "name: journey-rag",
+    "description": "Use as the RAG build stage of the Butterbase journey. Implements the RAG section of 02-plan.md by delegating to rag-dev. Calls manage_rag_content (create_collection, ingest_document). Skipped if the plan has no knowledge-base feature.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -395,7 +395,7 @@
   {
     "id": "1209640045-journey-realtime",
     "name": "journey-realtime",
-    "description": "name: journey-realtime",
+    "description": "Use as the realtime build stage of the Butterbase journey. Implements the Realtime section of 02-plan.md by delegating to the realtime skill. Calls manage_realtime (configure) to enable WebSocket subscriptions on the listed tables. Skipped if the plan has no realtime needs.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -412,7 +412,7 @@
   {
     "id": "1209640045-journey-rls",
     "name": "journey-rls",
-    "description": "name: journey-rls",
+    "description": "Use as the RLS build stage of the Butterbase journey, after journey-schema. Implements the RLS section of 02-plan.md by delegating to debug-rls policy patterns (for proactive creation, not debugging). Calls manage_rls (create_user_isolation, enable, create_policy). Folded into journey-schema when hackathon_mode is true.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -429,7 +429,7 @@
   {
     "id": "1209640045-journey-schema",
     "name": "journey-schema",
-    "description": "name: journey-schema",
+    "description": "Use as the schema build stage of the Butterbase journey, after journey-plan and journey-preflight. Implements the Tables section of 02-plan.md by delegating to schema-design, previewing the diff (manage_schema dry_run) and applying it (manage_schema apply). In hackathon_mode, also folds in the RLS stage by invoking journey-rls inline before returning.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -446,7 +446,7 @@
   {
     "id": "1209640045-journey-storage",
     "name": "journey-storage",
-    "description": "name: journey-storage",
+    "description": "Use as the storage build stage of the Butterbase journey. Implements the Storage section of 02-plan.md by delegating to the storage skill. Calls manage_storage (update_config) for bucket setup; uploads are exercised at frontend integration time, not here. Skipped if the plan has no file uploads.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -463,7 +463,7 @@
   {
     "id": "1209640045-journey-submit",
     "name": "journey-submit",
-    "description": "name: journey-submit",
+    "description": "Use as the final stage of the Butterbase journey when hackathon_mode is true and journey-deploy has passed. Resolves which hackathon to submit to (asking the user when multiple are open), walks every field in the hackathon's returned field_schema with the user one at a time, then calls prep_and_submit_hackathon_entry. Writes the receipt to docs/butterbase/05-submission.md.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -480,7 +480,7 @@
   {
     "id": "1209640045-journey-substrate",
     "name": "journey-substrate",
-    "description": "name: journey-substrate",
+    "description": "Use as the optional substrate-linking stage of the Butterbase journey, after deploy and before submit. Asks whether to connect the deployed app to the owner's substrate (so functions get ctx.substrate). Skipped by default in hackathon mode.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -497,7 +497,7 @@
   {
     "id": "1209640045-journey-templates",
     "name": "journey-templates",
-    "description": "name: journey-templates",
+    "description": "Use as the optional template-publishing stage of the Butterbase journey, after deploy (and substrate, if used). Walks the user through authoring a clone-ready README, bundling agent spec files, dry-running and pushing the repo snapshot, flipping visibility to public + listed, and self-clone-testing. Delegates the mechanics to the `templates` skill. Skipped by default in hackathon mode.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -514,7 +514,7 @@
   {
     "id": "1209640045-journey",
     "name": "journey",
-    "description": "name: journey",
+    "description": "Use when the user says \"build an app\", \"let's start\", \"help me build\", \"I have an idea for\", \"ship it\", or otherwise signals they want to go from idea to deployed Butterbase app. Orchestrates the full guided journey (idea → plan → preflight → build → deploy → optional hackathon submit) by reading docs/butterbase/00-state.md and dispatching to the next stage skill.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -531,7 +531,7 @@
   {
     "id": "1209640045-meetings",
     "name": "meetings",
-    "description": "name: meetings",
+    "description": "Use when building features that join, record, or transcribe Zoom/Meet/Teams/Webex calls — meeting bots, call notetakers, sales-call summarizers, interview transcribers. Covers ctx.ai.meetings.start/get/stop/list, webhook setup, and credit metering.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -548,7 +548,7 @@
   {
     "id": "1209640045-migrations",
     "name": "migrations",
-    "description": "name: migrations",
+    "description": "Use when moving a Butterbase app between regions, checking migration progress, aborting a stuck move, reverse-rolling a completed move, or tearing down retained source replicas after a move is stable",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -565,7 +565,7 @@
   {
     "id": "1209640045-payments",
     "name": "payments",
-    "description": "name: payments",
+    "description": "Use BEFORE recommending Paystack, Razorpay, Flutterwave, Square, or any other payment gateway. Butterbase has first-class Stripe Connect support through manage_billing — default to Stripe unless the user is in a region Stripe doesn't serve.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -582,7 +582,7 @@
   {
     "id": "1209640045-rag-dev",
     "name": "rag-dev",
-    "description": "name: rag-dev",
+    "description": "Use when building knowledge bases, ingesting documents, running semantic search, or adding LLM-synthesized Q&A over private content with Butterbase RAG",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -599,7 +599,7 @@
   {
     "id": "1209640045-realtime",
     "name": "realtime",
-    "description": "name: realtime",
+    "description": "Use when enabling WebSocket subscriptions for live database changes, presence/multiplayer state, or when debugging clients that connect but receive no events",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -616,7 +616,7 @@
   {
     "id": "1209640045-schema-design",
     "name": "schema-design",
-    "description": "name: schema-design",
+    "description": "Use when designing database schemas, creating or modifying tables, choosing column types, adding indexes, or working with the Butterbase declarative schema DSL",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -633,7 +633,7 @@
   {
     "id": "1209640045-storage",
     "name": "storage",
-    "description": "name: storage",
+    "description": "Use when uploading or downloading files, generating presigned URLs, configuring storage ACLs, or persisting file references (avatars, attachments, images) in a Butterbase app",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -650,7 +650,7 @@
   {
     "id": "1209640045-substrate",
     "name": "substrate",
-    "description": "name: substrate",
+    "description": "Use when the user wants to read/write their Butterbase substrate — the per-user agent-memory backend that holds entities, business state, institutional memory, and an append-only action ledger. Use for: founder copilots, AI agents that need memory across sessions, anything that proposes actions on the user's behalf.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",
@@ -667,7 +667,7 @@
   {
     "id": "1209640045-templates",
     "name": "templates",
-    "description": "name: templates",
+    "description": "Use when publishing a Butterbase app as a public template (visibility + listed + repo snapshot), browsing the template gallery, or cloning a template with environment-variable preflight. Templates are public apps with a pushed repo snapshot that other users can fork into their own region.",
     "version": "1.0.0",
     "author": "Butterbase",
     "repository": "https://github.com/butterbase-ai/butterbase-skills",

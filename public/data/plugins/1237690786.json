@@ -21,7 +21,7 @@
   {
     "id": "1237690786-antwork-analytics",
     "name": "antwork-analytics",
-    "description": "name: antwork-analytics",
+    "description": "Use when the user wants to understand how their social content is performing through Antwork — pulling engagement metrics, ranking top posts, spotting per-platform trends, comparing time periods, or turning numbers into a what-to-do-next report. Trigger on phrases like \"how are my posts doing\", \"what's my best post\", \"engagement report\", \"analytics\", \"which platform is working\", \"show my growth\", \"am I gaining followers\", or any request for social performance data.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1237690786-antwork-audit",
     "name": "antwork-audit",
-    "description": "name: antwork-audit",
+    "description": "Use when the user wants a full audit, health check, or scorecard of their social-media presence managed through Antwork — engagement performance, voice consistency, posting cadence, content quality, and platform coverage. Trigger on \"audit my socials\", \"how's my LinkedIn/X doing\", \"social health check\", \"review my Antwork account\", \"what should I fix\", \"grade my content\".",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1237690786-antwork-calendar",
     "name": "antwork-calendar",
-    "description": "name: antwork-calendar",
+    "description": "Use when the user wants to plan and batch-schedule a content calendar through Antwork — filling a week or month with posts across accounts, spacing them at the workspace's preferred times, and avoiding clashes with what's already scheduled. Trigger on phrases like \"plan my week/month of content\", \"build a posting calendar\", \"schedule a batch of posts\", \"fill my calendar\", \"what should I post this week\", or any request to lay out and schedule multiple posts at once.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1237690786-antwork-campaign",
     "name": "antwork-campaign",
-    "description": "name: antwork-campaign",
+    "description": "Use when the user wants to run a multi-post campaign or launch week through Antwork — a sequence of posts spread over days that build toward a goal (product launch, event, sale, announcement, content series). Trigger on phrases like \"plan a launch week\", \"build a campaign\", \"tease and launch a product\", \"a series of posts leading up to X\", \"drip a campaign over the next two weeks\", or any request to coordinate several posts toward one outcome.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1237690786-antwork-clip",
     "name": "antwork-clip",
-    "description": "name: antwork-clip",
+    "description": "Use when the user wants to turn one long video (an episode, stream, podcast, webinar or their own footage) into several short vertical clips with burned-in captions and post each one to YouTube Shorts, TikTok, Instagram Reels and Facebook through Antwork. Trigger on \"/antwork clip\", \"clip this video\", \"cut this into Shorts\", \"make Reels/TikToks from this episode\", \"find the best moments in this stream\", \"turn my podcast into shorts\", or a long video file plus a request to post pieces of it. Cuts on the user's machine with the video tools already installed there (ffmpeg and, if present, a local Whisper transcriber); plans the clips for approval before cutting, then drafts one post per clip with a version per network.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1237690786-antwork-ideas",
     "name": "antwork-ideas",
-    "description": "name: antwork-ideas",
+    "description": "Use when the user wants content ideas, hooks, or angles for their social posts grounded in what has actually worked for their account — not generic brainstorming. Trigger on phrases like \"give me post ideas\", \"what should I post\", \"I'm out of ideas\", \"content ideas for this week\", \"hooks for LinkedIn\", \"ideate\", or any request for what to write next. Pulls the account's top performers and voice first, then generates ideas in that proven lane.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1237690786-antwork-repurpose",
     "name": "antwork-repurpose",
-    "description": "name: antwork-repurpose",
+    "description": "Use when the user wants to turn ONE piece of source content into platform-native posts through Antwork — a blog post, newsletter, long LinkedIn post, podcast/video transcript, or talk reshaped into versions for each platform. Trigger on phrases like \"repurpose this\", \"turn this blog into posts\", \"make this into a LinkedIn + X + Threads version\", \"atomize this content\", \"spin this into social\", or pasting long-form content and asking to distribute it.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1237690786-antwork-ship",
     "name": "antwork-ship",
-    "description": "name: antwork-ship",
+    "description": "Use when the user wants to post about what they shipped — turning the current git repo's recent commits, merged PRs, tags or release notes into build-in-public posts through Antwork, drafted per account in each account's own voice. Trigger on \"/antwork ship\", \"ship it\", \"post what I shipped\", \"build in public\", \"bip\", \"turn my commits/PRs/release into posts\", \"announce this release\", \"changelog to LinkedIn/X\", or \"what should I post about this week's work\". Best from a coding agent (Claude Code, Codex, Cursor) running inside the repo.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1237690786-antwork-viral",
     "name": "antwork-viral",
-    "description": "name: antwork-viral",
+    "description": "Use when the user wants to learn from posts that went viral in their niche or from a creator they admire, and turn the patterns into posts for their own business through Antwork. Trigger on phrases like \"what''s going viral about X\", \"find top posts on #hashtag\", \"study @creator''s best posts\", \"what works in my niche\", \"make posts like this one but for us\", \"steal like an artist\", or any request to analyze other people''s high-performing posts and write variations. Reads the outliers, names the patterns, plans variations in the user''s voice, and drafts only after the plan is approved.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1237690786-antwork-voice",
     "name": "antwork-voice",
-    "description": "name: antwork-voice",
+    "description": "Use when the user wants Antwork drafts to sound like them — reading an account's voice from its real posts, capturing a voice for an account with no history, auditing whether drafts match, or fixing AI-sounding copy. Trigger on phrases like \"learn my voice\", \"match my writing style\", \"my posts sound like a robot\", \"set up my brand voice\", \"analyze my LinkedIn tone\", or any request to make Antwork posts sound on-brand.",
     "version": "1.0.0",
     "author": "polynode-co",
     "repository": "https://github.com/polynode-co/antwork-skills",

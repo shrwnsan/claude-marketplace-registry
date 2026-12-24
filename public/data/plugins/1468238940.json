@@ -21,7 +21,7 @@
   {
     "id": "1468238940-upgrade-agents",
     "name": "upgrade-agents",
-    "description": "name: upgrade-agents",
+    "description": "Restart every running Claude Code session (in herdr or tmux) onto the installed Claude Code version now, gracefully - busy or looping sessions are asked to wind down first, Remote Control is turned off and back on, and loops are typed back. Use when the user says the agents need an upgrade or restart, \"upgrade the agents\", \"restart the sessions\", or after a Claude Code update. Args - \"dry\" to only report.",
     "version": "1.0.0",
     "author": "Benjmhart",
     "repository": "https://github.com/Benjmhart/agent-upgrade",

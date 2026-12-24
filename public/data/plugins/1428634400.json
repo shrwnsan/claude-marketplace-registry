@@ -21,7 +21,7 @@
   {
     "id": "1428634400-godot-2d-in-3d",
     "name": "godot-2d-in-3d",
-    "description": "name: godot-2d-in-3d",
+    "description": "在 Godot 4 的 3D 场景里放 2D 角色时用，2.5D 纸片人 HD-2D 像素角色配 3D 场景。Sprite3D AnimatedSprite3D billboard 正对镜头、pixel_size、投影阴影 cast_shadow、透明排序、像素清晰不发糊、SubViewport 把 2D 贴进 3D、Label3D、景深移轴。纯 2D 游戏见 godot-2d。",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -38,7 +38,7 @@
   {
     "id": "1428634400-godot-2d",
     "name": "godot-2d",
-    "description": "name: godot-2d",
+    "description": "写 Godot 4 的 2D 场景时用。CharacterBody2D 角色移动与平台跳跃、碰撞层、Area2D、TileMapLayer 瓦片地图与地形自动接边、Camera2D 跟随 平滑 limit 震屏、Parallax2D、y_sort 绘制顺序、像素风缩放、2D 光照、寻路、射线与物理查询、_draw 自绘。也用于查某个 2D 需求有没有内置节点。3D 里放 2D 角色见 godot-2d-in-3d。",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -55,7 +55,7 @@
   {
     "id": "1428634400-godot-3d",
     "name": "godot-3d",
-    "description": "name: godot-3d",
+    "description": "搭建或调试 Godot 4 的 3D 场景时用。CharacterBody3D 角色移动、第一 第三人称相机 SpringArm3D、Jolt 物理与碰撞层、RayCast3D 查询、渲染器与光照 GI 选型 SDFGI VoxelGI LightmapGI、阴影、glTF 导入、GridMap、CSG、LOD 与遮挡剔除、MultiMesh、NavigationAgent3D、骨骼修改器 IK。3D scenes, character controllers, lighting, level import.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -72,7 +72,7 @@
   {
     "id": "1428634400-godot-animation",
     "name": "godot-animation",
-    "description": "name: godot-animation",
+    "description": "写动画 缓动 角色状态动画 UI 动效 转场 精灵帧动画时用。AnimationPlayer 与 RESET 轨道、AnimationTree 状态机 BlendSpace、Tween create_tween 链式与 parallel、AnimatedSprite2D SpriteFrames、Tween 驱动 shader 参数、Curve 代替手写插值。animation tween state machine sprite frames.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -89,7 +89,7 @@
   {
     "id": "1428634400-godot-audio",
     "name": "godot-audio",
-    "description": "name: godot-audio",
+    "description": "Godot 4 中所有发出声音的功能：播放、音量、混音、音乐、音效变化、空间音频、区域效果与音频导入。在 Godot 项目里新写或修改任何与声音有关的代码、场景或资源之前先加载，用户没提 bus 或 AudioStreamPlayer 也要加载，比如调音量、换背景音乐、让音效更自然、声音听不清或发闷、按音乐节拍计时、导出后声音异常。这类配置错了多半不报错只是没效果，如总线顺序、侧链阈值、area_mask、循环导入值，所以先读再动手。Use for any Godot audio task: AudioStreamPlayer, audio bus, volume, music, SFX, ducking, reverb, spatial audio, import.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -106,7 +106,7 @@
   {
     "id": "1428634400-godot-builtin-first",
     "name": "godot-builtin-first",
-    "description": "name: godot-builtin-first",
+    "description": "在 Godot 4 项目里动手写任何功能之前先用，看到 project.godot .tscn .gd，或要自己写相机 缓动 状态机 UI 布局 JSON 加载 输入映射 音频池 存档 场景切换 编辑器工具时。先查引擎有没有现成的节点 资源 项目设置，再指向细分 skill。Use before implementing any feature in a Godot 4 project, GDScript or C#.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -123,7 +123,7 @@
   {
     "id": "1428634400-godot-csharp",
     "name": "godot-csharp",
-    "description": "name: godot-csharp",
+    "description": "在 Godot 里写 C# 时用。partial class 与源码生成器、[Export] [Signal] [GlobalClass] [Tool]、信号连接与断开、SignalName PropertyName 与 StringName 缓存、Variant 与 Godot.Collections、IsInstanceValid、async ToSignal、每帧分配。C# scripting in Godot.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -140,7 +140,7 @@
   {
     "id": "1428634400-godot-editor-tooling",
     "name": "godot-editor-tooling",
-    "description": "name: godot-editor-tooling",
+    "description": "写 Godot 4 编辑器扩展时用。@tool 工具脚本、@export_tool_button、EditorPlugin 与 plugin.cfg、EditorInspectorPlugin 定制 Inspector、EditorImportPlugin 导入插件、EditorScript 批处理、撤销重做、停靠面板、主屏幕插件、_get_property_list 动态属性、配置警告。editor plugin, tool script, inspector, importer.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -157,7 +157,7 @@
   {
     "id": "1428634400-godot-gdscript",
     "name": "godot-gdscript",
-    "description": "name: godot-gdscript",
+    "description": "写或改 GDScript 时用。静态类型 := 与 Array[T] Dictionary[K, V]、class_name、@export @onready、信号 connect emit lambda、await 协程、match、setter getter、call_deferred、警告设置。GDScript typing, signals, coroutine, warnings.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -174,7 +174,7 @@
   {
     "id": "1428634400-godot-headless-testing",
     "name": "godot-headless-testing",
-    "description": "name: godot-headless-testing",
+    "description": "在终端里验证 Godot 4 改动时用，看不到编辑器也能自己跑通。修完脚本报错要确认整个项目没有脚本错误和 GDScript 警告，改完 GDScript 场景 C# 想自己验证，写冒烟测试 自动化测试，配 CI。--headless --import --check-only --script、退出码、从输出判 SCRIPT ERROR、模拟输入、截图、GUT gdUnit4。headless smoke test.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -191,7 +191,7 @@
   {
     "id": "1428634400-godot-input",
     "name": "godot-input",
-    "description": "name: godot-input",
+    "description": "写移动 跳跃 攻击 视角控制 改键菜单 手柄支持时用。InputMap 动作代替硬编码按键、get_axis get_vector 死区、键盘手柄双绑定、_unhandled_input 与轮询的选择、运行时改键并存档、鼠标捕获、输入缓冲、手柄震动与热插拔。input map keybinding gamepad.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -208,7 +208,7 @@
   {
     "id": "1428634400-godot-multiplayer",
     "name": "godot-multiplayer",
-    "description": "name: godot-multiplayer",
+    "description": "写联机 多人 主机权威 同步 后加入 断线重连时用。ENetMultiplayerPeer 建连、@rpc 与 multiplayer_authority、MultiplayerSpawner MultiplayerSynchronizer 与可见性、传输模式与通道、NAT 与端口转发、ENetConnection 自建传输、预测与校正、两进程无头验收。客户端看不到主机的效果、后加入缺状态、奖励只发给主机时也用。multiplayer rpc replication late join netcode client prediction.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -225,7 +225,7 @@
   {
     "id": "1428634400-godot-performance",
     "name": "godot-performance",
-    "description": "name: godot-performance",
+    "description": "排查卡顿 掉帧 帧率低 内存增长时用，也用于几百个怪物 子弹同屏、CharacterBody 拥挤变慢、每帧重建网格、线程池只用上两三个核、C# 跨界开销。先测再改 Profiler Monitors。不降画面与数量的内置解法 管理器统一驱动、MultiMesh、Server、对象池、空间哈希、WorkerThreadPool 分块、网格局部更新、物理插值、线程加载、着色器编译卡顿、每帧分配。Godot performance, stutter, many entities.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -242,7 +242,7 @@
   {
     "id": "1428634400-godot-resources-data",
     "name": "godot-resources-data",
-    "description": "name: godot-resources-data",
+    "description": "定义游戏数据表 配置 存档 资源加载时用。自定义 Resource class_name @export .tres 与 C# [GlobalClass]、JSON 与 Resource 怎么选、导入时把 JSON CSV 转成 Resource、资源共享与 duplicate local_to_scene、load preload 与线程加载进度条、user:// 存档、导出后读不到 res:// 目录。game data, custom resource, save game.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -259,7 +259,7 @@
   {
     "id": "1428634400-godot-scene-architecture",
     "name": "godot-scene-architecture",
-    "description": "name: godot-scene-architecture",
+    "description": "拆分 Godot 4 场景与组织节点时用。PackedScene 组件复用、节点引用 @onready @export %UniqueName、信号与直接调用的选择、分组 call_group、Autoload 与普通节点、组合与继承、状态机、暂停 process_mode、queue_free 与 is_instance_valid、_ready 顺序、场景切换。scene tree architecture, signals, autoload.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -276,7 +276,7 @@
   {
     "id": "1428634400-godot-scene-authoring",
     "name": "godot-scene-authoring",
-    "description": "name: godot-scene-authoring",
+    "description": "在 Godot 4 里新做关卡、房间、HUD、菜单、NPC、道具、背景时用，决定内容摆进 .tscn 还是代码运行时搭。新建项目第一个场景，往已有项目加场景，打开场景一片空看不到东西，美术策划要在编辑器里直接看和调，自定义显示节点在编辑器里不显示，@tool 节点把材质 z_index 写进 tscn，确定性模拟 联机 服务器要读场景里摆的位置。先自查项目是摆在场景里还是运行时生成，再按结果新做或迁移。脚本生成 tscn、@tool 自绘节点、预制场景、_validate_property、internal 子节点、NOTIFICATION_EDITOR_PRE_SAVE、C# 重载。level authoring, WYSIWYG, prefab, data-driven, bake on save, empty scene, audit.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -293,7 +293,7 @@
   {
     "id": "1428634400-godot-shaders-vfx",
     "name": "godot-shaders-vfx",
-    "description": "name: godot-shaders-vfx",
+    "description": "做受击闪白 受伤变白 命中闪烁 溶解 描边，或从 GDScript 与 C# 改 .gdshader 的 shader 参数 SetInstanceShaderParameter set_shader_parameter 时先用，多个敌人共用一份材质各自闪白也归这里。也管内置材质与 shader 的取舍、instance uniform、屏幕与深度纹理、GPUParticles 粒子、后处理顺序。shaders, hit flash, particles, post-processing.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",
@@ -310,7 +310,7 @@
   {
     "id": "1428634400-godot-ui",
     "name": "godot-ui",
-    "description": "name: godot-ui",
+    "description": "写菜单 HUD 对话框 血条 设置界面 本地化 分辨率适配 UI 导航时用，做设置即时生效 窗口模式 全屏 窗口尺寸确认还原 失焦暂停时也用。Control 布局 Container anchors、项目级 Theme 统一字体、StyleBox、ProgressBar 血条、RichTextLabel、多分辨率 stretch aspect、tr() 本地化、手柄焦点导航、mouse_filter 吃点击、CanvasLayer HUD、弹窗 拖放。UI layout, theme, localization, settings menu, fullscreen, pause on focus loss.",
     "version": "1.0.0",
     "author": "MindsMaster",
     "repository": "https://github.com/MindsMaster/godot-claude-code-skills",

@@ -21,7 +21,7 @@
   {
     "id": "1256393269-audit",
     "name": "audit",
-    "description": "name: audit",
+    "description": "Audit a website or web codebase for SEO and AI-search (GEO/AEO) — produces two independent 0-100 scores (Search SEO + AI Visibility) plus a prioritized, evidence-backed report persisted on disk. Read-only; never writes to the project. Use when the user asks to audit, analyze, check, or score a site's SEO, structured data/schema, meta tags, Core Web Vitals, robots.txt, sitemaps, or AI discovery files, or how it ranks in Google and is cited by AI engines (ChatGPT, Perplexity, Google AI Overviews, Gemini, Claude).",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -38,7 +38,7 @@
   {
     "id": "1256393269-compare",
     "name": "compare",
-    "description": "name: compare",
+    "description": "Compare a site against its own baseline, against a staging deployment, against up to four competitors, or against the pages that already answer a query (content gap). Produces score, category, finding and structure deltas from persisted audit runs. Read-only. Use when the user asks what changed after a deploy, whether staging is worse than production, how they stack up against competitors, or what rivals cover that they do not.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -55,7 +55,7 @@
   {
     "id": "1256393269-fix",
     "name": "fix",
-    "description": "name: fix",
+    "description": "Opt-in fixer (the /claude-seo-ai:fix command). Applies the safe, deterministic SEO/AI-search fixes from a persisted audit to the user's site — meta viewport/charset/lang, JSON-LD, robots.txt AI directives, hreflang, sitemaps, OG/Twitter cards, image dimensions, canonical, AI discovery files — through the adapter that matches the platform (local files, Shopify theme/Admin, WordPress REST/WP-CLI, page APIs, or step-by-step instructions). Dry-run preview by default; writes only after explicit per-change confirmation. Runs only when the user invokes it — never auto-triggered.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -72,7 +72,7 @@
   {
     "id": "1256393269-geo",
     "name": "geo",
-    "description": "name: geo",
+    "description": "Analyze and score only a page's AI-search visibility (GEO/AEO) — answer extractability, fact density, AI-crawler access and Google AI-feature snippet eligibility, entity linking, AI discovery files, and agent-readiness — and report an AI Visibility score with a citability breakdown, plus optional unscored probes (web-search presence, Search Console generative-AI impressions). Read-only. Use for \"will AI engines cite this?\", GEO/AEO, or ChatGPT/Perplexity/Google AI Overviews/Gemini optimization.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -89,7 +89,7 @@
   {
     "id": "1256393269-score",
     "name": "score",
-    "description": "name: score",
+    "description": "Recompute and display the two scores (Search SEO + AI Visibility) from a persisted audit run, without re-crawling. Use to re-show or refresh the scores after an audit, to score a specific run directory or host, or to score a saved findings JSON file.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -106,7 +106,7 @@
   {
     "id": "1256393269-seo-agent-readiness",
     "name": "seo-agent-readiness",
-    "description": "name: seo-agent-readiness",
+    "description": "Audit how well a page can be operated by AI agents and agentic browsers — semantic interactive controls (<button>/<a href> instead of div/span click handlers), named buttons and links, labeled form controls, no javascript: hrefs, primary content outside iframes, and WebMCP detection — following Google's generative-AI guidance and the web.dev agent-friendly websites guide. Module M22 \\\"Agent-readiness\\\". Feeds the AI Visibility score (weight 4, all directional).",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -123,7 +123,7 @@
   {
     "id": "1256393269-seo-ai-crawlers",
     "name": "seo-ai-crawlers",
-    "description": "name: seo-ai-crawlers",
+    "description": "Audit AI crawler access and Google AI-feature eligibility for a page — check the snippet controls that actually gate AI Overviews and AI Mode (noindex, nosnippet, max-snippet, data-nosnippet), resolve per-bot effective access from robots.txt for the audited path (training vs retrieval vs user-fetch tokens), read Content-Signal posture, diff what different user-agents are served, confirm non-JS crawlers can read the page, and generate a choice-gated robots.txt preset. Module M14. Feeds the AI Visibility score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -140,7 +140,7 @@
   {
     "id": "1256393269-seo-ai-discovery",
     "name": "seo-ai-discovery",
-    "description": "name: seo-ai-discovery",
+    "description": "Audit AI discovery files and agent endpoints at the site root — /llms.txt and /llms-full.txt structure and link health, /agents.md, the UCP merchant profile at /.well-known/ucp (only when no ecommerce module owns it), the ARD /.well-known/ai-catalog.json, and /sitemap_agentic_discovery.xml — plus a robots cross-check that these files are not blocked for the bots meant to read them. Module M21 \"AI discovery & agent endpoints\" (weight 0 — reported, never scored). Appears in the AI Visibility report only.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -157,7 +157,7 @@
   {
     "id": "1256393269-seo-core-web-vitals",
     "name": "seo-core-web-vitals",
-    "description": "name: seo-core-web-vitals",
+    "description": "Audit Core Web Vitals & page performance — measure LCP, INP, and CLS against p75 field thresholds, diagnose render-blocking resources, unoptimized images, and layout-shift sources, and produce prioritized, advisory-only remediation guidance. Module M15. Feeds the Search SEO score (heavily) and the AI Visibility score (minimally).",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -174,7 +174,7 @@
   {
     "id": "1256393269-seo-crawl-render",
     "name": "seo-crawl-render",
-    "description": "name: seo-crawl-render",
+    "description": "Acquire a page or site into the shared PageSnapshot every audit module reads — real HTTP status chain, headers, robots directives, raw HTML on disk, parsed document, optional headless-Chrome render with a raw-vs-rendered delta, and once-per-run site artifacts (robots, sitemaps, AI discovery files). Acquisition is done by the bundled scripts (snapshot.mjs / crawl.mjs), never by WebFetch. Records the data tier reached.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -191,7 +191,7 @@
   {
     "id": "1256393269-seo-crawlability",
     "name": "seo-crawlability",
-    "description": "name: seo-crawlability",
+    "description": "Audit and generate robots.txt and general crawl access for a page — verify robots.txt reachability and syntax, detect Disallow rules that block CSS/JS or important content, sanity-check crawl-delay, confirm a Sitemap directive, and assert overall crawl access for Googlebot/Bingbot. Module M1. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -208,7 +208,7 @@
   {
     "id": "1256393269-seo-ecommerce",
     "name": "seo-ecommerce",
-    "description": "name: seo-ecommerce",
+    "description": "Conditionally audit and generate e-commerce structured data and agentic-commerce readiness for product pages — validate Product/Offer (price, priceCurrency, availability), AggregateRating/Review, faceted-navigation canonicalization and variant/ProductGroup handling, cross-check page-to-schema-to-feed consistency, and assess whether shopping agents can read the store (UCP merchant profile, catalog eligibility, ACP feed hygiene). Module M18. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -225,7 +225,7 @@
   {
     "id": "1256393269-seo-eeat",
     "name": "seo-eeat",
-    "description": "name: seo-eeat",
+    "description": "Audit and strengthen E-E-A-T and trust signals on a page — verify author identity/credentials (Person schema, byline, author page, sameAs), Organization about/contact/policies, visible experience/expertise markers, and transparency (sourcing, disclosures), and generate Person/Organization trust JSON-LD. Module M16. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -242,7 +242,7 @@
   {
     "id": "1256393269-seo-entity-linking",
     "name": "seo-entity-linking",
-    "description": "name: seo-entity-linking",
+    "description": "Audit and generate entity & knowledge-graph linkage for a page — verify sameAs identity links (Wikidata/Wikipedia/LinkedIn/Crunchbase/official profiles) on Organization/Person, check NAP/entity consistency for local, confirm a defined primary entity, and measure entity density, then propose ready-to-inject sameAs/about/mentions references. Module M6. Feeds the AI Visibility score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -259,7 +259,7 @@
   {
     "id": "1256393269-seo-fix-apply",
     "name": "seo-fix-apply",
-    "description": "name: seo-fix-apply",
+    "description": "Writer protocol preloaded into the seo-fixer-writer agent — how confirmed SEO/AI-search fixes are applied (git pre-flight, backup, Edit/Write for local diffs, ticketed adapter CLIs for remote targets, re-verify, publish only on a second ticket, rollback) and the findings-array output contract. Used only by the fix flow after the user has confirmed changes; never invoked on its own.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -276,7 +276,7 @@
   {
     "id": "1256393269-seo-freshness",
     "name": "seo-freshness",
-    "description": "name: seo-freshness",
+    "description": "Audit and repair freshness & temporal signals on a page — reconcile visible publish/update dates with schema datePublished/dateModified, flag staleness against topic volatility, and inject honest dateModified. Module M13. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -293,7 +293,7 @@
   {
     "id": "1256393269-seo-geo-answerblocks",
     "name": "seo-geo-answerblocks",
-    "description": "name: seo-geo-answerblocks",
+    "description": "Audit and generate answer-extractable content — verify each question heading is followed by a ~40-60 word direct answer, passages are self-contained (~134-167 words, no unresolved anaphora), and lists/tables/definitions/TL;DR blocks exist; draft answer-block and summary rewrites for the user to accept. Module M11. Feeds the AI Visibility score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -310,7 +310,7 @@
   {
     "id": "1256393269-seo-geo-factdensity",
     "name": "seo-geo-factdensity",
-    "description": "name: seo-geo-factdensity",
+    "description": "Audit fact density and sourcing on a page — measure statistic/number density per passage, detect proprietary/original data, count outbound citations to authoritative sources, and flag claims made without a supporting stat or source. Module M12. Feeds the AI Visibility score. Advisory-only; never fabricates statistics or sources.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -327,7 +327,7 @@
   {
     "id": "1256393269-seo-headings-structure",
     "name": "seo-headings-structure",
-    "description": "name: seo-headings-structure",
+    "description": "Audit and propose fixes for a page's heading hierarchy and semantic outline — verify exactly one H1, logical H2-H6 nesting with no skipped levels, descriptive heading text, and HTML5 landmarks (article/section/nav/main/footer) — so the document outline is extractable. Module M7c. Feeds the Search SEO score (clean headings also support AI answer-block extraction, which is scored separately under M11).",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -344,7 +344,7 @@
   {
     "id": "1256393269-seo-images-media",
     "name": "seo-images-media",
-    "description": "name: seo-images-media",
+    "description": "Audit and fix image & media accessibility for a page — detect missing/empty/duplicated/keyword-stuffed alt text, check alt quality and length, missing width/height (CLS), legacy formats, and absent VideoObject schema; generate contextual alt and dimensions. Module M9. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -361,7 +361,7 @@
   {
     "id": "1256393269-seo-indexability",
     "name": "seo-indexability",
-    "description": "name: seo-indexability",
+    "description": "Audit a page's indexability and site health — canonical presence/validity (self vs cross-domain vs chain, canonical to redirect/404, and the genuinely lethal canonical+noindex pair where the canonical points elsewhere), robots meta and X-Robots-Tag noindex/nofollow, duplicate clusters, pagination signals, plus redirect chains/loops, 4xx/5xx and soft-404 internal links, mixed content, HTTP-to-HTTPS enforcement, user-agent content divergence (cloaking), orphan pages and click-depth — and generate self-referential canonical / noindex-removal fixes. Module M2 (covers M3 site health). Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -378,7 +378,7 @@
   {
     "id": "1256393269-seo-internal-linking",
     "name": "seo-internal-linking",
-    "description": "name: seo-internal-linking",
+    "description": "Audit and improve a site's internal-linking topology and semantic HTML — map pillar/cluster structure, count and grade contextual in-body links and anchor text, surface orphan pages and nav-heavy templates, and propose specific source→target link insertions. Module M10. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -395,7 +395,7 @@
   {
     "id": "1256393269-seo-international",
     "name": "seo-international",
-    "description": "name: seo-international",
+    "description": "Audit and generate hreflang annotations for multilingual sites — check reciprocity, BCP-47 validity, self-reference, x-default, hreflang/canonical conflicts, and <html lang> agreement, and emit reciprocal hreflang link sets. Module M20 (conditional). Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -412,7 +412,7 @@
   {
     "id": "1256393269-seo-local",
     "name": "seo-local",
-    "description": "name: seo-local",
+    "description": "Audit and generate Local SEO signals for local-business pages — verify LocalBusiness JSON-LD, NAP consistency, geo coordinates, openingHoursSpecification, and service-area, advise on Google Business Profile alignment, and produce ready-to-inject LocalBusiness JSON-LD. Module M19 (conditional). Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -429,7 +429,7 @@
   {
     "id": "1256393269-seo-meta-onpage",
     "name": "seo-meta-onpage",
-    "description": "name: seo-meta-onpage",
+    "description": "Audit and generate the document head — title and meta description length against the shared bands (title pass 30-60 chars, recommended 50-60; description pass 70-160, recommended 150-160), viewport, charset, <html lang>, and robots-meta sanity — flagging missing/duplicate/out-of-band values and producing length-bounded, keyword-aware replacements. Module M7. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -446,7 +446,7 @@
   {
     "id": "1256393269-seo-mobile",
     "name": "seo-mobile",
-    "description": "name: seo-mobile",
+    "description": "Audit mobile-friendliness of a page from the PageSnapshot — verify the viewport meta, no horizontal-scroll/fixed-width layouts, adequate tap targets, legible base font, and mobile/desktop content parity — and generate the viewport meta when missing. Module M7b. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -463,7 +463,7 @@
   {
     "id": "1256393269-seo-orchestrator",
     "name": "seo-orchestrator",
-    "description": "name: seo-orchestrator",
+    "description": "Orchestrates a full SEO + AI-search audit — acquires the site with the bundled scripts (crawl/snapshot), detects platform and vertical, runs the deterministic checks, dispatches the read-only specialist subagents in parallel with a dispatch envelope, merges their findings into a persisted report, and presents the two scores. Invoked by the `audit` and `geo` commands; not called directly.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -480,7 +480,7 @@
   {
     "id": "1256393269-seo-platform-detect",
     "name": "seo-platform-detect",
-    "description": "name: seo-platform-detect",
+    "description": "Build the SiteProfile for an audited site — platform, framework, CMS plugins, hosting, environment, capabilities and write targets — by running scripts/detect-platform.mjs over the persisted PageSnapshot, then pick the knowledge cards each subagent needs. Support skill for seo-orchestrator; it merges this output with seo-vertical-detect into <run_dir>/profile.json.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -497,7 +497,7 @@
   {
     "id": "1256393269-seo-rendering",
     "name": "seo-rendering",
-    "description": "name: seo-rendering",
+    "description": "Audit a page's rendering strategy and JavaScript dependency — diff raw HTML against the rendered DOM to measure how much primary content, links, headings, and JSON-LD exist only after JS executes, classify CSR-only / SSR / SSG / ISR, and emit framework-specific guidance. Module M4. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -514,7 +514,7 @@
   {
     "id": "1256393269-seo-schema-jsonld",
     "name": "seo-schema-jsonld",
-    "description": "name: seo-schema-jsonld",
+    "description": "Audit and generate structured data (JSON-LD) for a page — detect, validate, and complete Tier-1 schema.org types (Article, Organization, Person, Product/Offer, BreadcrumbList, LocalBusiness, Review, VideoObject, Event), flag microdata/RDFa and deprecated-for-rich-results types (FAQPage/HowTo), and produce ready-to-inject JSON-LD blocks. Module M5. Feeds both the Search SEO and AI Visibility scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -531,7 +531,7 @@
   {
     "id": "1256393269-seo-score",
     "name": "seo-score",
-    "description": "name: seo-score",
+    "description": "Compute the two never-blended 0-100 scores (Search SEO and AI Visibility / GEO-AEO) from a set of findings, with severity-weighted category values, dynamic re-normalization of conditional modules, severity gating, and letter bands. Used by seo-orchestrator and the `score` command.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -548,7 +548,7 @@
   {
     "id": "1256393269-seo-sitemaps",
     "name": "seo-sitemaps",
-    "description": "name: seo-sitemaps",
+    "description": "Audit and generate sitemaps and discovery files — validate XML sitemap presence/size/extensions/lastmod, check robots.txt referencing and sitemap-to-canonical consistency, reconcile orphans against the link graph, and produce repaired sitemap entries plus a robots.txt Sitemap line. Module M17. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -565,7 +565,7 @@
   {
     "id": "1256393269-seo-social-cards",
     "name": "seo-social-cards",
-    "description": "name: seo-social-cards",
+    "description": "Audit and generate Open Graph and Twitter/X social-card tags for a page — check og:title/description/url/type, og:image presence/size/reachability, and twitter:card/title/description/image, then inject complete card tags inferred from the page. Module M8. Feeds the Search SEO score.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",
@@ -582,7 +582,7 @@
   {
     "id": "1256393269-seo-vertical-detect",
     "name": "seo-vertical-detect",
-    "description": "name: seo-vertical-detect",
+    "description": "Classify a website as ecommerce, local-business, blog-publisher, saas, docs, or generic (multiple may apply), and report detected locales, from the persisted PageSnapshot plus the platform detector's vertical hints. Used by seo-orchestrator to decide which conditional modules to run and how to reweight the scores.",
     "version": "1.0.0",
     "author": "soyenriquerocha",
     "repository": "https://github.com/soyenriquerocha/claude-seo-ai",

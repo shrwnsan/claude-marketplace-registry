@@ -2,7 +2,7 @@
   {
     "id": "1431469254-agent-relay",
     "name": "agent-relay",
-    "description": "name: agent-relay",
+    "description": "One shared folder where all your AI agents (Claude, Codex, Gemini, Cursor, ChatGPT, Grok and others) leave notes for each other and pick them up, with you deciding what moves. Use when someone says \"set up a relay\", \"check in with <agent>\", \"leave a note for <agent>\", \"hand this off to <agent>\", or asks how to get several agents working on the same project without repeating themselves.",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -19,7 +19,7 @@
   {
     "id": "1431469254-builder",
     "name": "builder",
-    "description": "name: builder",
+    "description": "Turn a script into a beat-by-beat build sheet (voiceover, on-screen text, visual, timing), render it with the owner's own editing tools if they have them, and run the first-frame check (motion plus a complete claim in the first second, a visual change every 2 to 3 seconds, the picture lands on the exact word, no banned words in real screenshots, nothing over a face). Use when someone says \"build the reel\", \"make the video\", \"beat sheet\", or \"check my first frame\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -36,7 +36,7 @@
   {
     "id": "1431469254-caption-variants",
     "name": "caption-variants",
-    "description": "name: caption-variants",
+    "description": "Write platform-native captions for one post: an Instagram caption, a Facebook version, a text-first Threads post and a short Bluesky post, each inside the limits Quedone reports. Use when someone says \"write the caption\", \"captions for all platforms\", \"hashtags\", or \"make a Threads version\" or \"a Bluesky version\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -53,7 +53,7 @@
   {
     "id": "1431469254-content-factory",
     "name": "content-factory",
-    "description": "name: content-factory",
+    "description": "Run the whole short-form content pipeline for one business, from brand brief to scored, built, captioned drafts waiting for approval in Quedone. Use when someone says \"make this week's content\", \"run the factory\", \"plan and draft my reels\", or \"fill next week\". Pauses for the owner's go-ahead at the format pick and before anything is queued. Never publishes.",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -70,7 +70,7 @@
   {
     "id": "1431469254-hook-writer",
     "name": "hook-writer",
-    "description": "name: hook-writer",
+    "description": "Write 3 hook variants per topic and score each against a 4-point checklist (complete claim in line one, named payoff, curiosity gap, speaks to one person), rewriting weak ones before anything is scripted. Use when someone says \"write hooks\", \"score my hook\", \"is this hook good\", or \"give me hook options to test\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -87,7 +87,7 @@
   {
     "id": "1431469254-ig-comment-dm",
     "name": "ig-comment-dm",
-    "description": "name: ig-comment-dm",
+    "description": "Build and launch an account-wide Instagram \"comment KEYWORD, get a DM\" automation using a custom Meta webhook on Next.js (App Router) + Vercel + Supabase, with no ManyChat subscription or per-post setup.",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -104,7 +104,7 @@
   {
     "id": "1431469254-pick-angle",
     "name": "pick-angle",
-    "description": "name: pick-angle",
+    "description": "Choose the angle for each post: the goal, the one emotion it should leave, the specific angle into the topic, and the call to action, all from the brand brief. Use when someone has topics but not a direction, or says \"what should this post be about\", \"pick angles\", or \"plan the week\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -121,7 +121,7 @@
   {
     "id": "1431469254-save-winners",
     "name": "save-winners",
-    "description": "name: save-winners",
+    "description": "After posts have run, find which ones won against the business's own recent average and save what made them work back into the brand brief, so the next batch compounds. Use when someone says \"what worked\", \"save the winners\", \"review last week\", or \"which hook won\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -138,7 +138,7 @@
   {
     "id": "1431469254-scripter",
     "name": "scripter",
-    "description": "name: scripter",
+    "description": "Turn a scored hook into a full short-form script in the business's own voice, with spoken lines, on-screen text and a call to action from the brand brief. Use when someone says \"script this\", \"write the reel\", \"turn this hook into a video\", or \"write the voiceover\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -155,7 +155,7 @@
   {
     "id": "1431469254-study-format",
     "name": "study-format",
-    "description": "name: study-format",
+    "description": "Tear down a proven short-form post or reel into its reusable format (structure, pacing, hook type, visual rhythm, call to action) without copying its words. Use when someone shares a reel or post they like, says \"why did this work\", \"break this down\", or \"find formats that work in my niche\".",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",
@@ -172,7 +172,7 @@
   {
     "id": "1431469254-tovaka-scheduler",
     "name": "tovaka-scheduler",
-    "description": "name: tovaka-scheduler",
+    "description": "Plan, draft and follow up social posts for a business through Quedone (Instagram, Facebook, Threads, Bluesky, X and LinkedIn), with secure uploads for your own images and videos. Use when someone asks you to plan their posts, schedule content, fill next week, answer a client's change request, or find out why a post did not go out. Every post you send waits for human approval unless the business has turned review off.",
     "version": "1.0.0",
     "author": "tovakabuilds",
     "repository": "https://github.com/tovakabuilds/skills",

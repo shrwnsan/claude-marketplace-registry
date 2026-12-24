@@ -24,7 +24,7 @@
   {
     "id": "1243313281-projectstore-decision-detector",
     "name": "projectstore-decision-detector",
-    "description": "name: projectstore-decision-detector",
+    "description": "When the user makes or accepts an architectural/technical decision (choosing between alternatives, locking in a pattern, picking a library or tool, settling a trade-off), suggest capturing it as an ADR via /projectstore:adr. Never write to the vault directly — only suggest, and let the /projectstore:adr command handle approval.",
     "version": "1.0.0",
     "author": "Evgenii Konev",
     "repository": "https://github.com/SmartAndPoint/ProjectStore",
@@ -41,7 +41,7 @@
   {
     "id": "1243313281-projectstore-peer-reviewer",
     "name": "projectstore-peer-reviewer",
-    "description": "name: projectstore-peer-reviewer",
+    "description": "After a new projectstore artifact is created via /projectstore:adr, /projectstore:research, or /projectstore:epic (and similar generative commands), suggest running /projectstore:review <path> to peer-review the artifact with a fresh critic agent before it's committed. Only suggest for artifact kinds whose authoring guide has default_review=true. Never auto-execute — always ask first.",
     "version": "1.0.0",
     "author": "Evgenii Konev",
     "repository": "https://github.com/SmartAndPoint/ProjectStore",
@@ -58,7 +58,7 @@
   {
     "id": "1243313281-projectstore-story-completion",
     "name": "projectstore-story-completion",
-    "description": "name: projectstore-story-completion",
+    "description": "When the user finishes work that maps to a known story (story file exists in epics/<id>/stories/) — all acceptance criteria appear satisfied, code merged, tests passing — suggest updating the story's frontmatter status (e.g. planned → in-progress → review → done) and regenerating the kanban. Never write to vault directly without /projectstore:* commands and explicit approval.",
     "version": "1.0.0",
     "author": "Evgenii Konev",
     "repository": "https://github.com/SmartAndPoint/ProjectStore",
@@ -75,7 +75,7 @@
   {
     "id": "1243313281-projectstore-vault-communication",
     "name": "projectstore-vault-communication",
-    "description": "name: projectstore-vault-communication",
+    "description": "When communicating with the user about anything stored in the projectstore vault (epics, stories, ADRs, research, kanban, backlog), reference every artifact by its human title from frontmatter — never by session-invented shorthand. Name the parent epic for stories; include status/priority when discussing state or plans. Applies by default in bound projects to summaries, plans, and progress reports.",
     "version": "1.0.0",
     "author": "Evgenii Konev",
     "repository": "https://github.com/SmartAndPoint/ProjectStore",

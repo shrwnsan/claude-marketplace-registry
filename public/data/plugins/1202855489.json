@@ -2,7 +2,7 @@
   {
     "id": "1202855489-openspec-apply-change",
     "name": "openspec-apply-change",
-    "description": "name: openspec-apply-change",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -19,7 +19,7 @@
   {
     "id": "1202855489-openspec-archive-change",
     "name": "openspec-archive-change",
-    "description": "name: openspec-archive-change",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -36,7 +36,7 @@
   {
     "id": "1202855489-openspec-explore",
     "name": "openspec-explore",
-    "description": "name: openspec-explore",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -53,7 +53,7 @@
   {
     "id": "1202855489-openspec-propose",
     "name": "openspec-propose",
-    "description": "name: openspec-propose",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -70,7 +70,7 @@
   {
     "id": "1202855489-openspec-sync-specs",
     "name": "openspec-sync-specs",
-    "description": "name: openspec-sync-specs",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -87,7 +87,7 @@
   {
     "id": "1202855489-openspec-update-change",
     "name": "openspec-update-change",
-    "description": "name: openspec-update-change",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -104,7 +104,7 @@
   {
     "id": "1202855489-release",
     "name": "release",
-    "description": "name: release",
+    "description": "Cuts a Kesha release through release.yml — a stable vX.Y.Z tag, a dispatched beta, or an alpha — and explains the release machinery. One version names the CLI and the Engine. Covers the version bump, the annotated tag, what the run publishes and in what order, how to verify from the registry, re-recording the capability pacts, and recovery. Refuses to auto-run; the maintainer invokes it explicitly.",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -121,7 +121,7 @@
   {
     "id": "1202855489-tts-internals",
     "name": "tts-internals",
-    "description": "name: tts-internals",
+    "description": "Use when working on kesha TTS internals — voice routing and which engine serves which voice-id prefix, Kokoro/GigaEdge ONNX I/O shapes, the CharsiuG2P vs FluidAudio G2P split, SSML handling, multilingual behaviour (es/fr/it/pt on ONNX, hi/ja/zh on darwin-arm64), or the KESHA_* TTS environment variables. Explains why darwin-arm64 routes differently from every other build.",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -138,7 +138,7 @@
   {
     "id": "1202855489-verify-pin-bump",
     "name": "verify-pin-bump",
-    "description": "name: verify-pin-bump",
+    "description": "Use when a model SHA-256 mismatch surfaces (download_verified errors, manifest_tests failures, a fresh download hashing differently from the rust/src/models/manifest.rs pin, kesha install failing after an update, a KESHA_MODEL_MIRROR swap producing a different hash, or an upstream HuggingFace re-upload). Walks through the safe bump procedure — verify the upstream weights deliberately, then update the pin. Refuses to suggest commenting out verification.",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",
@@ -155,7 +155,7 @@
   {
     "id": "1202855489-kesha-voice-kit",
     "name": "kesha-voice-kit",
-    "description": "name: kesha-voice-kit",
+    "description": "",
     "version": "1.0.0",
     "author": "drakulavich",
     "repository": "https://github.com/drakulavich/kesha-voice-kit",

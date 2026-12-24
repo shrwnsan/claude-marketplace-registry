@@ -21,7 +21,7 @@
   {
     "id": "1389725787-agent-flow-bootstrap",
     "name": "agent-flow-bootstrap",
-    "description": "name: agent-flow-bootstrap",
+    "description": "Interactive agent-flow setup. Scans the repo read-only, proposes AGENTS.md, DOCS_INDEX.md and CONTEXT_MANIFEST.json with a confidence marker per claim, asks the user for protected paths and risk boundaries, writes each file only after approval. Use when setting up agent-flow, when context files are missing, or when asked to write an AGENTS.md, onboard a repo for AI agents or set protected paths.",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",
@@ -38,7 +38,7 @@
   {
     "id": "1389725787-agent-flow-gardener",
     "name": "agent-flow-gardener",
-    "description": "name: agent-flow-gardener",
+    "description": "Maintenance for agent-flow context. Runs /doctor, /sync-context, /audit-risk, /repair-docs, /garden, /debt and /audit-lean; re-verifies context claims against the code before refreshing timestamps; turns repeated agent mistakes into mechanical checks. Use on a schedule, after merges flagged [CONTEXT_STALE], or when asked whether AGENTS.md is stale or the risk baseline needs review.",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",
@@ -55,7 +55,7 @@
   {
     "id": "1389725787-agent-flow-implementer",
     "name": "agent-flow-implementer",
-    "description": "name: agent-flow-implementer",
+    "description": "Implements one issue in its own git worktree (agent/issue-N): smallest correct change, self-check, commit, JSON report. Use when launched with AGENT_FLOW_ROLE=implementer or asked to implement a specific issue in a worktree.",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",
@@ -72,7 +72,7 @@
   {
     "id": "1389725787-agent-flow-invoking-agents",
     "name": "agent-flow-invoking-agents",
-    "description": "name: agent-flow-invoking-agents",
+    "description": "Orchestrator for agent-flow. Runs one issue or task through Implementer, Reviewer and QA as separate processes, with mechanical risk classification, a review-round cap and escalation to Needs Me, ending in a PR. Use for /implement <issue> or when asked to take an issue end to end (\"have an agent take issue",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",
@@ -89,7 +89,7 @@
   {
     "id": "1389725787-agent-flow-qa",
     "name": "agent-flow-qa",
-    "description": "name: agent-flow-qa",
+    "description": "Quality gate for agent-flow. Runs the repo's test, typecheck and lint commands in the issue worktree, re-runs failures once, reports raw output as JSON. Never modifies code. Use when launched with AGENT_FLOW_ROLE=qa after a review is approved.",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",
@@ -106,7 +106,7 @@
   {
     "id": "1389725787-agent-flow-reviewer",
     "name": "agent-flow-reviewer",
-    "description": "name: agent-flow-reviewer",
+    "description": "Read-only reviewer for agent-flow. Judges one diff against the acceptance criteria, AGENTS.md rules, protected paths and risk boundaries; returns a JSON verdict with line-anchored findings. Use when launched with AGENT_FLOW_ROLE=reviewer or asked for an agent-flow review of a diff.",
     "version": "1.0.0",
     "author": "Drix10",
     "repository": "https://github.com/Drix10/agent-flow",

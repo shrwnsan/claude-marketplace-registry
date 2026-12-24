@@ -2,7 +2,7 @@
   {
     "id": "1467605383-plugin-directory-gate",
     "name": "plugin-directory-gate",
-    "description": "name: plugin-directory-gate",
+    "description": "Checks a Claude Code plugin folder against the Claude plugin directory's submission rules and returns GO or HOLD, with each blocking issue, policy hold and warning as rule, file:line and fix (scripts, install lines even in docs, download-and-run, credentials, manifest fields, frontmatter, file limits). Turns a pasted portal validation report into fixes, and says when to split out a Markdown-only directory edition instead. Use when someone asks whether a plugin will pass the Claude directory, is about to submit one there, or got back \"blocking issues\", \"policy holds\" or \"your organization isn't Verified\", even if they never say gate. Not for choosing where to list (use findable), packaging or versioning a release (use prompts-to-skill-release), or go/no-go on a site or app launch (use release-gate).",
     "version": "1.0.0",
     "author": "arm-pz",
     "repository": "https://github.com/arm-pz/plugin-directory-gate",

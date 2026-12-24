@@ -21,7 +21,7 @@
   {
     "id": "1204361785-llmwiki-ingest",
     "name": "llmwiki-ingest",
-    "description": "name: llmwiki-ingest",
+    "description": "Ingest one source document (or a folder of them) into the llmwiki. Use when the user drops a new markdown file, PDF, or URL into the wiki and asks you to process it. The user will typically say \"ingest this\", \"add this to the wiki\", \"process this file into the wiki\", or point at a file under `raw/`.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",
@@ -38,7 +38,7 @@
   {
     "id": "1204361785-llmwiki-query",
     "name": "llmwiki-query",
-    "description": "name: llmwiki-query",
+    "description": "Answer a question by querying the user's llmwiki. Use when the user asks about their own past work — \"what did I decide about X\", \"what have I been working on\", \"how did I solve Y\", \"what's my preferred approach to Z\", or any question that the wiki (built from their session history) might answer. Always read the wiki first before falling back to external search.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",
@@ -55,7 +55,7 @@
   {
     "id": "1204361785-llmwiki-sync",
     "name": "llmwiki-sync",
-    "description": "name: llmwiki-sync",
+    "description": "Sync Claude Code session transcripts into the user's llmwiki and ingest them into the wiki. Use when the user says \"sync the wiki\", \"update llmwiki\", \"ingest recent sessions\", \"refresh the knowledge base\", or asks a knowledge question that would benefit from up-to-date sessions. Also use when the user explicitly asks to refresh or rebuild the LLM wiki from their agent history.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",
@@ -72,7 +72,7 @@
   {
     "id": "1204361785-project-maintainer",
     "name": "project-maintainer",
-    "description": "name: project-maintainer",
+    "description": "Maintain an llmwiki-style open-source project across the full framework pipeline. Use when the user says \"maintain the project\", \"check my tasks\", \"update progress\", \"run phase gate\", \"do a monthly verify\", \"lint my wiki\", \"check stale entries\", or invokes any form of ongoing project-keeping chore. Reads _progress.md, tasks.md, docs/roadmap.md, and .github issues to figure out what's next and what's drifted.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",
@@ -89,7 +89,7 @@
   {
     "id": "1204361785-self-learn",
     "name": "self-learn",
-    "description": "name: self-learn",
+    "description": "Extract reusable patterns from recent sessions, propose framework improvements, and (with approval) update the framework docs. This is the dogfooding meta-loop — the project learns from its own usage. Use when the user says \"learn from this\", \"what did we learn\", \"extract lessons\", \"update the framework\", \"add this to steering rules\", or after completing any substantial feature or debugging session.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",
@@ -106,7 +106,7 @@
   {
     "id": "1204361785-wiki-all",
     "name": "wiki-all",
-    "description": "name: wiki-all",
+    "description": "Run the complete llmwiki pipeline from scratch — init, sync, graph, build, lint, and serve. Use when the user says \"run everything\", \"full pipeline\", \"wiki-all\", or wants to rebuild the entire wiki from session history.",
     "version": "1.0.0",
     "author": "Pratiyush",
     "repository": "https://github.com/Pratiyush/llm-wiki",

@@ -2,7 +2,7 @@
   {
     "id": "772667141-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "Collaborative design exploration that refines ideas into validated specs through iterative questioning. Use before any creative work including creating features, building components, adding functionality, or modifying behavior.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -19,7 +19,7 @@
   {
     "id": "772667141-dispatching-parallel-agents",
     "name": "dispatching-parallel-agents",
-    "description": "name: dispatching-parallel-agents",
+    "description": "Dispatches one subagent per independent domain to parallelize investigation/fixes. Use when you have 2+ unrelated failures (e.g., separate failing test files, subsystems, bugs) with no shared state or ordering dependencies.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -36,7 +36,7 @@
   {
     "id": "772667141-executing-plans",
     "name": "executing-plans",
-    "description": "name: executing-plans",
+    "description": "Disciplined plan execution for implementation tasks. Use when executing a saved implementation plan, following step-by-step instructions from a plan document.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -53,7 +53,7 @@
   {
     "id": "772667141-finishing-a-development-branch",
     "name": "finishing-a-development-branch",
-    "description": "name: finishing-a-development-branch",
+    "description": "Git branch completion workflow. Use when implementation is complete, tests pass, and a feature branch needs to be integrated via merge, pull request, or cleanup.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -70,7 +70,7 @@
   {
     "id": "772667141-receiving-code-review",
     "name": "receiving-code-review",
-    "description": "name: receiving-code-review",
+    "description": "Assesses and responds to incoming code review feedback on PRs (reviewer comments, requested changes), especially when suggestions are unclear, technically questionable, or scope-expanding. Use before implementing review suggestions to align on intent and keep changes minimal.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -87,7 +87,7 @@
   {
     "id": "772667141-requesting-code-review",
     "name": "requesting-code-review",
-    "description": "name: requesting-code-review",
+    "description": "Use when you need to request a code review for a PR/MR and want a consistent review brief (context, scope, risk areas, test instructions, acceptance criteria) before merge.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -104,7 +104,7 @@
   {
     "id": "772667141-subagent-driven-development",
     "name": "subagent-driven-development",
-    "description": "name: subagent-driven-development",
+    "description": "Sequential subagent execution with two-stage review gates for implementation plans. Use when executing multi-task plans in current session, when tasks need fresh subagent context to avoid pollution, when formal review cycles (spec compliance then code quality) are required between tasks, or when you need diff-based validation of each task before proceeding.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -121,7 +121,7 @@
   {
     "id": "772667141-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "Root cause analysis for debugging. Use when bugs, test failures, or unexpected behavior have non-obvious causes, or after multiple fix attempts have failed.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -138,7 +138,7 @@
   {
     "id": "772667141-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Red-green-refactor development methodology requiring verified test coverage. Use for feature implementation, bugfixes, refactoring, or any behavior changes where tests must prove correctness.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -155,7 +155,7 @@
   {
     "id": "772667141-using-git-worktrees",
     "name": "using-git-worktrees",
-    "description": "name: using-git-worktrees",
+    "description": "Git worktree–based workspace isolation for parallel or non-disruptive development. Use when work must occur without modifying or interfering with the current working tree.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -172,7 +172,7 @@
   {
     "id": "772667141-using-superpowers",
     "name": "using-superpowers",
-    "description": "name: using-superpowers",
+    "description": "Meta-skill enforcing skill discovery and invocation discipline through mandatory workflows. Use when starting any conversation to check for relevant skills before any response, ensuring skill-first workflow before proceeding.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -189,7 +189,7 @@
   {
     "id": "772667141-verification-before-completion",
     "name": "verification-before-completion",
-    "description": "name: verification-before-completion",
+    "description": "Verification discipline for completion claims. Use when about to assert success, claim a fix is complete, report tests passing, or before commits and PRs. Enforces evidence-first workflow.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -206,7 +206,7 @@
   {
     "id": "772667141-writing-plans",
     "name": "writing-plans",
-    "description": "name: writing-plans",
+    "description": "Structured implementation planning for multi-step development tasks. Use when you have a spec or requirements and need to break work into executable steps.",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",
@@ -223,7 +223,7 @@
   {
     "id": "772667141-writing-skills",
     "name": "writing-skills",
-    "description": "name: writing-skills",
+    "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
     "version": "1.0.0",
     "author": "izyanrajwani",
     "repository": "https://github.com/izyanrajwani/agent-skills-library",

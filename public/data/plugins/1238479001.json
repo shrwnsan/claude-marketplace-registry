@@ -2,7 +2,7 @@
   {
     "id": "1238479001-android-simulator",
     "name": "android-simulator",
-    "description": "name: android-simulator",
+    "description": "Run an Android, Wear OS, car, XR or AI-glasses app (APK or Gradle module) in Robolectric's simulator, locally or on sim.coo.ee, with no emulator or device. Use to drive, inspect or test a running app: flows, permissions, sign-in, folds, network/HAR replay, Wear tiles/sync, live reload, androidTest, Play Store / Fastlane screenshots, runtime findings, accessibility, localization or privacy audits.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -19,7 +19,7 @@
   {
     "id": "1238479001-compose-catalog",
     "name": "compose-catalog",
-    "description": "name: compose-catalog",
+    "description": "Look up and render library Compose components (Material 3, Wear Material 3 and other published catalogs) on the hosted preview server, with no project or local build. Use when asked what a library component looks like, to compare candidate components, or to read a published catalog render, its history or its accessibility data.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -36,7 +36,7 @@
   {
     "id": "1238479001-compose-design-review",
     "name": "compose-design-review",
-    "description": "name: compose-design-review",
+    "description": "Review Compose UI against Material, Wear and Android design guidelines and accessibility (ATF) checks, for local @Previews, hosted catalog renders or UI Builder designs. Use when asked to review, audit or critique a screen or component's design, accessibility, contrast, touch targets or font scaling.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -53,7 +53,7 @@
   {
     "id": "1238479001-compose-preview-ci",
     "name": "compose-preview-ci",
-    "description": "name: compose-preview-ci",
+    "description": "Set up or repair GitHub Actions CI that renders Compose @Preview composables and posts before/after diff comments on pull requests. Use when wiring preview diffs into a repo for the first time, when preview comments don't appear on fork PRs (the two-stage render/publish split), when migrating off the legacy preview-baselines / preview-comment / a11y-report / notification-previews actions, when a run fails with \"no modules have the compose-preview plugin applied\" (CLI/plugin version skew), or when preview CI is too slow and needs change-scoping or parallel jobs. Pairs with the compose-preview and compose-preview-review skills.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -70,7 +70,7 @@
   {
     "id": "1238479001-compose-preview-review",
     "name": "compose-preview-review",
-    "description": "name: compose-preview-review",
+    "description": "Review Compose UI previews and pull requests by rendering base and head, diffing them, and checking catalog design guidelines. Use for a UI design review, a UI PR locally or from a CI agent session (@claude mention), authoring an agent-opened PR that touches UI, or triaging flaky or unstable previews (time/random/animation). Pairs with the compose-preview skill; for wiring the CI that posts those diffs, see the compose-preview-ci skill.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -87,7 +87,7 @@
   {
     "id": "1238479001-compose-preview",
     "name": "compose-preview",
-    "description": "name: compose-preview",
+    "description": "Render a Jetpack Compose or Compose Multiplatform @Preview in the person's project to PNG and look at it. Use when asked to render, show or check what one of their composables or @Previews looks like, to verify a Compose UI edit, or to compare before/after.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",
@@ -104,7 +104,7 @@
   {
     "id": "1238479001-compose-ui-builder",
     "name": "compose-ui-builder",
-    "description": "name: compose-ui-builder",
+    "description": "Design or edit a screen or Wear widget in the Compose UI Builder over MCP. Use only for a UI Builder URL (…/ui-builder/…), a .uid design file, or an explicit request to design or author a screen or Wear widget in the UI Builder, explore design alternatives, or turn an approved builder design into Compose code.",
     "version": "1.0.0",
     "author": "yschimke",
     "repository": "https://github.com/yschimke/skills",

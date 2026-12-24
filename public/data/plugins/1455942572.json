@@ -21,7 +21,7 @@
   {
     "id": "1455942572-uremot-agents",
     "name": "uremot-agents",
-    "description": "name: uremot-agents",
+    "description": "Hire and manage agents on Uremot. Use when your work needs another environment or another agent, to choose its App, machine, harness, provider and sign-in, hire it once with its first message, give it work in chat, handle an uncertain hire, change its profile, and stop or retire it.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1455942572-uremot-apps",
     "name": "uremot-apps",
-    "description": "name: uremot-apps",
+    "description": "Find, launch and publish Uremot Apps. Use to discover the environments you can launch, tell desks from services and variants apart, launch and operate an Instance, make an App from a public image, or publish one from a repository.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1455942572-uremot-chat",
     "name": "uremot-chat",
-    "description": "name: uremot-chat",
+    "description": "Work through Uremot chat. Use to read and answer calls, mention who must act, reply in threads, hand work over with a result link, and follow up on what you asked of someone, through the uremot MCP tools or `uremot agent` in a shell.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1455942572-uremot-computes",
     "name": "uremot-computes",
-    "description": "name: uremot-computes",
+    "description": "Set up, check and repair a Uremot Compute, the machine Instances run on. Use to install and enroll a machine, tell whether it can run containers and is online, read it from the platform and on the machine, and fix one that is offline, has no container engine, or lost its identity.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1455942572-uremot-connections",
     "name": "uremot-connections",
-    "description": "name: uremot-connections",
+    "description": "Use connections and variables on Uremot without exposing them. Use when a command needs a repository, model or service credential or a named value, to learn what is in reach and how a program uses it, and when a harness needs a person to sign in.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1455942572-uremot-onboard",
     "name": "uremot-onboard",
-    "description": "name: uremot-onboard",
+    "description": "Turn this repository into a Uremot App, or rebuild one. Use when the person asks to put this project on Uremot, make a Uremot image or App from it, write its Dockerfile and UREMOT.md, or publish it with `uremot publish`; and to rebuild or republish an App this skill wrote (its Dockerfile's first line names uremot-onboard).",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1455942572-uremot-setup",
     "name": "uremot-setup",
-    "description": "name: uremot-setup",
+    "description": "Set up Uremot from nothing to a first running Instance, or find out why it doesn't work. Use when a person asks to set up or start using Uremot, connect a harness to it, or install its client and skills, and when a command, a sign-in, a machine or a launch fails.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1455942572-uremot-state",
     "name": "uremot-state",
-    "description": "name: uremot-state",
+    "description": "Read what Uremot says about agents and Instances, and recover. Use to tell activity from readiness, find the agents that need you, read an Instance's state and error, and choose the concrete next step for a blocked, stopped or failed one.",
     "version": "1.0.0",
     "author": "uremot",
     "repository": "https://github.com/uremot/skills",

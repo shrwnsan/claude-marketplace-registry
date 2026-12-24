@@ -21,7 +21,7 @@
   {
     "id": "1217927485-a11y-checklist",
     "name": "a11y-checklist",
-    "description": "name: a11y-checklist",
+    "description": "WCAG 2.2 AA quick reference — semantics, keyboard, names, states, contrast, motion, errors. Use when building or reviewing UI components.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -38,7 +38,7 @@
   {
     "id": "1217927485-api-design",
     "name": "api-design",
-    "description": "name: api-design",
+    "description": "REST and GraphQL API design conventions — resource modeling, pagination, error envelopes, versioning, idempotency. Use when adding, changing, or reviewing endpoints.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -55,7 +55,7 @@
   {
     "id": "1217927485-context-engineering",
     "name": "context-engineering",
-    "description": "name: context-engineering",
+    "description": "Apply the Write/Select/Compress/Isolate framework to manage the context window. Use when the task is long, the transcript is bloated, the model is drifting, or before /holocron:handoff.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -72,7 +72,7 @@
   {
     "id": "1217927485-debug-playbook",
     "name": "debug-playbook",
-    "description": "name: debug-playbook",
+    "description": "Hypothesis-driven debugging — reproduce, hypothesize, probe, locate, fix, guard. Use when something is broken and you don't yet know why.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -89,7 +89,7 @@
   {
     "id": "1217927485-migration-patterns",
     "name": "migration-patterns",
-    "description": "name: migration-patterns",
+    "description": "Safe schema-migration patterns for systems under live traffic — expand/contract, backfill, double-write, shadow-read, online DDL. Use when authoring, reviewing, or sequencing a migration that can't take a maintenance window.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -106,7 +106,7 @@
   {
     "id": "1217927485-observability-checklist",
     "name": "observability-checklist",
-    "description": "name: observability-checklist",
+    "description": "What good observability looks like — structured logs, trace spans, metrics, correlation ids, and the instrumentation rules that turn logs into answers. Use when adding a feature, reviewing a service, or debugging a prod issue.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -123,7 +123,7 @@
   {
     "id": "1217927485-perf-checklist",
     "name": "perf-checklist",
-    "description": "name: perf-checklist",
+    "description": "Performance quick reference — Core Web Vitals, bundle size, rendering, DB queries, caching. Use during implementation or review when perf matters.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -140,7 +140,7 @@
   {
     "id": "1217927485-pr-review-rubric",
     "name": "pr-review-rubric",
-    "description": "name: pr-review-rubric",
+    "description": "Staff-level PR review rubric — correctness, contract, clarity, tests, blast radius. Use when reviewing code (yours or others') before merge.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -157,7 +157,7 @@
   {
     "id": "1217927485-security-checklist",
     "name": "security-checklist",
-    "description": "name: security-checklist",
+    "description": "OWASP-style quick reference — authn/authz, injection, secrets, sessions, crypto, dependencies. Use during code review and before committing security-sensitive changes.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -174,7 +174,7 @@
   {
     "id": "1217927485-test-patterns",
     "name": "test-patterns",
-    "description": "name: test-patterns",
+    "description": "Reference for writing tests that actually protect against regressions — deep assertions over spies, table-driven tests, fixture hygiene, AAA structure. Use when writing, reviewing, or refactoring tests.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",
@@ -191,7 +191,7 @@
   {
     "id": "1217927485-token-economy",
     "name": "token-economy",
-    "description": "name: token-economy",
+    "description": "Rubric for keeping Claude Code sessions cheap without losing quality — model tiering, cache hygiene, Read discipline, MCP pruning, subagent isolation. Use when cost feels wrong, before setting a budget, or when onboarding a teammate.",
     "version": "1.0.0",
     "author": "Atul Kumar Jha",
     "repository": "https://github.com/atuljha23/holocron",

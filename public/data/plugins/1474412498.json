@@ -21,7 +21,7 @@
   {
     "id": "1474412498-mf-status",
     "name": "mf-status",
-    "description": "name: mf-status",
+    "description": "",
     "version": "1.0.0",
     "author": "DocGerd",
     "repository": "https://github.com/DocGerd/mailferret",
@@ -38,7 +38,7 @@
   {
     "id": "1474412498-review-module",
     "name": "review-module",
-    "description": "name: review-module",
+    "description": "Run the mailferret per-PR review gate (docs/PLAN.md §4) on a module PR once CI is green: mf-reviewer always, mf-security-reviewer unless the PR is docs-only, as fresh foreground agents, each posting its own PR review with one thread per finding.",
     "version": "1.0.0",
     "author": "DocGerd",
     "repository": "https://github.com/DocGerd/mailferret",
@@ -55,7 +55,7 @@
   {
     "id": "1474412498-smoke-test",
     "name": "smoke-test",
-    "description": "name: smoke-test",
+    "description": "Manual read-only smoke test of the mailferret MCP tools against the user's own configured account: list folders, search the last 7 days, read one message, list aliases.",
     "version": "1.0.0",
     "author": "DocGerd",
     "repository": "https://github.com/DocGerd/mailferret",

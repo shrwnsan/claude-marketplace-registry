@@ -21,7 +21,7 @@
   {
     "id": "1358963203-effect-model-audit",
     "name": "effect-model-audit",
-    "description": "name: effect-model-audit",
+    "description": "Use when asked to audit the type modelling of beady-eye's Claude Code plugin — whether its domain types are honest, whether they can represent illegal states, or for a periodic model-level type review. The judgement sibling to effect-native-audit: a workflow-driven reasoning sweep over the plugin's domain types, not an anchored regression net and not the Effect language service.",
     "version": "1.0.0",
     "author": "CodeForBreakfast",
     "repository": "https://github.com/CodeForBreakfast/beady-eye",
@@ -38,7 +38,7 @@
   {
     "id": "1358963203-effect-native-audit",
     "name": "effect-native-audit",
-    "description": "name: effect-native-audit",
+    "description": "Use when asked to audit the Claude Code plugin under plugin/ for places it hand-rolled what Effect ships natively, or to run the Effect-native sweep. A workflow-driven substitution, structural, modelling and behaviour audit — not a substitute for the Effect language service or the plugin's Biome rules.",
     "version": "1.0.0",
     "author": "CodeForBreakfast",
     "repository": "https://github.com/CodeForBreakfast/beady-eye",
@@ -55,7 +55,7 @@
   {
     "id": "1358963203-renovate",
     "name": "renovate",
-    "description": "name: renovate",
+    "description": "Use when asked to triage, review, evaluate, drain or process beady-eye's Renovate pull requests — the minor, major and lock-file-maintenance bumps Renovate opens and holds rather than merging. Also use for a held bump of beads, the flake input that pins bd, or of a package under web/, at any update type, patch included. Not for cutting a release, and not for the other patch and digest updates Renovate lands on its own.",
     "version": "1.0.0",
     "author": "CodeForBreakfast",
     "repository": "https://github.com/CodeForBreakfast/beady-eye",

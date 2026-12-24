@@ -21,7 +21,7 @@
   {
     "id": "1493894844-tidy-commits",
     "name": "tidy-commits",
-    "description": "name: tidy-commits",
+    "description": "Regroups the commits a push is about to publish into as few logical, well-named commits as the change needs, without touching the working folder or anything already pushed. A bundled script does every Git step - it keeps the content byte for byte, checks that each new commit builds, and leaves an undo command. Use before pushing two or more commits, or when the user asks to tidy, clean up, regroup or squash commits before a push. Not for commits already pushed (that needs a force push and the user's yes), and not for reviewing a commit or a pull request.",
     "version": "1.0.0",
     "author": "specialone0007",
     "repository": "https://github.com/specialone0007/skills",

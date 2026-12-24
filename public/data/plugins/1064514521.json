@@ -40,7 +40,7 @@
   {
     "id": "1064514521-agent-inbox",
     "name": "agent-inbox",
-    "description": "name: agent-inbox",
+    "description": "Check and process messages from autonomous AILANG agents. Use when starting a session, after agent handoffs, or when checking for completion notifications.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -57,7 +57,7 @@
   {
     "id": "1064514521-ailang-core-triage",
     "name": "ailang-core-triage",
-    "description": "name: ailang-core-triage",
+    "description": "Triage an incoming AILANG core report — bug, feature request or observation — into a backlog row with a recommendation, cross-referenced against existing design docs. Use when a message arrives on the ailang-core inbox. Does NOT write design docs; it decides whether one is warranted.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -74,7 +74,7 @@
   {
     "id": "1064514521-ailang-finetune",
     "name": "ailang-finetune",
-    "description": "name: ailang-finetune",
+    "description": "Plan, gate, train, quantize, evaluate, and publish local AILANG fine-tuned models (AILANG 12B / Gemma 4, AILANG 35B-A3B / Qwen4 MoE, or new candidate bases) without repeating historical fine-tuning traps. Use whenever the user mentions fine-tuning, LoRA/QLoRA, building a training corpus or SFT mix, context distillation, GGUF/MLX quantization for fine-tunes, Held-Out 24 fine-tune evaluation, publishing to Sunholo Hugging Face or marked/* Ollama Hub, or asks how to make an AILANG local model faster or higher ELO.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -91,7 +91,7 @@
   {
     "id": "1064514521-ailang-packages",
     "name": "ailang-packages",
-    "description": "name: ailang-packages",
+    "description": "Create, validate, and publish AILANG packages with correct conventions. Use when user asks to create a new package, fix package errors, add dependencies, publish to registry, or import packages. Also use when encountering `IMP010`, `LDR001`, `MOD010`, or `export type` errors during package development.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -108,7 +108,7 @@
   {
     "id": "1064514521-ailang-pkg-swarm",
     "name": "ailang-pkg-swarm",
-    "description": "name: ailang-pkg-swarm",
+    "description": "Coordinate multi-agent AILANG package swarms across parallel modules in a shared checkout using AILANG 12B local workers, ELO complexity routing, Z3 interface contracts, and ailang pkg checkpoints. Use when user asks to run a package swarm, compose multi-package AILANG systems in parallel (like examples/chess), route subtasks across AILANG 12B / 27B / frontier tiers by ELO, configure 16k-context parallel Ollama or MLX serving on 24GB laptops or the 128GB Studio rig, or orchestrate ailang pkg claim, checkpoint, quality, and commit.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -125,7 +125,7 @@
   {
     "id": "1064514521-benchmark-manager",
     "name": "benchmark-manager",
-    "description": "name: benchmark-manager",
+    "description": "Create and manage AILANG eval benchmarks. Use when user asks to create benchmarks, fix benchmark issues, debug failing benchmarks, or analyze benchmark results.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -142,7 +142,7 @@
   {
     "id": "1064514521-benchmark-runner",
     "name": "benchmark-runner",
-    "description": "name: benchmark-runner",
+    "description": "Run ai-coding-lang-bench benchmark trials against AILANG, monitor active sessions, analyze results (cost/tokens/time/pass-rate), compare prompt strategies, and identify language gaps. Use when user says \"run benchmark\", \"benchmark AILANG\", \"run trials\", \"analyze results\", \"find gaps\", \"monitor benchmark\", or \"compare prompt strategies\".",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -159,7 +159,7 @@
   {
     "id": "1064514521-builtin-developer",
     "name": "builtin-developer",
-    "description": "name: builtin-developer",
+    "description": "Guides development of AILANG builtin functions. Use when user wants to add a builtin function, register new builtins, or understand the builtin system. Reduces development time from 7.5h to 2.5h (-67%).",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -176,7 +176,7 @@
   {
     "id": "1064514521-cli-doc-maintainer",
     "name": "cli-doc-maintainer",
-    "description": "name: cli-doc-maintainer",
+    "description": "Keep the AILANG CLI and its docs true to the dispatch table. Use when adding or renaming a command, adding a flag or env var, auditing CLI docs, fixing a doc that cites a command the binary rejects, or when `ailang --help` and a page disagree.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -193,7 +193,7 @@
   {
     "id": "1064514521-cloud-cascade-debug",
     "name": "cloud-cascade-debug",
-    "description": "name: cloud-cascade-debug",
+    "description": "Investigate why an `ailang publish` cascade didn't fire (or fired and silently failed) on multivac. Inspects gcloud logs across the registry validator, the Pub/Sub `ailang-cascade` topic, and the coordinator's task queue. Use when the user says \"auto-cascade didn't work\", \"why didn't multivac pick this up\", \"check cloud logs for cascade\", or \"the dependents didn't get bumped\".",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -210,7 +210,7 @@
   {
     "id": "1064514521-cloud-setup",
     "name": "cloud-setup",
-    "description": "name: cloud-setup",
+    "description": "Set up Claude Code cloud environments (claude.ai/code, mobile, desktop \"cloud\" sessions) for AILANG development — the environment's network level, env vars, secrets and setup script, plus in-session provisioning and verification. Use when configuring a new cloud environment, when `ailang` is not on PATH in a cloud session, when GCP commands fail with CREDENTIALS_MISSING, or when user says \"setup cloud\", \"cloud environment\", or mentions mobile Claude Code.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -227,7 +227,7 @@
   {
     "id": "1064514521-codebase-organizer",
     "name": "codebase-organizer",
-    "description": "name: codebase-organizer",
+    "description": "Monitor and refactor large files into smaller, AI-friendly modules. Use when user asks to check file sizes, split large files, or organize the codebase. Ensures tests pass before and after refactoring.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -244,7 +244,7 @@
   {
     "id": "1064514521-collaboration-hub",
     "name": "collaboration-hub",
-    "description": "name: collaboration-hub",
+    "description": "Develop and debug the AILANG dashboard server (`ailang serve`), a headless API with no UI — OTLP/hook ingest, observatory and chains reads, secret-approval intake, /benchmarks/ data, /health. Use when changing internal/server routes or handlers, diagnosing span hierarchy or missing telemetry, or checking what the dashboard API serves.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -261,7 +261,7 @@
   {
     "id": "1064514521-coordinator-helper",
     "name": "coordinator-helper",
-    "description": "name: coordinator-helper",
+    "description": "Manage coordinator daemon tasks, approve/reject work, monitor autonomous agents. Use when user asks to delegate tasks, check task status, review agent work, manage the coordinator, or use GitHub-driven approval workflow.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -278,7 +278,7 @@
   {
     "id": "1064514521-design-doc-creator",
     "name": "design-doc-creator",
-    "description": "name: design-doc-creator",
+    "description": "Create AILANG design documents in the correct format and location. Use when user asks to create a design doc, plan a feature, or document a design. Handles both planned/ and implemented/ docs with proper structure.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -295,7 +295,7 @@
   {
     "id": "1064514521-design-spec-auditor",
     "name": "design-spec-auditor",
-    "description": "name: design-spec-auditor",
+    "description": "Verify code implementation aligns with design specifications. Use after implementing features, during code reviews, or when refactoring to ensure architectural compliance. Compares design docs with actual code.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -312,7 +312,7 @@
   {
     "id": "1064514521-docs-sync",
     "name": "docs-sync",
-    "description": "name: docs-sync",
+    "description": "Sync AILANG documentation website with codebase reality. Use after releases, when features are implemented, or when website accuracy is questioned. Checks design docs vs website, validates examples, updates feature status.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -329,7 +329,7 @@
   {
     "id": "1064514521-eval-analyzer",
     "name": "eval-analyzer",
-    "description": "name: eval-analyzer",
+    "description": "Identify AILANG language gaps from agent struggles, analyze eval baselines, and generate actionable insights. PRIMARY PURPOSE is finding what stdlib/prompt improvements would help agents succeed. Use when analyzing eval results, checking benchmarks, or investigating failures.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -346,7 +346,7 @@
   {
     "id": "1064514521-eval-gap-finder",
     "name": "eval-gap-finder",
-    "description": "name: eval-gap-finder",
+    "description": "Find AILANG vs Python eval gaps and improve prompts/language. Use when user says 'find eval gaps', 'analyze benchmark failures', 'close Python-AILANG gap', or after running evals.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -363,7 +363,7 @@
   {
     "id": "1064514521-external-ref-tracker",
     "name": "external-ref-tracker",
-    "description": "name: external-ref-tracker",
+    "description": "Run, inspect, tune, and troubleshoot AILANG's daily external GitHub reference tracker (`tools/track_external_refs.py` + `dev.ailang.external-refs` launchd job). Use when the user asks who is mentioning or linking to AILANG on GitHub, wants to run a manual check for external references, wants to mute/ignore a repo or org, wants to re-seed the seen-state baseline, asks where the external reference tracker lives, or wants to check why the daily 08:30 digest did or did not fire.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -380,7 +380,7 @@
   {
     "id": "1064514521-gemini-cli-helper",
     "name": "gemini-cli-helper",
-    "description": "name: gemini-cli-helper",
+    "description": "Run Gemini CLI commands from Claude with correct Node version. Use when user asks to run Gemini CLI, test Gemini traces, or debug Gemini telemetry.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -397,7 +397,7 @@
   {
     "id": "1064514521-github-issue-triage",
     "name": "github-issue-triage",
-    "description": "name: github-issue-triage",
+    "description": "Triage open GitHub issues on sunholo-data/ailang by verifying each one against the current code on origin/dev, then closing (with evidence), labelling, transferring or escalating it. Use when the user asks to \"check issues\", \"triage issues\", \"sync issues\", \"what issues are open\", \"clean up the issue tracker\", or after a release to find what shipped.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -414,7 +414,7 @@
   {
     "id": "1064514521-local-model-onboarding",
     "name": "local-model-onboarding",
-    "description": "name: local-model-onboarding",
+    "description": "Onboard a new on-device model to the Mac Studio eval rig end-to-end — hardware size/shape feasibility gate, OpenRouter quality pre-screen, ollama pull, opencode+pi cross-harness registration in models.yml, and continuous-rotation wiring. Use when the user wants to add/test/try a new local (Ollama) model on the rig, asks whether a model is the right size/shape for the hardware, or wants to evaluate a candidate before committing rig time.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -431,7 +431,7 @@
   {
     "id": "1064514521-local-ollama-eval",
     "name": "local-ollama-eval",
-    "description": "name: local-ollama-eval",
+    "description": "Run AILANG agent-mode evaluations against local Ollama models on a dedicated Mac Studio rig. Use when user mentions \"local ollama\", \"gemma4\", \"run eval locally\", \"smoke tier on the rig\", \"ollama benchmark\", or wants to start/monitor a local-model eval rotation. Covers the M-EVAL-LOCAL-OLLAMA + M-EVAL-LOCAL-OBSERVABILITY workflow.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -448,7 +448,7 @@
   {
     "id": "1064514521-model-manager",
     "name": "model-manager",
-    "description": "name: model-manager",
+    "description": "Test, validate, and add new AI models to the eval suite. Use when user asks to add new models, test model access, check pricing, or update models.yml.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -465,7 +465,7 @@
   {
     "id": "1064514521-motoko-analyzer",
     "name": "motoko-analyzer",
-    "description": "name: motoko-analyzer",
+    "description": "Run ONE motoko-mission diagnostic and improvement cycle through five non-skippable ordered gates — observe (failure-mode segmentation), diff (capture the exact wire bytes), cheap-confirm, build, validate + record. Use when investigating why motoko disengages or grinds wrong on benchmarks, when analyzing the motoko↔pi harness gap, when the user says \"run a motoko cycle\", \"analyze motoko\", \"why is motoko failing\", or when fired unattended by the motoko-mission launchd job.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -482,7 +482,7 @@
   {
     "id": "1064514521-parser-developer",
     "name": "parser-developer",
-    "description": "name: parser-developer",
+    "description": "Guides AILANG parser development with conventions and patterns. Use when user wants to modify parser, understand parser architecture, or debug parser issues. Saves 30% of development time by preventing token position bugs.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -499,7 +499,7 @@
   {
     "id": "1064514521-perf-sweep",
     "name": "perf-sweep",
-    "description": "name: perf-sweep",
+    "description": "Monthly AILANG runtime performance and memory sweep — re-measures workload p95 latency, peak RSS of five memory-shaped programs (live-data recursion, effect results, log lines, string building, deep-trace ratio) and allocation-per-op of the evaluator and builtins, diffs against the last banked snapshot in .ailang/state/perf/, names what got slower or fatter with the command that produced each number, and exits 2 on a regression. Use when the user says \"perf sweep\", \"monthly sweep\", \"is ailang getting slower\", \"memory regression\", \"performance audit\", \"check the latency budget\", \"profile ailang\", \"where does it allocate\", or asks whether a change made the runtime slower or use more memory, even without the word sweep. NOT for eval-suite pass rates (eval-analyzer), file sizes (codebase-organizer), or count/duplication (simplicity-audit).",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -516,7 +516,7 @@
   {
     "id": "1064514521-post-release",
     "name": "post-release",
-    "description": "name: post-release",
+    "description": "Run automated post-release workflow (eval baselines, dashboard, docs) for AILANG releases. Runs the tier-based benchmark suite (core+stretch+frontier by default) for standard + agent evals with validation and progress reporting. Use when user says \"post-release tasks for vX.X.X\" or \"update dashboard\". Fully autonomous with pre-flight checks.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -533,7 +533,7 @@
   {
     "id": "1064514521-pr-monitor",
     "name": "pr-monitor",
-    "description": "name: pr-monitor",
+    "description": "Robustly observe, audit, and respond to GitHub PRs we author (or have changes-requested on). Use when waiting on review feedback, when the user says \"any new comments?\", when reviewing CR/maintainer asks, or when replying to inline review threads. Codifies lessons from missing the `/pulls/N/reviews` endpoint and from `since=` cursor resets.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -550,7 +550,7 @@
   {
     "id": "1064514521-prompt-manager",
     "name": "prompt-manager",
-    "description": "name: prompt-manager",
+    "description": "Optimize and manage AILANG teaching prompts for maximum conciseness and accuracy. Use when user asks to create/update prompts, optimize prompt length, or verify prompt accuracy.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -567,7 +567,7 @@
   {
     "id": "1064514521-release-manager",
     "name": "release-manager",
-    "description": "name: release-manager",
+    "description": "Create new AILANG releases with version bumps, changelog updates, git tags, and CI/CD verification. Use when user says \"ready to release\", \"create release\", mentions version numbers, or wants to publish a new version.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -584,7 +584,7 @@
   {
     "id": "1064514521-simplicity-audit",
     "name": "simplicity-audit",
-    "description": "name: simplicity-audit",
+    "description": "Weekly codebase-complexity audit — re-measures the v1.0.0 simplicity gates (language-core closure, command and flag counts, os.Getenv routes, duplicate symbol names across packages, packages without a doc comment, skill trees, instruction-surface bytes, tracked files, root clutter), diffs against the last banked snapshot, and names what got more complex. Use when the user says \"simplicity audit\", \"weekly audit\", \"is the codebase getting more complex\", \"find duplicate implementations\", \"codebase health check\", or before a release. NOT for file sizes (codebase-organizer) or Sonar issues (sonarcloud-triage).",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -601,7 +601,7 @@
   {
     "id": "1064514521-sonarcloud-triage",
     "name": "sonarcloud-triage",
-    "description": "name: sonarcloud-triage",
+    "description": "Triage SonarCloud issues and hotspots via the SonarCloud Web API — check gate status, list open BLOCKER/CRITICAL bugs + vulns, group hotspots by rule, bulk-mark hotspots Safe per rule, transition issues to False Positive, and change the New Code period. Use whenever the user mentions SonarCloud, Sonar, quality gate red/failing, code smells to triage, marking hotspots safe, marking issues as false positive, setting new code period, or asks \"why is the Sonar gate red\" — even if they only reference a specific rule like go:S2245 without naming SonarCloud.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -618,7 +618,7 @@
   {
     "id": "1064514521-sprint-evaluator",
     "name": "sprint-evaluator",
-    "description": "name: sprint-evaluator",
+    "description": "Evaluate sprint implementations against design docs and acceptance criteria. Runs after sprint-executor to assess quality with concrete scoring rubric (100 points, 70 to pass). Provides actionable feedback loop on failure. Use when user says \"evaluate sprint\", \"review implementation\", \"assess sprint quality\", or automatically via coordinator after sprint execution.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -635,7 +635,7 @@
   {
     "id": "1064514521-sprint-executor",
     "name": "sprint-executor",
-    "description": "name: sprint-executor",
+    "description": "Execute approved sprint plans with test-driven development, continuous linting, progress tracking, and pause points. Supports parallel milestone execution via Task sub-agents. Use when user says \"execute sprint\", \"start sprint\", or wants to implement an approved sprint plan.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -652,7 +652,7 @@
   {
     "id": "1064514521-sprint-planner",
     "name": "sprint-planner",
-    "description": "name: sprint-planner",
+    "description": "Analyze design docs, calculate velocity from recent work, and create realistic sprint plans with day-by-day breakdowns. Use when user asks to \"plan sprint\", \"create sprint plan\", or wants to estimate development timeline.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -669,7 +669,7 @@
   {
     "id": "1064514521-test-coverage-guardian",
     "name": "test-coverage-guardian",
-    "description": "name: test-coverage-guardian",
+    "description": "Analyze test coverage, identify gaps, detect dead code, and improve test quality. Use when user asks to check coverage, review tests, find untested code, or improve test robustness.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -686,7 +686,7 @@
   {
     "id": "1064514521-trace-debugger",
     "name": "trace-debugger",
-    "description": "name: trace-debugger",
+    "description": "Debug performance issues and understand code flow using AILANG telemetry traces. Use when user asks to debug slow compilation, analyze benchmarks, find bottlenecks, investigate hangs, or understand system behavior.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -703,7 +703,7 @@
   {
     "id": "1064514521-use-ailang",
     "name": "use-ailang",
-    "description": "name: use-ailang",
+    "description": "Write and run AILANG code with correct syntax. Use when user asks to write AILANG programs, fix AILANG syntax errors, run AILANG code, or needs help with AILANG syntax. Includes version checking, syntax validation, and common patterns.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",
@@ -720,7 +720,7 @@
   {
     "id": "1064514521-wasm-debugger",
     "name": "wasm-debugger",
-    "description": "name: wasm-debugger",
+    "description": "Diagnose AILANG WASM browser failures — frozen pages, silent loadModule hangs, type-checker stack overflows, missing effect handler bridges, version drift between wasm/ailang.wasm and the .ail source. Use when a browser demo using AILANG WASM behaves differently than the CLI, or when the page freezes without a console error.",
     "version": "1.0.0",
     "author": "sunholo-data",
     "repository": "https://github.com/sunholo-data/ailang",

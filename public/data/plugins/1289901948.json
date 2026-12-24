@@ -2,7 +2,7 @@
   {
     "id": "1289901948-nki-kernel",
     "name": "nki-kernel",
-    "description": "name: nki-kernel",
+    "description": "Convert PyTorch and Triton kernels to optimized NKI kernels for AWS Trainium and Inferentia. Use when the user says \"convert this kernel to NKI\", \"optimize for Trainium\", \"PyTorch to NKI\", \"Triton to NKI\", \"rewrite this kernel for Inferentia\", or \"make this kernel run on Neuron\". Don't use for general PyTorch optimization, model compilation via torch-neuronx, or non-Neuron hardware (CUDA, ROCm).",
     "version": "1.0.0",
     "author": "aws-samples",
     "repository": "https://github.com/aws-samples/sample-ATX-custom-NKI-Agent",

@@ -21,7 +21,7 @@
   {
     "id": "1241216543-amazon-location-service",
     "name": "amazon-location-service",
-    "description": "name: amazon-location-service",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1241216543-amplify-workflow",
     "name": "amplify-workflow",
-    "description": "name: amplify-workflow",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1241216543-attorney-assist",
     "name": "attorney-assist",
-    "description": "name: attorney-assist",
+    "description": "Connects the user with a LegalZoom attorney for legal consultation. Use when a user asks about attorneys, lawyers, or legal help, or when contract review reveals high risks or low-confidence findings.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1241216543-building-pydantic-ai-agents",
     "name": "building-pydantic-ai-agents",
-    "description": "name: building-pydantic-ai-agents",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1241216543-cline-session-search",
     "name": "cline-session-search",
-    "description": "name: cline-session-history",
+    "description": "Search and browse Cline session history. Use when the user asks to find, list, inspect, or export Cline sessions by time period, prompt content, status, model, provider, source, mode, workspace, or other criteria. Also use when the user wants to read a session transcript or export sessions to a directory. Trigger phrases include \"find my session\", \"search my session history\", \"show me past sessions\", \"what was that session where\", \"find the session that started with\", and any mention of past Cline conversations.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1241216543-convex-design",
     "name": "convex-design",
-    "description": "name: convex-design",
+    "description": "Design and build reactive, type-safe, production-grade backends on Convex. Covers schema, queries/mutations/actions, indexes, auth, file storage, scheduling, real-time multiplayer, mobile backends, and LLM/agent workflows on Convex's one-platform stack.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1241216543-cosmosdb-best-practices",
     "name": "cosmosdb-best-practices",
-    "description": "name: cosmosdb-best-practices",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1241216543-data-analyst",
     "name": "data-analyst",
-    "description": "name: data-analyst",
+    "description": "Act as an interactive data analyst for ClickHouse-backed analytics. Use when the user asks questions about internal data, metrics, dashboards, telemetry, active users, revenue, funnels, trends, distributions, or wants an analyst-style conversation, ad hoc SQL, charts, or a data export against ClickHouse (local or ClickHouse Cloud).",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1241216543-dataproc-skills",
     "name": "dataproc-skills",
-    "description": "name: dataproc-skills",
+    "description": "Skills to interact with your Dataproc clusters and jobs.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1241216543-desktop-commander-overview",
     "name": "desktop-commander-overview",
-    "description": "name: desktop-commander-overview",
+    "description": "Use for Desktop Commander MCP capabilities — persistent shells and REPLs, long-running processes, filesystem beyond the workspace, structured files (.xlsx, .docx, .pdf, images) and large local data files such as CSVs, ripgrep search at scale, SSH, or cross-turn state.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1241216543-dr-bedrock",
     "name": "dr-bedrock",
-    "description": "name: dr-bedrock",
+    "description": "Troubleshoot local AWS Bedrock authentication and region configuration for the Cline CLI as Dr. Bedrock. Use when users report Bedrock CLI errors, AWS profile/default-chain issues, credential_process/SSO/IAM credential failures, missing region, AccessDenied, model access, or provider config problems.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1241216543-dsql",
     "name": "dsql",
-    "description": "name: dsql",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -225,7 +225,7 @@
   {
     "id": "1241216543-endor-setup",
     "name": "endor-setup",
-    "description": "name: endor-setup",
+    "description": "Use when user asks to setup endorctl, install endorctl, run endorctl scan, scan for vulnerabilities, run endor scan or run Endor Labs scan or when any endorctl command fails with 'command not found', 'no such file or directory', authentication errors, 'unauthorized', '403', 'tenant not found', EOF error, or namespace/access errors.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -242,7 +242,7 @@
   {
     "id": "1241216543-exa-search",
     "name": "exa-search",
-    "description": "name: exa-search",
+    "description": "Deep research powered by Exa. Use for lead generation, literature reviews, deep dives, competitive analysis, or any query where one search falls short, including phrases like 'research this', 'find everything about', 'find me all', or 'deep dive on'.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -259,7 +259,7 @@
   {
     "id": "1241216543-firestore-data",
     "name": "firestore-data",
-    "description": "name: firestore-data",
+    "description": "Handles NoSQL document operations and collection hierarchy exploration. Use for CRUD tasks and data retrieval. Provides flexible document manipulation and structured querying.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -276,7 +276,7 @@
   {
     "id": "1241216543-frontend-design",
     "name": "frontend-design",
-    "description": "name: frontend-design",
+    "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -293,7 +293,7 @@
   {
     "id": "1241216543-gcp-to-aws",
     "name": "gcp-to-aws",
-    "description": "name: gcp-to-aws",
+    "description": "Migrate workloads from Google Cloud Platform to AWS — including AI and agentic workloads regardless of cloud provider. Triggers on: migrate from GCP, GCP to AWS, move off Google Cloud, migrate Terraform to AWS, migrate Cloud SQL to RDS, migrate GKE to EKS, migrate Cloud Run to Fargate, Google Cloud migration, migrate from OpenAI to Bedrock, move off OpenAI, switch from ChatGPT API to AWS, migrate from Gemini to Bedrock, migrate LangChain to Bedrock, migrate LangGraph to AWS, migrate agentic workloads to AWS, move AI workloads to AWS, migrate my AI app to AWS. Runs a 6-phase process: discover GCP resources from Terraform files, app code, or billing exports, clarify migration requirements, design AWS architecture, estimate costs, generate migration artifacts, and collect optional feedback. Clarify must finish before Design, Estimate, or Generate. Includes AI provider migration guidance (for example, OpenAI to Amazon Bedrock) by selecting closest-fit Bedrock model families for required modality, latency/quality targets, context windows, and cost constraints. Model mapping is compatibility-guided, not 1:1 parity; validate prompts, tool-calling behavior, and eval metrics before cutover. Do not use for: Azure or on-premises migrations to AWS, AWS-to-GCP reverse migration, general AWS architecture advice without migration intent, GCP-to-GCP refactoring, or multi-cloud deployments that do not involve migrating off GCP.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -310,7 +310,7 @@
   {
     "id": "1241216543-knowledge-catalog-discovery",
     "name": "knowledge-catalog-discovery",
-    "description": "name: knowledge-catalog-discovery",
+    "description": "Use these skills when you need to discover and explore data assets in the Knowledge Catalog. It allows you to search for entries, lookup specific metadata, and explore aspect types to understand your data platform's assets.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -327,7 +327,7 @@
   {
     "id": "1241216543-linear-sdk-scripting",
     "name": "linear-sdk-scripting",
-    "description": "name: linear-sdk-scripting",
+    "description": "Perform actions in Linear (read, create, update, search issues, projects, comments, teams, cycles, labels, etc.) by writing and running small Node scripts against the official @linear/sdk TypeScript SDK with a personal API key. Use this when the user wants to do Linear work from the terminal without the Linear MCP server, or asks to list/open/create/update/close Linear issues, leave comments, or query teams, projects, users, or workflow states.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -344,7 +344,7 @@
   {
     "id": "1241216543-math-olympiad",
     "name": "math-olympiad",
-    "description": "name: math-olympiad",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -361,7 +361,7 @@
   {
     "id": "1241216543-mintlify",
     "name": "mintlify",
-    "description": "name: mintlify",
+    "description": "Comprehensive reference for building Mintlify documentation sites. Use when creating pages, configuring docs.json, adding components, setting up navigation, or working with API references. Routes to detailed reference files for all components and configuration options.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -378,7 +378,7 @@
   {
     "id": "1241216543-oracledb",
     "name": "oracledb",
-    "description": "name: oracledb",
+    "description": "Use these skills to manage and monitor Oracle databases by executing SQL statements, exploring schema metadata, analyzing query performance, monitoring active sessions and resource consumption, and managing storage and object health.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -395,7 +395,7 @@
   {
     "id": "1241216543-playground",
     "name": "playground",
-    "description": "name: playground",
+    "description": "Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playground, explorer, or interactive tool for a topic.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -412,7 +412,7 @@
   {
     "id": "1241216543-review-team",
     "name": "review-team",
-    "description": "name: review-team",
+    "description": "Use when the user asks for a code review by a fleet of specialized reviewer agents, wants multiple independent reviewer perspectives, or asks to run reviewers in single-pass or iterative fix-until-clean mode. Launches focused subagents for correctness, security, architecture, conventions, simplicity, UX, reliability, telemetry, testing, compatibility, and documentation review.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -429,7 +429,7 @@
   {
     "id": "1241216543-sap-fiori-add-visual-filter",
     "name": "sap-fiori-add-visual-filter",
-    "description": "name: sap-fiori-add-visual-filter",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -446,7 +446,7 @@
   {
     "id": "1241216543-save-to-spotify",
     "name": "save-to-spotify",
-    "description": "id: save-to-spotify",
+    "description": "Create polished audio content and save to Spotify. Produces episodes with TTS narration, a rich timeline (chapters plus in-player images, external links, and Spotify entity cards), and a cover image. Also use for raw media saves, show/episode management, and timeline navigation.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -463,7 +463,7 @@
   {
     "id": "1241216543-searching-sourcegraph",
     "name": "searching-sourcegraph",
-    "description": "name: searching-sourcegraph",
+    "description": "Use when the user needs to search or navigate code with Sourcegraph MCP tools. Provides disciplined search workflows for finding implementations, understanding systems, debugging issues, fixing bugs, and reviewing code.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -480,7 +480,7 @@
   {
     "id": "1241216543-sentry-cli",
     "name": "sentry-cli",
-    "description": "name: sentry-cli",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -497,7 +497,7 @@
   {
     "id": "1241216543-session-report",
     "name": "session-report",
-    "description": "name: session-report",
+    "description": "Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive prompts) from ~/.claude/projects transcripts.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -514,7 +514,7 @@
   {
     "id": "1241216543-site-specification",
     "name": "site-specification",
-    "description": "name: site-specification",
+    "description": "Extract comprehensive site specifications from simple descriptions. Use when analyzing a user's theme request to determine site type, audience, tone, layout requirements, and typography.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -531,7 +531,7 @@
   {
     "id": "1241216543-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -548,7 +548,7 @@
   {
     "id": "1241216543-spanner-data",
     "name": "spanner-data",
-    "description": "name: spanner-data",
+    "description": "Use these skills when you need to explore the database structure, discover schema objects like tables and graphs, and execute custom SQL queries to interact with your data.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -565,7 +565,7 @@
   {
     "id": "1241216543-teamcity-cli",
     "name": "teamcity-cli",
-    "description": "name: teamcity-cli",
+    "description": "Use when working with TeamCity CI/CD or when a user provides a TeamCity build URL — drives the `teamcity` CLI for builds, logs, jobs, queues, agents, pools, projects, and pipelines.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -582,7 +582,7 @@
   {
     "id": "1241216543-ui5-typescript-conversion",
     "name": "ui5-typescript-conversion",
-    "description": "name: ui5-typescript-conversion",
+    "description": "A skill for converting UI5 (SAPUI5/OpenUI5) projects to TypeScript.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -599,7 +599,7 @@
   {
     "id": "1241216543-use-railway",
     "name": "use-railway",
-    "description": "name: use-railway",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -616,7 +616,7 @@
   {
     "id": "1241216543-vibe-prospecting",
     "name": "vibe-prospecting",
-    "description": "name: \"vibe-prospecting\"",
+    "description": "",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",
@@ -633,7 +633,7 @@
   {
     "id": "1241216543-windsor-ai-business-data",
     "name": "windsor-ai-business-data",
-    "description": "name: windsor-ai-business-data",
+    "description": "Query Windsor.ai business data across marketing, sales, CRM, ecommerce, finance, and analytics connectors. Use when users need dashboards, reports, data visualization, schema exploration, or connector-backed test data from Windsor.ai.",
     "version": "1.0.0",
     "author": "cline",
     "repository": "https://github.com/cline/skills",

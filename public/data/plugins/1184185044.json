@@ -40,7 +40,7 @@
   {
     "id": "1184185044-cix-workspace",
     "name": "cix-workspace",
-    "description": "name: cix-workspace",
+    "description": "Cross-project research workflow for cix workspaces. Load the `cix-workspace` skill explicitly when a request spans multiple repos and you want the full workflow guidance (which repos? what code? what changes?) plus the trust rules for interpreting workspace search responses. Bundles the cix-workspace-investigator sub-agent for parallel per-repo fan-out. Do not auto-trigger.",
     "version": "1.0.0",
     "author": "dvcdsys",
     "repository": "https://github.com/dvcdsys/code-index",

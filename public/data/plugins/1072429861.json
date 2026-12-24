@@ -21,7 +21,7 @@
   {
     "id": "1072429861-tanstack-ai-migration",
     "name": "tanstack-ai-migration",
-    "description": "name: tanstack-ai-migration",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -38,7 +38,7 @@
   {
     "id": "1072429861-add-example-tutorial",
     "name": "add-example-tutorial",
-    "description": "name: add-example-tutorial",
+    "description": "Use when adding a public teaching example or a docs tutorial. Don't use for an internal Nx playground (that is new-react-playground), for a package API change with no walkthrough, or for a docs-only copy edit.",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -55,7 +55,7 @@
   {
     "id": "1072429861-bugfix-pr",
     "name": "bugfix-pr",
-    "description": "name: bugfix-pr",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -72,7 +72,7 @@
   {
     "id": "1072429861-docs",
     "name": "docs",
-    "description": "name: docs",
+    "description": "Use when writing, editing, or organizing documentation, when planning what docs a feature needs, and whenever planning or implementing a new feature or change in a repo (docs ship with the code). Also use when tempted to write docs without naming the readers, without picking a tone, or without loading simple-english and i-have-adhd. Triggers on \"write docs for X\", \"document this feature\", \"add a guide\", \"update the docs\", \"reorganize the docs\", \"plan feature X\", \"implement X\", or /docs.",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -89,7 +89,7 @@
   {
     "id": "1072429861-gap-analysis",
     "name": "gap-analysis",
-    "description": "name: gap-analysis",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -106,7 +106,7 @@
   {
     "id": "1072429861-i-have-adhd",
     "name": "i-have-adhd",
-    "description": "name: i-have-adhd",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -123,7 +123,7 @@
   {
     "id": "1072429861-new-react-playground",
     "name": "new-react-playground",
-    "description": "name: new-react-playground",
+    "description": "Use when an agent in this TanStack AI monorepo needs a playground app to try a new feature. Trigger: new feature to try in a Start React app in this repo.",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -140,7 +140,7 @@
   {
     "id": "1072429861-ponytail",
     "name": "ponytail",
-    "description": "name: ponytail",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -157,7 +157,7 @@
   {
     "id": "1072429861-pr-description",
     "name": "pr-description",
-    "description": "name: pr-description",
+    "description": "Use when writing a pull request title or body, when about to run gh pr create, when about to git push on a branch that already has an open PR, or when the user says /pr-description, \"write the PR description\", or \"update the PR title\". Don't use for commit messages, changelogs, or review comments.",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -174,7 +174,7 @@
   {
     "id": "1072429861-pr-sweep",
     "name": "pr-sweep",
-    "description": "name: pr-sweep",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -191,7 +191,7 @@
   {
     "id": "1072429861-simple-english",
     "name": "simple-english",
-    "description": "name: simple-english",
+    "description": "",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",
@@ -208,7 +208,7 @@
   {
     "id": "1072429861-triage-github",
     "name": "triage-github",
-    "description": "name: triage-github",
+    "description": "Triage all open GitHub issues, PRs, and discussions in the current repository by fanning out up to 100 parallel subagents (one per item), then produce a single prioritized report ranking which PRs to review first, which issues to address first, and which discussions need maintainer attention. Use when the user asks to \"triage open issues/PRs\", \"triage discussions\", \"prioritize the backlog\", \"what should I review first\", \"sweep the repo\", or any request to bulk-evaluate open GitHub work and recommend an order.",
     "version": "1.0.0",
     "author": "TanStack",
     "repository": "https://github.com/TanStack/ai",

@@ -21,7 +21,7 @@
   {
     "id": "1216111329-aspnet-api-patterns",
     "name": "aspnet-api-patterns",
-    "description": "name: aspnet-api-patterns",
+    "description": "ASP.NET Core API patterns — controllers vs minimal API, built-in OpenAPI, middleware order, IExceptionHandler + ProblemDetails, and Asp.Versioning.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -38,7 +38,7 @@
   {
     "id": "1216111329-authentication",
     "name": "authentication",
-    "description": "name: authentication",
+    "description": "JWT bearer auth, ASP.NET Identity, OIDC, and policy-based authorization patterns for ASP.NET Core APIs.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -55,7 +55,7 @@
   {
     "id": "1216111329-caching",
     "name": "caching",
-    "description": "name: caching",
+    "description": "HybridCache (.NET 9+), output caching, cache-aside pattern, and IMemoryCache — registration, usage, invalidation, and key strategy.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -72,7 +72,7 @@
   {
     "id": "1216111329-clean-architecture",
     "name": "clean-architecture",
-    "description": "name: clean-architecture",
+    "description": ".NET clean architecture enforcement — layer rules, dependency direction, DI registration patterns, and project reference validation.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -89,7 +89,7 @@
   {
     "id": "1216111329-convention-learner",
     "name": "convention-learner",
-    "description": "name: convention-learner",
+    "description": "Protocol for detecting and replicating existing project conventions before generating new code — naming, folder structure, DI registration, test framework, DTOs, and error handling.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -106,7 +106,7 @@
   {
     "id": "1216111329-ddd",
     "name": "ddd",
-    "description": "name: ddd",
+    "description": "Domain-Driven Design patterns for .NET — aggregates, value objects, strongly-typed IDs, domain events, repositories, and the DDD variant of the layer rules.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -123,7 +123,7 @@
   {
     "id": "1216111329-dotnet-project-init",
     "name": "dotnet-project-init",
-    "description": "name: dotnet-project-init",
+    "description": "Discovers .NET solution context — projects, frameworks, test runners, EF contexts, architecture style, and package management.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -140,7 +140,7 @@
   {
     "id": "1216111329-ef-core-patterns",
     "name": "ef-core-patterns",
-    "description": "name: ef-core-patterns",
+    "description": "EF Core best practices reference — safe migrations, query optimization, configuration patterns, and common pitfalls.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -157,7 +157,7 @@
   {
     "id": "1216111329-error-handling",
     "name": "error-handling",
-    "description": "name: error-handling",
+    "description": "The canonical Result<TValue, TError> type, typed error records, ProblemDetails (RFC 9457), and global exception boundaries for .NET APIs.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -174,7 +174,7 @@
   {
     "id": "1216111329-logging",
     "name": "logging",
-    "description": "name: logging",
+    "description": "Serilog structured logging for ASP.NET Core — setup, message templates, LogContext enrichment, request logging middleware, and log level guidelines.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -191,7 +191,7 @@
   {
     "id": "1216111329-modern-csharp",
     "name": "modern-csharp",
-    "description": "name: modern-csharp",
+    "description": "C# 12–14 gotchas on .NET 10 — primary constructors, collection expressions, records, pattern matching, nullable reference types, the `field` keyword, extension members, null-conditional assignment, and async/cancellation pitfalls.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -208,7 +208,7 @@
   {
     "id": "1216111329-opentelemetry",
     "name": "opentelemetry",
-    "description": "name: opentelemetry",
+    "description": "OpenTelemetry SDK for .NET — tracing, custom spans, metrics, .NET Aspire integration, and OTLP exporter configuration.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -225,7 +225,7 @@
   {
     "id": "1216111329-resilience",
     "name": "resilience",
-    "description": "name: resilience",
+    "description": "Polly v8 resilience patterns for .NET — retry, circuit breaker, timeout, hedging, and IHttpClientFactory integration using Microsoft.Extensions.Resilience.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -242,7 +242,7 @@
   {
     "id": "1216111329-testing-dotnet",
     "name": "testing-dotnet",
-    "description": "name: testing-dotnet",
+    "description": ".NET testing patterns — xUnit conventions, integration tests with WebApplicationFactory over Testcontainers, NSubstitute mocking, and test organization.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",
@@ -259,7 +259,7 @@
   {
     "id": "1216111329-vertical-slice",
     "name": "vertical-slice",
-    "description": "name: vertical-slice",
+    "description": "Vertical Slice Architecture (VSA) for .NET APIs — feature-first folder structure, IEndpointGroup pattern, cross-cutting concerns, and testing approach.",
     "version": "1.0.0",
     "author": "zdanovichnick",
     "repository": "https://github.com/zdanovichnick/dotnet-pilot",

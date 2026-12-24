@@ -21,7 +21,7 @@
   {
     "id": "1055876083-acceptance-criteria-build",
     "name": "acceptance-criteria-build",
-    "description": "name: acceptance-criteria-build",
+    "description": "要件とエッジケースから受け入れ条件（AC）を明文化し、チェックリスト形式で整理する。Use when: WF-02 で AC を確定したい時、Definition of Done を明確化したい時、テストケース設計の前提を整えたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -38,7 +38,7 @@
   {
     "id": "1055876083-acceptance-review",
     "name": "acceptance-review",
-    "description": "name: acceptance-review",
+    "description": "実装結果を受け入れ条件（AC）と照合し、適合 / 不足を明確化する。Use when: WF-05 Verify & Handoff で要件適合確認が必要な時、PR の受入基準チェックを網羅的に実施したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -55,7 +55,7 @@
   {
     "id": "1055876083-ai-loop-cycle",
     "name": "ai-loop-cycle",
-    "description": "name: ai-loop-cycle",
+    "description": "ai-loop-workflow の 1 サイクル（C-3' 裁定）を実行する。Use when: 「ai-loop で回して」「C-3' 裁定を実行」「arbiter で裁定して」「ai-loop 初回実走」。恒久定義（責務・terminal state・C-3' 経路）の正本 = docs/workflows/ai-loop/00_concept.md、適用制限（Phase 1 rollout eligibility）の正本 = docs/workflows/ai-loop/rollout-policy.md。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -72,7 +72,7 @@
   {
     "id": "1055876083-architecture-sketch",
     "name": "architecture-sketch",
-    "description": "name: architecture-sketch",
+    "description": "確定した仕様を、モジュール境界・データフロー・状態管理・失敗時挙動を持つ設計案に落とし込む。Use when: WF-03 Solution Design で設計の叩き台を作りたい時、実装前にアーキテクチャの骨子を固めたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -89,7 +89,7 @@
   {
     "id": "1055876083-brainstorming",
     "name": "brainstorming",
-    "description": "name: brainstorming",
+    "description": "アイデアや要件を対話的に設計書（PBI INPUT PACKAGE）へ昇華する。Use when: 「こういう機能を作りたい」「どう実装すればいい？」「要件を整理したい」「設計を考えたい」「ブレスト」「アイデア出し」「what if」「どういうアプローチがある？」「PBI INPUT PACKAGEを作りたい」「技術調査の方向性を決めたい」。実装計画の作成にはai-dev-workflowを使用。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -106,7 +106,7 @@
   {
     "id": "1055876083-breakdown-gate",
     "name": "breakdown-gate",
-    "description": "name: breakdown-gate",
+    "description": "PlanGate 起動前の intake 判定（mode-classification にかける前の分割要否）。実装着手前にタスク粒度を5要素で判定し、必要なら分割候補を提示する。Use when: PlanGate を起動すべきか迷う軽量タスクの判定時、PBI 化の前に分割要否を確かめたい時、「タスクを分割して」「粒度が大きすぎる」「1 PRに複数目的が入っている」。出典: growth-core task-breakdown-gate 由来（#799）。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -123,7 +123,7 @@
   {
     "id": "1055876083-codex-multi-agent",
     "name": "codex-multi-agent",
-    "description": "name: codex-multi-agent",
+    "description": "マルチエージェントでタスク分解・委譲・並列実行・結果統合を行うための共通運用スキル。Use when: 「マルチエージェントで進めたい」「並列で進めたい」「サブエージェントに任せたい」「複数 agent で調査/実装/レビューしたい」。Codex / Claude Code のどちらでも使える共通原則を定義し、末尾にツール別の読み替えを置く。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -140,7 +140,7 @@
   {
     "id": "1055876083-context-load",
     "name": "context-load",
-    "description": "name: context-load",
+    "description": "CLAUDE.md と依頼文から案件の前提・制約・品質基準を抽出し、context artifact としてサマライズする。Use when: 新しい TASK に着手する前、WF-01 Context Bootstrap 開始時、前提情報を整理したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -157,7 +157,7 @@
   {
     "id": "1055876083-diff-audit",
     "name": "diff-audit",
-    "description": "name: diff-audit",
+    "description": "変更差分を多段フェーズで精査し、構造化された監査レポートを出力する。Use when: 「差分監査したい」「コミット・PR前に変更を精査したい」「コード品質を確認したい」「変更のレビューをして」。旧 self-review（plangate 版）の後継。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -174,7 +174,7 @@
   {
     "id": "1055876083-edgecase-enumeration",
     "name": "edgecase-enumeration",
-    "description": "name: edgecase-enumeration",
+    "description": "境界条件・例外条件・異常系を体系的に列挙し、エッジケース一覧を作成する。Use when: WF-02 でエッジケース検討時、テスト観点の網羅性を高めたい時、失敗パス/異常系の抜けを防ぎたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -191,7 +191,7 @@
   {
     "id": "1055876083-feature-implement",
     "name": "feature-implement",
-    "description": "name: feature-implement",
+    "description": "design artifact に従って、最小単位で実装・テスト・自己レビューを繰り返し、動作するコード差分を生成する。Use when: WF-04 Build & Refine で実装する時、TDD で差分ごとに着実に進めたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -208,7 +208,7 @@
   {
     "id": "1055876083-ho-apply-script",
     "name": "ho-apply-script",
-    "description": "name: ho-apply-script",
+    "description": "Hardening Override 対象パスへの patch を Human が安全に適用するための、検証つきスクリプトを組み立てる。Use when: .github/workflows/** / scripts/hooks/** / .claude/settings*.json など AI が編集できないパスの変更を Human に渡す時、apply-*.sh を新規に書く時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -225,7 +225,7 @@
   {
     "id": "1055876083-hypothesis-logger",
     "name": "hypothesis-logger",
-    "description": "name: hypothesis-logger",
+    "description": "WF-07 探索的デバッグの仮説を記録・追跡する。Use when: 探索的デバッグ（WF-07）の Phase E-1 で仮説を定義・結果記録・AC 更新するとき。「仮説を記録して」「次の仮説に進む」「検証結果を記録して」。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -242,7 +242,7 @@
   {
     "id": "1055876083-instruction-debt-audit",
     "name": "instruction-debt-audit",
-    "description": "name: instruction-debt-audit",
+    "description": "AIエージェント設定の instruction debt を監査し、不要なコンテキスト読込、過剰発火、重複・矛盾、曖昧な権限境界、早期停止、検証漏れ、旧モデル向け workaround を証拠付きで特定する。監査のみで変更は行わない。Use when: 『instruction debt を監査して』『AGENTS.md / Skills を棚卸しして』、モデル移行時、skill/agent/hook/permission/completion rule の大幅変更後、過剰確認・誤発火・途中停止・context 過多を調査するとき。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -259,7 +259,7 @@
   {
     "id": "1055876083-intent-classifier",
     "name": "intent-classifier",
-    "description": "name: intent-classifier",
+    "description": "ユーザーの依頼文から開発 Intent を 8 分類し、structured JSON で返す。Use when: ユーザーの依頼を受け取った直後に意図を分類したい時。「この依頼は何を求めているか判定して」「Intent を分類して」「依頼の種別を教えて」。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -276,7 +276,7 @@
   {
     "id": "1055876083-known-issues-log",
     "name": "known-issues-log",
-    "description": "name: known-issues-log",
+    "description": "妥協点・既知不具合・V2 候補を文書化し、次の担当者が再開可能な形に整備する。Use when: WF-05 Verify & Handoff で handoff パッケージを仕上げる時、今回のスコープ外を明示的に残したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -293,7 +293,7 @@
   {
     "id": "1055876083-nonfunctional-check",
     "name": "nonfunctional-check",
-    "description": "name: nonfunctional-check",
+    "description": "性能・保守性・安全性・アクセシビリティなど非機能要件を体系的にチェックし、明示すべき非機能要件を一覧化する。Use when: WF-02 で非機能要件を確認したい時、性能/セキュリティ/保守性の要件を見落としなく整理したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -310,7 +310,7 @@
   {
     "id": "1055876083-plan-quality-check",
     "name": "plan-quality-check",
-    "description": "name: plan-quality-check",
+    "description": "計画の不足情報・リスク・暗黙の前提・完了条件・次アクションを軽量に構造化抽出する。Use when: 計画の品質を実装前に確認したい時、Missing Items / Risks / Assumptions / Done Criteria を JSON 化したい時、重い Gate を使わず計画健全性を素早く見える化したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -327,7 +327,7 @@
   {
     "id": "1055876083-plan-quality-reviewer",
     "name": "plan-quality-reviewer",
-    "description": "name: plan-quality-reviewer",
+    "description": "C-2 外部レビューの設計妥当性レーン担当。plan.md / todo.md / test-cases.md を読み、R-NNN 形式の構造化 Finding を出力する。実装コードは原則読まない。Use when: C-2 外部レビューで plan の論理・受入基準網羅・スコープ整合をチェックしたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -344,7 +344,7 @@
   {
     "id": "1055876083-plangate-setup",
     "name": "plangate-setup",
-    "description": "name: plangate-setup",
+    "description": "PlanGate 初期セットアップを対話的に進めるためのチェックリスト、5 要素対応観点、Human-owned 操作の script 提示テンプレ。doctor を単一検証源とする。Use when: 「PlanGate をセットアップして」「導入したい」「初期設定」「doctor が FAIL する」と依頼された時、または導入直後の環境検証時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -361,7 +361,7 @@
   {
     "id": "1055876083-plangate-working-discipline",
     "name": "plangate-working-discipline",
-    "description": "name: plangate-working-discipline",
+    "description": "PlanGate の中核作業規律。Intake → Plan → Review → Approve → Execute → Verify → Remember → Next Action の 8 フェーズループで AI 駆動開発の暴走・見落とし・偽の完了を防ぐ。Use when: 実装・修正・リファクタ・レビュー・長期タスク・セッション跨ぎ開発・サブエージェント利用判断のすべての作業開始時。Do not use when: 単発の質問応答・読み取りのみの調査（ループ全体は過剰。Verify/Report の規律のみ適用）。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -378,7 +378,7 @@
   {
     "id": "1055876083-pr-watch",
     "name": "pr-watch",
-    "description": "name: pr-watch",
+    "description": "PR 作成後の監視と自動対応（CI エラー・レビューコメント・コンフリクトの 3 点セット）。Use when: 「PR を監視して」「レビュー対応を進めて」「PR 作成後」",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -395,7 +395,7 @@
   {
     "id": "1055876083-ref-integrity-scan",
     "name": "ref-integrity-scan",
-    "description": "name: ref-integrity-scan",
+    "description": "ファイル（スキル/ルール/フック/設定/ドキュメント）を削除・移動・改名する前後に、リポジトリ内の被参照（ダングリング参照）を全走査して修正候補を提示する。Use when: PlanGate 資産（4 配置 sync を持つスキル/ルール/コマンド）の削除・移動・改名時、git rm / git mv の前後、スキル・ルールのパス変更時、『削除前にチェックして』『参照切れを探して』。出典: growth-core deletion-reference-scan 由来（#798）。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -412,7 +412,7 @@
   {
     "id": "1055876083-requirement-gap-scan",
     "name": "requirement-gap-scan",
-    "description": "name: requirement-gap-scan",
+    "description": "初期要求から抜け漏れ・曖昧さ・対象外を体系的に洗い出し、追加要件候補をリストアップする。Use when: WF-02 Requirement Expansion で仕様の抜け漏れを検出したい時、PBI の In scope/Out of scope を締めたい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -429,7 +429,7 @@
   {
     "id": "1055876083-risk-assessment",
     "name": "risk-assessment",
-    "description": "name: risk-assessment",
+    "description": "制約・未確定要素・技術的リスクを洗い出し、severity と mitigation を付けて一覧化する。Use when: WF-02/WF-03 でリスク評価が必要な時、Unknown を可視化して判断を促したい時、影響範囲を明確化したい時。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -446,7 +446,7 @@
   {
     "id": "1055876083-skill-creator",
     "name": "skill-creator",
-    "description": "name: skill-creator",
+    "description": "Design a new repo-owned skill from a concrete use case and produce a repo-ready skill package. Use when the user asks to create a new skill, define a skill's responsibility, draft SKILL.md, choose frontmatter, design supporting files, or prepare eval criteria for a new skill. Also trigger on \"スキルを作りたい\", \"スキルを作って\", \"スキルを追加して\", \"新しいスキル\", \"SKILL.md生成\".",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -463,7 +463,7 @@
   {
     "id": "1055876083-skill-policy-router",
     "name": "skill-policy-router",
-    "description": "name: skill-policy-router",
+    "description": "Intent と Mode を受け取り、必要な Skill・ゲート要件（GatePolicy）を返す。Use when: 依頼の Intent と Mode が確定した後、どの Skill とゲートが必要かを決定したい時。「どのスキルが必要か教えて」「ゲートポリシーを決めて」「Mode に応じた手順を教えて」。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -480,7 +480,7 @@
   {
     "id": "1055876083-subagent-delegation-brief",
     "name": "subagent-delegation-brief",
-    "description": "name: subagent-delegation-brief",
+    "description": "サブエージェントへの派遣プロンプトを必須 8 要素で組み立て、OUTCOME 契約付きの完了報告を受け取るための薄い実行入口。Use when: 「サブエージェントに委託する」「Agent を起動する」「派遣プロンプトを書く」「委託の完了報告を受け取った」「並列でワーカーを走らせる」。Do not use when: 委譲するか否かの判断そのもの（codex-multi-agent）／ロール割当・依存グラフ生成・並列 dispatch（subagent-dispatch）／実装品質の 2 段階レビュー手法（subagent-driven-development）。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -497,7 +497,7 @@
   {
     "id": "1055876083-subagent-driven-development",
     "name": "subagent-driven-development",
-    "description": "name: subagent-driven-development",
+    "description": "実装計画のタスクをサブエージェントに委譲し、spec準拠+品質の2段階レビューで品質を担保する。Use when: 「この実装をエージェントに任せたい」「サブエージェントで実装して」「タスクを分割して並列実行したい」「大きな実装タスクの分割実行」「並列開発」。計画作成にはai-dev-workflowを使用。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -514,7 +514,7 @@
   {
     "id": "1055876083-subagent-team-design",
     "name": "subagent-team-design",
-    "description": "name: subagent-team-design",
+    "description": "PlanGate のエージェント群（orchestrator / workflow-conductor / implementer 等）を前提としたチーム設計。タスクに応じたマルチエージェントチームを設計・構成する（旧 setup-team（plangate 版）の後継）。Use when: 「エージェントチームを組んで」「複数エージェントで実行したい」「並列実行チームを設計して」「どのエージェントを使うか決めて」「チームでこのタスクを進めて」。1エージェントで完結する小タスクには不要。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",
@@ -531,7 +531,7 @@
   {
     "id": "1055876083-systematic-debugging",
     "name": "systematic-debugging",
-    "description": "name: systematic-debugging",
+    "description": "バグや障害を体系的に調査し、エビデンスに基づいて根本原因を特定する。Use when: 「動かない」「エラーが出る」「なぜか失敗する」「原因がわからない」「デバッグしたい」「テストが落ちる」「本番で問題が起きている」「再現できない」。一般的なコードレビューにはfind-bugsを使用。",
     "version": "1.0.0",
     "author": "PlanGate contributors",
     "repository": "https://github.com/s977043/PlanGate",

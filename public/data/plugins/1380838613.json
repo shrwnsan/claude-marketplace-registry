@@ -21,7 +21,7 @@
   {
     "id": "1380838613-config-auditor",
     "name": "config-auditor",
-    "description": "name: config-auditor",
+    "description": "Checks a Claude Code configuration against the official documentation and the repository's real files, and holds the reference for how skills, sub-agents, rules, hooks, settings, permissions, MCP servers and plugins actually load and apply - details that change between releases. Load it BEFORE answering why one of them does not behave as expected, or whether a configuration is sound: an answer from memory misses the release-specific rule. Do not use to scaffold a configuration or write a new MCP server entry, ship a release, review a diff, or write application code.",
     "version": "1.0.0",
     "author": "e-xode",
     "repository": "https://github.com/e-xode/deadweight",

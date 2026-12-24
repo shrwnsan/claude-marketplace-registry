@@ -21,7 +21,7 @@
   {
     "id": "1193711422-docker-agent-config",
     "name": "docker-agent-config",
-    "description": "name: docker-agent-config",
+    "description": "Use this skill when creating or editing an agent.yaml (or .yml/.hcl) configuration file for Docker Agent (cagent), including defining agents, models/providers, built-in or MCP toolsets, multi-agent teams with sub_agents. Even if the user just says they want to \"build an AI agent with Docker\", \"make a coding agent config\", \"add a tool to my agent\", or \"set up a team of agents\", this skill applies. Covers agent properties (model, instruction, toolsets, sub_agents, fallback), the models/providers sections, built-in toolsets (filesystem, shell, think, todo, memory, fetch), MCP toolset references, and named commands.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -38,7 +38,7 @@
   {
     "id": "1193711422-docker-agent-deploy",
     "name": "docker-agent-deploy",
-    "description": "name: docker-agent-deploy",
+    "description": "Use this skill when exposing a Docker Agent as a server (MCP, HTTP API, A2A, ACP, or OpenAI-compatible chat), distributing an agent via an OCI registry with `docker agent share`, or measuring agent quality with `docker agent eval`. Even if the user just says they want to \"turn my agent into an MCP server\", \"let Claude Desktop use my agent\", \"publish my agent to Docker Hub\", \"push my agent like an image\", or \"test my agent in CI\", this skill applies. Covers `serve mcp/api/a2a/acp/chat` listen addresses and auth flags, `share push/pull`, eval session JSON format, scoring metrics, and the `--baseline` regression gate.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -55,7 +55,7 @@
   {
     "id": "1193711422-docker-agent-run",
     "name": "docker-agent-run",
-    "description": "name: docker-agent-run",
+    "description": "Use this skill when running a Docker Agent with `docker agent run`, choosing a safety/approval mode, using the `--sandbox` isolation flag, setting up aliases, or troubleshooting a run (missing credentials, worktrees). Even if the user just says they want to \"run my agent\", \"make my agent auto-approve tool calls\", \"run this agent safely\", or \"why can't my agent see my API key\", this skill applies. Covers `--safety` (strict/balanced/restricted/autonomous), `--yolo`, `--sandbox` and its network allowlist, `--worktree`, `docker agent alias`, and `docker agent doctor`.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -72,7 +72,7 @@
   {
     "id": "1193711422-docker-build-strategies",
     "name": "docker-build-strategies",
-    "description": "name: docker-build-strategies",
+    "description": "Use this skill when writing, reviewing, or optimizing Dockerfiles, even if the user just says their image is too large, their build is slow, or they need to harden a container for production. Covers multi-stage builds, layer caching, .dockerignore, non-root users, and image size optimization.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -89,7 +89,7 @@
   {
     "id": "1193711422-docker-compose-patterns",
     "name": "docker-compose-patterns",
-    "description": "name: docker-compose-patterns",
+    "description": "Use this skill when creating, modifying, or debugging Docker Compose configurations, even if the user just says they need to wire services together, add a database to their stack, or set up a local development environment with multiple containers. Covers service definitions, health checks, dependency ordering, volumes, networks, environment variables, and development overrides.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -106,7 +106,7 @@
   {
     "id": "1193711422-docker-destructive-guardrails",
     "name": "docker-destructive-guardrails",
-    "description": "name: docker-destructive-guardrails",
+    "description": "Use this skill before running, or recommending, any Docker command that deletes, wipes, resets, or otherwise irreversibly changes state — even if the user just says to \"clean up\", \"clear the cache\", \"start fresh\", \"wipe everything\", \"nuke it\", \"reset\", \"force remove\", or \"tear down\" Docker resources. Covers generic Docker CLI destructive operations not owned by a more specific skill — `docker rm`, `docker rm -f`, `docker container prune`, `docker kill`, `docker system prune`, `docker rmi`/`docker image rm`, `docker image prune -a`, `docker network rm`, `docker network prune`, `docker builder prune`, `docker buildx rm`, `docker context rm`, and standalone (non-Compose) `docker volume rm`/`docker volume prune`. Also indexes destructive commands owned by other Docker skills (Compose, sandbox, Desktop). Core rule — state exactly what will be lost and get explicit confirmation first, except narrow, low-friction Tier 1 container cleanup.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -123,7 +123,7 @@
   {
     "id": "1193711422-docker-docs",
     "name": "docker-docs",
-    "description": "name: docker-docs",
+    "description": "Use this skill to answer questions about any Docker product from current official Docker documentation instead of memory, even if the user just asks \"how do I…\", \"does Docker support…\", \"what's the flag for…\", or \"is this still the right way\" about Docker. Covers Docker Desktop, Engine, Build/Buildx/Build Cloud, Compose, Hub, Scout, Docker Hardened Images (DHI), Offload, Testcontainers, Docker Sandboxes (`sbx`, local and cloud sandboxes, Sandboxes API/SDK), Docker Agentic Platform, Docker Agent, MCP Catalog/Toolkit/Gateway, Model Runner, Gordon, and account, admin, security, and billing docs. Searches with the `search_docker_docs` MCP tool when available and otherwise falls back to `docs.docker.com/llms.txt` and per-page Markdown.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -140,7 +140,7 @@
   {
     "id": "1193711422-docker-project-foundations",
     "name": "docker-project-foundations",
-    "description": "name: docker-project-foundations",
+    "description": "Use this skill when setting up, initializing, or Dockerizing a project, even if the user doesn't explicitly mention Docker but describes a need for containerized local development, adding a database or cache dependency, or running services without host-level installs. Covers Dockerfile, compose.yaml, and .dockerignore creation with Docker best practices.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -157,7 +157,7 @@
   {
     "id": "1193711422-docker-sandboxes-env",
     "name": "docker-sandboxes-env",
-    "description": "name: docker-sandboxes-env",
+    "description": "",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -174,7 +174,7 @@
   {
     "id": "1193711422-docker-sandboxes-kits",
     "name": "docker-sandboxes-kits",
-    "description": "name: docker-sandboxes-kits",
+    "description": "",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -191,7 +191,7 @@
   {
     "id": "1193711422-docker-sandboxes-lifecycle",
     "name": "docker-sandboxes-lifecycle",
-    "description": "name: docker-sandboxes-lifecycle",
+    "description": "Use this skill when creating, running, reattaching to, listing, stopping, or removing Docker Sandboxes (the standalone `sbx` CLI that runs AI coding agents in isolated microVMs), even if the user just says they want to \"run claude in a sandbox\", \"isolate an agent from my repo\", \"give an agent its own git clone\", or \"clean up old sandboxes\". Covers `sbx run`/`sbx create` (including the built-in agents claude, codex, copilot, cursor, devin, docker-agent, droid, kiro, opencode, shell), workspace bind-mount vs `--clone` isolation, additional read-only workspaces, reattaching by `--name`, `sbx ls`/`stop`/`rm`/`prune`, `sbx exec`, `sbx cp`, and `sbx port`.",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",
@@ -208,7 +208,7 @@
   {
     "id": "1193711422-docker-sandboxes-network-credentials",
     "name": "docker-sandboxes-network-credentials",
-    "description": "name: docker-sandboxes-network-credentials",
+    "description": "Use this skill when configuring what a Docker Sandboxes (`sbx`) sandbox can reach on the network or which credentials it authenticates with, even if the user just says they want to \"let the agent call an internal API\", \"block all network access\", \"give the agent a GitHub token\", or \"use a private registry image for a sandbox\". Covers `sbx policy init/allow/deny/ls/inspect/log/check/rm network` (global and per-sandbox egress rules, deny-over-allow precedence) and `sbx secret set/set-custom/ls/rm/import` (service secrets, dynamic secrets via --ref/--command, and registry pull credentials with their host-pulls-only-by-default injection scope).",
     "version": "1.0.0",
     "author": "Docker, Inc.",
     "repository": "https://github.com/docker/skills",

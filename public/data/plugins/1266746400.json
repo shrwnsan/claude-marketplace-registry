@@ -24,7 +24,7 @@
   {
     "id": "1266746400-ai-ops",
     "name": "ai-ops",
-    "description": "name: ai-ops",
+    "description": "Guides operational excellence for AI/ML systems in production. Use when deploying models, managing inference infrastructure, monitoring model drift, or maintaining AI-powered features. Use when you need reliable, observable, and governable machine learning systems.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -41,7 +41,7 @@
   {
     "id": "1266746400-api-and-interface-design",
     "name": "api-and-interface-design",
-    "description": "name: api-and-interface-design",
+    "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -58,7 +58,7 @@
   {
     "id": "1266746400-browser-testing-with-devtools",
     "name": "browser-testing-with-devtools",
-    "description": "name: browser-testing-with-devtools",
+    "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance, or verify visual output with real runtime data. Requires the chrome-devtools MCP server to be configured.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -75,7 +75,7 @@
   {
     "id": "1266746400-chaos-engineering",
     "name": "chaos-engineering",
-    "description": "name: chaos-engineering",
+    "description": "Guides systematic fault injection and resilience testing. Use when designing for high availability, verifying disaster recovery, testing failure modes, or building fault-tolerant systems. Use when you need to prove your system survives infrastructure failures, network partitions, dependency outages, or cascading errors.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -92,7 +92,7 @@
   {
     "id": "1266746400-ci-cd-and-automation",
     "name": "ci-cd-and-automation",
-    "description": "name: ci-cd-and-automation",
+    "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -109,7 +109,7 @@
   {
     "id": "1266746400-code-review-and-quality",
     "name": "code-review-and-quality",
-    "description": "name: code-review-and-quality",
+    "description": "Conducts multi-axis code review with hard rules against rubber-stamping and diff-only tunnel vision. Use before merging any change, whether written by yourself, another agent, or a human. Triggers on \"review this\", \"is this ready to merge\", or any completed implementation awaiting approval.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -126,7 +126,7 @@
   {
     "id": "1266746400-code-simplification",
     "name": "code-simplification",
-    "description": "name: code-simplification",
+    "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -143,7 +143,7 @@
   {
     "id": "1266746400-context-engineering",
     "name": "context-engineering",
-    "description": "name: context-engineering",
+    "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -160,7 +160,7 @@
   {
     "id": "1266746400-cost-optimization",
     "name": "cost-optimization",
-    "description": "name: cost-optimization",
+    "description": "Guides systematic cloud and infrastructure cost reduction. Use when cloud bills are growing unpredictably, when rightsizing resources, when evaluating reserved capacity, or when building cost-aware architecture. Use when you need to optimize spend without sacrificing reliability or performance.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -177,7 +177,7 @@
   {
     "id": "1266746400-data-engineering",
     "name": "data-engineering",
-    "description": "name: data-engineering",
+    "description": "Guides data pipeline design, ETL/ELT workflows, schema evolution, and data quality assurance. Use when building data pipelines, designing data warehouses, migrating schemas, or ensuring data integrity across systems. Use when you need reliable, testable, and observable data flows.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -194,7 +194,7 @@
   {
     "id": "1266746400-debugging-and-error-recovery",
     "name": "debugging-and-error-recovery",
-    "description": "name: debugging-and-error-recovery",
+    "description": "Guides systematic root-cause debugging with hard rules against guess-fixes and symptom suppression. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Triggers on \"this is broken\", \"tests are failing\", \"why doesn't this work\", or any error output.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -211,7 +211,7 @@
   {
     "id": "1266746400-deprecation-and-migration",
     "name": "deprecation-and-migration",
-    "description": "name: deprecation-and-migration",
+    "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -228,7 +228,7 @@
   {
     "id": "1266746400-documentation-and-adrs",
     "name": "documentation-and-adrs",
-    "description": "name: documentation-and-adrs",
+    "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -245,7 +245,7 @@
   {
     "id": "1266746400-doubt-driven-development",
     "name": "doubt-driven-development",
-    "description": "name: doubt-driven-development",
+    "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production, security-sensitive logic, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -262,7 +262,7 @@
   {
     "id": "1266746400-frontend-ui-engineering",
     "name": "frontend-ui-engineering",
-    "description": "name: frontend-ui-engineering",
+    "description": "Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or when the output needs to look and feel production-quality rather than AI-generated.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -279,7 +279,7 @@
   {
     "id": "1266746400-git-workflow-and-versioning",
     "name": "git-workflow-and-versioning",
-    "description": "name: git-workflow-and-versioning",
+    "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -296,7 +296,7 @@
   {
     "id": "1266746400-idea-refine",
     "name": "idea-refine",
-    "description": "name: idea-refine",
+    "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you want to expand options before converging on one. Triggers on \"ideate\", \"refine this idea\", or \"stress-test my plan\".",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -313,7 +313,7 @@
   {
     "id": "1266746400-incremental-implementation",
     "name": "incremental-implementation",
-    "description": "name: incremental-implementation",
+    "description": "Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when a task feels too big to land in one step.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -330,7 +330,7 @@
   {
     "id": "1266746400-interview-me",
     "name": "interview-me",
-    "description": "name: interview-me",
+    "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecified (\"build me X\" without \"for whom\" or \"why now\"), when the user explicitly invokes (\"interview me\", \"grill me\", \"are we sure?\", \"stress-test my thinking\"), or when you catch yourself silently filling in ambiguous requirements before any plan, spec, or code exists.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -347,7 +347,7 @@
   {
     "id": "1266746400-observability-and-instrumentation",
     "name": "observability-and-instrumentation",
-    "description": "name: observability-and-instrumentation",
+    "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the available data.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -364,7 +364,7 @@
   {
     "id": "1266746400-performance-optimization",
     "name": "performance-optimization",
-    "description": "name: performance-optimization",
+    "description": "Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use when profiling reveals bottlenecks that need fixing.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -381,7 +381,7 @@
   {
     "id": "1266746400-planning-and-task-breakdown",
     "name": "planning-and-task-breakdown",
-    "description": "name: planning-and-task-breakdown",
+    "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -398,7 +398,7 @@
   {
     "id": "1266746400-security-and-hardening",
     "name": "security-and-hardening",
-    "description": "name: security-and-hardening",
+    "description": "Hardens code against vulnerabilities, with hard rules against bypassing framework protections or silencing security findings. Use when handling user input, authentication, data storage, AI/LLM features, or external integrations. Triggers on auth work, file uploads, webhooks, or any feature accepting untrusted data.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -415,7 +415,7 @@
   {
     "id": "1266746400-shipping-and-launch",
     "name": "shipping-and-launch",
-    "description": "name: shipping-and-launch",
+    "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -432,7 +432,7 @@
   {
     "id": "1266746400-source-driven-development",
     "name": "source-driven-development",
-    "description": "name: source-driven-development",
+    "description": "Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness matters.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -449,7 +449,7 @@
   {
     "id": "1266746400-spec-driven-development",
     "name": "spec-driven-development",
-    "description": "name: spec-driven-development",
+    "description": "Creates specs before coding, with hard rules against silently filled assumptions and untestable success criteria. Use when starting a new project, feature, or significant change and no specification exists yet. Triggers on \"build me\", \"create a\", \"add a feature\", or any requirement vague enough to need interpretation.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -466,7 +466,7 @@
   {
     "id": "1266746400-test-driven-development",
     "name": "test-driven-development",
-    "description": "name: test-driven-development",
+    "description": "Drives development with tests via Red-Green-Refactor and the Prove-It pattern, with hard rules against weakening assertions or faking green suites. Use when implementing any logic, fixing any bug, or changing any behavior. Triggers on \"add a feature\", \"fix this bug\", \"write tests\", or any task where done must be backed by passing tests.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",
@@ -483,7 +483,7 @@
   {
     "id": "1266746400-using-agent-skills",
     "name": "using-agent-skills",
-    "description": "name: using-agent-skills",
+    "description": "Discovers and invokes agent skills. Use when starting a session or when you need to discover which skill applies to the current task. This is the meta-skill that governs how all other skills are discovered and invoked.",
     "version": "1.0.0",
     "author": "borhen68",
     "repository": "https://github.com/borhen68/SkillEngine",

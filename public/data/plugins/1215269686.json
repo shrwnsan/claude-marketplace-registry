@@ -21,7 +21,7 @@
   {
     "id": "1215269686-adr-critique",
     "name": "adr-critique",
-    "description": "name: adr-critique",
+    "description": "Audit an EXISTING or LEGACY ADR that wasn't written through /draft-adr — flag filler, hedging, implementation detail, missing why, weak Architecture Contracts, inconsistency with other ADRs, and LikeC4 drift. Produces line-level rewrite suggestions for human review.",
     "version": "1.0.0",
     "author": "janmohammadi",
     "repository": "https://github.com/janmohammadi/deep-adr",
@@ -38,7 +38,7 @@
   {
     "id": "1215269686-adr-discovery",
     "name": "adr-discovery",
-    "description": "name: adr-discovery",
+    "description": "Gather project context before drafting an ADR — business domain, system landscape, existing ADRs, related repos, LikeC4 model, and Architecture Contract facts. Run BEFORE draft-adr when the architect is new to the system or context is thin. Zero-hallucination Q&A; confirmed facts are written immediately to docs/architecture/discovery-brief.md.",
     "version": "1.0.0",
     "author": "janmohammadi",
     "repository": "https://github.com/janmohammadi/deep-adr",
@@ -55,7 +55,7 @@
   {
     "id": "1215269686-c4-model",
     "name": "c4-model",
-    "description": "name: c4-model",
+    "description": "Generate a canonical-C4 LikeC4 model reflected from confirmed architectural elements, relationships, and embedded ADL assertions. Produces Context and Container views, optionally Deployment. Refuses Component views, custom element kinds, and other LikeC4 features that deviate from Simon Brown C4 conventions.",
     "version": "1.0.0",
     "author": "janmohammadi",
     "repository": "https://github.com/janmohammadi/deep-adr",
@@ -72,7 +72,7 @@
   {
     "id": "1215269686-draft-adr",
     "name": "draft-adr",
-    "description": "name: draft-adr",
+    "description": "Co-think an Architecture Decision Record with the architect through STRICT back-and-forth — one question per message, never a wall of text. Reads docs/architecture/discovery-brief.md so it doesn't re-ask what's already confirmed. Drafts an ADL-aware Architecture Contract when the decision creates enforceable assertions. Self-critiques before saving.",
     "version": "1.0.0",
     "author": "janmohammadi",
     "repository": "https://github.com/janmohammadi/deep-adr",
@@ -89,7 +89,7 @@
   {
     "id": "1215269686-grill-me",
     "name": "grill-me",
-    "description": "name: grill-me",
+    "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
     "version": "1.0.0",
     "author": "janmohammadi",
     "repository": "https://github.com/janmohammadi/deep-adr",

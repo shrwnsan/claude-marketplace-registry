@@ -21,7 +21,7 @@
   {
     "id": "1283216673-plumb-line-adopt",
     "name": "plumb-line-adopt",
-    "description": "name: plumb-line-adopt",
+    "description": "Use when a builder wonders what plumb-line would do for their codebase or which part to adopt, or when, mid-task, they are building with a stand-in: stubbing a service that is not built yet, falling back to cached or last-known values when a source fails, filling a field with generated or sample data, mixing fixture, cached or LLM-produced data with real data. It answers yes, and: add it, and here is how to keep track of it (a label or marker, or plumb-line's provenance primitive where it fits). Inspects the repo and routes to the right skills and primitive integration. Read-only: recommends and hands off, never edits or installs.",
     "version": "1.0.0",
     "author": "slopstopper",
     "repository": "https://github.com/slopstopper/plumb-line",
@@ -38,7 +38,7 @@
   {
     "id": "1283216673-plumb-line-audit",
     "name": "plumb-line-audit",
-    "description": "name: plumb-line-audit",
+    "description": "Use when auditing a diff or repository against the plumb-line principles — finds laundered uncertainty, boundary leaks, hardcoded priors, overstated maturity, outputs lacking recorded lineage, and baseline drift with no explanation. Read-only: it reports, never auto-fixes.",
     "version": "1.0.0",
     "author": "slopstopper",
     "repository": "https://github.com/slopstopper/plumb-line",
@@ -55,7 +55,7 @@
   {
     "id": "1283216673-plumb-line-bootstrap",
     "name": "plumb-line-bootstrap",
-    "description": "name: plumb-line-bootstrap",
+    "description": "Use when setting up a project with the plumb-line discipline — interviews the builder to find their source-truth layer and layering, generates a domain-neutral ruleset, and installs parameterized enforcement (boundary check, test gate, pre-commit gate, branch guard) for the project's language. Ships no default layers and invents no answers.",
     "version": "1.0.0",
     "author": "slopstopper",
     "repository": "https://github.com/slopstopper/plumb-line",
@@ -72,7 +72,7 @@
   {
     "id": "1283216673-plumb-line-method",
     "name": "plumb-line-method",
-    "description": "name: plumb-line-method",
+    "description": "Use when an edit would make the system look more real, finished or certain than it is, to make the honest version instead: a failing test or red CI that cannot honestly pass (a dependency down, a bar missed, nobody knows why) under pressure to get it green anyway; a fallback, fixture or generated value passed off as real; a guessed threshold hardcoded as if measured; a stub called production-ready; a baseline regenerated without explaining the drift; a confidence or provenance field dropped; an inconclusive result shown as a number; a layer shortcut. It answers yes, and: meet the need, keep what is uncertain visible. Not for changes with a known, honest cause or a decision behind them: a code bug, a wrong test, a signed-off change, intended behaviour. Also use when a builder wants to learn the plumb-line method: the thesis, the nine principles, the maturity vocabulary, the one-line test.",
     "version": "1.0.0",
     "author": "slopstopper",
     "repository": "https://github.com/slopstopper/plumb-line",
@@ -89,7 +89,7 @@
   {
     "id": "1283216673-plumb-line-remediate",
     "name": "plumb-line-remediate",
-    "description": "name: plumb-line-remediate",
+    "description": "Use when applying findings from a plumb-line audit report — the builder has a report (or pasted findings) and wants the fixes made. Opt-in and separate from the audit, which is read-only and never fixes.",
     "version": "1.0.0",
     "author": "slopstopper",
     "repository": "https://github.com/slopstopper/plumb-line",

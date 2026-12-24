@@ -2,7 +2,7 @@
   {
     "id": "1299700951-end",
     "name": "end",
-    "description": "name: end",
+    "description": "Close a work session — log what happened, update state and the decision log, propose durable memory updates, and check for uncommitted or unpushed work.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",
@@ -19,7 +19,7 @@
   {
     "id": "1299700951-reconcile",
     "name": "reconcile",
-    "description": "name: reconcile",
+    "description": "Tripwire check for multi-session drift. Scans state files, recent commits, and file conflicts caused by parallel agent sessions. Run after parallel work or when something feels off.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",
@@ -36,7 +36,7 @@
   {
     "id": "1299700951-recover",
     "name": "recover",
-    "description": "name: recover",
+    "description": "Scan for orphaned worktrees and stale branches after crashes or abandoned agent sessions. Read-only scan; offers safe, approval-gated cleanup.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",
@@ -53,7 +53,7 @@
   {
     "id": "1299700951-start",
     "name": "start",
-    "description": "name: start",
+    "description": "Load project state and get a briefing at the start of a work session — reads state files, flags staleness, surfaces top priorities, deadlines, and blockers.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",
@@ -70,7 +70,7 @@
   {
     "id": "1299700951-today",
     "name": "today",
-    "description": "name: today",
+    "description": "Morning heartbeat — staleness checks, deadline surfacing, and memory curation for your workspace state. Run at the start of each day or after a 12+ hour gap.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",
@@ -87,7 +87,7 @@
   {
     "id": "1299700951-update",
     "name": "update",
-    "description": "name: update",
+    "description": "Mid-session checkpoint — append progress to today's session log and update state files if a priority shifted, without ending the session.",
     "version": "1.0.0",
     "author": "conorbronsdon",
     "repository": "https://github.com/conorbronsdon/agent-workspace",

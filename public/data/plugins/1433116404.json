@@ -21,7 +21,7 @@
   {
     "id": "1433116404-author-flow",
     "name": "author-flow",
-    "description": "name: author-flow",
+    "description": "Writes a new baton flow from a plain-language description. A writer drafts a spec and the flow; it lands as a project skill only after it loads, terminates in three fake worlds, and passes a critic that never saw it written. Run with /baton:author-flow \"<description>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -38,7 +38,7 @@
   {
     "id": "1433116404-cleanup-flame-chase",
     "name": "cleanup-flame-chase",
-    "description": "name: cleanup-flame-chase",
+    "description": "flame-chase plus a cleaner working between the two chasers. Every few turns it distills the workspace, writes a short NEXT.md, and squashes the epoch into one commit (old history kept in a tag). Run with /baton:cleanup-flame-chase \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -55,7 +55,7 @@
   {
     "id": "1433116404-cleanup-ralph",
     "name": "cleanup-ralph",
-    "description": "name: cleanup-ralph",
+    "description": "ralph-loop plus a cleaner that, every few turns, distills the workspace, writes a short NEXT.md, and squashes the epoch into one commit (old history kept in a tag). Run with /baton:cleanup-ralph \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -72,7 +72,7 @@
   {
     "id": "1433116404-continue-loop",
     "name": "continue-loop",
-    "description": "name: continue-loop",
+    "description": "Gives the task once to a persistent worker, then sends only \"continue\" each round. Run with /baton:continue-loop \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -89,7 +89,7 @@
   {
     "id": "1433116404-fixed-interrupt",
     "name": "fixed-interrupt",
-    "description": "name: fixed-interrupt",
+    "description": "Two chasers alternate in tenures of k accepted experiments, scored by a trusted evaluator command the orchestrator runs; at the end a blind reviewer (identities and scores hidden) picks the winner. For tasks with a measurable score. Run with /baton:fixed-interrupt \"<task>\" --eval \"<cmd>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -106,7 +106,7 @@
   {
     "id": "1433116404-flame-chase",
     "name": "flame-chase",
-    "description": "name: flame-chase",
+    "description": "Two chasers with different models and stances take turns on one task, each turn a fresh subagent, passing only the workspace, so every turn checks work it didn't write. Run with /baton:flame-chase \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -123,7 +123,7 @@
   {
     "id": "1433116404-flows",
     "name": "flows",
-    "description": "name: flows",
+    "description": "Lists baton's agent-loop flows and helps choose one for a task; explains the settings (models and stances), how runs use a branch, and how to resume or stop. Use when the user asks which baton flow fits a task, or what baton can do.",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -140,7 +140,7 @@
   {
     "id": "1433116404-gen-idea",
     "name": "gen-idea",
-    "description": "name: gen-idea",
+    "description": "Phase 1 of plan-then-build. Turns a loose idea into a draft file with a main direction and alternatives, checked against the repository. Writes no code. Run with /baton:gen-idea \"<idea>\", then /baton:gen-plan, then /baton:rlcr.",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -157,7 +157,7 @@
   {
     "id": "1433116404-gen-plan",
     "name": "gen-plan",
-    "description": "name: gen-plan",
+    "description": "Phase 2 of plan-then-build. A planner that keeps its memory writes a plan; a fresh analyst reviews it each round until they agree. Run with /baton:gen-plan <idea-file-or-text>, then /baton:rlcr.",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -174,7 +174,7 @@
   {
     "id": "1433116404-goal",
     "name": "goal",
-    "description": "name: goal",
+    "description": "Hands the task to one persistent worker as its own goal; it keeps working until it says the goal is met, with evidence. No independent judge (use /baton:rlar for that). Run with /baton:goal \"<goal>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -191,7 +191,7 @@
   {
     "id": "1433116404-parallel-chase-pr",
     "name": "parallel-chase-pr",
-    "description": "name: parallel-chase-pr",
+    "description": "Three lanes, each a flame chase on its own branch and worktree, propose candidates; a candidate is merged into the integration branch only when a fresh evaluation shows it improves the score. No reviewer, the measurement decides. Run with /baton:parallel-chase-pr \"<task>\" --eval \"<cmd>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -208,7 +208,7 @@
   {
     "id": "1433116404-parallel-chase",
     "name": "parallel-chase",
-    "description": "name: parallel-chase",
+    "description": "A coordinator plans three different lanes once; each lane runs its own flame chase in parallel. Lane 1 writes the run branch, lanes 2 and 3 work in their own worktrees, and a single-writer leaderboard feeds the best score into every fresh lane prompt. Run with /baton:parallel-chase \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -225,7 +225,7 @@
   {
     "id": "1433116404-protocol",
     "name": "protocol",
-    "description": "name: protocol",
+    "description": "Shared run protocol for every baton flow (configuration, setup, run branch, spawning turns, report blocks, commits, budget, failures, stopping, resume, stances, cleaning). Load it before running any baton flow, including flows written with /baton:author-flow.",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -242,7 +242,7 @@
   {
     "id": "1433116404-ralph-loop",
     "name": "ralph-loop",
-    "description": "name: ralph-loop",
+    "description": "Repeats the same task every round in a fresh worker subagent, so only the repository carries over between rounds. Run with /baton:ralph-loop \"<task>\". (For the variant that keeps one session, use /baton:stateful-ralph.)",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -259,7 +259,7 @@
   {
     "id": "1433116404-recursive-lean-prover",
     "name": "recursive-lean-prover",
-    "description": "name: recursive-lean-prover",
+    "description": "Proves a Lean 4 theorem by recursion. Each lemma is first tried directly in Lean; one that doesn't go through is proved in prose, audited step by step by a fresh reviewer, split into child lemmas when needed, then formalized in its own git worktree. A lemma is accepted only when Lean itself confirms the exact planned statement with no sorry or extra axioms. Accepted lemmas go into a Markdown wiki. Run with /baton:recursive-lean-prover \"<theorem>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -276,7 +276,7 @@
   {
     "id": "1433116404-rlar",
     "name": "rlar",
-    "description": "name: rlar",
+    "description": "Ralph loop with agentic review. A persistent actor works; after every turn a fresh reviewer that never saw the work reads the repository, decides whether the task is done, and writes the actor's next prompt. Run with /baton:rlar \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -293,7 +293,7 @@
   {
     "id": "1433116404-rlcr",
     "name": "rlcr",
-    "description": "name: rlcr",
+    "description": "Phase 3 of plan-then-build. A persistent builder builds a plan; after every turn, stop checks run and a fresh reviewer verifies the last review's findings and what changed since; when nothing is left, one whole-change review by a different model must also come back clean. Run with /baton:rlcr [docs/plan.md].",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",
@@ -310,7 +310,7 @@
   {
     "id": "1433116404-stateful-ralph",
     "name": "stateful-ralph",
-    "description": "name: stateful-ralph",
+    "description": "Repeats the same task every round in one persistent worker session that remembers earlier rounds. Run with /baton:stateful-ralph \"<task>\".",
     "version": "1.0.0",
     "author": "cornch-k",
     "repository": "https://github.com/cornch-k/baton",

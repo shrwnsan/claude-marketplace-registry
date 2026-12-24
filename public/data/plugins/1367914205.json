@@ -21,7 +21,7 @@
   {
     "id": "1367914205-breakdown-pr",
     "name": "breakdown-pr",
-    "description": "name: breakdown-pr",
+    "description": "Plan and optionally execute a large pull request split into small stacked PRs. Use for PR breakdown, split PR, stacked PRs, branch decomposition, oversized diffs, gh-stack, Graphite, git range-diff, or PR too large.",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -38,7 +38,7 @@
   {
     "id": "1367914205-code-review-and-quality",
     "name": "code-review-and-quality",
-    "description": "name: code-review-and-quality",
+    "description": "Multi-axis, review-only code review of a diff across six axes — request achievement, correctness, readability/simplicity, architecture, security, and performance — with severity-labelled findings. TRIGGER: invoked by a mini-harness skill''s review stage when the dial `code_review=local` is set. Not a planning-time skill.",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -55,7 +55,7 @@
   {
     "id": "1367914205-code-simplification",
     "name": "code-simplification",
-    "description": "name: code-simplification",
+    "description": "Simplify code for clarity while preserving exact behavior — reduce nesting, split long functions, remove redundancy and dead code, and fix unclear names. TRIGGER: invoked by a mini-harness skill''s review stage when the dial `simplify=local` is set. Not a planning-time skill.",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -72,7 +72,7 @@
   {
     "id": "1367914205-i-have-adhd",
     "name": "i-have-adhd",
-    "description": "name: i-have-adhd",
+    "description": "",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -89,7 +89,7 @@
   {
     "id": "1367914205-mh-eval",
     "name": "mh-eval",
-    "description": "name: mh-eval",
+    "description": "mini-harness · A/B benchmark of the harness on this repo — two disposable worktrees (harness on · off), the same questions run in each as headless Claude Code sessions, token/time measured with `mh.sh usage`, the release criterion `usage --compare` (ON ≤ 1.10 × OFF), the 2N reports graded head-to-head, and a report with improvement suggestions. Runs only when invoked (/mh-eval · /mini-harness eval).",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -106,7 +106,7 @@
   {
     "id": "1367914205-mh-init",
     "name": "mh-init",
-    "description": "name: mh-init",
+    "description": "mini-harness · initialize or re-initialize a repo's memory under .harness/repo_info/ with a multi-agent pass — three-perspective codebase overview, ranked scripts map, issue scan, git-seeded update log — validated by an isolated verifier; workers' model and effort are selectable per run. Re-runs validate and diff-update existing memory instead of regenerating. Use only when the user invokes it (/mh-init · $mh-init · /mini-harness init).",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -123,7 +123,7 @@
   {
     "id": "1367914205-mh-loop",
     "name": "mh-loop",
-    "description": "name: mh-loop",
+    "description": "mini-harness · repeat a pass toward a verifiable goal until a check passes or a safety stop fires — spec → validate → confirm → loop (pass · observe · exit check · ledger) → review → record. Each pass runs the way the platform normally would; the loop adds the objective, the evidence rule, the caps, and resume state. Use only when the user invokes it (/mh-loop · $mh-loop · /mini-harness loop).",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",
@@ -140,7 +140,7 @@
   {
     "id": "1367914205-mh-wiki",
     "name": "mh-wiki",
-    "description": "name: mh-wiki",
+    "description": "mini-harness · consolidate execution trajectories (.harness/exec_traj/) into repo_info/harness_effect.md — which parts of the harness helped or hurt, root causes, and one proposed change at a time. Runs only when invoked (/mh-wiki · $mh-wiki · /mini-harness wiki) — never inside another request.",
     "version": "1.0.0",
     "author": "HangYu8123",
     "repository": "https://github.com/HangYu8123/mini-harness",

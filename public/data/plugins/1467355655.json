@@ -59,7 +59,7 @@
   {
     "id": "1467355655-new-plugin",
     "name": "new-plugin",
-    "description": "name: new-plugin",
+    "description": "Create a new plugin in this marketplace repository and register it (marketplace.json, release-please). Use when the user wants to add a plugin, start a new theme of skills, or package agents, hooks or MCP servers that do not fit an existing plugin.",
     "version": "1.0.0",
     "author": "AdCodicem",
     "repository": "https://github.com/AdCodicem/skills",
@@ -76,7 +76,7 @@
   {
     "id": "1467355655-new-skill",
     "name": "new-skill",
-    "description": "name: new-skill",
+    "description": "Create or substantially rework a skill inside one of this repository's plugins, following the repository conventions for naming, portability (Claude Code, claude.ai, Claude API), scripts and evals. Use when the user wants to add a skill, turn a workflow into a skill, or migrate an existing skill into this repository.",
     "version": "1.0.0",
     "author": "AdCodicem",
     "repository": "https://github.com/AdCodicem/skills",
@@ -93,7 +93,7 @@
   {
     "id": "1467355655-run-evals",
     "name": "run-evals",
-    "description": "name: run-evals",
+    "description": "Run or write the behavioral eval suites of this repository's plugins with claude plugin eval, using the user's Claude subscription so that no API billing occurs. Use when the user wants to evaluate a plugin or skill, check whether a skill triggers correctly, compare against the no-plugin baseline, or add eval cases.",
     "version": "1.0.0",
     "author": "AdCodicem",
     "repository": "https://github.com/AdCodicem/skills",
@@ -110,7 +110,7 @@
   {
     "id": "1467355655-validate",
     "name": "validate",
-    "description": "name: validate",
+    "description": "Run every local check of this repository (claude plugin validate, conventions linter, ruff, pytest, packaging dry run, markdownlint) and fix what fails. Use before committing, after adding or changing a plugin, skill, agent, hook or script, or when CI fails.",
     "version": "1.0.0",
     "author": "AdCodicem",
     "repository": "https://github.com/AdCodicem/skills",
