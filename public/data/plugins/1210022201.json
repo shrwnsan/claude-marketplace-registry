@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1210022201-mf",
+    "name": "mf",
+    "description": "mindfunnel: project-agnostic Claude Code session management. /mf:dump consolidates session state into auto-memory; /mf:spinup reads it back; /mf:park and /mf:unpark carry the session scratchpads across a reboot; /mf:mfsetup and /mf:prime handle first-time and per-project scaffolding; /mf:author is the reference for writing the documents an agent reads — skills, AGENTS.md, CLAUDE.md.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/mindfunnel",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-ccsci",
+    "name": "ccsci",
+    "description": "Research & scientific-computing skills adapted from Claude Science for stock Claude Code: literature-review, bib-audit, pdf-explore, figure-style, figure-composer, paper-narrative, paper-review, plus computational-scientist and deep-researcher subagents.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/ccscience",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-ar",
+    "name": "ar",
+    "description": "autoresearch: a skill-only autonomous experiment loop — propose → measure → keep winners → repeat, against any numeric objective, with noise-floor gating so nothing is banked on noise. /ar:start, /ar:resume, /ar:status, /ar:report, /ar:stop. State stays in the target repo's ./.ar/. No hooks, no MCP.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/autoresearch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-tml",
+    "name": "tml",
+    "description": "tuneml: a read-first advisor for training and evaluating neural networks well — the scientific method for tuning and the speed↔quality frontier in one place. /tml:audit ranks graded, priced findings across the algorithmic, systems, protocol and architecture tiers; /tml:plan fixes an operating point and a step budget; /tml:round designs the next experiment, splitting hyperparameters into scientific, nuisance and fixed; /tml:analyze runs the diagnostic checklist and returns a variance-aware adopt verdict; /tml:review adversarially checks a change. Runs local or remote, and analyses results it did not produce. Supersedes parml. No hooks, no MCP.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/tuneml",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-ws",
+    "name": "ws",
+    "description": "whetstone: sharpen the thinking before the work, and the work before it lands. /ws:grill (user-only) interviews a plan or decision in rounds over its design tree until nothing is silently assumed; /ws:test-gate (model-invoked) holds every new test to a shared value bar and extends rather than restructures existing ones; /ws:test-audit (user-only) audits and consolidates an existing suite, evidence first; /ws:deslop (user-only) strips AI slop from a diff before /code-review; /ws:review-gate (model-invoked) puts a change and its intent — not its reasoning — in front of a fresh-context reviewer before it is committed, released or run. No hooks, no MCP.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/whetstone",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-ccbar",
+    "name": "ccbar",
+    "description": "ccbar: a quiet status band above the prompt, drawn natively by Claude Code's function hooks — model and effort, repository (GitHub owner/name and branch, optionally as links; diff counter), a context bar coloured by the /context categories with used/total and load, the session's new tokens (cache reads of the re-sent conversation left out, or counted too when set) counted once per API response, and the session and weekly rate limits with reset countdowns. Colour carries meaning; refreshes are paced. Function hooks only: no command hooks, no MCP, no settings patching.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/ccbar",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-dm42",
+    "name": "dm42",
+    "description": "dm42: write, review and debug HP-42S-family RPN programs, the SwissMicros DM42n first (also DM42, Free42, Plus42). /dm42:rpn is the workflow and the verified reference — program-text rules, stack lift, flags, locals, menus, GETKEY vs GETKEY1, PIXEL/AGRAPH, the DM42 virtual variables and graphics modes — with a round-trip check for the lines the text parser drops silently. /dm42:dmsetup builds dm42sim: SwissMicros' own Free42 core compiled as for the device, driven headless by action scripts that return JSON. No hooks, no MCP.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/dm42dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-hup",
+    "name": "hup",
+    "description": "hup: the built-in \"You should know\" heads-ups, piped to Claude. Each heads-up the side agent raises reaches the main agent mid-turn, behind its next tool result, as a fallible note to check before acting on it; Claude looks up the explainer with a tool and tells you about the heads-up: it may leave out only a slip of its own it has simply fixed, or a passing mishap, never one about your work or choices, a choice of its own that changes what you get, or a decision that is yours, now or later. By default the heads-up then leaves your screen, so it never counts as ignored. Function hooks only: one lookup tool, no command hooks, no MCP server, no settings patching.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/cchupipe",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-cg",
+    "name": "cg",
+    "description": "cg: compact-gate, one command hook that gives long sessions mf's rhythm around Claude Code's automatic compaction — it asks Claude to run /mf:dump the moment Claude Code starts precomputing the summary, keeps the precompute waiting until the dump has ended, so that the fast swap loses nothing undumped, and holds a full compaction until a dump comes right before it (forcing it at 940K tokens), keeps the turn going after a dump it asked for mid-task, and has /mf:spinup run after it, or after a /compact a recent dump covers. Installing it is the opt-in. Needs mf; Linux and macOS, python3 3.10+; no skills.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/compactgate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
