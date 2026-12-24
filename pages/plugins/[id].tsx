@@ -10,6 +10,7 @@ import {
   buildBreadcrumbJsonLd,
   buildSoftwareApplicationJsonLd,
   buildWebPageJsonLd,
+  safeJsonLd,
 } from '@/utils/seo';
 import { useRealMarketplaceData } from '@/hooks/useRealMarketplaceData';
 import { Star, Github, Copy, Check, Package, ArrowLeft, Zap } from 'lucide-react';
@@ -188,7 +189,7 @@ const PluginDetailPage: React.FC<PluginDetailPageProps> = ({
       <script
         type='application/ld+json'
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+          __html: safeJsonLd({
             '@context': 'https://schema.org',
             '@graph': [
               buildWebPageJsonLd({

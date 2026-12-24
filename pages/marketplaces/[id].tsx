@@ -25,7 +25,7 @@ import {
 } from 'lucide-react';
 import { formatRelativeAge, pathBasename } from '@/utils/format';
 import { displayText } from '@/utils/display-values';
-import { buildBreadcrumbJsonLd, buildWebPageJsonLd } from '@/utils/seo';
+import { buildBreadcrumbJsonLd, buildWebPageJsonLd, safeJsonLd } from '@/utils/seo';
 
 // GitHub Linguist colors for the languages that actually occur in the
 // catalog; anything unmapped falls back to neutral gray.
@@ -207,7 +207,7 @@ const MarketplaceDetailPage: React.FC<MarketplaceDetailPageProps> = ({
       <script
         type='application/ld+json'
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+          __html: safeJsonLd({
             '@context': 'https://schema.org',
             '@graph': [
               buildWebPageJsonLd({

@@ -11,6 +11,7 @@ import SortSelect from '@/components/ui/SortSelect';
 import { Zap, Package, ArrowUp, ChevronRight, Grid, List } from 'lucide-react';
 import { pickQueryParams } from '@/utils/url-query';
 import { buildModsJsonLd, MODS_META, ModSummary, SITE_URL } from '@/utils/mods-aeo';
+import { safeJsonLd } from '@/utils/seo';
 import fs from 'fs';
 import path from 'path';
 
@@ -195,7 +196,7 @@ const ModsPage: React.FC<ModsPageProps> = ({ modsSummary }) => {
           time from the scan data. */}
       <script
         type='application/ld+json'
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildModsJsonLd(modsSummary)) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(buildModsJsonLd(modsSummary)) }}
       />
       <meta name='viewport' content='width=device-width, initial-scale=1' />
       <link rel='icon' href={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/favicon.ico`} />

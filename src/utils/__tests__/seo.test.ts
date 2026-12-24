@@ -9,6 +9,7 @@ import {
   buildWebPageJsonLd,
   buildBreadcrumbJsonLd,
   buildSoftwareApplicationJsonLd,
+  safeJsonLd,
 } from '../seo';
 
 describe('canonicalUrl', () => {
@@ -65,5 +66,25 @@ describe('buildSoftwareApplicationJsonLd', () => {
       operatingSystem: 'Claude Code',
       url: `${SITE_URL}/plugins/mp-1-safety-guard`,
     });
+  });
+});
+
+describe('safeJsonLd', () => {
+  it('escapes script-breaking angle brackets inside string values', () => {
+    const out = safeJsonLd({ description: '</script><script>alert(1)</script>' });
+    expect(out).not.toContain('</script>');
+    expect(out).toContain('\\u003c/script\\u003e');
+    expect(JSON.parse(out)).toEqual({ description: '</script><script>alert(1)</script>' });
+  });
+
+  it('escapes line separators that break out of JS string contexts', () => {
+    const out = safeJsonLd({ description: 'a\u2028b\u2029c' });
+    expect(out).not.toMatch(/[\u2028\u2029]/);
+    expect(JSON.parse(out).description).toBe('a\u2028b\u2029c');
+  });
+
+  it('leaves ordinary payloads byte-identical to JSON.stringify', () => {
+    const payload = { '@context': 'https://schema.org', name: 'plain text' };
+    expect(safeJsonLd(payload)).toBe(JSON.stringify(payload));
   });
 });
