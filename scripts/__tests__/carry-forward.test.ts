@@ -33,10 +33,7 @@ const buildPlugin = (
 
 describe('carryForwardPlugins', () => {
   it('replaces a marketplace wholesale when fresh records exist (rule 1)', () => {
-    const previous = [
-      buildPlugin('mp-1', 'old'),
-      buildPlugin('mp-2', 'keep'),
-    ];
+    const previous = [buildPlugin('mp-1', 'old'), buildPlugin('mp-2', 'keep')];
     const fresh = [buildPlugin('mp-1', 'new-a'), buildPlugin('mp-1', 'new-b')];
 
     const { merged, carriedIds } = carryForwardPlugins(fresh, previous, new Set(['mp-1', 'mp-2']), {
@@ -60,8 +57,9 @@ describe('carryForwardPlugins', () => {
     });
     expect(absent.carriedIds).toEqual(['mp-gone']);
     expect(absent.merged.find((p) => p.id === 'mp-gone-cached')).toBeDefined();
-    expect(absent.merged.find((p) => p.id === 'mp-gone-cached')?.metadata.carriedFrom).toBe(TONIGHT);
-
+    expect(absent.merged.find((p) => p.id === 'mp-gone-cached')?.metadata.carriedFrom).toBe(
+      TONIGHT
+    );
   });
 
   it('carries when fresh extraction produced zero records overall (total scan failure)', () => {
@@ -77,7 +75,9 @@ describe('carryForwardPlugins', () => {
   it('stamps carriedFrom only on records that do not already carry it, preserving the original date on re-carry (rule 5)', () => {
     const threeNightsAgo = '2026-12-16T03:00:00Z';
     const previous: Plugin[] = [
-      buildPlugin('mp-c', 'a', { metadata: { marketplaceId: 'mp-c', carriedFrom: threeNightsAgo } }),
+      buildPlugin('mp-c', 'a', {
+        metadata: { marketplaceId: 'mp-c', carriedFrom: threeNightsAgo },
+      }),
       buildPlugin('mp-c', 'b'),
     ];
 
@@ -145,17 +145,19 @@ describe('carryForwardPlugins', () => {
   });
 
   it('accepts the pre-sidecar frozen baseline once despite its age (§3.4 migration)', () => {
-    const previous = [
-      buildPlugin('mp-frozen', 'cached'),
-      buildPlugin('mp-live', 'also-live'),
-    ];
+    const previous = [buildPlugin('mp-frozen', 'cached'), buildPlugin('mp-live', 'also-live')];
     const fresh = [buildPlugin('mp-live', 'fresh')];
-    const { merged, carriedIds } = carryForwardPlugins(fresh, previous, new Set(['mp-frozen', 'mp-live']), {
-      generatedAt: TONIGHT,
-      carryWindowDays: 21,
-      baselineGeneratedAt: '2026-10-22T03:00:00Z', // frozen baseline, ~58 days old
-      acceptExpiredBaseline: true,
-    });
+    const { merged, carriedIds } = carryForwardPlugins(
+      fresh,
+      previous,
+      new Set(['mp-frozen', 'mp-live']),
+      {
+        generatedAt: TONIGHT,
+        carryWindowDays: 21,
+        baselineGeneratedAt: '2026-10-22T03:00:00Z', // frozen baseline, ~58 days old
+        acceptExpiredBaseline: true,
+      }
+    );
     expect(carriedIds).toEqual(['mp-frozen']);
     expect(merged.map((p) => p.id)).toEqual(['mp-live-fresh', 'mp-frozen-cached']);
   });
