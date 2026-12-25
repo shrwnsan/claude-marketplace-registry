@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1272251780-geml",
+    "name": "geml",
+    "description": "Author, validate, and blockwise-edit GEML documents, and navigate a project's call graph as GEML codemaps: two skills plus the geml MCP server (runs via npx @geml/geml, no separate install).",
+    "version": "",
+    "author": "geml-spec",
+    "repository": "https://github.com/geml-spec/geml",
+    "manifestPath": "./integrations/claude-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1272251780",
+      "marketplaceName": "geml",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1272251780-geml-code-graph",
+    "name": "geml-code-graph",
+    "description": "name: geml-code-graph",
+    "version": "1.0.0",
+    "author": "geml-spec",
+    "repository": "https://github.com/geml-spec/geml",
+    "manifestPath": ".claude/skills/geml-code-graph",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1272251780",
+      "marketplaceName": "geml",
+      "hasSkillMd": true
+    }
+  }
+]

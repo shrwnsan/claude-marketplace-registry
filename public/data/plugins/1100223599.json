@@ -1,0 +1,250 @@
+[
+  {
+    "id": "1100223599-adv",
+    "name": "adv",
+    "description": "Adversarial multi-model code review and model dispatch. Orchestrates Claude, Codex CLI, and Gemini CLI for cross-examined code review with 5 specialized reviewers.",
+    "version": "0.4.0",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/adv",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [
+        "./skills/dispatch"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-context-engineering",
+    "name": "context-engineering",
+    "description": "Comprehensive toolkit for creating production-ready Claude Code resources: agents, skills, plugins, commands, hooks, MCP tools, MCP servers, and patterns. Expert guidance with templates, examples, and best practices following Anthropic specifications.",
+    "version": "1.1.1",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/context-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [
+        "./skills/agent-dev",
+        "./skills/skill-dev",
+        "./skills/plugin-dev",
+        "./skills/command-dev",
+        "./skills/hook-dev",
+        "./skills/mcp-tool-dev",
+        "./skills/mcp-server-dev"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-animotion",
+    "name": "animotion",
+    "description": "Animated scenes for single-file HTML: slideware decks, knowledgebase pages or any page. Each scene is one isolated <am-scene> element whose timeline of verbs (enter, move, clone, type, count, set state) runs on one seekable clock, so it plays while it can be seen and otherwise rests on a poster frame for print, export, thumbnails and reduced motion. Scenes follow a visual language derived from a brand, a named drawing idiom or a reference; a curated index of online icon, illustration and motion sources lists what may be fetched and how to credit it. A CLI inlines the runtime, checks scenes in Chrome and draws contact sheets of their frames.",
+    "version": "0.1.0",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/animotion",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [
+        "./skills/animotion"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-research-team",
+    "name": "research-team",
+    "description": "Multi-agent web research with checked claims. The research-team:coordinator skill splits a topic into subtopics, runs parallel researchers that open every page they cite, has independent checkers re-read the pages behind each note's key claims, then has a writer produce one short cited report. Reports are plain Markdown by default, with Obsidian and Joplin profiles, a self-contained HTML profile and six report types.",
+    "version": "1.4.0",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/research-team",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [
+        "./skills/coordinator",
+        "./skills/report-formats"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-knowledgeware",
+    "name": "knowledgeware",
+    "description": "Style-driven deliverable suite: slide decks (PowerPoint or HTML), multi-page HTML knowledge bases, and diagrams/data charts (Mermaid, SVG, or draw.io) that all render from one shared brand/style registry. Works out of the box with 5 built-in styles; add your own brand once and every deliverable matches. A librarian agent keeps sites and decks current: what's due, update plans, and scheduled fact-check sweeps.",
+    "version": "1.14.0",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/knowledgeware",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [
+        "./skills/slideware",
+        "./skills/knowledgebase",
+        "./skills/chartware",
+        "./skills/brandware"
+      ],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-data",
+    "name": "data",
+    "description": "Data science and data engineering agents for visualization (D3, Highcharts), notebooks (Jupyter, Google Colab), R, and Python data engineering.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/data",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-databases",
+    "name": "databases",
+    "description": "Database experts for SQL, NoSQL, graph databases, and vector databases. Includes Postgres, MongoDB, Neo4j, Cassandra, MariaDB, and vector DB specialists.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/databases",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-dev",
+    "name": "dev",
+    "description": "Development experts for 10 programming languages (Python, TypeScript, JavaScript, Go, Rust, C++, Kotlin, PHP, Lua and Perl), plus FastAPI and Node.js specialists and a refactoring agent.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-frontend",
+    "name": "frontend",
+    "description": "Frontend development specialists for React, Vue, Next.js, CSS, HTML, and UI/UX design. Comprehensive coverage of modern frontend technologies.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/frontend",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-infrastructure",
+    "name": "infrastructure",
+    "description": "Infrastructure and DevOps specialists for AWS, GCP, Kubernetes, Docker, Terraform, GitHub Actions, GitLab CI, and security auditing.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/infrastructure",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-machine-learning",
+    "name": "machine-learning",
+    "description": "Machine learning framework specialists for PyTorch, TensorFlow, and scikit-learn. Expert guidance for ML model development and training.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/machine-learning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1100223599-product-management",
+    "name": "product-management",
+    "description": "Product management specialists for PRD writing, content creation, and project planning. Tools for product managers and technical writers.",
+    "version": "1.0.2",
+    "author": "Andis A. Blukis",
+    "repository": "https://github.com/andisab/swe-marketplace",
+    "manifestPath": "./plugins/product-management",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1100223599",
+      "marketplaceName": "swe-marketplace",
+      "skills": [],
+      "strict": true,
+      "modsCount": 0
+    }
+  }
+]

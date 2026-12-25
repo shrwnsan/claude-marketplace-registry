@@ -1,0 +1,218 @@
+[
+  {
+    "id": "1319977524-java-test-sentry",
+    "name": "java-test-sentry",
+    "description": "Java 项目测试规范：先管代码形状（可测试 / 可验证 / 可复现——依赖与时间随机走构造注入、失败要显式），再按「断言离开什么还能成立」分六档（纯单测 / 契约切片 / 替身集成 / 真实引擎专项 / 结构红线 / 静态检查），配 L1/L2/L3 节奏与四件套门禁（Spotless / SpotBugs / ArchUnit / JaCoCo）。唯一质量判据是把被测代码改坏这条断言会不会红；覆盖率只观测不设门槛，质量靠变异举证；存量冻结、增量硬拦。",
+    "version": "1.2.5",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/java-test-sentry",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-sa-token-dev",
+    "name": "sa-token-dev",
+    "description": "Sa-Token（cn.dev33）权限认证框架开发助手——登录鉴权、权限角色、SSO、JWT、会话与接口保护。项目已引入 Sa-Token 时使用。",
+    "version": "3.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/sa-token-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-rabbitmq-dev",
+    "name": "rabbitmq-dev",
+    "description": "MQ 可靠性契约：五个入口问题定下可靠性级别、幂等策略、重试与死信、顺序保障、积压预案；避开测试全绿但线上丢消息 / 重复执行 / 积压的假绿陷阱。不含安装运维与其他 MQ API。",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/rabbitmq-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-mybatis-plus-dev",
+    "name": "mybatis-plus-dev",
+    "description": "MyBatis-Plus（baomidou）ORM 增强框架开发助手——CRUD、分页、条件构造、Mapper/Service 层、逻辑删除与乐观锁。项目已引入 MyBatis-Plus 时使用。",
+    "version": "3.0.1",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/mybatis-plus-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-agile",
+    "name": "agile",
+    "description": "敏捷开发套件（4 技能合一）：入口路由 + 战略层（愿景/架构/ADR）+ 产品待办 + Sprint 规划，文件驱动地做项目规划与迭代管理。附带三个 hook：按当前阶段每轮注入「下一步该做什么与该步最容易漏的铁律」、会话开始注入状态、写 backlog.json 后校验与对账。",
+    "version": "6.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/agile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-java-standard",
+    "name": "java-standard",
+    "description": "Java 编码契约：把需求不写的边界决策（无结果 / null 参数 / 集合里的 null / 重复 key / 结果顺序与可变性 / 非法参数 / 静态还是实例 / 重复到达）落成 .claude/rules/java-contract.md，用前主动读一次（不会自动注入），写完编译验证；另附按失效模式追问的存量审查七组。不绑第三方库、不含工程分层。",
+    "version": "2.8.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "./plugins/java-standard",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1319977524-agile-backlog",
+    "name": "agile-backlog",
+    "description": "name: agile-backlog",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/agile-backlog",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1319977524-agile-sprint",
+    "name": "agile-sprint",
+    "description": "name: agile-sprint",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/agile-sprint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1319977524-agile-strategic",
+    "name": "agile-strategic",
+    "description": "name: agile-strategic",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/agile-strategic",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1319977524-java-contract",
+    "name": "java-contract",
+    "description": "name: java-contract",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/java-contract",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1319977524-mq-reliability",
+    "name": "mq-reliability",
+    "description": "name: mq-reliability",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/mq-reliability",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1319977524-using-agile",
+    "name": "using-agile",
+    "description": "name: using-agile",
+    "version": "1.0.0",
+    "author": "BaixuanZhu",
+    "repository": "https://github.com/BaixuanZhu/skills",
+    "manifestPath": "skills/using-agile",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1319977524",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  }
+]

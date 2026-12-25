@@ -2,7 +2,7 @@
   {
     "id": "1395027137-magos",
     "name": "magos",
-    "description": "Multi-Agent Git Orchestrator: the orchestrator skill plus eight explicit Git commands (GitRecon, GitAnalyze, GitRecommend, GitIntegrate, GitCleanup, GitConverge, GitSweep, GitPlan).",
+    "description": "Multi-Agent Git Orchestrator: the orchestrator skill plus seven explicit Git command skills (git-recon, git-analyze, git-recommend, git-integrate, git-cleanup, git-converge, git-sweep). Skills only: no hooks, scripts or servers.",
     "version": "",
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
@@ -94,23 +94,6 @@
     "author": "UlyssesLeoLee",
     "repository": "https://github.com/UlyssesLeoLee/MAGOS",
     "manifestPath": "skills/git-orchestrator",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1395027137",
-      "marketplaceName": "MAGOS",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1395027137-git-plan",
-    "name": "git-plan",
-    "description": "name: git-plan",
-    "version": "1.0.0",
-    "author": "UlyssesLeoLee",
-    "repository": "https://github.com/UlyssesLeoLee/MAGOS",
-    "manifestPath": "skills/git-plan",
     "isValid": true,
     "errors": [],
     "warnings": [],

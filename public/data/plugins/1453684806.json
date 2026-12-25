@@ -2,7 +2,7 @@
   {
     "id": "1453684806-wjgoarxiv-skills-code",
     "name": "wjgoarxiv-skills-code",
-    "description": "Claude Code: every family in one install (decks, documents, figures, design, video-covers and sheets, pulled in as dependencies). The Claude app does not follow dependencies; install wjgoarxiv-skills-app there.",
+    "description": "Claude Code: every family in one install (decks, documents, figures, design, video-covers, sheets and 3dscenes, pulled in as dependencies). The Claude app does not follow dependencies; install wjgoarxiv-skills-app there.",
     "version": "",
     "author": "wjgoarxiv",
     "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
@@ -140,6 +140,25 @@
     "author": "wjgoarxiv",
     "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
     "manifestPath": "./plugins/sheets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1453684806",
+      "marketplaceName": "wjgoarxiv-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1453684806-3dscenes",
+    "name": "3dscenes",
+    "description": "3d-director, 3d-build, 3d-lookdev, 3d-assets, 3d-web, 3d-review and 3d-plant: engine-agnostic 3D scenes, photoreal Blender stills and clips, three.js pages and browser path-traced renders, licensed assets with credits, and exact plant models (STEP) from P&ID and apparatus drawings, checked by numbers and a written critique before delivery. Claude Code and the harness editions; the Claude app bundle leaves it out.",
+    "version": "",
+    "author": "wjgoarxiv",
+    "repository": "https://github.com/wjgoarxiv/wjgoarxiv-skills",
+    "manifestPath": "./plugins/3dscenes",
     "isValid": true,
     "errors": [],
     "warnings": [],

@@ -16,6 +16,8 @@
  */
 import * as fs from 'fs';
 import * as path from 'path';
+import { dirname } from 'path';
+import { pathToFileURL, fileURLToPath } from 'url';
 
 /** First day the plugin index was frozen (inclusive). */
 const FREEZE_START = '2026-10-23';
@@ -69,7 +71,13 @@ function main(): void {
   const freezeEnd =
     endIdx !== -1 && args[endIdx + 1] ? (args[endIdx + 1] as string) : DEFAULT_FREEZE_END;
 
-  const historyPath = path.join(__dirname, '..', 'public', 'data', 'history.json');
+  const historyPath = path.join(
+    dirname(fileURLToPath(import.meta.url)),
+    '..',
+    'public',
+    'data',
+    'history.json'
+  );
   const history: HistorySnapshot[] = JSON.parse(fs.readFileSync(historyPath, 'utf-8'));
 
   const { result, changed, alreadyNull } = nullPluginsInFreezeWindow(
@@ -96,6 +104,10 @@ function main(): void {
   console.log(`Wrote ${historyPath}`);
 }
 
-if (require.main === module) {
+// ESM-safe "is this the entry module" check: require/module are not
+// available under ts-node's ESM loader (found the hard way on the
+// unfreeze run), and an unconditional main() would read the real
+// history.json whenever jest imports this file for its pure functions.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main();
 }

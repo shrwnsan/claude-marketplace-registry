@@ -7,6 +7,7 @@ import LoadingState from '@/components/ui/LoadingState';
 import SortSelect from '@/components/ui/SortSelect';
 import ValidatedManifestBadge from '@/components/ui/ValidatedManifestBadge';
 import SecurityAuditBadge from '@/components/ui/SecurityAuditBadge';
+import QualityBadge from '@/components/ui/QualityBadge';
 import { Check, Star, ChevronRight, Filter, Grid, List, X } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -30,6 +31,11 @@ const MarketplacesPage: React.FC = () => {
   }, [router.query.q]);
   const [selectedTopic, setSelectedTopic] = useState('All');
   const [validatedOnly, setValidatedOnly] = useState(false);
+  // Rung 1 of the quality rollout: nothing is hidden by default. "Hide
+  // unverified" is opt-in filtering for visitors who want the clean view.
+  // Promotion to default-filtering (rungs 2-3) is gated on the rollout
+  // metrics in scripts/quality-rollout-report.ts — see docs/plans/prd-006.
+  const [hideUnverified, setHideUnverified] = useState(false);
   const [sortBy, setSortBy] = useState<'stars' | 'name' | 'updated'>('stars');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [visibleCount, setVisibleCount] = useState(12);
@@ -37,7 +43,7 @@ const MarketplacesPage: React.FC = () => {
   // Selections persist in the URL (shareable, survives back/forward).
   const updateQuery = React.useCallback(
     (patch: Record<string, string>) => {
-      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic']);
+      const query = pickQueryParams(router.query, patch, ['q', 'sort', 'topic', 'hide']);
       router.replace({ pathname: '/marketplaces', query }, undefined, { shallow: true });
     },
     [router]
@@ -56,9 +62,33 @@ const MarketplacesPage: React.FC = () => {
   const { data: marketplaceData, loading, error } = useRealMarketplaceData();
   const marketplaces = marketplaceData?.marketplaces || [];
 
+  // All entries are listed and counted by default; the opt-in filter drops
+  // unverified entries only when the visitor asks for the clean view.
+  // Records without a quality field (data generated before the field
+  // existed) count as verified.
+  const listedMarketplaces = useMemo(
+    () =>
+      marketplaces.filter(
+        (m: { quality?: string }) => !hideUnverified || (m.quality ?? 'verified') !== 'unverified'
+      ),
+    [marketplaces, hideUnverified]
+  );
+
+  const verifiedCount = useMemo(
+    () =>
+      marketplaces.filter((m: { quality?: string }) => (m.quality ?? 'verified') === 'verified')
+        .length,
+    [marketplaces]
+  );
+
+  // Deep-link support: /marketplaces?hide=1 (back/forward safe)
+  useEffect(() => {
+    setHideUnverified(router.query.hide === '1');
+  }, [router.query.hide]);
+
   // Curated functional categories, counted from real data (raw GitHub topics
   // like "claude-code" are too generic to be useful filters).
-  const categoryCounts = useMemo(() => countByCategory(marketplaces), [marketplaces]);
+  const categoryCounts = useMemo(() => countByCategory(listedMarketplaces), [listedMarketplaces]);
 
   // A raw GitHub topic arriving via ?topic= (chart deep links) — not one of
   // the curated categories but still a valid filter.
@@ -81,7 +111,7 @@ const MarketplacesPage: React.FC = () => {
 
   // Filter and sort marketplaces
   const filteredAndSortedMarketplaces = useMemo(() => {
-    const filtered = marketplaces.filter((marketplace) => {
+    const filtered = listedMarketplaces.filter((marketplace) => {
       const matchesSearch =
         searchQuery === '' ||
         marketplace.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -112,7 +142,7 @@ const MarketplacesPage: React.FC = () => {
     });
 
     return filtered;
-  }, [marketplaces, searchQuery, selectedTopic, validatedOnly, sortBy]);
+  }, [listedMarketplaces, searchQuery, selectedTopic, validatedOnly, sortBy]);
 
   // Pagination
   const visibleMarketplaces = filteredAndSortedMarketplaces.slice(0, visibleCount);
@@ -133,6 +163,12 @@ const MarketplacesPage: React.FC = () => {
     setValidatedOnly(checked);
     setVisibleCount(12);
     updateQuery({ validated: checked ? '1' : '' });
+  };
+
+  const handleHideUnverifiedChange = (checked: boolean) => {
+    setHideUnverified(checked);
+    setVisibleCount(12);
+    updateQuery({ hide: checked ? '1' : '' });
   };
 
   const handleSortChange = (sort: 'stars' | 'name' | 'updated') => {
@@ -218,6 +254,11 @@ const MarketplacesPage: React.FC = () => {
                 <p className='text-lg text-gray-600 dark:text-gray-400 mb-8'>
                   Discover {filteredAndSortedMarketplaces.length} Claude Code marketplaces from
                   across GitHub
+                  {verifiedCount !== filteredAndSortedMarketplaces.length && (
+                    <span className='block text-base mt-1'>
+                      {verifiedCount} verified as marketplaces
+                    </span>
+                  )}
                 </p>
 
                 {/* Search Bar */}
@@ -323,6 +364,23 @@ const MarketplacesPage: React.FC = () => {
                   Validated marketplace.json
                 </label>
 
+                <label className='group flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap cursor-pointer select-none'>
+                  <input
+                    id='marketplace-unverified-filter'
+                    type='checkbox'
+                    checked={hideUnverified}
+                    onChange={(e) => handleHideUnverifiedChange(e.target.checked)}
+                    className='peer sr-only'
+                  />
+                  <span
+                    aria-hidden='true'
+                    className='flex items-center justify-center w-[18px] h-[18px] rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-transparent transition-colors group-hover:border-gray-400 dark:group-hover:border-gray-500 peer-checked:bg-primary-600 peer-checked:border-primary-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-primary-500 peer-focus-visible:ring-offset-2 dark:peer-focus-visible:ring-offset-gray-900'
+                  >
+                    <Check className='w-3 h-3' strokeWidth={3} />
+                  </span>
+                  Hide unverified
+                </label>
+
                 <SortSelect
                   id='marketplace-sort'
                   label='Sort by:'
@@ -394,6 +452,11 @@ const MarketplacesPage: React.FC = () => {
                               {marketplace.description}
                             </p>
                           </div>
+                          {marketplace.quality && marketplace.quality !== 'verified' && (
+                            <div className='flex-shrink-0 ml-2'>
+                              <QualityBadge quality={marketplace.quality} />
+                            </div>
+                          )}
                           {marketplace.hasManifest && (
                             <div className='flex-shrink-0 ml-2'>
                               <ValidatedManifestBadge />
@@ -448,6 +511,9 @@ const MarketplacesPage: React.FC = () => {
                                 {marketplace.name}
                               </Link>
                             </h3>
+                            {marketplace.quality && marketplace.quality !== 'verified' && (
+                              <QualityBadge quality={marketplace.quality} />
+                            )}
                             {marketplace.hasManifest && <ValidatedManifestBadge />}
                             {marketplace.securityAudit && (
                               <SecurityAuditBadge audit={marketplace.securityAudit} />
@@ -501,7 +567,8 @@ const MarketplacesPage: React.FC = () => {
                       setSearchQuery('');
                       setSelectedTopic('All');
                       setValidatedOnly(false);
-                      updateQuery({ q: '', topic: '', validated: '' });
+                      setHideUnverified(false);
+                      updateQuery({ q: '', topic: '', validated: '', hide: '' });
                     }}
                     className='btn btn-primary'
                     aria-label='Clear all filters'
