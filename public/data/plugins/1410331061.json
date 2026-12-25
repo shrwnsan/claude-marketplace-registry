@@ -1,0 +1,329 @@
+[
+  {
+    "id": "1410331061-clickhouse-loom",
+    "name": "clickhouse-loom",
+    "description": "ClickHouse Loom: memory for coding agents, linked to your code. Shared long-term memory and a code index for Claude Code: MCP tools to save and recall decisions across sessions, hooks that capture each session with no model call, and a code index that answers structure questions without whole-file reads.",
+    "version": "",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "./integrations/claude-code-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1410331061-loom-code-skill",
+    "name": "loom-code-skill",
+    "description": "ClickHouse Loom skills: memory for coding agents, linked to your code. Code search for repositories in a Loom code index (the loom-code Agent Skill), what to save and how (loom-memory), why Loom is quiet (loom-status), and the loom Agent Skill: how an agent uses Loom. No hooks; GitHub Copilot CLI also adds the loom MCP server.",
+    "version": "",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1410331061-loom-code",
+    "name": "loom-code",
+    "description": "name: loom-code",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "skills/loom-code",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-memory",
+    "name": "loom-memory",
+    "description": "name: loom-memory",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "skills/loom-memory",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-status",
+    "name": "loom-status",
+    "description": "name: loom-status",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "skills/loom-status",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom",
+    "name": "loom",
+    "description": "name: loom",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": "skills/loom",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-address-review",
+    "name": "loom-address-review",
+    "description": "name: loom-address-review",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-address-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-bench",
+    "name": "loom-bench",
+    "description": "name: loom-bench",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-bench",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-change",
+    "name": "loom-change",
+    "description": "name: loom-change",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-change",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-debug",
+    "name": "loom-debug",
+    "description": "name: loom-debug",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-debug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-deploy",
+    "name": "loom-deploy",
+    "description": "name: loom-deploy",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-deploy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-dev-setup",
+    "name": "loom-dev-setup",
+    "description": "name: loom-dev-setup",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-dev-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-file-issue",
+    "name": "loom-file-issue",
+    "description": "name: loom-file-issue",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-file-issue",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-investigate-ci",
+    "name": "loom-investigate-ci",
+    "description": "name: loom-investigate-ci",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-investigate-ci",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-pre-push",
+    "name": "loom-pre-push",
+    "description": "name: loom-pre-push",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-pre-push",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-release",
+    "name": "loom-release",
+    "description": "name: loom-release",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-release",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-review",
+    "name": "loom-review",
+    "description": "name: loom-review",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-ship-pr",
+    "name": "loom-ship-pr",
+    "description": "name: loom-ship-pr",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-ship-pr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1410331061-loom-writing",
+    "name": "loom-writing",
+    "description": "name: loom-writing",
+    "version": "1.0.0",
+    "author": "ClickHouse",
+    "repository": "https://github.com/ClickHouse/loom",
+    "manifestPath": ".claude/skills/loom-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1410331061",
+      "marketplaceName": "loom",
+      "hasSkillMd": true
+    }
+  }
+]

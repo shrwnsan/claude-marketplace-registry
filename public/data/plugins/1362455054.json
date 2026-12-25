@@ -21,7 +21,7 @@
   {
     "id": "1362455054-kraft-lite",
     "name": "kraft-lite",
-    "description": "Run a Kraft chain in this session: ordered nodes, human gates, capped fix loops. No orchestrator.",
+    "description": "Walk a Kraft chain from spec to merge request inside your coding-agent session. It stops for your approval at each decision and limits its repair attempts. No server to run.",
     "version": "",
     "author": "itsOmidKarami",
     "repository": "https://github.com/itsOmidKarami/kraft",
@@ -35,6 +35,23 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1362455054-blog-post",
+    "name": "blog-post",
+    "description": "name: blog-post",
+    "version": "1.0.0",
+    "author": "itsOmidKarami",
+    "repository": "https://github.com/itsOmidKarami/kraft",
+    "manifestPath": ".claude/skills/blog-post",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1362455054",
+      "marketplaceName": "kraft",
+      "hasSkillMd": true
     }
   },
   {

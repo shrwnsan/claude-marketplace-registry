@@ -24,7 +24,8 @@
         "./skills/factor-research",
         "./skills/strategy-generation",
         "./skills/portfolio-optimization",
-        "./skills/execution-position"
+        "./skills/execution-position",
+        "./skills/supply-chain-knowledge-graph"
       ],
       "strict": false,
       "modsCount": 0
@@ -33,7 +34,7 @@
   {
     "id": "1284841271-app-engineering-skills",
     "name": "app-engineering-skills",
-    "description": "Skills that help the user build and enforce their own app-engineering conventions — a design system of their choosing, reference-product UI patterns (X, TradingView, Trading212) for trading/investing apps, the category disciplines (dense terminals vs. conversational UI), the generation-time craft pass that keeps AI-built UI from reading as templated, plus editorial/poster styling for aria-code's own exports and for standalone creative assets across any domain — separate from the quant-research pipeline.",
+    "description": "Skills that help the user build and enforce their own app-engineering conventions — a design system of their choosing, reference-product UI patterns (X, TradingView, Trading212) for trading/investing apps, the category disciplines (dense terminals vs. conversational UI), the generation-time craft pass that keeps AI-built UI from reading as templated, plus editorial/poster styling, rights-aware music direction, and short-form video delivery for ARIA exports and standalone creative assets across any domain — separate from the quant-research pipeline.",
     "version": "0.11.0",
     "author": "artheras",
     "repository": "https://github.com/artheras/skills",
@@ -47,14 +48,18 @@
       "skills": [
         "./skills/industry-design-direction",
         "./skills/ui-design-system",
+        "./skills/ui-design-packs",
         "./skills/trading-ui-patterns",
         "./skills/terminal-software-design",
         "./skills/conversational-ui-restraint",
         "./skills/ai-generated-ui-craft",
         "./skills/ui-asset-sourcing",
+        "./skills/web-motion-design",
+        "./skills/figma-design-sync",
         "./skills/minimal-editorial-exports",
         "./skills/minimal-editorial-poster",
-        "./skills/short-form-video-editing"
+        "./skills/short-form-video-editing",
+        "./skills/aria-music-direction"
       ],
       "strict": false,
       "modsCount": 0
@@ -76,6 +81,55 @@
       "marketplaceName": "skills",
       "skills": [
         "./skills/operator-revenue-integrity"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284841271-enterprise-operations-skills",
+    "name": "enterprise-operations-skills",
+    "description": "Skills for operating a company's own internal systems through an agent — IT incident response, vendor-contract audit, and warehouse/logistics ERP checks. Separate vertical from the public-market research pipeline: these read and act on internal systems of record, so every one of them ends at a human approval gate rather than at a conclusion.",
+    "version": "0.11.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/devops-incident-responder",
+        "./skills/enterprise-legal-audit",
+        "./skills/logistics-warehouse-audit"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1284841271-commerce-operations-skills",
+    "name": "commerce-operations-skills",
+    "description": "Skills for running a cross-border e-commerce operation through an agent — migrating listings between marketplaces (OZON, Wildberries) as reviewable drafts, forecasting restocks, rolling up multi-store profit with a bucket-by-bucket bridge, recommending ad-bid adjustments against a declared ACOS target, reading competitor price/rank/inventory-proxy/review signals into hedged pattern matches, and — behind a seller-controlled, deny-by-default automation policy the Agent cannot enable itself — publishing an approved Wildberries listing draft or cancelling eligible Wildberries FBS orders. Separate vertical from the other operations skills: these act on a seller's own marketplace catalogs, P&L, ad accounts, and competitive landscape, not internal IT/legal/warehouse systems, so the workflow and the guardrails are marketplace-specific.",
+    "version": "0.11.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/cross-listing",
+        "./skills/inventory-planner",
+        "./skills/profit-engine",
+        "./skills/ads-optimizer",
+        "./skills/competitor-monitor",
+        "./skills/commerce-operations-agent"
       ],
       "strict": false,
       "modsCount": 0
@@ -105,6 +159,23 @@
     }
   },
   {
+    "id": "1284841271-ads-optimizer",
+    "name": "ads-optimizer",
+    "description": "name: ads-optimizer",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/ads-optimizer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-ai-generated-ui-craft",
     "name": "ai-generated-ui-craft",
     "description": "name: ai-generated-ui-craft",
@@ -112,6 +183,23 @@
     "author": "artheras",
     "repository": "https://github.com/artheras/skills",
     "manifestPath": "skills/ai-generated-ui-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-aria-music-direction",
+    "name": "aria-music-direction",
+    "description": "name: aria-music-direction",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/aria-music-direction",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -156,6 +244,40 @@
     }
   },
   {
+    "id": "1284841271-commerce-operations-agent",
+    "name": "commerce-operations-agent",
+    "description": "name: commerce-operations-agent",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/commerce-operations-agent",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-competitor-monitor",
+    "name": "competitor-monitor",
+    "description": "name: competitor-monitor",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/competitor-monitor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-compliance-audit-trail",
     "name": "compliance-audit-trail",
     "description": "name: compliance-audit-trail",
@@ -180,6 +302,57 @@
     "author": "artheras",
     "repository": "https://github.com/artheras/skills",
     "manifestPath": "skills/conversational-ui-restraint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-cross-listing",
+    "name": "cross-listing",
+    "description": "name: cross-listing",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/cross-listing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-devops-incident-responder",
+    "name": "devops-incident-responder",
+    "description": "name: devops-incident-responder",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/devops-incident-responder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-enterprise-legal-audit",
+    "name": "enterprise-legal-audit",
+    "description": "name: enterprise-legal-audit",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/enterprise-legal-audit",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -241,6 +414,23 @@
     }
   },
   {
+    "id": "1284841271-figma-design-sync",
+    "name": "figma-design-sync",
+    "description": "name: figma-design-sync",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/figma-design-sync",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-gamma-exposure",
     "name": "gamma-exposure",
     "description": "name: gamma-exposure",
@@ -275,6 +465,23 @@
     }
   },
   {
+    "id": "1284841271-inventory-planner",
+    "name": "inventory-planner",
+    "description": "name: inventory-planner",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/inventory-planner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-inventory-policy",
     "name": "inventory-policy",
     "description": "name: inventory-policy",
@@ -282,6 +489,23 @@
     "author": "artheras",
     "repository": "https://github.com/artheras/skills",
     "manifestPath": "skills/inventory-policy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-logistics-warehouse-audit",
+    "name": "logistics-warehouse-audit",
+    "description": "name: logistics-warehouse-audit",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/logistics-warehouse-audit",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -394,6 +618,23 @@
     }
   },
   {
+    "id": "1284841271-profit-engine",
+    "name": "profit-engine",
+    "description": "name: profit-engine",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/profit-engine",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-risk-assessment",
     "name": "risk-assessment",
     "description": "name: risk-assessment",
@@ -462,6 +703,23 @@
     }
   },
   {
+    "id": "1284841271-supply-chain-knowledge-graph",
+    "name": "supply-chain-knowledge-graph",
+    "description": "name: supply-chain-knowledge-graph",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/supply-chain-knowledge-graph",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-terminal-software-design",
     "name": "terminal-software-design",
     "description": "name: terminal-software-design",
@@ -513,6 +771,23 @@
     }
   },
   {
+    "id": "1284841271-ui-design-packs",
+    "name": "ui-design-packs",
+    "description": "name: ui-design-packs",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/ui-design-packs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1284841271-ui-design-system",
     "name": "ui-design-system",
     "description": "name: ui-design-system",
@@ -520,6 +795,23 @@
     "author": "artheras",
     "repository": "https://github.com/artheras/skills",
     "manifestPath": "skills/ui-design-system",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1284841271",
+      "marketplaceName": "skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1284841271-web-motion-design",
+    "name": "web-motion-design",
+    "description": "name: web-motion-design",
+    "version": "1.0.0",
+    "author": "artheras",
+    "repository": "https://github.com/artheras/skills",
+    "manifestPath": "skills/web-motion-design",
     "isValid": true,
     "errors": [],
     "warnings": [],
