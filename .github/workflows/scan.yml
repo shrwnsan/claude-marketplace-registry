@@ -171,7 +171,7 @@ jobs:
         # commit_changes=false): the generation steps above still run, the
         # job still succeeds, and notify records a clean run with no commit.
         if: github.event.inputs.commit_changes == 'true' || github.event_name == 'schedule'
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1  # v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03  # v8.1.4
         id: create-pr
         with:
           token: ${{ secrets.DATA_UPDATES_PAT }}
