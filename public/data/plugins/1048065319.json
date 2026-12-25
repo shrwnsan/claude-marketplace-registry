@@ -3,7 +3,7 @@
     "id": "1048065319-claude-mem",
     "name": "claude-mem",
     "description": "Persistent memory for Claude Code: the next session starts where the last one left off.",
-    "version": "17.11.0",
+    "version": "17.20.5",
     "author": "thedotmack",
     "repository": "https://github.com/thedotmack/claude-mem",
     "manifestPath": "./plugin",
@@ -35,6 +35,23 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1048065319-claude-mem-core",
+    "name": "claude-mem-core",
+    "description": "name: claude-mem-core",
+    "version": "1.0.0",
+    "author": "thedotmack",
+    "repository": "https://github.com/thedotmack/claude-mem",
+    "manifestPath": ".claude/skills/claude-mem-core",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1048065319",
+      "marketplaceName": "claude-mem",
+      "hasSkillMd": true
     }
   },
   {

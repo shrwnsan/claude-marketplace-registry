@@ -1,0 +1,552 @@
+[
+  {
+    "id": "1185078698-atlassian",
+    "name": "atlassian",
+    "description": "Use Jira and Confluence from agent workflows.",
+    "version": "2.0.12",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/atlassian",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-google-workspace",
+    "name": "google-workspace",
+    "description": "Use Gmail and Calendar through gws.",
+    "version": "1.0.6",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/google-workspace",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-research",
+    "name": "research",
+    "description": "Research complex topics and produce sourced reports.",
+    "version": "2.6.8",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-writing",
+    "name": "writing",
+    "description": "Ghostwrite pieces from the owner's own facts, or get coached to write them yourself.",
+    "version": "3.2.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-runtime-bridge",
+    "name": "runtime-bridge",
+    "description": "Align Claude Code and Codex project configuration.",
+    "version": "0.2.2",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/runtime-bridge",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-agent-system-management",
+    "name": "agent-system-management",
+    "description": "Audit AGENTS.md / CLAUDE.md, capture session learnings, and create Claude Code, Codex and Cursor skills.",
+    "version": "0.7.17",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/agent-system-management",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-terminal",
+    "name": "terminal",
+    "description": "Control interactive terminal programs through tmux.",
+    "version": "0.1.4",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/terminal",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-playground",
+    "name": "playground",
+    "description": "Generate interactive single-file HTML playgrounds with controls, live preview, and copy-out prompt for two-way feedback with the model.",
+    "version": "0.1.5",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/playground",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-databricks",
+    "name": "databricks",
+    "description": "Databricks skills: databricks-core (CLI, auth, profiles, ported from databricks/databricks-agent-skills) and databricks-docs (live docs.databricks.com lookups via WebFetch).",
+    "version": "0.3.6",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/databricks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-learning",
+    "name": "learning",
+    "description": "Adaptive teaching, concept rebuilding and practice with durable learning records and optional Kasten integration.",
+    "version": "0.6.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/learning",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-critique",
+    "name": "critique",
+    "description": "Critique ideas, plans, and decisions through independent thinking frames, one fresh subagent each, with verdicts shown word for word and one decision.",
+    "version": "0.1.7",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/critique",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-presentations",
+    "name": "presentations",
+    "description": "Presentation lifecycle skills: content design, native PowerPoint decks from brand presets or client templates, HTML decks with a perfecting loop, a local deck editor, PPTX export of HTML decks, and preset extraction.",
+    "version": "0.8.8",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/presentations",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-diagrams",
+    "name": "diagrams",
+    "description": "Draw validated, themeable architecture and flow diagrams as interactive HTML.",
+    "version": "0.1.7",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/diagrams",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-news",
+    "name": "news",
+    "description": "Build a personal daily newspaper in a kasten vault, linked from the daily note, shaped by your feedback.",
+    "version": "0.11.8",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/news",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-insights",
+    "name": "insights",
+    "description": "Find what went wrong in yesterday's Claude Code sessions and newspaper runs, with one concrete fix per problem on a page in a kasten vault.",
+    "version": "0.8.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/insights",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-issue-loop",
+    "name": "issue-loop",
+    "description": "Run an unattended build loop: one orchestrator session drives one implementer session through a repo's GitHub issues, one merged and deployed PR per task, with a gate between tasks.",
+    "version": "0.13.21",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/issue-loop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-prose-styles",
+    "name": "prose-styles",
+    "description": "Claude Code output styles that govern prose: Orwell's six rules, extreme concision, Simplified Technical English, and a combined house style.",
+    "version": "0.1.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/prose-styles",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-guards",
+    "name": "guards",
+    "description": "Claude Code hooks that block shell commands known to fail, such as a pkill -f that kills the agent's own shell.",
+    "version": "0.2.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/guards",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-session-title",
+    "name": "session-title",
+    "description": "Claude Code hook that names each new session after its folder, git branch and start time, so sessions stay apart in the Remote Control list.",
+    "version": "0.1.0",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/session-title",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-structure",
+    "name": "structure",
+    "description": "Keep a repo easy for agents to read: cap authored files at 5000 tokens, cap folders at 7 entries, warn Claude Code at edit time, and set up import boundaries between modules.",
+    "version": "0.2.19",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/structure",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-ponytail",
+    "name": "ponytail",
+    "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions. Tracked upstream, not vendored.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/DietrichGebert/ponytail.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-emil",
+    "name": "emil",
+    "description": "Emil Kowalski's design engineering skills: UI polish, animation craft, motion reviews and audits, prototyping, UI library picks. Tracked upstream, not vendored. Claude Code only.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/emilkowalski/skill.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-vercel",
+    "name": "vercel",
+    "description": "Vercel's agent skills: React and Next.js performance, composition patterns, React Native, view transitions, web design and writing guideline reviews, Vercel deploys. Tracked upstream, not vendored. Claude Code only.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/vercel-labs/agent-skills.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-taste-skill",
+    "name": "taste-skill",
+    "description": "Anti-slop frontend design skill: builds or redesigns pages and app screens from researched art directions, with a browser inspector. Tracked upstream, not vendored.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/Leonxlnx/taste-skill.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-unslop",
+    "name": "unslop",
+    "description": "Damir Sokolovsky's redline pass that takes the AI look out of an existing screen: chooses full rework or light polish from an audit, keeps the product and its real brand. Tracked upstream, not vendored. Claude Code only.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/heydamir/unslop.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-evals",
+    "name": "evals",
+    "description": "Shreya Shankar and Hamel Husain's skills for product evals: error discovery on traces, eval audits, synthetic data, code checks, LLM judges and their validation, RAG evals. Tracked upstream, not vendored.",
+    "version": "",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/ai-evals-course/evals-skills.git"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-pstack",
+    "name": "pstack",
+    "description": "Lauren Tan's agent workflow skills, mirrored from Cursor's plugin repo: poteto-mode playbooks, no-comments with the Comment Sicko subagent, architect, interrogate, tdd, and 24 principle skills. Most run as slash commands only.",
+    "version": "0.15.46",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/pstack",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1185078698-deprecated",
+    "name": "deprecated",
+    "description": "Archive of superseded and retired skills kept installable for old workflows; each skill names its replacement or says it retired.",
+    "version": "0.5.1",
+    "author": "pgoell",
+    "repository": "https://github.com/pgoell/pgoell-claude-tools",
+    "manifestPath": "./plugins/deprecated",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1185078698",
+      "marketplaceName": "pgoell-claude-tools",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
