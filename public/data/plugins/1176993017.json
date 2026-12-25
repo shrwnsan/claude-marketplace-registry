@@ -1,0 +1,211 @@
+[
+  {
+    "id": "1176993017-e2e-pipeline",
+    "name": "e2e-pipeline",
+    "description": "Browser & CLI E2E testing pipeline with context-isolating subagents — map UI, generate flows, verify & test, walk through apps, record video, terminal recording for CLI-only flows, static UI computed-style verification",
+    "version": "3.3.5",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./e2e-pipeline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-plugin-forge",
+    "name": "kc-plugin-forge",
+    "description": "One-command plugin development and quality pipeline — scaffold, TDD skills, verify agents, validate structure, audit frontmatter, optimize descriptions, doc self-iteration, two-stage Dreaming (LOCAL→public sanitize gate + public→structured taxonomy gate), prepublish sanitize-check",
+    "version": "1.10.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-plugin-forge",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-nightwatch",
+    "name": "kc-nightwatch",
+    "description": "Autonomous nightly improvement — forge validation, multi-source signal discovery (journal, Sentry, E2E, git), north-star-aligned proposals and alerts",
+    "version": "0.5.1",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-nightwatch",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-hyperfocus",
+    "name": "kc-hyperfocus",
+    "description": "Session lifecycle & context efficiency — context pressure detection, cleanup enforcement, cross-session handoff/resume, MCP context firewall, context lake cache, journal with vector search, and statusline with usage quota",
+    "version": "1.6.4",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-hyperfocus",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-team-ops",
+    "name": "kc-team-ops",
+    "description": "Team operations pipeline — EM triage with strategic lens (depth-adaptive routing, team context cache), project pulse updates, codebase exploration, issue decomposition, structured Linear management, EM plan/project review (keystone verification + cross-model pressure-test), and on-demand cross-model second opinion via Google's agy / Antigravity CLI (/gemini review|challenge|consult)",
+    "version": "1.8.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-team-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-journey-map",
+    "name": "kc-journey-map",
+    "description": "Draw and inspect user journeys on an editable native canvas, with optional release details, evidence checks, and portable tldraw or PNG exports.",
+    "version": "1.11.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-journey-map",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-pr-flow",
+    "name": "kc-pr-flow",
+    "description": "PR lifecycle workflow — create (ship chain), review (incl. Trail of Bits security subagents + 5 pr-review-toolkit agents covering correctness/comments/silent-failure/type-design/test-coverage, optional Codex cross-model second opinion, cross-file doc-claim verification, per-agent 1-10 confidence calibration), resolve review threads with cross-review verdict persistence (suppress prior-dismissed findings across review cycles), commit reorg, announce, and automated daemon",
+    "version": "1.12.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-pr-flow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-dev-flow",
+    "name": "kc-dev-flow",
+    "description": "No longer maintained; use kc-dev-flow-2. Profile-native POC, Pilot, and Production delivery routes that load one minimal authority core plus only the selected stage contract in Claude Code or Codex",
+    "version": "4.6.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-dev-flow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-ship-flow",
+    "name": "kc-ship-flow",
+    "description": "Batch delivery wrapper over kc-dev-flow and Spacedock: dispatch dev tasks to Conductor cloud, watch to a prepared validation gate, e2e gate, UAT handoff, close receipt",
+    "version": "0.3.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-ship-flow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-dev-flow-2",
+    "name": "kc-dev-flow-2",
+    "description": "Development workflow run by Spacedock, with profile principles, stage skills, advisory roles, an observer and optional extensions.",
+    "version": "0.41.0",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-dev-flow-2",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1176993017-kc-adr",
+    "name": "kc-adr",
+    "description": "Experimental. Teaches agents to read an ADR at an exact commit and check its digest, tell whether it is still in force, and put new information in the one place it belongs.",
+    "version": "0.2.2",
+    "author": "iamcxa",
+    "repository": "https://github.com/iamcxa/kc-claude-plugins",
+    "manifestPath": "./kc-adr",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1176993017",
+      "marketplaceName": "kc-claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
