@@ -1,18 +1,664 @@
 [
   {
-    "id": "1109103275-claude-craft",
-    "name": "claude-craft",
-    "description": "Multi-stack framework: 31 specialized agents (+39 infra on-demand), 125 commands across 15 namespaces, BMAD v6 sprint workflow, browser QA automation, and token optimization (RTK). 5 languages.",
-    "version": "9.3.0",
+    "id": "1109103275-bear-angular",
+    "name": "bear-angular",
+    "description": "Angular 22: Frontend TS with Signals, Zoneless, httpResource, Signal Forms. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
-    "manifestPath": "./",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-angular",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-ansible",
+    "name": "bear-ansible",
+    "description": "Ansible: automation architecture, deployment setup, security audit and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-ansible",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-common",
+    "name": "bear-common",
+    "description": "Shared agents, skills, rules, checklists and token/CI/ADR utilities (hooks live in bear-hooks).",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-common",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-coolify",
+    "name": "bear-coolify",
+    "description": "Coolify: self-hosted PaaS setup, deployment, backups and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-coolify",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-csharp",
+    "name": "bear-csharp",
+    "description": "C# / .NET 10 LTS / C# 14: Backend with Clean Architecture, CQRS, MediatR, EF Core. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-csharp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-docker",
+    "name": "bear-docker",
+    "description": "Docker: Dockerfile, Compose, CI/CD image pipelines and debugging, with specialist agents.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-docker",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-flutter",
+    "name": "bear-flutter",
+    "description": "Flutter / Dart 3.50 / Dart 3.14: Mobile Dart with BLoC v9, Riverpod 3, Material 3, Impeller. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-flutter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-frankenphp",
+    "name": "bear-frankenphp",
+    "description": "FrankenPHP: PHP application server architecture, deployment setup, security audit and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-frankenphp",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-gate",
+    "name": "bear-gate",
+    "description": "Quality gates: PRD, tech spec, backlog, sprint, story, alignment, commit, merge and release.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-gate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-hcloud",
+    "name": "bear-hcloud",
+    "description": "Hetzner Cloud (hcloud): architecture, deployment setup, security audit and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-hcloud",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-hooks",
+    "name": "bear-hooks",
+    "description": "Default safety hooks: network guard, dangerous-command blocker, sensitive-file protection, pre-commit check and output-size hint (guards fail closed).",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-hooks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-hooks-full",
+    "name": "bear-hooks-full",
+    "description": "Extra hooks of the full profile: quality gate on stop, post-edit lint, tool-failure log, session init/end and Slack notifications. Install it next to bear-hooks.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-hooks-full",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-hooks-memory",
+    "name": "bear-hooks-memory",
+    "description": "Cross-session memory hooks backed by SQLite (session start, prompt submit, post-tool, pre-compact, session end).",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-hooks-memory",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-kubernetes",
+    "name": "bear-kubernetes",
+    "description": "Kubernetes: architecture, deployment setup, security audit and troubleshooting.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-kubernetes",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-laravel",
+    "name": "bear-laravel",
+    "description": "Laravel 13.x / PHP 8.3+: PHP backend with Actions, Pest 5, Sanctum, AI SDK, Passkey. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-laravel",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-opentofu",
+    "name": "bear-opentofu",
+    "description": "OpenTofu: infrastructure-as-code architecture, deployment setup, security audit and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-opentofu",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-paperclip",
+    "name": "bear-paperclip",
+    "description": "Paperclip 2026.1221.0: Governance-first integration platform (control plane + adapters). Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-paperclip",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-pgbouncer",
+    "name": "bear-pgbouncer",
+    "description": "PgBouncer: connection pooling architecture, deployment setup, security audit and debugging.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-pgbouncer",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-php",
+    "name": "bear-php",
+    "description": "PHP 8.6: Backend PHP 8.6 with PSR-12, PHPStan, Pest PHP. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-php",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-project",
+    "name": "bear-project",
+    "description": "Project management: epics, stories, tasks, backlog and sprint tracking with product-owner and tech-lead agents.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-project",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-python",
+    "name": "bear-python",
+    "description": "Python 3.15 / 3.14+: Backend with FastAPI, Pydantic, free-threading, JIT. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-python",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-qa",
+    "name": "bear-qa",
+    "description": "Browser acceptance testing (QA Recette) with regression registry and TDD bug fixing.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-react",
+    "name": "bear-react",
+    "description": "React 19.3 + Compiler 1.0: Frontend JS/TS with Hooks, Compiler 1.0, Server Components. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-react",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-reactnative",
+    "name": "bear-reactnative",
+    "description": "React Native 0.88: Mobile JS/TS New Architecture (JSI, TurboModules, Fabric). Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-reactnative",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-ruby",
+    "name": "bear-ruby",
+    "description": "Ruby / Rails 8.1 / Ruby 4.0: Backend Ruby 4.0 with Rails 8.1, Hotwire, Solid Queue, RSpec/Minitest. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-ruby",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-rust",
+    "name": "bear-rust",
+    "description": "Rust / Axum 0.8 / Rust 1.100: Backend Rust 1.100 (edition 2024) with Axum 0.8, Tokio, SQLx, cargo-nextest. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-rust",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-symfony",
+    "name": "bear-symfony",
+    "description": "Symfony / PHP 8.2 / PHP 8.4+: PHP backend with Clean Architecture, DDD, API Platform. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-symfony",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-tauri",
+    "name": "bear-tauri",
+    "description": "Tauri 2.13: Desktop & mobile apps: Rust core + web frontend, capabilities/permissions, plugins, signed updater. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-tauri",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-team",
+    "name": "bear-team",
+    "description": "Parallel multi-agent teams: audit, security review and sprint delivery.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-team",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-uiux",
+    "name": "bear-uiux",
+    "description": "UI/UX/accessibility audits, component specs, design tokens, user flows and DESIGN.md.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-uiux",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-vercel",
+    "name": "bear-vercel",
+    "description": "Vercel 69.10.0: Framework-agnostic deployment platform: vercel.json, Functions (Node.js/Fluid Compute), ISR, Cron Jobs, Storage. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-vercel",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-vite",
+    "name": "bear-vite",
+    "description": "Vite 8.4: Framework-agnostic build tool: vanilla JS/TS, library authoring, multi-page apps. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-vite",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-vuejs",
+    "name": "bear-vuejs",
+    "description": "Vue.js 3.5+: Frontend JS/TS with Composition API, Pinia, Vitest. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-vuejs",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-wordpress",
+    "name": "bear-wordpress",
+    "description": "WordPress 7.2: Plugins & block themes: blocks (block.json), REST API, WP-CLI, WPCS/PHPStan, wp-env; WooCommerce as opt-in skill. Audit and generation commands, reviewer agent and stack skills.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-wordpress",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1109103275-bear-workflow",
+    "name": "bear-workflow",
+    "description": "BMAD v6 sprint workflow: init, plan, design, start, implement, review, retro and status.",
+    "version": "11.3.0",
+    "author": "TheBeardedBearSAS",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
+    "manifestPath": "./marketplaces/en/plugins/bear-workflow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1109103275",
+      "marketplaceName": "bear-craft",
       "skills": [],
       "strict": false,
       "modsCount": 0
@@ -24,14 +670,14 @@
     "description": "name: aggregates",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/aggregates",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -41,14 +687,14 @@
     "description": "name: api-gateway",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/api-gateway",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -58,14 +704,14 @@
     "description": "name: architect",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/architect",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -75,14 +721,14 @@
     "description": "name: architecture-clean-ddd",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/architecture-clean-ddd",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -92,14 +738,14 @@
     "description": "name: architecture",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/architecture",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -109,14 +755,14 @@
     "description": "name: async",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/async",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -126,14 +772,14 @@
     "description": "name: atomic-tasks",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/atomic-tasks",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -143,14 +789,14 @@
     "description": "name: coding-standards",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/coding-standards",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -160,14 +806,14 @@
     "description": "name: cqrs",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/cqrs",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -177,14 +823,14 @@
     "description": "name: ddd-patterns",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/ddd-patterns",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -194,14 +840,14 @@
     "description": "name: debug-methodical",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/debug-methodical",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -211,14 +857,14 @@
     "description": "name: design-md-convention",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/design-md-convention",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -228,14 +874,14 @@
     "description": "name: docker-hadolint",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/docker-hadolint",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -245,14 +891,14 @@
     "description": "name: doctrine-extensions",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/doctrine-extensions",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -262,14 +908,14 @@
     "description": "name: documentation",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/documentation",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -279,14 +925,14 @@
     "description": "name: domain-events",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/domain-events",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -296,14 +942,14 @@
     "description": "name: dynamic-workflows",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/dynamic-workflows",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -313,14 +959,14 @@
     "description": "name: ecosystem-tools",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/ecosystem-tools",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -330,14 +976,14 @@
     "description": "name: edge-computing",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/edge-computing",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -347,14 +993,14 @@
     "description": "name: event-driven",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/event-driven",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -364,14 +1010,14 @@
     "description": "name: git-workflow",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/git-workflow",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -381,14 +1027,14 @@
     "description": "name: graphql",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/graphql",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -398,14 +1044,14 @@
     "description": "name: i18n",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/i18n",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -415,14 +1061,14 @@
     "description": "name: kiss-dry-yagni",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/kiss-dry-yagni",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -432,14 +1078,14 @@
     "description": "name: monorepo",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/monorepo",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -449,14 +1095,14 @@
     "description": "name: multitenant",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/multitenant",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -466,14 +1112,14 @@
     "description": "name: navigation",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/navigation",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -483,14 +1129,14 @@
     "description": "name: observability",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/observability",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -500,14 +1146,14 @@
     "description": "name: parallel-worktrees",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/parallel-worktrees",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -517,14 +1163,14 @@
     "description": "name: performance",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/performance",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -534,14 +1180,14 @@
     "description": "name: quality-tools",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/quality-tools",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -551,14 +1197,14 @@
     "description": "name: remotion",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/remotion",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -568,14 +1214,14 @@
     "description": "name: security-flutter",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/security-flutter",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -585,14 +1231,14 @@
     "description": "name: security-react",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/security-react",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -602,14 +1248,14 @@
     "description": "name: security-reactnative",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/security-reactnative",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -619,14 +1265,14 @@
     "description": "name: security-symfony",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/security-symfony",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -636,14 +1282,14 @@
     "description": "name: security",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/security",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -653,14 +1299,14 @@
     "description": "name: socratic-brainstorm",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/socratic-brainstorm",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -670,14 +1316,14 @@
     "description": "name: solid-principles",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/solid-principles",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -687,14 +1333,14 @@
     "description": "name: state-management",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/state-management",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -704,14 +1350,14 @@
     "description": "name: sub-agents-patterns",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/sub-agents-patterns",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -721,14 +1367,14 @@
     "description": "name: testing-flutter",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing-flutter",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -738,14 +1384,14 @@
     "description": "name: testing-python",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing-python",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -755,14 +1401,14 @@
     "description": "name: testing-react",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing-react",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -772,14 +1418,14 @@
     "description": "name: testing-reactnative",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing-reactnative",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -789,14 +1435,14 @@
     "description": "name: testing-symfony",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing-symfony",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -806,14 +1452,14 @@
     "description": "name: testing",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/testing",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -823,14 +1469,14 @@
     "description": "name: tooling",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/tooling",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -840,14 +1486,14 @@
     "description": "name: value-objects",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/value-objects",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -857,14 +1503,14 @@
     "description": "name: wasm",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/wasm",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   },
@@ -874,14 +1520,14 @@
     "description": "name: workflow-analysis",
     "version": "1.0.0",
     "author": "TheBeardedBearSAS",
-    "repository": "https://github.com/TheBeardedBearSAS/claude-craft",
+    "repository": "https://github.com/TheBeardedBearSAS/bear-craft",
     "manifestPath": ".claude/skills/workflow-analysis",
     "isValid": true,
     "errors": [],
     "warnings": [],
     "metadata": {
       "marketplaceId": "1109103275",
-      "marketplaceName": "claude-craft",
+      "marketplaceName": "bear-craft",
       "hasSkillMd": true
     }
   }
