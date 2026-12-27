@@ -3,7 +3,7 @@
     "id": "1120609501-claude-copilot",
     "name": "claude-copilot",
     "description": "Claude Copilot — specialized agents (ta/me/qa/sd/do/doc/kc), skills, commands, and hooks that give Claude persistent memory, expert methodology, and task tracking.",
-    "version": "5.15.3",
+    "version": "5.36.0",
     "author": "Claude Copilot contributors",
     "repository": "https://github.com/Everyone-Needs-A-Copilot/claude-copilot",
     "manifestPath": "",
@@ -16,6 +16,40 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1120609501-cleanup",
+    "name": "cleanup",
+    "description": "name: cleanup",
+    "version": "1.0.0",
+    "author": "Claude Copilot contributors",
+    "repository": "https://github.com/Everyone-Needs-A-Copilot/claude-copilot",
+    "manifestPath": ".claude/skills/cleanup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1120609501",
+      "marketplaceName": "claude-copilot",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1120609501-new-product",
+    "name": "new-product",
+    "description": "name: new-product",
+    "version": "1.0.0",
+    "author": "Claude Copilot contributors",
+    "repository": "https://github.com/Everyone-Needs-A-Copilot/claude-copilot",
+    "manifestPath": ".claude/skills/new-product",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1120609501",
+      "marketplaceName": "claude-copilot",
+      "hasSkillMd": true
     }
   }
 ]

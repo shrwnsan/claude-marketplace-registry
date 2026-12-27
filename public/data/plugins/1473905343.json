@@ -1,0 +1,661 @@
+[
+  {
+    "id": "1473905343-ai-dev-notes",
+    "name": "ai-dev-notes",
+    "description": "Reviewed notes on AI and developer tools (Claude Code skills and plugins, agents, AI-built web design, local LLMs, RAG) as a Claude Code skill. Each note credits and links its source.",
+    "version": "2026.12.27",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "skills": [
+        "./skills/ai-dev-notes"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1473905343-coding-agent-workflow",
+    "name": "coding-agent-workflow",
+    "description": "Skills for working well with Claude Code: setup and core plugins, CLAUDE.md rules, session handoffs, token and usage budgets, finding and vetting third-party skills, writing your own skills, parallel agents in worktrees, spec-build-review loops, PR review and comment cleanup, and porting hot code to Rust.",
+    "version": "2026.12.27",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "skills": [
+        "./skills/coding-agent-bootstrap",
+        "./skills/agent-instructions-authoring",
+        "./skills/session-handoff",
+        "./skills/token-budget",
+        "./skills/skill-discovery-vetting",
+        "./skills/skill-authoring-audit",
+        "./skills/multi-agent-worktrees",
+        "./skills/spec-build-review-loop",
+        "./skills/pr-review-and-comments",
+        "./skills/rust-hot-path-port"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1473905343-ai-design",
+    "name": "ai-design",
+    "description": "Skills for AI-built visuals: making AI-generated UI look designed, DESIGN.md and Figma to code, diagrams, interactive HTML output, image and SVG editing, and video editing with Claude.",
+    "version": "2026.12.27",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "skills": [
+        "./skills/ai-ui-design-polish",
+        "./skills/design-system-figma",
+        "./skills/visual-diagrams",
+        "./skills/interactive-html-output",
+        "./skills/image-svg-editing",
+        "./skills/ai-video-editing"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1473905343-dev-tools",
+    "name": "dev-tools",
+    "description": "Skills for building and shipping software: frontend architecture and performance, website launch and security, browser and mobile QA, local LLMs, RAG document pipelines, open-source stack choices, public APIs and datasets, onboarding to unfamiliar repos, study and coding practice, learning roadmaps for system design, LLMs, RAG, agents, ML and cloud security, Windows dev setup, home Wi-Fi diagnosis, and Android TV debloating.",
+    "version": "2026.12.27",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "skills": [
+        "./skills/frontend-architecture",
+        "./skills/website-launch-security",
+        "./skills/browser-mobile-qa",
+        "./skills/run-local-llm",
+        "./skills/rag-document-pipeline",
+        "./skills/oss-stack-selector",
+        "./skills/public-api-finder",
+        "./skills/repo-onboarding",
+        "./skills/study-workflows",
+        "./skills/learning-roadmaps",
+        "./skills/windows-dev-setup",
+        "./skills/home-wifi-diagnosis",
+        "./skills/android-tv-setup"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1473905343-writing-and-decisions",
+    "name": "writing-and-decisions",
+    "description": "Skills for text and judgement: writing that does not read as AI-generated, and pressure-testing decisions and product ideas with structured advisors and product frameworks.",
+    "version": "2026.12.27",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "skills": [
+        "./skills/anti-ai-writing",
+        "./skills/decision-council"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1473905343-agent-instructions-authoring",
+    "name": "agent-instructions-authoring",
+    "description": "name: agent-instructions-authoring",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/agent-instructions-authoring",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-ai-ui-design-polish",
+    "name": "ai-ui-design-polish",
+    "description": "name: ai-ui-design-polish",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/ai-ui-design-polish",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-ai-video-editing",
+    "name": "ai-video-editing",
+    "description": "name: ai-video-editing",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/ai-video-editing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-android-tv-setup",
+    "name": "android-tv-setup",
+    "description": "name: android-tv-setup",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/android-tv-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-anti-ai-writing",
+    "name": "anti-ai-writing",
+    "description": "name: anti-ai-writing",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/anti-ai-writing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-browser-mobile-qa",
+    "name": "browser-mobile-qa",
+    "description": "name: browser-mobile-qa",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/browser-mobile-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-coding-agent-bootstrap",
+    "name": "coding-agent-bootstrap",
+    "description": "name: coding-agent-bootstrap",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/coding-agent-bootstrap",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-decision-council",
+    "name": "decision-council",
+    "description": "name: decision-council",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/decision-council",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-design-system-figma",
+    "name": "design-system-figma",
+    "description": "name: design-system-figma",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/design-system-figma",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-frontend-architecture",
+    "name": "frontend-architecture",
+    "description": "name: frontend-architecture",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/frontend-architecture",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-home-wifi-diagnosis",
+    "name": "home-wifi-diagnosis",
+    "description": "name: home-wifi-diagnosis",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/home-wifi-diagnosis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-image-svg-editing",
+    "name": "image-svg-editing",
+    "description": "name: image-svg-editing",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/image-svg-editing",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-interactive-html-output",
+    "name": "interactive-html-output",
+    "description": "name: interactive-html-output",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/interactive-html-output",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-learning-roadmaps",
+    "name": "learning-roadmaps",
+    "description": "name: learning-roadmaps",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/learning-roadmaps",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-multi-agent-worktrees",
+    "name": "multi-agent-worktrees",
+    "description": "name: multi-agent-worktrees",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/multi-agent-worktrees",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-oss-stack-selector",
+    "name": "oss-stack-selector",
+    "description": "name: oss-stack-selector",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/oss-stack-selector",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-pr-review-and-comments",
+    "name": "pr-review-and-comments",
+    "description": "name: pr-review-and-comments",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/pr-review-and-comments",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-public-api-finder",
+    "name": "public-api-finder",
+    "description": "name: public-api-finder",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/public-api-finder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-rag-document-pipeline",
+    "name": "rag-document-pipeline",
+    "description": "name: rag-document-pipeline",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/rag-document-pipeline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-repo-onboarding",
+    "name": "repo-onboarding",
+    "description": "name: repo-onboarding",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/repo-onboarding",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-run-local-llm",
+    "name": "run-local-llm",
+    "description": "name: run-local-llm",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/run-local-llm",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-rust-hot-path-port",
+    "name": "rust-hot-path-port",
+    "description": "name: rust-hot-path-port",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/rust-hot-path-port",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-session-handoff",
+    "name": "session-handoff",
+    "description": "name: session-handoff",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/session-handoff",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-skill-authoring-audit",
+    "name": "skill-authoring-audit",
+    "description": "name: skill-authoring-audit",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/skill-authoring-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-skill-discovery-vetting",
+    "name": "skill-discovery-vetting",
+    "description": "name: skill-discovery-vetting",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/skill-discovery-vetting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-spec-build-review-loop",
+    "name": "spec-build-review-loop",
+    "description": "name: spec-build-review-loop",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/spec-build-review-loop",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-study-workflows",
+    "name": "study-workflows",
+    "description": "name: study-workflows",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/study-workflows",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-token-budget",
+    "name": "token-budget",
+    "description": "name: token-budget",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/token-budget",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-visual-diagrams",
+    "name": "visual-diagrams",
+    "description": "name: visual-diagrams",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/visual-diagrams",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-website-launch-security",
+    "name": "website-launch-security",
+    "description": "name: website-launch-security",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/website-launch-security",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1473905343-windows-dev-setup",
+    "name": "windows-dev-setup",
+    "description": "name: windows-dev-setup",
+    "version": "1.0.0",
+    "author": "shivarya",
+    "repository": "https://github.com/shivarya/ai-dev-notes",
+    "manifestPath": "skills/windows-dev-setup",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1473905343",
+      "marketplaceName": "ai-dev-notes",
+      "hasSkillMd": true
+    }
+  }
+]

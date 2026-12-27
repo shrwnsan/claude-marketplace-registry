@@ -19,6 +19,447 @@
     }
   },
   {
+    "id": "1105022950-cm-core",
+    "name": "cm-core",
+    "description": "Always-on base: the skills the rules, hooks and commands call by name - git and GitHub flow, push preflight, review, dependency and prompt-injection defense, security audit, loop governance, repo audit, Claude Code internals, tool routing, inter-session mail",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./tool-discovery",
+        "./git-ops",
+        "./github-ops",
+        "./push-preflight",
+        "./review",
+        "./supply-chain-defense",
+        "./prompt-injection-defense",
+        "./security-ops",
+        "./loop-ops",
+        "./repo-doctor",
+        "./claude-code-ops",
+        "./pigeon"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-fleet",
+    "name": "cm-fleet",
+    "description": "Parallel agent work: worker fan-out, test-gated landing, improvement loops, cloud sandboxes",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./parallel-ops",
+        "./fleet-ops",
+        "./fleet-worker",
+        "./iterate",
+        "./moonshot",
+        "./spawn",
+        "./sandbox-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-agent-dev",
+    "name": "cm-agent-dev",
+    "description": "Building on and extending Claude: the Claude API, MCP servers, skill authoring, evals, permissions, session analysis and recovery",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./claude-api-ops",
+        "./mcp-ops",
+        "./skill-creator",
+        "./auto-skill",
+        "./evals-ops",
+        "./deadweight",
+        "./setperms",
+        "./introspect",
+        "./summon"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-shell",
+    "name": "cm-shell",
+    "description": "Modern CLI tool skills: file and code search, find-and-replace, line counts, JSON/YAML processing, log analysis, document conversion, task running",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./file-search",
+        "./find-replace",
+        "./structural-search",
+        "./code-stats",
+        "./data-processing",
+        "./log-ops",
+        "./markitdown",
+        "./task-runner"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-project",
+    "name": "cm-project",
+    "description": "Project knowledge and planning: decision records, doc consolidation, knowledge bundles, scaffolding, plans, code explanation, tech-debt scans, Linear",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./adr-ops",
+        "./doc-scanner",
+        "./okf-ops",
+        "./scaffold",
+        "./project-planner",
+        "./explain",
+        "./atomise",
+        "./techdebt",
+        "./linear-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-quality",
+    "name": "cm-quality",
+    "description": "Testing, debugging and change safety: test engineering, Playwright, Cypress, debugging, profiling, refactoring, migrations",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./test-engineering",
+        "./playwright-ops",
+        "./cypress-ops",
+        "./debug-ops",
+        "./perf-ops",
+        "./refactor-ops",
+        "./fineprint",
+        "./statecraft",
+        "./hindsight",
+        "./migrate-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-python",
+    "name": "cm-python",
+    "description": "Python: environments, typing, async, pytest, FastAPI, databases, observability, CLIs, PyPI publishing, Django Unfold admin",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./python-env",
+        "./python-typing-ops",
+        "./python-async-ops",
+        "./python-pytest-ops",
+        "./python-fastapi-ops",
+        "./python-database-ops",
+        "./python-observability-ops",
+        "./python-cli-ops",
+        "./pypi-ops",
+        "./unfold-admin"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-frontend",
+    "name": "cm-frontend",
+    "description": "JavaScript and TypeScript front ends: React, Vue, Next.js, Astro, Tailwind, shadcn/ui, Payload CMS, accessibility, Core Web Vitals, package managers",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./javascript-ops",
+        "./typescript-ops",
+        "./react-ops",
+        "./vue-ops",
+        "./nextjs-ops",
+        "./astro-ops",
+        "./tailwind-ops",
+        "./shadcn-ops",
+        "./payloadcms-ops",
+        "./a11y-ops",
+        "./web-perf-ops",
+        "./package-manager-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-php",
+    "name": "cm-php",
+    "description": "PHP sites: Craft CMS, Laravel, DDEV local environments, Mix-to-Vite and Vue 2-to-3 front-end upgrades",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./craftcms-ops",
+        "./laravel-ops",
+        "./ddev-ops",
+        "./frontend-upgrade-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-backend",
+    "name": "cm-backend",
+    "description": "Services and command-line tools: API design, REST, authentication and authorization, Hono, Go, Rust, Bash, CLI patterns",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./api-design-ops",
+        "./rest-ops",
+        "./auth-ops",
+        "./hono-ops",
+        "./go-ops",
+        "./rust-ops",
+        "./bash-ops",
+        "./cli-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-data",
+    "name": "cm-data",
+    "description": "Databases and analysis: PostgreSQL, SQLite, SQL patterns, R, LevelDB stores",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./postgres-ops",
+        "./sqlite-ops",
+        "./sql-ops",
+        "./r-ops",
+        "./leveldb-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-devops",
+    "name": "cm-devops",
+    "description": "Infrastructure and delivery: Docker, Kubernetes, Terraform, CI/CD, nginx, monitoring, Sentry, Cloudflare, Process Compose, portless",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./docker-ops",
+        "./kubernetes-ops",
+        "./terraform-ops",
+        "./ci-cd-ops",
+        "./nginx-ops",
+        "./monitoring-ops",
+        "./sentry-ops",
+        "./cloudflare-ops",
+        "./process-compose-ops",
+        "./portless-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-systems",
+    "name": "cm-systems",
+    "description": "Workstation and network diagnosis: Windows, macOS, DNS and routing, Asus routers, CA trust checks",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./windows-ops",
+        "./mac-ops",
+        "./net-ops",
+        "./asus-router-ops",
+        "./ca-trust-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-design",
+    "name": "cm-design",
+    "description": "Design assets: colour, icons, SVG brand tinting, Figma",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./color-ops",
+        "./icon-ops",
+        "./svg-brand-tint-ops",
+        "./figma-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-graphics",
+    "name": "cm-graphics",
+    "description": "Creative coding: generative art, three.js, isometric scenes, Mapbox maps",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./genart-ops",
+        "./threejs-ops",
+        "./isometric-ops",
+        "./mapbox-ops"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1105022950-cm-media",
+    "name": "cm-media",
+    "description": "Media files: ffmpeg, yt-dlp, background removal, screenshots",
+    "version": "",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "./skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "skills": [
+        "./ffmpeg-ops",
+        "./ytdlp-ops",
+        "./rembg-ops",
+        "./screenshot"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
     "id": "1105022950-a11y-ops",
     "name": "a11y-ops",
     "description": "name: a11y-ops",
@@ -376,6 +817,23 @@
     }
   },
   {
+    "id": "1105022950-deadweight",
+    "name": "deadweight",
+    "description": "name: deadweight",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/deadweight",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-debug-ops",
     "name": "debug-ops",
     "description": "name: debug-ops",
@@ -529,6 +987,23 @@
     }
   },
   {
+    "id": "1105022950-fineprint",
+    "name": "fineprint",
+    "description": "name: fineprint",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/fineprint",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1105022950-fleet-ops",
     "name": "fleet-ops",
     "description": "name: fleet-ops",
@@ -638,6 +1113,23 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/go-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1105022950-hindsight",
+    "name": "hindsight",
+    "description": "name: hindsight",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/hindsight",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -944,6 +1436,23 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/monitoring-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1105022950-moonshot",
+    "name": "moonshot",
+    "description": "name: moonshot",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/moonshot",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1692,6 +2201,23 @@
     "author": "0xDarkMatter",
     "repository": "https://github.com/0xDarkMatter/claude-mods",
     "manifestPath": "skills/sqlite-ops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1105022950",
+      "marketplaceName": "claude-mods",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1105022950-statecraft",
+    "name": "statecraft",
+    "description": "name: statecraft",
+    "version": "1.0.0",
+    "author": "0xDarkMatter",
+    "repository": "https://github.com/0xDarkMatter/claude-mods",
+    "manifestPath": "skills/statecraft",
     "isValid": true,
     "errors": [],
     "warnings": [],

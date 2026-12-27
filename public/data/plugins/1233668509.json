@@ -575,7 +575,7 @@
     "id": "1233668509-s1000d-writer-mcp",
     "name": "s1000d-writer-mcp",
     "description": "S1000D® のデータモジュールを、LLM が XML を書かずに作るための MCP server（6 tools）。LLM は構造化した下書き（draft）を渡し、サーバーが XML を組み立て、XSD・BREX・参照で検証し、候補が 1 つに決まる修正（exact）だけを自動で適用する（build_data_module / convert_manual）。複数の候補がある修正は選択を受けて適用し、候補の外の値は受け付けない（apply_fixes）。コメント DM の作成（create_comment）と、翻訳用の文の取り出しと書き戻し（extract_segments / apply_segments）も行う。LLM が書いた XML は受け取らず、既定では何も書き込まず（write: true のときだけ）、S1000D への準拠の判定や重大度の解釈はしない。XSD 検証を行うには、s1000d.org から入手した配布物の展開先を環境変数 S1000D_SPEC_DIR で、CSDB を S1000D_CSDB_DIR で指定してから使う。ASD とは無関係の個人プロジェクト。",
-    "version": "0.21.0",
+    "version": "0.22.0",
     "author": "shuji-bonji",
     "repository": "https://github.com/shuji-bonji/claude-plugins",
     "manifestPath": {
@@ -619,7 +619,7 @@
     "id": "1233668509-s1000d-publish",
     "name": "s1000d-publish",
     "description": "構造化した下書き（DraftDataModule）から S1000D® のデータモジュールを 1 件ずつ作り、検証を通して CSDB に入れる手順の Skill。s1000d-writer-mcp の build_data_module で組み立て、残った修正は候補の中から利用者が選び、書き込み後に s1000d-verify-mcp で確かめ、DML との照合結果を含む Publish Report を返す。XML は書かず、S1000D への準拠は判定しない。ASD とは無関係の個人プロジェクト。",
-    "version": "0.11.0",
+    "version": "0.12.1",
     "author": "shuji-bonji",
     "repository": "https://github.com/shuji-bonji/claude-plugins",
     "manifestPath": {
@@ -641,7 +641,7 @@
     "id": "1233668509-s1000d-review",
     "name": "s1000d-review",
     "description": "S1000D のデータモジュールのレビュー Skill。reader で DM を構造として読み、verify の suggest_fixes（機械で判定できること）、BREX の nonContextRules、文章（用語集）の 3 つの観点を書き分けて指摘を集め、利用者が選んだ指摘を writer の create_comment で comment DM にする。Review Report を返す。ASD とは無関係の個人プロジェクト。S1000D® は ASD の登録商標。",
-    "version": "0.1.7",
+    "version": "0.1.9",
     "author": "shuji-bonji",
     "repository": "https://github.com/shuji-bonji/claude-plugins",
     "manifestPath": {

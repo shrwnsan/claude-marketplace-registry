@@ -1,8 +1,8 @@
 [
   {
-    "id": "1026176642-claude-code-template",
-    "name": "claude-code-template",
-    "description": "Comprehensive Claude Code starter template.",
+    "id": "1026176642-dev-starter-kit",
+    "name": "dev-starter-kit",
+    "description": "Opinionated Claude Code starter kit: commands, subagents, skills, output styles, theme, MCP servers.",
     "version": "",
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
@@ -43,23 +43,6 @@
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
     "manifestPath": ".claude/skills/api-design",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1026176642",
-      "marketplaceName": "claude-code-template",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1026176642-code-review",
-    "name": "code-review",
-    "description": "name: code-review",
-    "version": "1.0.0",
-    "author": "scotthavird",
-    "repository": "https://github.com/scotthavird/claude-code-template",
-    "manifestPath": ".claude/skills/code-review",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -111,6 +94,23 @@
     "author": "scotthavird",
     "repository": "https://github.com/scotthavird/claude-code-template",
     "manifestPath": ".claude/skills/performance-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1026176642",
+      "marketplaceName": "claude-code-template",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1026176642-review-checklist",
+    "name": "review-checklist",
+    "description": "name: review-checklist",
+    "version": "1.0.0",
+    "author": "scotthavird",
+    "repository": "https://github.com/scotthavird/claude-code-template",
+    "manifestPath": ".claude/skills/review-checklist",
     "isValid": true,
     "errors": [],
     "warnings": [],

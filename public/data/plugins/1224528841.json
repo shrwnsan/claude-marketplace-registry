@@ -1,0 +1,689 @@
+[
+  {
+    "id": "1224528841-code-simplifier",
+    "name": "code-simplifier",
+    "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/code-simplifier",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-claude-code-setup",
+    "name": "claude-code-setup",
+    "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/claude-code-setup",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-skill-creator",
+    "name": "skill-creator",
+    "description": "Create new skills, improve existing skills, and measure skill performance.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/skill-creator",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-plugin-dev",
+    "name": "plugin-dev",
+    "description": "Comprehensive toolkit for developing Claude Code plugins. Includes expert skills covering hooks, MCP integration, commands, agents, and best practices.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/plugin-dev",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-hookify",
+    "name": "hookify",
+    "description": "Easily create custom hooks to prevent unwanted behaviors by analyzing conversation patterns or from explicit instructions.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/hookify",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-pyright-lsp",
+    "name": "pyright-lsp",
+    "description": "Python language server (Pyright) for type checking and code intelligence.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/pyright-lsp",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-typescript-lsp",
+    "name": "typescript-lsp",
+    "description": "TypeScript/JavaScript language server for enhanced code intelligence.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/typescript-lsp",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-csharp-lsp",
+    "name": "csharp-lsp",
+    "description": "C# language server (OmniSharp/Roslyn) for code intelligence in .NET projects.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/csharp-lsp",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-pr-review-toolkit",
+    "name": "pr-review-toolkit",
+    "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/pr-review-toolkit",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-claude-md-management",
+    "name": "claude-md-management",
+    "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/claude-md-management",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-code-review",
+    "name": "code-review",
+    "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring to filter false positives.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/code-review",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-commit-commands",
+    "name": "commit-commands",
+    "description": "Commands for git commit workflows including commit, push, and PR creation.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/commit-commands",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-security-guidance",
+    "name": "security-guidance",
+    "description": "Security reminder hook that warns about potential security issues when editing files, including command injection, XSS, and unsafe code patterns.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/security-guidance",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-session-report",
+    "name": "session-report",
+    "description": "Generate an explorable HTML report of Claude Code session usage - tokens, cache efficiency, subagents, skills, and the most expensive prompts.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/anthropics/claude-plugins-official.git",
+      "path": "plugins/session-report",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-context7-plugin",
+    "name": "context7-plugin",
+    "description": "Upstash Context7 MCP server for up-to-date documentation lookup. Pull version-specific documentation and code examples directly from source repositories into your LLM context.",
+    "version": "1.14.1",
+    "author": "Upstash",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/upstash/context7.git",
+      "path": "plugins/claude/context7",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-context7-cli",
+    "name": "context7-cli",
+    "description": "Context7 CLI tooling - bundles ctx7 CLI skill and find-docs skill from upstash/context7. Use for library documentation lookup and skill management via the ctx7 CLI without requiring the MCP server.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/context7-cli",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-gh-community",
+    "name": "gh-community",
+    "description": "Custom topic-organized refactor of gh-cli skill from github/awesome-copilot. Slim SKILL.md + references/ split by GitHub feature area. Use for gh CLI workflows: repos, PRs, issues, releases, Actions, secrets, gists.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/gh-community",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-cc-toolkit",
+    "name": "cc-toolkit",
+    "description": "Claude Code utility toolkit. Currently bundles cc-ask - route Claude Code / Agent SDK / Anthropic API questions to the built-in claude-code-guide agent.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/cc-toolkit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-chrome-devtools-mcp",
+    "name": "chrome-devtools-mcp",
+    "description": "Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze network requests, check console messages, and automate browser actions with Puppeteer.",
+    "version": "1.14.1",
+    "author": "vinhltt",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "sha": "a1612be8e01401cf1711c64bc2ef5da5763ba956"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-document-skills",
+    "name": "document-skills",
+    "description": "Document processing suite for Excel (xlsx), Word (docx), PowerPoint (pptx), and PDF - official Anthropic skills.",
+    "version": "1.14.1",
+    "author": "Anthropic",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/anthropics/skills.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [
+        "./skills/xlsx",
+        "./skills/docx",
+        "./skills/pptx",
+        "./skills/pdf"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-langfuse",
+    "name": "langfuse",
+    "description": "Interact with Langfuse LLM observability platform - query traces, scores, sessions, and prompts via CLI; instrument applications; access Langfuse documentation. Official skill from Langfuse.",
+    "version": "1.14.1",
+    "author": "Langfuse",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/langfuse/skills.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [
+        "./skills/langfuse"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-vercel-labs",
+    "name": "vercel-labs",
+    "description": "Curated skills from Vercel Labs. Currently bundles `find-skills` - discover and install agent skills from the open agent-skills ecosystem; activates when users ask 'how do I do X', 'find a skill for X', or want to extend agent capabilities.",
+    "version": "1.14.1",
+    "author": "Vercel Labs",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": {
+      "source": "url",
+      "url": "https://github.com/vercel-labs/skills.git",
+      "ref": "main"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [
+        "./skills/find-skills"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-research-toolkit",
+    "name": "research-toolkit",
+    "description": "Deep research toolkit. Bundles docs-seeker + research skills and researcher agent for systematic technical investigation across context7, GitHub MCP, WebFetch, WebSearch (optional Gemini CLI).",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/research-toolkit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-document-converter",
+    "name": "document-converter",
+    "description": "Document format conversion skills: XLSX to CSV, and more",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/document-converter",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [
+        "./skills/xlsx-to-csv"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-backlog-tools",
+    "name": "backlog-tools",
+    "description": "Backlog integration tools. Converts Markdown to Backlog wiki format with regex-based pipeline.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/backlog-tools",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-plugins-toolkit",
+    "name": "plugins-toolkit",
+    "description": "Tooling for Claude Code plugin authors. Currently ships plugin-bump (per-plugin version + changelog + manifest).",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/plugins-toolkit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-efcore",
+    "name": "efcore",
+    "description": "Entity Framework Core LINQ query best practices with lambda expressions. Covers query patterns, performance, anti-patterns, change tracking, bulk operations for EF Core 8/9/10.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/efcore",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-diagram-toolkit",
+    "name": "diagram-toolkit",
+    "description": "Diagram creation toolkit. Ships Excalidraw workflow guidance, editable diagram JSON patterns, and a file-based PNG render helper.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/diagram-toolkit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-tok-speed",
+    "name": "tok-speed",
+    "description": "Live model output speed for Claude Code. Logs one line per main-loop model request (time, delta, input/output tokens, duration, TTFT, tok/s) to the transcript, and draws above the prompt what the main agent is doing (thinking, the tool it runs, subagents, background shells, done or stopped) with the latest tok/s and how long agents have run this session, tagged with the model (blue) and effort (gray) of the request that produced it, a row with how full the context is and how much of the 5-hour and weekly limits is used (green, yellow or red) and when they reset, a row of session totals (uncached input, cache read, cache write and output tokens, and the cost /cost estimates, in total and per model), one row per running subagent showing its speed and run time, and one summary line per subagent run. Run time, token totals and cost carry across resume. Hosts without the band get the same readout as a plain status line.",
+    "version": "1.14.1",
+    "author": "VinhLTT",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": "./plugins/tok-speed",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1224528841-agent-plugins-changelog",
+    "name": "agent-plugins-changelog",
+    "description": "name: agent-plugins-changelog",
+    "version": "1.0.0",
+    "author": "vinhltt",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": ".claude/skills/agent-plugins-changelog",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1224528841-skill-bump",
+    "name": "skill-bump",
+    "description": "name: skill-bump",
+    "version": "1.0.0",
+    "author": "vinhltt",
+    "repository": "https://github.com/vinhltt/agent-plugins",
+    "manifestPath": ".claude/skills/skill-bump",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1224528841",
+      "marketplaceName": "agent-plugins",
+      "hasSkillMd": true
+    }
+  }
+]
