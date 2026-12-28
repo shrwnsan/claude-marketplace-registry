@@ -1,10 +1,10 @@
 {
   "source": "skills.sh (Gen / Socket / Snyk)",
-  "generatedAt": "2026-12-27T05:11:07.046Z",
+  "generatedAt": "2026-12-28T05:37:03.453Z",
   "entries": {
     "170797156": {
       "repo": "reactive/data-client",
-      "auditedAt": "2026-12-27T05:10:05.519Z",
+      "auditedAt": "2026-12-28T05:35:57.939Z",
       "skills": {
         "data-client-setup": {
           "ath": {
@@ -24,7 +24,7 @@
     },
     "654870350": {
       "repo": "clockworklabs/SpacetimeDB",
-      "auditedAt": "2026-12-27T05:10:04.486Z",
+      "auditedAt": "2026-12-28T05:35:56.414Z",
       "skills": {
         "typescript-server": {
           "ath": {
@@ -204,7 +204,7 @@
     },
     "787362890": {
       "repo": "dahlia/logtape",
-      "auditedAt": "2026-12-27T05:10:05.842Z",
+      "auditedAt": "2026-12-28T05:35:58.197Z",
       "skills": {
         "logtape": {
           "ath": {
@@ -224,7 +224,7 @@
     },
     "853906820": {
       "repo": "ouestlabs/audio-ui",
-      "auditedAt": "2026-12-27T05:10:10.779Z",
+      "auditedAt": "2026-12-28T05:36:04.112Z",
       "skills": {
         "audio-ui": {
           "ath": {
@@ -544,7 +544,7 @@
     },
     "1077819522": {
       "repo": "pascalorg/editor",
-      "auditedAt": "2026-12-27T05:10:04.824Z",
+      "auditedAt": "2026-12-28T05:35:57.062Z",
       "skills": {
         "pascal-3d": {
           "ath": {
@@ -578,7 +578,7 @@
     },
     "1081140442": {
       "repo": "daymade/claude-code-skills",
-      "auditedAt": "2026-12-27T05:10:06.596Z",
+      "auditedAt": "2026-12-28T05:35:58.554Z",
       "skills": {
         "claude-code-ops-router": {
           "ath": {
@@ -1480,7 +1480,7 @@
     },
     "1100923190": {
       "repo": "kylehughes/the-unofficial-swift-programming-language-skill",
-      "auditedAt": "2026-12-27T05:10:18.654Z",
+      "auditedAt": "2026-12-28T05:36:10.960Z",
       "skills": {
         "programming-swift": {
           "ath": {
@@ -1498,9 +1498,281 @@
         }
       }
     },
+    "1105022950": {
+      "repo": "0xDarkMatter/claude-mods",
+      "auditedAt": "2026-12-28T05:36:07.595Z",
+      "skills": {
+        "tool-discovery": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "low"
+          },
+          "analyzedAt": "2026-12-01T08:15:33.496Z"
+        },
+        "git-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:24:01.193Z"
+        },
+        "github-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-05T07:20:03.709393+00:00"
+        },
+        "push-preflight": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-01T08:15:21.088Z"
+        },
+        "review": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:15:32.854Z"
+        },
+        "supply-chain-defense": {
+          "ath": {
+            "risk": "high"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "high"
+          },
+          "analyzedAt": "2026-12-01T08:16:06.027Z"
+        },
+        "prompt-injection-defense": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-10-09T13:32:36.165Z"
+        },
+        "security-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "critical",
+            "alerts": 3,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "high"
+          },
+          "analyzedAt": "2026-12-01T08:16:08.311Z"
+        },
+        "loop-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:16:06.205Z"
+        },
+        "repo-doctor": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-23T21:43:45.900Z"
+        },
+        "claude-code-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:18:02.430Z"
+        },
+        "pigeon": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-05T07:20:03.742754+00:00"
+        },
+        "parallel-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "low"
+          },
+          "analyzedAt": "2026-12-01T08:17:55.147Z"
+        },
+        "fleet-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:16:07.933Z"
+        },
+        "fleet-worker": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "critical",
+            "alerts": 1,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-01T08:16:07.309Z"
+        },
+        "iterate": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-01T08:18:13.690Z"
+        },
+        "spawn": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-10-09T13:31:36.315Z"
+        },
+        "sandbox-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-01T08:16:37.410Z"
+        },
+        "claude-api-ops": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-01T08:16:07.467Z"
+        }
+      }
+    },
     "1111480604": {
       "repo": "kylehughes/the-unofficial-swift-concurrency-migration-skill",
-      "auditedAt": "2026-12-27T05:10:16.369Z",
+      "auditedAt": "2026-12-28T05:36:09.084Z",
       "skills": {
         "migrating-to-swift-concurrency": {
           "ath": {
@@ -1520,7 +1792,7 @@
     },
     "1122385340": {
       "repo": "HeshamFS/materials-simulation-skills",
-      "auditedAt": "2026-12-27T05:10:14.575Z",
+      "auditedAt": "2026-12-28T05:36:06.928Z",
       "skills": {
         "convergence-study": {
           "ath": {
@@ -1862,7 +2134,7 @@
     },
     "1137485434": {
       "repo": "softaworks/agent-toolkit",
-      "auditedAt": "2026-12-27T05:10:05.229Z",
+      "auditedAt": "2026-12-28T05:35:57.634Z",
       "skills": {
         "codex": {
           "ath": {
@@ -3414,7 +3686,7 @@
     },
     "1154198035": {
       "repo": "video-db/pair-programmer",
-      "auditedAt": "2026-12-27T05:10:13.018Z",
+      "auditedAt": "2026-12-28T05:36:05.769Z",
       "skills": {
         "pair-programmer": {
           "ath": {
@@ -3434,7 +3706,7 @@
     },
     "1160323352": {
       "repo": "microsoft/skills-for-fabric",
-      "auditedAt": "2026-12-27T05:10:06.998Z",
+      "auditedAt": "2026-12-28T05:36:00.029Z",
       "skills": {
         "fabriciq": {
           "ath": {
@@ -3860,7 +4132,7 @@
     },
     "1163535375": {
       "repo": "getaero-io/gtm-eng-skills",
-      "auditedAt": "2026-12-27T05:10:14.928Z",
+      "auditedAt": "2026-12-28T05:36:07.182Z",
       "skills": {
         "deepline-gtm": {
           "ath": {
@@ -3992,7 +4264,7 @@
     },
     "1166397300": {
       "repo": "mr-kelly/skills",
-      "auditedAt": "2026-12-27T05:10:25.125Z",
+      "auditedAt": "2026-12-28T05:36:16.357Z",
       "skills": {
         "agent-rules": {
           "ath": {
@@ -4278,7 +4550,7 @@
     },
     "1168714080": {
       "repo": "Masriyan/Claude-Code-CyberSecurity-Skill",
-      "auditedAt": "2026-12-27T05:10:09.470Z",
+      "auditedAt": "2026-12-28T05:36:02.631Z",
       "skills": {
         "01-recon-osint": {
           "ath": {
@@ -4564,7 +4836,7 @@
     },
     "1172955014": {
       "repo": "nordz0r/skills",
-      "auditedAt": "2026-12-27T05:10:23.265Z",
+      "auditedAt": "2026-12-28T05:36:14.916Z",
       "skills": {
         "agency-database-optimizer": {
           "ath": {
@@ -5010,7 +5282,7 @@
     },
     "1182683603": {
       "repo": "Affitor/affiliate-skills",
-      "auditedAt": "2026-12-27T05:10:08.652Z",
+      "auditedAt": "2026-12-28T05:36:01.774Z",
       "skills": {
         "affiliate-program-search": {
           "ath": {
@@ -5296,7 +5568,7 @@
     },
     "1202576122": {
       "repo": "Aperivue/medsci-skills",
-      "auditedAt": "2026-12-27T05:10:10.195Z",
+      "auditedAt": "2026-12-28T05:36:03.123Z",
       "skills": {
         "fulltext-retrieval": {
           "ath": {
@@ -5366,7 +5638,7 @@
           "snyk": {
             "risk": "medium"
           },
-          "analyzedAt": "2026-11-23T18:55:17.264Z"
+          "analyzedAt": "2026-12-28T00:05:18.472Z"
         },
         "verify-refs": {
           "ath": {
@@ -5422,7 +5694,7 @@
           "snyk": {
             "risk": "medium"
           },
-          "analyzedAt": "2026-11-23T18:58:21.101Z"
+          "analyzedAt": "2026-12-28T00:04:46.046Z"
         },
         "deidentify": {
           "ath": {
@@ -5562,7 +5834,7 @@
           "snyk": {
             "risk": "medium"
           },
-          "analyzedAt": "2026-11-23T18:54:52.867Z"
+          "analyzedAt": "2026-12-28T00:04:46.826Z"
         },
         "model-card": {
           "ath": {
@@ -5716,7 +5988,7 @@
           "snyk": {
             "risk": "low"
           },
-          "analyzedAt": "2026-11-23T18:55:13.911Z"
+          "analyzedAt": "2026-12-28T00:04:38.724Z"
         },
         "batch-cohort": {
           "ath": {
@@ -5792,7 +6064,7 @@
     },
     "1207161577": {
       "repo": "NatiCha/bunwv",
-      "auditedAt": "2026-12-27T05:10:11.160Z",
+      "auditedAt": "2026-12-28T05:36:04.361Z",
       "skills": {
         "bunwv": {
           "ath": {
@@ -5812,7 +6084,7 @@
     },
     "1209609017": {
       "repo": "event4u-app/agent-config",
-      "auditedAt": "2026-12-27T05:10:21.817Z",
+      "auditedAt": "2026-12-28T05:36:13.590Z",
       "skills": {
         "install-agent-config": {
           "ath": {
@@ -5832,7 +6104,7 @@
     },
     "1223003840": {
       "repo": "Nolpak14/getregdata",
-      "auditedAt": "2026-12-27T05:10:23.751Z",
+      "auditedAt": "2026-12-28T05:36:15.564Z",
       "skills": {
         "regdata": {
           "ath": {
@@ -6454,7 +6726,7 @@
     },
     "1225277093": {
       "repo": "xmindltd/xmind-cli",
-      "auditedAt": "2026-12-27T05:10:21.286Z",
+      "auditedAt": "2026-12-28T05:36:12.984Z",
       "skills": {
         "xmind-file": {
           "ath": {
@@ -6474,7 +6746,7 @@
     },
     "1230639327": {
       "repo": "leek/agent-skills",
-      "auditedAt": "2026-12-27T05:10:26.335Z",
+      "auditedAt": "2026-12-28T05:36:17.620Z",
       "skills": {
         "architecture-satisfaction": {
           "ath": {
@@ -7264,7 +7536,7 @@
     },
     "1233698270": {
       "repo": "scaledown-team/SLM_Agent",
-      "auditedAt": "2026-12-27T05:10:17.691Z",
+      "auditedAt": "2026-12-28T05:36:09.975Z",
       "skills": {
         "evaluate": {
           "ath": {
@@ -7295,7 +7567,7 @@
     },
     "1247987146": {
       "repo": "JasonColapietro/suede-creator-skills",
-      "auditedAt": "2026-12-27T05:10:13.699Z",
+      "auditedAt": "2026-12-28T05:36:06.230Z",
       "skills": {
         "suede-graph-flo-xr": {
           "ath": {
@@ -7581,7 +7853,7 @@
     },
     "1248751622": {
       "repo": "brycewang-stanford/AER-Skills",
-      "auditedAt": "2026-12-27T05:10:15.758Z",
+      "auditedAt": "2026-12-28T05:36:08.507Z",
       "skills": {
         "aer-workflow": {
           "ath": {
@@ -7797,7 +8069,7 @@
     },
     "1254422214": {
       "repo": "rollinsio/beyond-test-coverage",
-      "auditedAt": "2026-12-27T05:10:17.449Z",
+      "auditedAt": "2026-12-28T05:36:09.702Z",
       "skills": {
         "test-quality": {
           "ath": {
@@ -7831,7 +8103,7 @@
     },
     "1273757876": {
       "repo": "PodcastAPI/skills",
-      "auditedAt": "2026-12-27T05:10:24.057Z",
+      "auditedAt": "2026-12-28T05:36:15.769Z",
       "skills": {
         "podcast-api": {
           "ath": {
@@ -7851,7 +8123,7 @@
     },
     "1284841271": {
       "repo": "artheras/skills",
-      "auditedAt": "2026-12-27T05:10:25.858Z",
+      "auditedAt": "2026-12-28T05:36:17.080Z",
       "skills": {
         "point-in-time-research": {
           "ath": {
@@ -8151,7 +8423,7 @@
     },
     "1315919904": {
       "repo": "sandbaseai/sandbase-skills",
-      "auditedAt": "2026-12-27T05:10:12.178Z",
+      "auditedAt": "2026-12-28T05:36:04.914Z",
       "skills": {
         "accessibility-review": {
           "ath": {
@@ -8437,7 +8709,7 @@
     },
     "1318996841": {
       "repo": "ryanduguid/australian-accounting-skills",
-      "auditedAt": "2026-12-27T05:10:19.388Z",
+      "auditedAt": "2026-12-28T05:36:11.724Z",
       "skills": {
         "au-aml-ctf-client-coverage": {
           "ath": {
@@ -8612,7 +8884,7 @@
     },
     "1343354484": {
       "repo": "whobot-ai/skills",
-      "auditedAt": "2026-12-27T05:10:22.396Z",
+      "auditedAt": "2026-12-28T05:36:14.013Z",
       "skills": {
         "clean-commits": {
           "ath": {
@@ -8660,7 +8932,7 @@
     },
     "1343784598": {
       "repo": "oborchers/proqi",
-      "auditedAt": "2026-12-27T05:10:17.982Z",
+      "auditedAt": "2026-12-28T05:36:10.548Z",
       "skills": {
         "proqi": {
           "ath": {
@@ -8714,7 +8986,7 @@
     },
     "1393096182": {
       "repo": "Mort1d/motion-graphics-skills",
-      "auditedAt": "2026-12-27T05:10:14.156Z",
+      "auditedAt": "2026-12-28T05:36:06.675Z",
       "skills": {
         "motion-graphics": {
           "ath": {
@@ -9642,7 +9914,7 @@
     },
     "1421238802": {
       "repo": "duyunzhoudyz/dyz-gongwen-skills",
-      "auditedAt": "2026-12-27T05:10:07.787Z",
+      "auditedAt": "2026-12-28T05:36:01.243Z",
       "skills": {
         "gongwen": {
           "ath": {
@@ -9698,7 +9970,7 @@
           "snyk": {
             "risk": "low"
           },
-          "analyzedAt": "2026-12-16T03:41:31.129Z"
+          "analyzedAt": "2026-12-28T01:00:18.974Z"
         },
         "gongwen-speech": {
           "ath": {
@@ -10033,7 +10305,7 @@
     },
     "1449029396": {
       "repo": "EditAtlas/skills",
-      "auditedAt": "2026-12-27T05:10:17.141Z",
+      "auditedAt": "2026-12-28T05:36:09.344Z",
       "skills": {
         "editable-export": {
           "ath": {
@@ -10137,7 +10409,7 @@
     },
     "1455097074": {
       "repo": "maximilianfeix/plinkfx",
-      "auditedAt": "2026-12-27T05:10:12.635Z",
+      "auditedAt": "2026-12-28T05:36:05.369Z",
       "skills": {
         "plinkfx": {
           "ath": {
@@ -10452,6 +10724,278 @@
             "risk": "low"
           },
           "analyzedAt": "2026-11-30T08:40:55.388Z"
+        }
+      }
+    },
+    "1482535530": {
+      "repo": "tech-team-up/ttu-skills",
+      "auditedAt": "2026-12-28T05:36:56.704Z",
+      "skills": {
+        "skill-building": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.762Z"
+        },
+        "learn-from-practitioners": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-07T18:38:15.024Z"
+        },
+        "standing-rules": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.579Z"
+        },
+        "agent-memory": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "high"
+          },
+          "analyzedAt": "2026-12-09T12:54:05.889Z"
+        },
+        "learning-from-corrections": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:38:28.924207+00:00"
+        },
+        "prompt-writing": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T12:54:48.815Z"
+        },
+        "model-comparison": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-07T18:38:12.864Z"
+        },
+        "asking-the-owner": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T12:54:27.332Z"
+        },
+        "work-in-the-open": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-08T00:46:28.963Z"
+        },
+        "helper-agent-briefs": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-07T18:38:43.675Z"
+        },
+        "agent-handoffs": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.228Z"
+        },
+        "turn-work-into-routines": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T12:55:08.905Z"
+        },
+        "reliable-scheduled-jobs": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.665Z"
+        },
+        "done-means-verified": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.673Z"
+        },
+        "evidence-led-diagnosis": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-08T00:46:21.256Z"
+        },
+        "blocker-checks": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "critical"
+          },
+          "analyzedAt": "2026-12-09T09:39:01.171Z"
+        },
+        "evidence-led-reports": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:32.213Z"
+        },
+        "human-writing": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T09:39:00.717Z"
+        },
+        "agent-secrets-safety": {
+          "ath": {
+            "risk": "safe"
+          },
+          "socket": {
+            "risk": "safe",
+            "alerts": 0,
+            "score": 90
+          },
+          "snyk": {
+            "risk": "medium"
+          },
+          "analyzedAt": "2026-12-09T12:54:12.316Z"
         }
       }
     }
