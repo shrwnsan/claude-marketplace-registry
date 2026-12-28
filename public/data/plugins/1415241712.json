@@ -3,10 +3,41 @@
     "id": "1415241712-concord",
     "name": "concord",
     "description": "Multi-agent consensus protocol. Converges on a single outcome that clears a satisfaction threshold for every agent in a named set. Includes both initiator (orchestrator) and receiver (participant) skills.",
+    "version": "0.2.0",
+    "author": "Cisco Systems, Inc.",
+    "repository": "https://github.com/ioc-project/cognition-protocols",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/ioc-project/ioc-cognition-protocols",
+      "path": "protocols/concord",
+      "ref": "concord-initiator-v0.2.0",
+      "sha": "22d36f835cc3760680f163e73d16423248109d4c"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415241712",
+      "marketplaceName": "cognition-protocols",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415241712-concord-v0-1",
+    "name": "concord-v0.1",
+    "description": "Multi-agent consensus protocol v0.1. Converges on a single outcome that clears a satisfaction threshold for every agent in a named set. Includes both initiator (orchestrator) and receiver (participant) skills.",
     "version": "0.1.0",
     "author": "Cisco Systems, Inc.",
     "repository": "https://github.com/ioc-project/cognition-protocols",
-    "manifestPath": "./protocols/concord",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/ioc-project/ioc-cognition-protocols",
+      "path": "protocols/concord",
+      "ref": "concord-receiver-v0.1.0",
+      "sha": "f00edd7a528e414aeaf658ae9f507c01865e8b5c"
+    },
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -22,10 +53,16 @@
     "id": "1415241712-accord",
     "name": "accord",
     "description": "Pre-delegation coordination protocol. Establishes shared scope, consistent terminology, and acceptance checks across specialists before any action is taken. Includes both initiator (orchestrator) and receiver (participant) skills.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": "Cisco Systems, Inc.",
     "repository": "https://github.com/ioc-project/cognition-protocols",
-    "manifestPath": "./protocols/accord",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/ioc-project/ioc-cognition-protocols",
+      "path": "protocols/accord",
+      "ref": "accord-receiver-v0.1.1",
+      "sha": "ab13cc3aecd57253472676bafe24905dbbbf68e3"
+    },
     "isValid": true,
     "errors": [],
     "warnings": [],
