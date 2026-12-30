@@ -2,7 +2,7 @@
   {
     "id": "1210022201-mf",
     "name": "mf",
-    "description": "mindfunnel: project-agnostic Claude Code session management. /mf:dump consolidates session state into auto-memory; /mf:spinup reads it back; /mf:park and /mf:unpark carry the session scratchpads across a reboot; /mf:mfsetup and /mf:prime handle first-time and per-project scaffolding; /mf:author is the reference for writing the documents an agent reads — skills, AGENTS.md, CLAUDE.md.",
+    "description": "mindfunnel: project-agnostic session management for coding agents. /mf:dump consolidates session state into auto-memory; /mf:spinup reads it back; /mf:park and /mf:unpark carry the session scratchpads across a reboot; /mf:mfsetup and /mf:prime handle first-time and per-project scaffolding; /mf:author is the reference for writing the documents an agent reads — skills, AGENTS.md, CLAUDE.md.",
     "version": "",
     "author": "emaballarin",
     "repository": "https://github.com/emaballarin/ccplugins",
@@ -159,6 +159,25 @@
     "author": "emaballarin",
     "repository": "https://github.com/emaballarin/ccplugins",
     "manifestPath": "./plugins/compactgate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1210022201",
+      "marketplaceName": "ccplugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1210022201-pin",
+    "name": "pin",
+    "description": "pin: which model and effort a type of subagent runs at, whatever the main model is. By default deep-researcher runs on Opus at xhigh; ~/.mindfunnel/subagents.json changes that or adds other types. A model or effort that a call asks for wins. Nested subagents and the agents of a workflow are covered; forks and teammates are left alone. Function hooks only: it changes nothing in the call that Claude makes, so auto mode has nothing to review again. The Pi adapter of this marketplace reads the same file.",
+    "version": "",
+    "author": "emaballarin",
+    "repository": "https://github.com/emaballarin/ccplugins",
+    "manifestPath": "./plugins/subagentpins",
     "isValid": true,
     "errors": [],
     "warnings": [],

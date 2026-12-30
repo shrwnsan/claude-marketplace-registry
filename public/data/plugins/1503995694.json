@@ -2,7 +2,7 @@
   {
     "id": "1503995694-gvidanto",
     "name": "gvidanto",
-    "description": "Autonomous multi-agent development manager: plans a task in phases, implements it, runs your checks, reviews every pull request independently, and merges only with your permission.",
+    "description": "Autonomous multi-agent development manager: plans a task in phases, implements it, runs your checks, reviews every pull request independently, and merges only with your permission. Supports model fallback and scheduled recovery where the host allows it.",
     "version": "",
     "author": "George2012",
     "repository": "https://github.com/George2012/gvidanto",
@@ -16,6 +16,23 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1503995694-config",
+    "name": "config",
+    "description": "name: config",
+    "version": "1.0.0",
+    "author": "George2012",
+    "repository": "https://github.com/George2012/gvidanto",
+    "manifestPath": "skills/config",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1503995694",
+      "marketplaceName": "gvidanto",
+      "hasSkillMd": true
     }
   },
   {
