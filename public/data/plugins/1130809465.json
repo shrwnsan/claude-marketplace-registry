@@ -3,7 +3,7 @@
     "id": "1130809465-oh-my-claudecode",
     "name": "oh-my-claudecode",
     "description": "Claude Code native multi-agent orchestration with intelligent model routing across agents and skills. Zero learning curve. Maximum power.",
-    "version": "5.29.1",
+    "version": "5.31.1",
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "./",
@@ -15,7 +15,7 @@
       "marketplaceName": "oh-my-claudecode",
       "skills": [],
       "strict": false,
-      "modsCount": 0
+      "modsCount": 1
     }
   },
   {
@@ -53,6 +53,23 @@
     }
   },
   {
+    "id": "1130809465-adversarial-qa",
+    "name": "adversarial-qa",
+    "description": "name: adversarial-qa",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/adversarial-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-agent-doc-discipline",
     "name": "agent-doc-discipline",
     "description": "name: agent-doc-discipline",
@@ -70,6 +87,23 @@
     }
   },
   {
+    "id": "1130809465-agent-mailbox",
+    "name": "agent-mailbox",
+    "description": "name: agent-mailbox",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/agent-mailbox",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-agent-quality",
     "name": "agent-quality",
     "description": "name: agent-quality",
@@ -77,6 +111,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/agent-quality",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-agent-reproduce-align",
+    "name": "agent-reproduce-align",
+    "description": "name: agent-reproduce-align",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/agent-reproduce-align",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-agent-reproduce-feature",
+    "name": "agent-reproduce-feature",
+    "description": "name: agent-reproduce-feature",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/agent-reproduce-feature",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -111,6 +179,57 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/ai-slop-cleaner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-annotate",
+    "name": "annotate",
+    "description": "name: annotate",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/annotate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-api-debug",
+    "name": "api-debug",
+    "description": "name: api-debug",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/api-debug",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-api-design",
+    "name": "api-design",
+    "description": "name: api-design",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/api-design",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -172,6 +291,23 @@
     }
   },
   {
+    "id": "1130809465-aside",
+    "name": "aside",
+    "description": "name: aside",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/aside",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-ask-navigator",
     "name": "ask-navigator",
     "description": "name: ask-navigator",
@@ -196,6 +332,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/ask",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-attach-debugger",
+    "name": "attach-debugger",
+    "description": "name: attach-debugger",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/attach-debugger",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -257,6 +410,23 @@
     }
   },
   {
+    "id": "1130809465-bash-stats",
+    "name": "bash-stats",
+    "description": "name: bash-stats",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/bash-stats",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-beads",
     "name": "beads",
     "description": "name: beads",
@@ -308,6 +478,23 @@
     }
   },
   {
+    "id": "1130809465-blocked-page-recovery",
+    "name": "blocked-page-recovery",
+    "description": "name: blocked-page-recovery",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/blocked-page-recovery",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-blue-green-deploy",
     "name": "blue-green-deploy",
     "description": "name: blue-green-deploy",
@@ -342,6 +529,23 @@
     }
   },
   {
+    "id": "1130809465-brainstorm",
+    "name": "brainstorm",
+    "description": "name: brainstorm",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/brainstorm",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-bro",
     "name": "bro",
     "description": "name: bro",
@@ -349,6 +553,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/bro",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-browser",
+    "name": "browser",
+    "description": "name: browser",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/browser",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -393,6 +614,57 @@
     }
   },
   {
+    "id": "1130809465-code-wiki",
+    "name": "code-wiki",
+    "description": "name: code-wiki",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/code-wiki",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-compress-file",
+    "name": "compress-file",
+    "description": "name: compress-file",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/compress-file",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-computer-use",
+    "name": "computer-use",
+    "description": "name: computer-use",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/computer-use",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-configure-notifications",
     "name": "configure-notifications",
     "description": "name: configure-notifications",
@@ -410,6 +682,57 @@
     }
   },
   {
+    "id": "1130809465-connectors",
+    "name": "connectors",
+    "description": "name: connectors",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/connectors",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-content-anatomy",
+    "name": "content-anatomy",
+    "description": "name: content-anatomy",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/content-anatomy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-contribute-fix",
+    "name": "contribute-fix",
+    "description": "name: contribute-fix",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/contribute-fix",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-correct",
     "name": "correct",
     "description": "name: correct",
@@ -417,6 +740,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/correct",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-council",
+    "name": "council",
+    "description": "name: council",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/council",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -461,6 +801,23 @@
     }
   },
   {
+    "id": "1130809465-curate-skills",
+    "name": "curate-skills",
+    "description": "name: curate-skills",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/curate-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-data-analysis",
     "name": "data-analysis",
     "description": "name: data-analysis",
@@ -468,6 +825,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/data-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-debate",
+    "name": "debate",
+    "description": "name: debate",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/debate",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -529,6 +903,23 @@
     }
   },
   {
+    "id": "1130809465-delegate",
+    "name": "delegate",
+    "description": "name: delegate",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/delegate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-design-audit",
     "name": "design-audit",
     "description": "name: design-audit",
@@ -546,6 +937,40 @@
     }
   },
   {
+    "id": "1130809465-design-extract",
+    "name": "design-extract",
+    "description": "name: design-extract",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/design-extract",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-design-lineage",
+    "name": "design-lineage",
+    "description": "name: design-lineage",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/design-lineage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-diagram",
     "name": "diagram",
     "description": "name: diagram",
@@ -553,6 +978,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/diagram",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-discipline",
+    "name": "discipline",
+    "description": "name: discipline",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/discipline",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -597,6 +1039,40 @@
     }
   },
   {
+    "id": "1130809465-docs-audit",
+    "name": "docs-audit",
+    "description": "name: docs-audit",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/docs-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-dream",
+    "name": "dream",
+    "description": "name: dream",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/dream",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-drydock",
     "name": "drydock",
     "description": "name: drydock",
@@ -604,6 +1080,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/drydock",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-effort-estimate",
+    "name": "effort-estimate",
+    "description": "name: effort-estimate",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/effort-estimate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-eval-integrity",
+    "name": "eval-integrity",
+    "description": "name: eval-integrity",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/eval-integrity",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -648,6 +1158,57 @@
     }
   },
   {
+    "id": "1130809465-extragoal",
+    "name": "extragoal",
+    "description": "name: extragoal",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/extragoal",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-features",
+    "name": "features",
+    "description": "name: features",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/features",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-figma",
+    "name": "figma",
+    "description": "name: figma",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/figma",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-figure-it-out",
     "name": "figure-it-out",
     "description": "name: figure-it-out",
@@ -655,6 +1216,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/figure-it-out",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-find-simplifications",
+    "name": "find-simplifications",
+    "description": "name: find-simplifications",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/find-simplifications",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -699,6 +1277,23 @@
     }
   },
   {
+    "id": "1130809465-follow-through",
+    "name": "follow-through",
+    "description": "name: follow-through",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/follow-through",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-get-pr-comments",
     "name": "get-pr-comments",
     "description": "name: get-pr-comments",
@@ -723,6 +1318,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/goal-draft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-graph-design",
+    "name": "graph-design",
+    "description": "name: graph-design",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/graph-design",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -801,6 +1413,23 @@
     }
   },
   {
+    "id": "1130809465-healthcheck",
+    "name": "healthcheck",
+    "description": "name: healthcheck",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/healthcheck",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-hillclimb",
     "name": "hillclimb",
     "description": "name: hillclimb",
@@ -808,6 +1437,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/hillclimb",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-hook-author",
+    "name": "hook-author",
+    "description": "name: hook-author",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/hook-author",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -852,6 +1498,23 @@
     }
   },
   {
+    "id": "1130809465-import-session",
+    "name": "import-session",
+    "description": "name: import-session",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/import-session",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-in-your-own-words",
     "name": "in-your-own-words",
     "description": "name: in-your-own-words",
@@ -859,6 +1522,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/in-your-own-words",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-instructions-promote",
+    "name": "instructions-promote",
+    "description": "name: instructions-promote",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/instructions-promote",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-integration-branch",
+    "name": "integration-branch",
+    "description": "name: integration-branch",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/integration-branch",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -893,6 +1590,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/interrogate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-issue-create",
+    "name": "issue-create",
+    "description": "name: issue-create",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/issue-create",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-issues",
+    "name": "issues",
+    "description": "name: issues",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/issues",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -944,6 +1675,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/km",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-knowledge-agent",
+    "name": "knowledge-agent",
+    "description": "name: knowledge-agent",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/knowledge-agent",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1039,6 +1787,23 @@
     }
   },
   {
+    "id": "1130809465-manager",
+    "name": "manager",
+    "description": "name: manager",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/manager",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-map",
     "name": "map",
     "description": "name: map",
@@ -1046,6 +1811,125 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/map",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-mcp-call",
+    "name": "mcp-call",
+    "description": "name: mcp-call",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/mcp-call",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-media-gen",
+    "name": "media-gen",
+    "description": "name: media-gen",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/media-gen",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-mem-search",
+    "name": "mem-search",
+    "description": "name: mem-search",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/mem-search",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-memory-palace",
+    "name": "memory-palace",
+    "description": "name: memory-palace",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/memory-palace",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-memory-review",
+    "name": "memory-review",
+    "description": "name: memory-review",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/memory-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-merge-gate",
+    "name": "merge-gate",
+    "description": "name: merge-gate",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/merge-gate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-migrate-config",
+    "name": "migrate-config",
+    "description": "name: migrate-config",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/migrate-config",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1090,6 +1974,23 @@
     }
   },
   {
+    "id": "1130809465-mobile-qa",
+    "name": "mobile-qa",
+    "description": "name: mobile-qa",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/mobile-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-models",
     "name": "models",
     "description": "name: models",
@@ -1097,6 +1998,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/models",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-moonshot",
+    "name": "moonshot",
+    "description": "name: moonshot",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/moonshot",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-native-first",
+    "name": "native-first",
+    "description": "name: native-first",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/native-first",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1141,6 +2076,40 @@
     }
   },
   {
+    "id": "1130809465-one-three-one",
+    "name": "one-three-one",
+    "description": "name: one-three-one",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/one-three-one",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-owner-goals",
+    "name": "owner-goals",
+    "description": "name: owner-goals",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/owner-goals",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-pathfinder",
     "name": "pathfinder",
     "description": "name: pathfinder",
@@ -1158,6 +2127,23 @@
     }
   },
   {
+    "id": "1130809465-perf-diagnosis",
+    "name": "perf-diagnosis",
+    "description": "name: perf-diagnosis",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/perf-diagnosis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-personal-mode",
     "name": "personal-mode",
     "description": "name: personal-mode",
@@ -1165,6 +2151,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/personal-mode",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-plan-attest",
+    "name": "plan-attest",
+    "description": "name: plan-attest",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/plan-attest",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1226,6 +2229,23 @@
     }
   },
   {
+    "id": "1130809465-pr-reviewers",
+    "name": "pr-reviewers",
+    "description": "name: pr-reviewers",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/pr-reviewers",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-pr",
     "name": "pr",
     "description": "name: pr",
@@ -1260,6 +2280,23 @@
     }
   },
   {
+    "id": "1130809465-project-journey",
+    "name": "project-journey",
+    "description": "name: project-journey",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/project-journey",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-project-session-manager",
     "name": "project-session-manager",
     "description": "name: project-session-manager",
@@ -1267,6 +2304,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/project-session-manager",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-prompt-craft",
+    "name": "prompt-craft",
+    "description": "name: prompt-craft",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/prompt-craft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-provider-add",
+    "name": "provider-add",
+    "description": "name: provider-add",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/provider-add",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1318,6 +2389,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/recall",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-refactor",
+    "name": "refactor",
+    "description": "name: refactor",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/refactor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-refine",
+    "name": "refine",
+    "description": "name: refine",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/refine",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1447,6 +2552,40 @@
     }
   },
   {
+    "id": "1130809465-repo-hygiene",
+    "name": "repo-hygiene",
+    "description": "name: repo-hygiene",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/repo-hygiene",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-repo-recap",
+    "name": "repo-recap",
+    "description": "name: repo-recap",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/repo-recap",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-research",
     "name": "research",
     "description": "name: research",
@@ -1522,6 +2661,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/self-improve",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-semantic-grep-install",
+    "name": "semantic-grep-install",
+    "description": "name: semantic-grep-install",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/semantic-grep-install",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-session-audit",
+    "name": "session-audit",
+    "description": "name: session-audit",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/session-audit",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1668,6 +2841,57 @@
     }
   },
   {
+    "id": "1130809465-streamdeck-cmux",
+    "name": "streamdeck-cmux",
+    "description": "name: streamdeck-cmux",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/streamdeck-cmux",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-string-review",
+    "name": "string-review",
+    "description": "name: string-review",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/string-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-stuck",
+    "name": "stuck",
+    "description": "name: stuck",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/stuck",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-task-list",
     "name": "task-list",
     "description": "name: task-list",
@@ -1719,6 +2943,23 @@
     }
   },
   {
+    "id": "1130809465-team-report",
+    "name": "team-report",
+    "description": "name: team-report",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/team-report",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-team",
     "name": "team",
     "description": "name: team",
@@ -1726,6 +2967,23 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/team",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-tech-debt-audit",
+    "name": "tech-debt-audit",
+    "description": "name: tech-debt-audit",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/tech-debt-audit",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1753,6 +3011,57 @@
     }
   },
   {
+    "id": "1130809465-test-audit",
+    "name": "test-audit",
+    "description": "name: test-audit",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/test-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-test-failures",
+    "name": "test-failures",
+    "description": "name: test-failures",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/test-failures",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-tool-policy-draft",
+    "name": "tool-policy-draft",
+    "description": "name: tool-policy-draft",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/tool-policy-draft",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-trace",
     "name": "trace",
     "description": "name: trace",
@@ -1760,6 +3069,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/trace",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-tracker-triage",
+    "name": "tracker-triage",
+    "description": "name: tracker-triage",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/tracker-triage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-tune",
+    "name": "tune",
+    "description": "name: tune",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/tune",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1787,6 +3130,23 @@
     }
   },
   {
+    "id": "1130809465-ui-design-qa",
+    "name": "ui-design-qa",
+    "description": "name: ui-design-qa",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/ui-design-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-ultragoal",
     "name": "ultragoal",
     "description": "name: ultragoal",
@@ -1794,6 +3154,57 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/ultragoal",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-undo",
+    "name": "undo",
+    "description": "name: undo",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/undo",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-ux-adversary",
+    "name": "ux-adversary",
+    "description": "name: ux-adversary",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/ux-adversary",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-verify-pr",
+    "name": "verify-pr",
+    "description": "name: verify-pr",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/verify-pr",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1838,6 +3249,23 @@
     }
   },
   {
+    "id": "1130809465-visual-qa",
+    "name": "visual-qa",
+    "description": "name: visual-qa",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/visual-qa",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1130809465-visual-verdict",
     "name": "visual-verdict",
     "description": "name: visual-verdict",
@@ -1845,6 +3273,40 @@
     "author": "Yeachan Heo",
     "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
     "manifestPath": "skills/visual-verdict",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-web-dogfood",
+    "name": "web-dogfood",
+    "description": "name: web-dogfood",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/web-dogfood",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1130809465",
+      "marketplaceName": "oh-my-claudecode",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1130809465-webchat",
+    "name": "webchat",
+    "description": "name: webchat",
+    "version": "1.0.0",
+    "author": "Yeachan Heo",
+    "repository": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "manifestPath": "skills/webchat",
     "isValid": true,
     "errors": [],
     "warnings": [],

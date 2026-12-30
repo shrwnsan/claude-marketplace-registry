@@ -21,7 +21,7 @@
   {
     "id": "1247987146-suede-agent-workflows",
     "name": "suede-agent-workflows",
-    "description": "Multi-agent orchestration subset: search competing plans and ship one selected repo change through the Suede Thought Graph DAG (suede-graph-flo-xr), coordinate build lanes with quality gates and a signed handoff (suede-agent-teams), route cross-surface work end to end (suede-workflow-skills), and turn AI features into eval specs and acceptance gates (suede-ai-eval).",
+    "description": "Multi-agent orchestration subset: search competing plans and ship one selected repo change through the Suede Thought Graph DAG (suede-graph-flo-xr), route cross-surface work end to end (suede-workflow-skills), and turn AI features into eval specs and acceptance gates (suede-ai-eval).",
     "version": "",
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
@@ -35,7 +35,6 @@
       "skills": [
         "./suede-graph-flo-xr",
         "./suede-ship-copy",
-        "./suede-agent-teams",
         "./suede-workflow-skills",
         "./suede-ai-eval"
       ],
@@ -88,7 +87,6 @@
         "./suede-analytics",
         "./suede-aso",
         "./suede-attribution",
-        "./suede-churn-prevention",
         "./suede-clip-to-guide",
         "./suede-co-marketing",
         "./suede-cold-email",
@@ -178,23 +176,6 @@
     }
   },
   {
-    "id": "1247987146-site-to-ios-app",
-    "name": "site-to-ios-app",
-    "description": "name: site-to-ios-app",
-    "version": "1.0.0",
-    "author": "JasonColapietro",
-    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
-    "manifestPath": "skills/site-to-ios-app",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1247987146",
-      "marketplaceName": "suede-creator-skills",
-      "hasSkillMd": true
-    }
-  },
-  {
     "id": "1247987146-suede-ab-testing",
     "name": "suede-ab-testing",
     "description": "name: suede-ab-testing",
@@ -246,23 +227,6 @@
     }
   },
   {
-    "id": "1247987146-suede-agent-teams",
-    "name": "suede-agent-teams",
-    "description": "name: suede-agent-teams",
-    "version": "1.0.0",
-    "author": "JasonColapietro",
-    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
-    "manifestPath": "skills/suede-agent-teams",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1247987146",
-      "marketplaceName": "suede-creator-skills",
-      "hasSkillMd": true
-    }
-  },
-  {
     "id": "1247987146-suede-ai-eval",
     "name": "suede-ai-eval",
     "description": "name: suede-ai-eval",
@@ -304,6 +268,23 @@
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
     "manifestPath": "skills/suede-analytics",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247987146",
+      "marketplaceName": "suede-creator-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1247987146-suede-animation-tools",
+    "name": "suede-animation-tools",
+    "description": "name: suede-animation-tools",
+    "version": "1.0.0",
+    "author": "JasonColapietro",
+    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
+    "manifestPath": "skills/suede-animation-tools",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -372,23 +353,6 @@
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
     "manifestPath": "skills/suede-campaign-in-a-box",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1247987146",
-      "marketplaceName": "suede-creator-skills",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1247987146-suede-churn-prevention",
-    "name": "suede-churn-prevention",
-    "description": "name: suede-churn-prevention",
-    "version": "1.0.0",
-    "author": "JasonColapietro",
-    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
-    "manifestPath": "skills/suede-churn-prevention",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -586,6 +550,23 @@
     }
   },
   {
+    "id": "1247987146-suede-design-guides",
+    "name": "suede-design-guides",
+    "description": "name: suede-design-guides",
+    "version": "1.0.0",
+    "author": "JasonColapietro",
+    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
+    "manifestPath": "skills/suede-design-guides",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247987146",
+      "marketplaceName": "suede-creator-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
     "id": "1247987146-suede-design",
     "name": "suede-design",
     "description": "name: suede-design",
@@ -763,23 +744,6 @@
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
     "manifestPath": "skills/suede-internal-linking",
-    "isValid": true,
-    "errors": [],
-    "warnings": [],
-    "metadata": {
-      "marketplaceId": "1247987146",
-      "marketplaceName": "suede-creator-skills",
-      "hasSkillMd": true
-    }
-  },
-  {
-    "id": "1247987146-suede-launch-packaging",
-    "name": "suede-launch-packaging",
-    "description": "name: suede-launch-packaging",
-    "version": "1.0.0",
-    "author": "JasonColapietro",
-    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
-    "manifestPath": "skills/suede-launch-packaging",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -984,6 +948,23 @@
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
     "manifestPath": "skills/suede-organic-gap-research",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247987146",
+      "marketplaceName": "suede-creator-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1247987146-suede-pack-ship",
+    "name": "suede-pack-ship",
+    "description": "name: suede-pack-ship",
+    "version": "1.0.0",
+    "author": "JasonColapietro",
+    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
+    "manifestPath": "skills/suede-pack-ship",
     "isValid": true,
     "errors": [],
     "warnings": [],
@@ -1511,6 +1492,23 @@
     "author": "JasonColapietro",
     "repository": "https://github.com/JasonColapietro/suede-creator-skills",
     "manifestPath": "skills/suede-unslop-ui",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1247987146",
+      "marketplaceName": "suede-creator-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1247987146-suede-upskill",
+    "name": "suede-upskill",
+    "description": "name: suede-upskill",
+    "version": "1.0.0",
+    "author": "JasonColapietro",
+    "repository": "https://github.com/JasonColapietro/suede-creator-skills",
+    "manifestPath": "skills/suede-upskill",
     "isValid": true,
     "errors": [],
     "warnings": [],
