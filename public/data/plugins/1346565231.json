@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1346565231-meeting-design",
+    "name": "meeting-design",
+    "description": "Three skills for the whole life of a meeting. meeting-design fixes a pasted invite or builds an agenda: a verdict, a rewritten invite, the attendee cut and the meeting cost. meeting-close turns pasted notes into a decision record, a follow-up message and a list of what was never decided. meeting-audit takes recurring meetings and says which to keep, shrink, make async or kill, with hours freed and a sunset date. Works from pasted text; no recording, no connector required.",
+    "version": "2.0.0",
+    "author": "theAnirudhKumar",
+    "repository": "https://github.com/theAnirudhKumar/meeting-design",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1346565231",
+      "marketplaceName": "meeting-design",
+      "skills": [
+        "./skills/meeting-design",
+        "./skills/meeting-close",
+        "./skills/meeting-audit"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1346565231-meeting-audit",
+    "name": "meeting-audit",
+    "description": "name: meeting-audit",
+    "version": "1.0.0",
+    "author": "theAnirudhKumar",
+    "repository": "https://github.com/theAnirudhKumar/meeting-design",
+    "manifestPath": "skills/meeting-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1346565231",
+      "marketplaceName": "meeting-design",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1346565231-meeting-close",
+    "name": "meeting-close",
+    "description": "name: meeting-close",
+    "version": "1.0.0",
+    "author": "theAnirudhKumar",
+    "repository": "https://github.com/theAnirudhKumar/meeting-design",
+    "manifestPath": "skills/meeting-close",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1346565231",
+      "marketplaceName": "meeting-design",
+      "hasSkillMd": true
+    }
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "id": "1214748766-foundations",
+    "name": "foundations",
+    "description": "The BOUCH Skills Foundations pack — 10 curated Claude skills. Seven MCP-backed via Ledgerhall (property, legal, DD), three standalone (humaniser, bouch-voice, workflow-auditor).",
+    "version": "1.0.2",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/foundations",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-property",
+    "name": "property",
+    "description": "UK property investment plugin — 7 skills backed by Land Registry sales, EPC and stamp duty. Rental, yield and listing analysis use supplied particulars or an authorised data source. Full analysis, deal screening, BUY/WATCH/PASS verdicts.",
+    "version": "1.1.1",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/property",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-legal-os",
+    "name": "legal-os",
+    "description": "BOUCH Legal OS — 7 skills for UK legal research. Legislation lookup, case law, HMRC/VAT, parliamentary intent, MP research, full legal briefs with OSCOLA citations. MCP-backed via Ledgerhall.",
+    "version": "1.0.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/legal-os",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-agent-core",
+    "name": "bouch-agent-core",
+    "description": "Portable Skills for Bouch projects: project routing, capability recon and extension, evidence freeze, /prime authoring, handoffs, observation logs and capability install. Canonical source: paulieb89/bouch-agent-core.",
+    "version": "0.1.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": {
+      "source": "github",
+      "repo": "paulieb89/bouch-agent-core",
+      "ref": "v0.5.0",
+      "sha": "ae74c22535873e1f1cf0086c019789c7ea450ac8"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-audio",
+    "name": "bouch-audio",
+    "description": "Portable, evidence-tiered audio production knowledge: electronic production, mixing and mastering, and audio verification. DAW-independent. Canonical source: paulieb89/bouch-audio.",
+    "version": "0.1.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": {
+      "source": "github",
+      "repo": "paulieb89/bouch-audio",
+      "ref": "v0.2.0",
+      "sha": "3d94024fad5d5f2a239864e42c3dc2727364d588"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-web",
+    "name": "bouch-web",
+    "description": "Evidence-tiered web design knowledge: visual direction, typography, component and interaction-state coverage, reference-site research, and rendered browser verification with the Bouch Web Workbench. Canonical source: paulieb89/bouch-web.",
+    "version": "0.1.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": {
+      "source": "github",
+      "repo": "paulieb89/bouch-web",
+      "ref": "v0.2.0",
+      "sha": "9632f4426a6325071a8ef0b6f1b9a47b03422f57"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-game-assets",
+    "name": "bouch-game-assets",
+    "description": "Evidence-led game and 3D asset production: source, import, runtime, real interaction, integrity, bounded candidate lineage, and human visual review. Engine-agnostic; projects own their adapters.",
+    "version": "0.1.1",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-game-assets",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-character-performance",
+    "name": "bouch-character-performance",
+    "description": "Reusable character design, voice, performance and review guidance.",
+    "version": "0.1.1",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-character-performance",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-supervision",
+    "name": "bouch-supervision",
+    "description": "BOUCH development supervision, project recovery and continuity.",
+    "version": "0.1.2",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-supervision",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-engineering",
+    "name": "bouch-engineering",
+    "description": "Specialist engineering evidence assessment for native coding agents.",
+    "version": "0.2.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-engineering",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-foreman",
+    "name": "bouch-foreman",
+    "description": "Hand planned work to Foreman, the eve Software Factory: turn a plan agreed in a local session into a Foreman-ready GitHub issue and file it.",
+    "version": "0.1.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-foreman",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1214748766-bouch-good-copy",
+    "name": "bouch-good-copy",
+    "description": "Professional copywriting and editorial review: audience, proposition, channel, natural language and evidence.",
+    "version": "0.1.0",
+    "author": "Paul Boucherat",
+    "repository": "https://github.com/paulieb89/bouch-plugins",
+    "manifestPath": "./plugins/bouch-good-copy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1214748766",
+      "marketplaceName": "bouch-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
