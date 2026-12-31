@@ -2,7 +2,7 @@
   {
     "id": "1517623337-database-engineer-agent",
     "name": "database-engineer-agent",
-    "description": "Makes your coding agent a careful Postgres database engineer. Writes forward-only migrations, row level security (RLS) policies, grants and indexes for multi-tenant data, plans zero-downtime changes, proves each change in a throwaway Postgres with a standard-library proof runner, writes rollback SQL with a schema diff and hands a human a read-only-first apply sheet. Works with plain Postgres or Supabase role names. Use it for Postgres migrations, RLS, grants, hiding a column, recursive policy errors, restore checks or a safe index.",
+    "description": "Use when a Postgres change is needed: adding a table with tenant isolation, hiding a secret column from browser clients, fixing row level security policies that recurse and fail every read, writing a migration with its rollback or adding a safe index for a slow query. Also for checking that grants and policies match production after a restore. Writes forward-only migrations, policies and grants, plans zero-downtime changes, proves each change in a throwaway Postgres, writes the rollback SQL with a schema diff and hands a person a read-only-first apply sheet. Works with plain Postgres or Supabase role names. Not for route code (use backend-engineer-agent) or sizing and plan cost (use database-cost-strategist-agent).",
     "version": "",
     "author": "bhaweshtibrewal",
     "repository": "https://github.com/bhaweshtibrewal/database-engineer-agent",

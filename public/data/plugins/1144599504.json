@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1144599504-playpark-core",
+    "name": "playpark-core",
+    "description": "Shared base for playpark plugins: _lib/common.sh, skill-retrospective journal telemetry, libexec/journal",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/playpark-core",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-dev-flow",
+    "name": "dev-flow",
+    "description": "dev-flow: issue-to-LGTM dynamic workflows (dev-flow-run / pr-iterate-run / canary), 5 skills and 14 dev-flow agents, by playpark LLC",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/dev-flow",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-playpark-skills",
+    "name": "playpark-skills",
+    "description": "playpark LLC personal skills: blog / sns / seo / media / ops utilities (requires playpark-core)",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/playpark-skills",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-host-exec",
+    "name": "host-exec",
+    "description": "Adds a tool that runs sandbox-blocked commands on the host after per-run approval, withholding secrets found in the output",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/host-exec",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-meeting",
+    "name": "meeting",
+    "description": "Auto-records Zoom / Google Meet / Teams meetings on macOS (even ones you don't host), transcribes them locally with Whisper + pyannote speaker diarization, and turns them into meeting notes",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/meeting",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-bg-sessions",
+    "name": "bg-sessions",
+    "description": "Shows which repo, worktree and branch each background Claude session is in, in a band above the prompt and a /bg-sessions list",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/bg-sessions",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1144599504-mosh-paste",
+    "name": "mosh-paste",
+    "description": "When a pasted path only exists on the Mac you mosh / ssh in from (a dropped screenshot), fetches the file over ssh and swaps in the local copy's path",
+    "version": "",
+    "author": "playpark LLC",
+    "repository": "https://github.com/it-all-playpark/claude-plugins",
+    "manifestPath": "./plugins/mosh-paste",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1144599504",
+      "marketplaceName": "claude-plugins",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

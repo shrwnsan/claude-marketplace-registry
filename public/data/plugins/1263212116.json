@@ -1,0 +1,70 @@
+[
+  {
+    "id": "1263212116-bretfisher-devops",
+    "name": "bretfisher-devops",
+    "description": "Opinionated DevOps and platform engineering skills from a Docker Captain: Dockerfiles and Compose, GitHub Actions workflows and audits, production Kubernetes pod specs, recent Kubernetes features, and local linting setup. Tested with evals.",
+    "version": "",
+    "author": "Bret Fisher",
+    "repository": "https://github.com/BretFisher/skills",
+    "manifestPath": "./plugins/devops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263212116",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/docker-pro",
+        "./skills/gha-audit",
+        "./skills/github-actions-workflow-pro",
+        "./skills/k8s-catch-up",
+        "./skills/k8s-podspec-pro",
+        "./skills/super-linting"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1263212116-bretfisher-agent-dev",
+    "name": "bretfisher-agent-dev",
+    "description": "Skills for building and improving your own agent skills, such as skill-tune-up, which reviews a skill and its evals and reports small changes that make it more deterministic and cheaper to test.",
+    "version": "",
+    "author": "Bret Fisher",
+    "repository": "https://github.com/BretFisher/skills",
+    "manifestPath": "./plugins/agent-dev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263212116",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/skill-tune-up"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1263212116-bretfisher-utils",
+    "name": "bretfisher-utils",
+    "description": "Small developer utilities for agents, such as screencapture-mac, which lets the agent screenshot native macOS apps to see what you see.",
+    "version": "",
+    "author": "Bret Fisher",
+    "repository": "https://github.com/BretFisher/skills",
+    "manifestPath": "./plugins/utils",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1263212116",
+      "marketplaceName": "skills",
+      "skills": [
+        "./skills/screencapture-mac"
+      ],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

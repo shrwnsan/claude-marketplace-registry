@@ -1,0 +1,304 @@
+[
+  {
+    "id": "1236309930-agentii",
+    "name": "agentii",
+    "description": "Unified meta-plugin — the full agentii skill namespace (14 verticals, 85 skills) under a single /agentii:skill-name namespace. The recommended single install. Skills with same-name vertical variants (e.g., bio-pharm's med-adapted earnings-preview) ship via their own vertical plugins.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/agentii-plugin",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-equity-research-core",
+    "name": "equity-research-core",
+    "description": "9 equity-research dimension skills with ~48 addressable sub-prompt modes: recent-quarter performance, business-model analysis, competitive landscape, growth strategy, secular tech trends, turnaround analysis, risk analysis, earnings sentiment, and valuation methods.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/equity-research-core",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-business-intelligence",
+    "name": "business-intelligence",
+    "description": "4 business-intelligence skills: revenue decomposition, unit economics, what-if scenarios, and operational KPI tracking.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/business-intelligence",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-industry-analysis",
+    "name": "industry-analysis",
+    "description": "4 industry-analysis skills: peer benchmarking, sector overview, competitive positioning, and supply-chain mapping.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/industry-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-models-and-pitches",
+    "name": "models-and-pitches",
+    "description": "9 financial-modeling + presentation skills: DCF, comps, 3-statement, LBO, SOTP-valuation, audit-xls, xlsx-financials, earnings-preview, and pitch-deck. All Excel-producing skills follow the FR-044 4-step office protocol (spec → build → recalc → audit).",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/models-and-pitches",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-quantitative-analysis",
+    "name": "quantitative-analysis",
+    "description": "5 quantitative-analysis skills: ratio-analysis, PEG-valuation, reverse-DCF, DDM-valuation, and residual-income / EVA.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/quantitative-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-agentii-equity-agent",
+    "name": "agentii-equity-agent",
+    "description": "Orchestrating agent plugin with capability-isolated subagents (retrieval, analytical, BI, visualization) and a three-layer retrieval protocol system prompt.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/agent-plugins/agentii-equity-agent",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-bio-pharm",
+    "name": "bio-pharm",
+    "description": "15 med-sector skills (spec 052): fda-catalyst-{devices,medicines,vaccines} (dated PDUFA/AdCom/device catalyst calendars), pipeline-{devices,medicines,vaccines} (risk-adjusted pipeline + runway), trial-readout-analysis (AdCom-style six-axis scrutiny), market-share-tracking, med-market-sizing, med-event-takeaways, clinical-trial-status-tracker, plus med-adapted sector-overview-med, peer-bench-med, earnings-preview-med and recent-quarter-med. Naming rule: same-name sector adaptations use {base}-{sector} suffixes. Backed by the med knowledge base (130 strategies / 320 cases) and the structured AdCom calendar (122 meetings).",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/bio-pharm",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-idea-generation",
+    "name": "idea-generation",
+    "description": "5 idea-generation skills: macro-idea-generation, qualitative-filtering, quantitative-screening, trade-idea-generation, trade-template.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/idea-generation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-macro-strategy",
+    "name": "macro-strategy",
+    "description": "4 macro-strategy skills: currency-analysis, leading-indicators, macro-regime, rate-cycle.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/macro-strategy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-options-derivatives",
+    "name": "options-derivatives",
+    "description": "5 options & derivatives skills: options-foundations, income-strategies, volatility-trading, price-action-options, technical-execution. (A sixth, `options-strategies`, was retired upstream and is no longer shipped.)",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/options-derivatives",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-portfolio-strategy",
+    "name": "portfolio-strategy",
+    "description": "4 portfolio-strategy skills: long-short-construction, long-short-equity, portfolio-hedging, position-sizing.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/portfolio-strategy",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-risk-and-psychology",
+    "name": "risk-and-psychology",
+    "description": "Risk-and-psychology skill (trading psychology and risk discipline).",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/risk-and-psychology",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-technical-analysis",
+    "name": "technical-analysis",
+    "description": "4 technical-analysis skills: chart-patterns, price-action, trade-execution, options-execution.",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/technical-analysis",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-trading-as-business",
+    "name": "trading-as-business",
+    "description": "Trading-as-business skill (running trading as a disciplined business).",
+    "version": "3.3.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": "./plugins/vertical-plugins/trading-as-business",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1236309930-agentii-investment-intelligence",
+    "name": "agentii-investment-intelligence",
+    "description": "name: agentii-investment-intelligence",
+    "version": "1.0.0",
+    "author": "agentii-ai",
+    "repository": "https://github.com/agentii-ai/agentii-investment-intelligence",
+    "manifestPath": ".",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1236309930",
+      "marketplaceName": "agentii-investment-intelligence",
+      "hasSkillMd": true
+    }
+  }
+]

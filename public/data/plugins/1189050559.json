@@ -1,0 +1,287 @@
+[
+  {
+    "id": "1189050559-ai-knowledge-harvester",
+    "name": "ai-knowledge-harvester",
+    "description": "Harvest AI docs, prompt logs and agent configs from repos or pasted AI exports into a private knowledge repo with a project-first taxonomy.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/ai-knowledge-harvester",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-branded-pptx",
+    "name": "branded-pptx",
+    "description": "Create on-brand PowerPoint decks from a template .pptx: analyzes themes, masters and layouts, then generates slides that match. Requires the anthropic pptx skill and Python 3.12+.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/branded-pptx",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-chat-conversation-logger",
+    "name": "chat-conversation-logger",
+    "description": "Log claude.ai chat conversations as dated markdown files with verbatim prompts, attachment metadata and per-turn tool records.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/chat-conversation-logger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-competing-pr-triage",
+    "name": "competing-pr-triage",
+    "description": "Compare two PRs or branches produced by different agents for the same goal and recommend which to adopt, with a requirements table and scope audit.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/competing-pr-triage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-conversation-logger",
+    "name": "conversation-logger",
+    "description": "Log Claude Code and Codex sessions as per-session dated markdown files with a stage counter so folders sort chronologically.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/conversation-logger",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-drawio",
+    "name": "drawio",
+    "description": "Generate .drawio XML diagrams in Jack's brand style with a render-view-fix loop and versioned iterations. Requires the draw.io CLI for PNG export.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/drawio",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-excalidraw",
+    "name": "excalidraw",
+    "description": "Generate .excalidraw diagrams in Jack's brand style with a mandatory render-view-fix loop. Requires uv and Playwright Chromium for rendering.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/excalidraw",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-hlx-admin-api-executor",
+    "name": "hlx-admin-api-executor",
+    "description": "Interactive AEM Edge Delivery Services Admin API executor: plan, run one request at a time with human review, and document every call. Soft guardrails only; the guarded plugin adds enforced ones.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/hlx-admin-api-executor",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-jack-git-commit",
+    "name": "jack-git-commit",
+    "description": "Conventional Commits with traceable metadata footers (Goal, Step, Worker, Skill, Tools) so git log works as a queryable work ledger. Pushes when done unless the project says not to.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/jack-git-commit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-playwright-demo-video",
+    "name": "playwright-demo-video",
+    "description": "Generate polished demo MP4s from Playwright specs with captions, ElevenLabs voiceover and background music. Requires ffmpeg, Node 18+ and Playwright in the target project.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/playwright-demo-video",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-podcast-slides-video",
+    "name": "podcast-slides-video",
+    "description": "Build a YouTube-ready MP4 from narrated audio plus a slide deck, cutting slide changes to the transcript. Requires ffmpeg, uv, poppler and LibreOffice for PPTX input.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/podcast-slides-video",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-project-demo-video",
+    "name": "project-demo-video",
+    "description": "Make the demo a person talks over live: silent for the stage and run from the space bar, narrated to learn the words from, and one MP4 for when nobody can be there. One real run sped up, no zooms, a cue sheet with the likely questions, and a check of the finished film. Requires ffmpeg and Python 3.9+ with numpy or uv; HyperFrames for the pictures, an ElevenLabs key for the voice.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/project-demo-video",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-project-story-video",
+    "name": "project-story-video",
+    "description": "Tell a software project's story as a short film in the order why, what, demo, how, from real screen recordings with HyperFrames scenes, an ElevenLabs voiceover and a beat-locked music bed, with a test gate for sound and motion. Requires the HyperFrames CLI, ffmpeg, Python 3.9+ with numpy or uv, and an ElevenLabs key.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./skills/project-story-video",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-ai-builder-kit",
+    "name": "ai-builder-kit",
+    "description": "Every skill in this marketplace as one plugin. Install this or the individual skill plugins, not both.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1189050559-hlx-admin-api-executor-guarded",
+    "name": "hlx-admin-api-executor-guarded",
+    "description": "AEM Edge Delivery Services Admin API executor with a PreToolUse hook that asks before any curl write to admin.hlx.page or api.aem.live.",
+    "version": "",
+    "author": "jackzhaojin",
+    "repository": "https://github.com/jackzhaojin/ai-builder-kit",
+    "manifestPath": "./plugins/hlx-admin-api-executor-guarded",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1189050559",
+      "marketplaceName": "ai-builder-kit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
