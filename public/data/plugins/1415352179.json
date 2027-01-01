@@ -1,0 +1,871 @@
+[
+  {
+    "id": "1415352179-caffeinity",
+    "name": "caffeinity",
+    "description": "Everything in one install: every caffeinity skill plus twelve workflow agents (skill-builder, discovery-lead, release-gatekeeper, seo-lead, job-search-coach, decision-analyst, learning-coach, outbound-lead, solo-launcher, skill-maintainer, estate-lead, harness-lead).",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/caffeinity",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-workflow-router",
+    "name": "workflow-router",
+    "description": "Start here: picks which caffeinity skills to run, in what order, for a goal that spans several of them, and names the ones you have not installed.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/workflow-router",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-fix-skill-checks",
+    "name": "fix-skill-checks",
+    "description": "Read-only static skill check triage and minimal evidenced repairs.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/fix-skill-checks",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-paper-trail",
+    "name": "paper-trail",
+    "description": "Drafts the privacy policy, terms, refund policy and cookie notice a small product needs from a confirmed fact sheet, and checks them for placeholders, missing sections and invented facts. Not legal advice.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/paper-trail",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-course-builder",
+    "name": "course-builder",
+    "description": "Designs a course for a class, cohort or workshop: measurable outcomes, modules in prerequisite order, aligned assessments and a time budget, checked by a script.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/course-builder",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-agent-audit",
+    "name": "agent-audit",
+    "description": "Audits AI agents and Claude Code subagents against the seven layers a production agent needs: model, instructions, tools, memory, loop, guardrails and human approval, with a linter and delegation tests.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/agent-audit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-skill-estate",
+    "name": "skill-estate",
+    "description": "Takes a whole collection of skill repos from scattered to published and self-maintaining, in gated phases handed to the skills that own them.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/skill-estate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-tune-and-ship",
+    "name": "tune-and-ship",
+    "description": "Takes one published skill at a time from as-is to tuned, fact-checked, released and live: tune-skill, a fact check against primary sources, findable-polish, one PR, then a confirmed refresh of the site and marketplace copy.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/tune-and-ship",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-skills-to-dynamic-workflow",
+    "name": "skills-to-dynamic-workflow",
+    "description": "Turns a workflow or an ordered set of skills into a Claude Code dynamic workflow script: maps each step, turns approvals and pushes into resume points, picks Sonnet or Opus per step, and checks the script with a dry run that spends no tokens.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/skills-to-dynamic-workflow"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-x-growth-post",
+    "name": "x-growth-post",
+    "description": "Drafts an original X post for Abdul Rahman promoting Skillsmith: a link-free main post plus a first reply with the GitHub link. Only drafts; he presses Post.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/x-growth-post"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-x-client-calendar",
+    "name": "x-client-calendar",
+    "description": "Builds a dated, client-first X (Twitter) content calendar from a product, its proof points and a goal such as clients or followers. Drafts every post; never posts or schedules anything.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./plugins/x-client-calendar",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-wordsmith",
+    "name": "wordsmith",
+    "description": "Teaches your agent to edit, not just generate: 44 commands across 5 disciplines that tighten, rewrite, critique and proofread while keeping the author's meaning, hedges and voice intact.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/wordsmith"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-recruiter-lens",
+    "name": "recruiter-lens",
+    "description": "Reviews resumes, CVs and LinkedIn profiles the way recruiters screen them: first-impression scans, ATS compatibility, rejection-pattern diagnosis and interview prep. Never invents a metric.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/recruiter-lens"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-topic-primer",
+    "name": "topic-primer",
+    "description": "A world-class teacher for any topic, from zero background toward expert depth, in eight modes from foundations and curricula to strict exams and ELI5.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/topic-primer"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-do-better",
+    "name": "do-better",
+    "description": "When an answer is bad, runs a single-elimination tournament of sub-agents with different strategy cards until one solution survives.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/do-better"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-keyword-guard",
+    "name": "keyword-guard",
+    "description": "Plans topic clusters and kills keyword cannibalization so exactly one page wins each query, with a mandatory cannibalization audit before content changes.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/keyword-guard"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-seo-crawl",
+    "name": "seo-crawl",
+    "description": "Crawls a site you own and returns deterministic, evidence-backed technical SEO findings: indexability, canonicals, titles, metas, H1s, broken internal links, sitemap coverage and static JSON-LD. Bounded and read-only; blocked or unrun checks are reported INCONCLUSIVE, never a pass. Feeds seo-audit and keyword-guard.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/seo-crawl"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-web-preflight",
+    "name": "web-preflight",
+    "description": "Checks a site you own before you ship it, treating status codes as signals rather than findings; unrun checks are reported as INCONCLUSIVE, never a pass.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/web-preflight"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-applicant-kit",
+    "name": "applicant-kit",
+    "description": "Produces tailored job-application material: decoded JD table, action-task-result-impact bullet rewrites, honest keyword placement map, five role-specific summaries, full LinkedIn rewrite, and a 20-question interview answer pack. Sibling of recruiter-lens: it produces while recruiter-lens judges. Never invents experience or numbers.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/applicant-kit"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-findable",
+    "name": "findable",
+    "description": "Sets up discovery for a GitHub repo, agent skill, Claude Code plugin or MCP server so people and agents find it by what it does, not just its name: audits current visibility and same-name collisions, derives the queries strangers actually type, drafts the About text, topics, README opening, release notes and a project page, then plans directories and a dated re-check. Never games stars or leaves example slots with invented output.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/findable"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-application-pilot",
+    "name": "application-pilot",
+    "description": "Runs the job search around the applications: search brief, role discovery with honest posting dates, rubric-based fit scoring, a reviewable CSV or Markdown tracker, follow-up drafts, interview briefings and a funnel review. Never submits, invents nothing, and has no CLI, telemetry, or browser automation. Coordinates with applicant-kit and recruiter-lens.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/application-pilot"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-crash-test",
+    "name": "crash-test",
+    "description": "Crash-tests a decision before you build it. Four fixed roles (Pragmatist, Skeptic, Specialist, Contrarian) draft the same task in separate contexts, attack each other's drafts anonymously, and a chair merges what survived, keeps a dissent log, and grounds the winner's claims against your source before adopting it. Optional Operator seat for cost, rollout and reversibility. No server, no API keys, no other agent CLIs.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/crash-test"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-pre-ship-performance-audit",
+    "name": "pre-ship-performance-audit",
+    "description": "Audits and fixes web app performance before launch: four read-only subagent audits over twenty known slow-downs across images, fonts, bundles, database queries and servers, then same-condition mobile Lighthouse medians prove each fix. Never removes a feature for a score; asks before dependency, index, RLS or region changes.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/pre-ship-performance-audit"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-pre-ship-security-red-team",
+    "name": "pre-ship-security-red-team",
+    "description": "Authorized, evidence-driven red-team pass over a web app you own, before launch. Three read-only subagents run 14 authorization and abuse checks against isolated synthetic accounts, the chair fixes each failure, adds regression tests, and reruns with a negative control. Isolated local environments only; secrets masked in every artifact; anything unrun is reported not-proven, never passed.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/pre-ship-security-red-team"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-publish-release-gate",
+    "name": "publish-release-gate",
+    "description": "Publishes a skill through three distribution channels: marketplace plugin, agent discovery protocol, and tarball delivery via Cloudflare Pages custom domain. Use when someone says 'publish to marketplace', 'make discoverable by agents', 'deploy skill site', or after completing a skill update that needs public distribution.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/publish-release-gate"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-release-gate",
+    "name": "release-gate",
+    "description": "Runs three pre-launch passes (exposure, app-tests, perf) in sequence and returns one release posture — HOLD or ready — with three separate verdicts and one merged finding register. Deterministic arithmetic over union of findings; a lane that did not run holds the gate. Use when asked 'is this safe to ship', 'ready to deploy', or for go/no-go decisions before any production release.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/release-gate-chair"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-upstream-check",
+    "name": "upstream-check",
+    "description": "Audits local git clones against their upstream before you push. Fetches first, classifies each repo as level, push-ready, behind or diverged, screens the unpushed diff for secrets, and only pushes with an explicit --push. A second script compares your published listings against the repos that actually ship a SKILL.md. Never force-pushes; a behind or diverged repo is reported, not touched.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/upstream-check"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-draft-skill",
+    "name": "draft-skill",
+    "description": "Creates a new agent skill from a plain idea. Confirms the purpose before writing anything, checks the already-installed siblings for overlap, splits the work between scripts, references and assets, writes a description that actually triggers, then validates with tune-skill's check_skill.py and hands off for the boundary check. Original authoring skill: it contains no text from Qoder's built-in skill-creator, which ships without a licence permitting redistribution.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/draft-skill"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-prompts-to-skill",
+    "name": "prompts-to-skill",
+    "description": "Turns a list of your own prompts into a finished, tested agent skill, one skill per prompt. Interviews for intent, checks what is already installed so the new skill does not duplicate it, drafts with draft-skill, writes trigger test cases including near-misses, then gates the result with tune-skill. Requires draft-skill and tune-skill and stops with a clear message when either is missing. Does not do the release packaging.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/prompts-to-skill"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-prompts-to-skill-release",
+    "name": "prompts-to-skill-release",
+    "description": "Packages a finished agent skill for release: runs its trigger test cases and records exactly which passed and which did not, sets the version and CHANGELOG, builds the archive, writes the README, and ends with a per-platform install checklist. Failed tests stay visible in the report instead of being dropped from it. Assumes the skill is already authored, by prompts-to-skill or draft-skill.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/prompts-to-skill-release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-tune-skill",
+    "name": "tune-skill",
+    "description": "Audits and fine-tunes an agent skill that already exists: the description that never fires, overlap with installed siblings, stale names and counts, and handoff contracts that do not hand off. Ships check_skill.py, a deterministic SKILL.md validator covering frontmatter, folder and heading agreement, description length, reference paths that do not exist, and count phrases that go stale. Not for creating a skill from an idea; that is draft-skill.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/tune-skill"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-publish-pipeline",
+    "name": "publish-pipeline",
+    "description": "Owns the machine that turns skill repos into a published site: one committed manifest as the publication decision, discovery that opens a pull request, a generated page per new skill, both discovery indexes, a sitemap, and gates that fail closed before and after the deploy. Not for releasing one skill through the marketplace or tarball channels; that is publish-release-gate.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/publish-pipeline"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-cold-email-ops",
+    "name": "cold-email-ops",
+    "description": "Plans and audits a cold-email program at volume: inbox and domain capacity from a monthly send target, reply-rate floors by domain, burn replacement, shadow-ban tests, automation error budgets and per-client reporting. Thresholds stay labelled as source benchmarks, and missing data returns INCONCLUSIVE rather than a pass. Not for pre-load list QA; that is cold-email-list-gate.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/cold-email-ops"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-cold-email-list-gate",
+    "name": "cold-email-list-gate",
+    "description": "Gates a cold-email lead list before it loads: samples ten rows against the ICP, returns GO or HOLD with the fail pattern and the re-run condition, and compares data providers on the same criteria. Not for lists that already sent; that diagnosis is cold-email-ops.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": {
+      "source": "github",
+      "repo": "arm-pz/cold-email-list-gate"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-release-gate-mod",
+    "name": "release-gate-mod",
+    "description": "Mod: holds production deploys, PR merges, pushes and publishes until the release-gate chair has run since the last edit. Bundles release-gate-chair.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/release-gate-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-web-preflight-mod",
+    "name": "web-preflight-mod",
+    "description": "Mod: reminds Claude to run web-preflight before a production deploy (wrangler, vercel --prod, netlify --prod, firebase, fly). Bundles web-preflight.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/web-preflight-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-pre-ship-security-red-team-mod",
+    "name": "pre-ship-security-red-team-mod",
+    "description": "Mod: holds production deploys until the pre-ship security red team has run since the last edit. Bundles pre-ship-security-red-team.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/pre-ship-security-red-team-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-pre-ship-performance-audit-mod",
+    "name": "pre-ship-performance-audit-mod",
+    "description": "Mod: reminds Claude to run the pre-ship performance audit before a production deploy. Bundles pre-ship-performance-audit.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/pre-ship-performance-audit-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-skill-release-mod",
+    "name": "skill-release-mod",
+    "description": "Mod: holds gh release create, npm publish and version tags until prompts-to-skill-release has run its test cases. Bundles prompts-to-skill-release.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/skill-release-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-tune-skill-mod",
+    "name": "tune-skill-mod",
+    "description": "Mod: after Claude edits a SKILL.md, nudges it to validate with tune-skill before pushing or releasing. Bundles tune-skill.",
+    "version": "",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": "./mods/tune-skill-mod",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1415352179-nightly-pipeline",
+    "name": "nightly-pipeline",
+    "description": "name: nightly-pipeline",
+    "version": "1.0.0",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": ".claude/skills/nightly-pipeline",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "hasSkillMd": true
+    }
+  },
+  {
+    "id": "1415352179-trigger-coverage",
+    "name": "trigger-coverage",
+    "description": "name: trigger-coverage",
+    "version": "1.0.0",
+    "author": "arm-pz",
+    "repository": "https://github.com/arm-pz/caffeinity-skills",
+    "manifestPath": ".claude/skills/trigger-coverage",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1415352179",
+      "marketplaceName": "caffeinity-skills",
+      "hasSkillMd": true
+    }
+  }
+]
