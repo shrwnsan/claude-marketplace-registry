@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1419638482-foundation",
+    "name": "foundation",
+    "description": "Six skills for working well with an AI tool: promptwright (prompts, and the model for a task), skillwright (skills and their tests), rigwright (standing rules, and agents that run alone), dispatchwright (splitting a big job over agents, and plan usage), handoffwright (questions before a build, and handing work to a new session), landwright (getting work onto main, and why a check is red). Each works alone.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./packs/foundation",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-gamedev",
+    "name": "gamedev",
+    "description": "Five skills for making games: godotsmith (proof that a Godot 4 build really works, and release checks for addons), slicesmith (small steps, test first), pixelsmith (pixel art that still reads when the player zooms out), soundsmith (game sound judged by numbers), uismith (menus, HUD and web pages that fit every width). Playwright is the one optional package, for uismith. Each works alone.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./packs/gamedev",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-localops",
+    "name": "localops",
+    "description": "Two skills for programs on your own computer: comfyrunner (pictures, video and sound with ComfyUI, each job checked first so a heavy one does not take the PC down) and whisperrunner (speech to text with whisper.cpp, and clips from recordings with FFmpeg). You install those programs yourself. Each works alone.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./packs/localops",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-scribe",
+    "name": "scribe",
+    "description": "Five skills for words and knowledge: researchscribe (answers with graded sources), brandscribe (a brand's names, colours and voice in plain files), commscribe (messages and documents that fit their channel, facts checked), vaultscribe (a knowledge vault your AI tool keeps up to date), filmscribe (narrated map and 3D films). Each works alone.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./packs/scribe",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-warden",
+    "name": "warden",
+    "description": "Three skills that guard what your AI tool writes and touches: shieldwarden (secrets and personal data before you publish), trustwarden (checks other people's code before you install it), gatewarden (permission rules that hold, and four optional hooks). They come as files you install yourself; no skill installs anything. Each works alone.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./packs/warden",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-whisperrunner",
+    "name": "whisperrunner",
+    "description": "Turns local audio and video into text and subtitles with whisper.cpp, and cuts recordings into clips with FFmpeg. Shows whether the graphics card did the work, and checks each transcript for gaps and loops. Use it to transcribe, caption or subtitle a recording, meeting or podcast on this machine; to pick a Whisper model; when a transcript is empty, short or repeating; to cut a clip, make it vertical, burn in captions, set the loudness, find moments or write chapters; or to line up a recorded playtest with the game's log. Or say whisperrunner. Nothing is uploaded or downloaded. Voice-overs are comfyrunner's; titles commscribe's; game audio soundsmith's; narrated films filmscribe's.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./featured/whisperrunner",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-trustwarden",
+    "name": "trustwarden",
+    "description": "Checks someone else's skill, plugin, MCP server, GitHub Action or AI model file before you install it, and answers yes, yes with conditions, not yet, or no. Trigger on should I install this, is this skill safe, vet this MCP server, check this GitHub Action, what does this installer write, can I sell what this model makes, a licence check before copying code in, what changed in a plugin update, where can I open an unknown download; or say trustwarden (vet, revet, licence, sandbox). Lists every file, says which ones nobody could read, names the exact commit to pin. Never installs or runs the thing. Permission rules are gatewarden's; leaked secrets shieldwarden's; your own skills skillwright's.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./featured/trustwarden",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-brandscribe",
+    "name": "brandscribe",
+    "description": "Keeps a brand's written definition (names, colours, type, marks, voice) in plain files, turns it into what other work reads, and checks that work against it. Use to define a brand from a style guide, PDF or website; write a repo's DESIGN.md, VOICE.md or a one-page brand guide; build or re-sync a Claude Design System; audit a repo or site for off-palette colours and old names; pass or fail a page against the brand; apply a stored brand to a README or generated output; or say brandscribe (build, export, sync, audit, gate). Not for wording a message (commscribe), a screen's layout or fit (uismith), brand music (soundsmith), drawing a logo, or putting a React component library into Claude Design.",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./featured/brandscribe",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1419638482-pixelsmith",
+    "name": "pixelsmith",
+    "description": "Checks that small game art can still be read when the player zooms out. Use it to set brightness and size rules for a pixel-art game, test sprites on one scene at every zoom level, write a brief for an artist or an image generator, or find out why units vanish against the ground. It measures the brightness gap between a sprite and what is behind it and says what to fix first. Also for \"my huts disappear when I zoom out\", map icons, a pixel-art style guide, and pixel sprites on billboards that blur in a 3D or 2.5D view. Not for drawing the sprite, running an image model (comfyrunner), menus and HUD (uismith), brand colours (brandscribe), game audio (soundsmith) or engine code (godotsmith).",
+    "version": "2.0.0",
+    "author": "revenantworks",
+    "repository": "https://github.com/revenantworks/agent-skills",
+    "manifestPath": "./featured/pixelsmith",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1419638482",
+      "marketplaceName": "agent-skills",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

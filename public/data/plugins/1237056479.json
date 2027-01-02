@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1237056479-continuity",
+    "name": "continuity",
+    "description": "Intentional session continuity: /wrap retro, /next command, and a SessionStart hook that surfaces NEXT_SESSION.md handoffs.",
+    "version": "",
+    "author": "phreakocious",
+    "repository": "https://github.com/nullphase-net/enfurbish",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/nullphase-net/enfurbish.git",
+      "path": "continuity",
+      "ref": "continuity-v0.21.1"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1237056479",
+      "marketplaceName": "enfurbish",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1237056479-affirm",
+    "name": "affirm",
+    "description": "Approval gate for project instructions. Surfaces new or modified CLAUDE.md and .claude/rules/* files at session start before Claude treats them as trusted.",
+    "version": "",
+    "author": "phreakocious",
+    "repository": "https://github.com/nullphase-net/enfurbish",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/nullphase-net/enfurbish.git",
+      "path": "affirm",
+      "ref": "affirm-v0.11.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1237056479",
+      "marketplaceName": "enfurbish",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1237056479-pastiche",
+    "name": "pastiche",
+    "description": "Ambient language learning. Hooks weave vocabulary into ordinary sessions — stale items you are forgetting, a small budget of new terms drawn from the work itself, and anything you use unprompted recorded rather than taught back at you. The ledger is a markdown file you own, written by a CLI rather than by hand.",
+    "version": "",
+    "author": "phreakocious",
+    "repository": "https://github.com/nullphase-net/enfurbish",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/nullphase-net/enfurbish.git",
+      "path": "pastiche",
+      "ref": "pastiche-v0.20.0"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1237056479",
+      "marketplaceName": "enfurbish",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

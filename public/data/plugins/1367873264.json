@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1367873264-android-kit",
+    "name": "android-kit",
+    "description": "Android playbooks (feature, bugfix, dependency uplift, run on emulator), a standards index, reviewer, researcher and verifier agents, and repo-agnostic guard hooks.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/android-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-ios-kit",
+    "name": "ios-kit",
+    "description": "iOS playbooks (feature, bugfix, dependency uplift, run on simulator), an Apple standards index, and reviewer, researcher and verifier agents.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/ios-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-web-kit",
+    "name": "web-kit",
+    "description": "Web playbooks for React, Next.js and TypeScript (feature, bugfix, run in a browser), a standards index, and reviewer, researcher and verifier agents.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/web-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-pr-review",
+    "name": "pr-review",
+    "description": "Formal written PR review: standards-cited findings register, verdict, promotion-manifest checks, posting to Azure DevOps or GitHub. Android, iOS, Spring Boot, React/Next.js and generic repos.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/pr-review",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-design-kit",
+    "name": "design-kit",
+    "description": "Tiered UI design rules (HIG, Material 3, WCAG 2.2, house) with sources, rationale and platform APIs, and a UI reviewer agent that grades against them.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/design-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-guard-kit",
+    "name": "guard-kit",
+    "description": "Repo-agnostic PreToolUse guard: blocks protected-branch and force pushes, destructive git, timeout wrappers, and edits to secrets, signing material and lock files. Limits the toolkit researcher and verifier agents to their documented commands.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/guard-kit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1367873264-toolkit",
+    "name": "toolkit",
+    "description": "Multi-agent orchestration and maintenance of the ai-toolkit repo. The orchestrate skill coordinates parallel subagents with a compaction-safe ledger. The audit skill re-checks every rule and reference against its cited source, and the check skill runs the pre-PR checks for a branch.",
+    "version": "",
+    "author": "Mark-Hine",
+    "repository": "https://github.com/Mark-Hine/ai-toolkit",
+    "manifestPath": "./claude/plugins/toolkit",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1367873264",
+      "marketplaceName": "ai-toolkit",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]
