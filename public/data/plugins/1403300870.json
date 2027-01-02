@@ -3,7 +3,7 @@
     "id": "1403300870-dkod",
     "name": "dkod",
     "description": "Build and deploy apps through your company's DKOD: policy, templates, Deploy questions and Deliver, with a DKOD band above the prompt and the DKOD rules on every command and file write.",
-    "version": "0.3.0",
+    "version": "0.17.290",
     "author": "dkod-ai",
     "repository": "https://github.com/dkod-ai/dkod-plugin",
     "manifestPath": "./",
@@ -16,6 +16,23 @@
       "skills": [],
       "strict": false,
       "modsCount": 0
+    }
+  },
+  {
+    "id": "1403300870-dkod-migrate",
+    "name": "dkod-migrate",
+    "description": "name: dkod-migrate",
+    "version": "1.0.0",
+    "author": "dkod-ai",
+    "repository": "https://github.com/dkod-ai/dkod-plugin",
+    "manifestPath": "skills/dkod-migrate",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1403300870",
+      "marketplaceName": "dkod-plugin",
+      "hasSkillMd": true
     }
   }
 ]

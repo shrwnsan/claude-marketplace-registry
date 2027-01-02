@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1231182320-mnema",
+    "name": "mnema",
+    "description": "Puts the project's committed mnema record into the session's opening context without the agent asking, and connects the mnema MCP server so it can record its own work.",
+    "version": "",
+    "author": "mnema-work",
+    "repository": "https://github.com/mnema-work/mnema",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/mnema-work/mnema.git",
+      "path": "plugin",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1231182320",
+      "marketplaceName": "mnema",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1231182320-mnema-server-only",
+    "name": "mnema-server-only",
+    "description": "Connects the mnema MCP server and runs no hook: the opening context, the notes and the per-edit rules are not handed to the session.",
+    "version": "",
+    "author": "mnema-work",
+    "repository": "https://github.com/mnema-work/mnema",
+    "manifestPath": {
+      "source": "git-subdir",
+      "url": "https://github.com/mnema-work/mnema.git",
+      "path": "plugin-server-only",
+      "ref": "release"
+    },
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1231182320",
+      "marketplaceName": "mnema",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "1200860702-ctx",
+    "name": "ctx",
+    "description": "[DEPRECATED — unmaintained] Context hygiene for AI-assisted codebases. Finds stale, contradictory, and drifting AI context files (CLAUDE.md, AGENTS.md, Serena memories, Cursor rules, and 10+ more tool ecosystems).",
+    "version": "1.0.0",
+    "author": "knitli",
+    "repository": "https://github.com/knitli/toolshed",
+    "manifestPath": "./plugins/ctx",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200860702",
+      "marketplaceName": "toolshed",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200860702-strip-ansi",
+    "name": "strip-ansi",
+    "description": "Sanitizes ANSI escape sequences from tool output and detects terminal-based prompt injection attacks (CVE-tagged). Full protection for MCP tools via output replacement; partial protection for built-in tools via context injection.",
+    "version": "1.0.0",
+    "author": "knitli",
+    "repository": "https://github.com/knitli/toolshed",
+    "manifestPath": "./plugins/strip-ansi",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200860702",
+      "marketplaceName": "toolshed",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200860702-codeweaver",
+    "name": "codeweaver",
+    "description": "[DEPRECATED — unmaintained] Exquisite Context for AI Agents — Semantic code search MCP server with hybrid search, AST-level understanding, and intelligent chunking for 166+ languages.",
+    "version": "1.0.0",
+    "author": "knitli",
+    "repository": "https://github.com/knitli/toolshed",
+    "manifestPath": "./plugins/codeweaver",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200860702",
+      "marketplaceName": "toolshed",
+      "skills": [],
+      "strict": false,
+      "modsCount": 0
+    }
+  },
+  {
+    "id": "1200860702-gh-stack",
+    "name": "gh-stack",
+    "description": "description: |",
+    "version": "1.0.0",
+    "author": "knitli",
+    "repository": "https://github.com/knitli/toolshed",
+    "manifestPath": ".claude/skills/gh-stack",
+    "isValid": true,
+    "errors": [],
+    "warnings": [],
+    "metadata": {
+      "marketplaceId": "1200860702",
+      "marketplaceName": "toolshed",
+      "hasSkillMd": true
+    }
+  }
+]
